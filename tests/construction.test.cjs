@@ -7,12 +7,12 @@ const draft = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/construct
 const basic = draft.examples.filter(q => q.level === 1);
 const get = id => basic.find(q => q.id === 'build-' + id);
 
-test('the original 100 groups keep three core scenes each, with contrasts added', () => {
+test('the original 100 groups retain their active core scenes', () => {
   const core = basic.filter(q => q.contrastFamily === q.id && q.group !== 'tense-pictures' && q.variant <= 3);
-  assert.equal(core.length, 300);
+  assert.equal(core.length, 299);
   const coreGroups = draft.groups.filter(q => !q.key.startsWith('pronouns-') && q.key !== 'tense-pictures');
   assert.equal(coreGroups.length, 100);
-  for (const group of coreGroups) assert.equal(core.filter(q => q.group === group.key).length, 3);
+  for (const group of coreGroups) assert.equal(core.filter(q => q.group === group.key).length, group.key === 'bring' ? 2 : 3);
 });
 
 test('connectors stay with the predicate and leave the target in P', () => {
@@ -62,11 +62,11 @@ test('location and invitation targets cannot leak into the time slot', () => {
   for (const q of draft.examples.filter(q => q.derivedFrom === 'build-wait-1')) {
     assert.deepEqual(q.blocks.find(([role]) => role === '場所'), ['場所', 'at the bus stop', 'バス停で'], q.id);
   }
-  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|on Sundays|every day|every morning|on Saturdays|today|now|yesterday|last year|once a year|at the start of the school year|on the first day of school)$/);
+  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|at (?:six|seven|eight)|on Sundays|on sports day|on birthdays|on my birthday|every day|every morning|in summer|on rainy days|at night|before dinner|at breakfast|before school|once a week|on weekends|after school|at lunchtime|after dinner|in class|on Saturdays|today|now|yesterday|last night|last year|once a year|when you (?:make|made) a wish|when her hands are full|when I finish a project|at the end of class|at the start of the school year|on the first day of school)$/);
   for (const q of basic.filter(q => q.group === 'invite')) {
     const [person, party] = [
       ['your friend', 'to your birthday party'], ['a friend', 'to the birthday party'],
-      ['her neighbor', 'to her birthday party'],
+      ['me', 'to her birthday party'],
     ][q.variant - 1];
     assert.deepEqual([q.slots.P1.en, q.slots.P2.en, q.slots.place.en], [person, party, 'at home'], q.id);
     assert.match(q.ja, /家で誕生日会に.+を招/, q.id);
@@ -114,7 +114,7 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
   for (const q of basic.filter(q => q.group === 'bake')) {
     assert.equal(q.slots.P1.en, ['a banana cake', 'cookies', 'bread'][q.variant - 1], q.id);
     assert.deepEqual(q.slots.P2, {ja: 'お母さんと', en: 'with Mom'}, q.id);
-    assert.match(q.ja, /家でお母さんと.+を焼/, q.id);
+    assert.match(q.ja, /台所でお母さんと.+を焼/, q.id);
   }
   const bakeQuestion = draft.examples.find(q => q.id === 'level3-q-can-bake-3');
   assert.deepEqual(bakeQuestion.blocks.filter(([role]) => role === 'P1' || role === 'P2'), [
@@ -123,9 +123,9 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 });
 
 test('each selectable level has its requested number of examples', () => {
-  assert.deepEqual([1,2,3].map(level => draft.examples.filter(q => q.level === level).length), [924,144,222]);
+  assert.deepEqual([1,2,3].map(level => draft.examples.filter(q => q.level === level).length), [921,144,220]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3]);
-  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1290);
+  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1285);
 });
 
 test('derived practice fills every tense and support combination from the Level 1 scenes', () => {
@@ -170,7 +170,8 @@ test('derived practice fills every tense and support combination from the Level 
   ].sort());
   for (const [cell, examples] of Object.entries(cells)) {
     assert.ok(examples.length >= 5 && examples.length <= 10, cell);
-    if (!/be-often|when-do|what-can/.test(cell)) assert.equal(examples.length, 10, cell);
+    if (['level3-who-ing', 'level3-when-did'].includes(cell)) assert.equal(examples.length, 9, cell);
+    else if (!/be-often|when-do|what-can/.test(cell)) assert.equal(examples.length, 10, cell);
   }
   const level1 = new Map(basic.map(q => [q.id, q]));
   const baseForm = new Set(['do', 'does', 'did', 'do not', 'does not', 'did not', 'can', 'might', 'must', 'should']);

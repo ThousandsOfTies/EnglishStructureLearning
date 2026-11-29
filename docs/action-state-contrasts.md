@@ -5,11 +5,11 @@
 | いつもの動き | 今の動き（今の状態） | 昨日の動き |
 | --- | --- | --- |
 | I go to the park on Sundays. | I am going to the park now. | I went to the park yesterday. |
-| You swim in the pool every day. | You are swimming in the pool now. | You swam in the pool yesterday. |
-| They read an animal book at home every day. | They are reading an animal book at home now. | They read an animal book at home yesterday. |
-| He writes his name at school every day. | He is writing his name at school now. | He wrote his name at school yesterday. |
-| We give him a sticker at home every day. | We are giving him a sticker at home now. | We gave him a sticker at home yesterday. |
-| She makes a paper hat at home every day. | She is making a paper hat at home now. | She made a paper hat at home yesterday. |
+| You swim in the pool after school. | You are swimming in the pool now. | You swam in the pool yesterday. |
+| They read an animal book on the sofa after dinner. | They are reading an animal book on the sofa now. | They read an animal book on the sofa yesterday. |
+| He writes his name at school in class. | He is writing his name at school now. | He wrote his name at school yesterday. |
+| We give him a sticker at home. | We are giving him a sticker at home now. | We gave him a sticker at home yesterday. |
+| She makes a paper hat at home on weekends. | She is making a paper hat at home now. | She made a paper hat at home yesterday. |
 
 ## 状態を述べる文
 

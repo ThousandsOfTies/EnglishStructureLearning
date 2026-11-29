@@ -167,14 +167,14 @@ def derive(rows, modal_meanings, existing):
         return ['S', lowered(subject(q)) if ask else subject(q), q['slots']['S']['ja']]
 
     def plain_time(q):
-        return q['slots']['time']['en'] not in OCCASIONS
+        return q['group'] != 'invite' and q['slots']['time']['en'] not in OCCASIONS
 
     def te_iru(q):
         return polite(root(q)).endswith(('ています', 'でいます'))
 
     def daily(q):
         # 'every day' already says how often; drop it with frequency, modals and negation.
-        return ('time',) if q['slots']['time']['en'] == 'every day' else ()
+        return ('time',) if q['slots']['time']['en'] in {'every day', 'once a week'} else ()
 
     def asks_object(q):
         p1 = q['slots']['P1']
@@ -360,7 +360,11 @@ def derive(rows, modal_meanings, existing):
         level3 += fill(f'{token}-do', [q for q in askable(routine + states) if filter_(q)], lambda q, _, t=token, g=target, w=word, r=replacement: wh(
             f'{t}-do', t, g, q, w, present_support(q), ['述語', lemma(q), card(polite(q))],
             japanese(q, polite(q), question=True, **r), (g,)), balance=is_third)
-        level3 += fill(f'{token}-did', [q for q in askable(past) if filter_(q)], lambda q, _, t=token, g=target, w=word, r=replacement: wh(
+        past_questions = askable(past)
+        if token == 'where':
+            # The narrator and her friend can ask where they shared their cookies.
+            past_questions.append(by_id['build-share-1-past'])
+        level3 += fill(f'{token}-did', [q for q in past_questions if filter_(q)], lambda q, _, t=token, g=target, w=word, r=replacement: wh(
             f'{t}-did', t, g, q, w, ['疑問の支え', 'did', 'した'], ['述語', lemma(q), card(polite(root(q)))],
             japanese(q, polite(q), question=True, **r), (g,)))
         level3 += fill(f'{token}-ing', [q for q in askable(ongoing) if filter_(q)], lambda q, _, t=token, g=target, w=word, r=replacement: wh(

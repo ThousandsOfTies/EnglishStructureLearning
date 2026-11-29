@@ -85,20 +85,6 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     ctx.fillStyle = color;
     ctx.fillText('?', x, y + Math.round(size * .06));
   }
-  function framedCalendar(x, y, question) {
-    rounded(x, y, 69, 72, 8, '#fff4dc', '#895638');
-    rounded(x + 1, y + 1, 67, 15, 5, '#ca533c');
-    for (const pin of [x + 16, x + 50]) rounded(pin, y - 4, 5, 15, 2, '#fff4dc', '#895638');
-    if (question) { textMark(x + 34, y + 44, 47, '#844631'); return; }
-    ctx.fillStyle = '#efaa3f';
-    ctx.beginPath();
-    ctx.arc(x + 34, y + 43, 10, 0, Math.PI * 2);
-    ctx.fill();
-    for (let i = 0; i < 8; i++) {
-      const angle = i * Math.PI / 4;
-      line([13, 19].map(r => [x + 34 + Math.cos(angle) * r, y + 43 + Math.sin(angle) * r]), '#bc7434', 2);
-    }
-  }
   function mapPin(x, y) {
     poly([[x - 49, y + 28], [x - 20, y + 21], [x + 12, y + 28], [x + 41, y + 22],
           [x + 50, y + 51], [x + 16, y + 58], [x - 16, y + 51], [x - 54, y + 56]], '#fff0c4', '#bc9c60', 2);
@@ -169,11 +155,6 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     scene.height = crop[3];
     const drawing = scene.getContext('2d');
     drawing.drawImage(src, ...crop, 0, 0, ...crop.slice(2));
-    if (!panelCrop && ['on Saturdays', 'on Sundays'].includes(sourceBase.slots.time.en)) {
-      // The source's weekday calendar is baked into the cream right margin.
-      drawing.fillStyle = inset;
-      drawing.fillRect(scene.width * .79, 0, scene.width * .21, scene.height * .25);
-    }
     return scene;
   }
 
@@ -197,7 +178,6 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
   }
 
   const token = q.question?.token;
-  const time = q.blocks.find(([role]) => role === '時')?.[1];
   const modal = q.blocks.find(([role]) => role === '助動詞')?.[1].toLowerCase();
   const frequency = q.blocks.find(([role]) => role === '頻度')?.[1];
   const negated = q.blocks.some(([role]) => role === '否定');
@@ -236,7 +216,7 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     });
   }
   const scene = await getScene();
-  const needsSide = ['where', 'when'].includes(token) || time === 'on Sundays';
+  const needsSide = token === 'where';
   let artWidth = needsSide ? 270 : size - 8;
   let artHeight = artWidth * scene.height / scene.width;
   const ax = x + 4, ay = y + (size - artHeight) / 2;
@@ -296,7 +276,6 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
         }
       }
     }
-    if (token === 'when' || time === 'on Sundays') framedCalendar(x + 299, y + 19, token === 'when');
     if (q.id === 'level3-what-do-check-1') {
       const left = ax + artWidth * .79, top = ay + artHeight * .08;
       rounded(left, top, 61, 64, 6, '#fff9e9', '#9b7654');
@@ -312,9 +291,8 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
   poly(outline, null, ink);
   await portrait(speakerName, speaker, ongoing ? 435 : 442, ongoing ? 188 : 177, face, ongoing ? .5 : .44);
   if (addressed) await portrait('listener', listener, 456, 158, past || ongoing ? 'right' : 'left');
-  const image = { questionMarkInArt: !!token && token !== 'whether' };
+  const image = { questionMarkInArt: !!token && !['whether', 'when'].includes(token) };
   if (token === 'whether') image.questionMark = [Math.round((speaker - (ongoing ? 66 : 0)) / W * 100), ongoing ? 69 : 64];
-  if (time === 'today') image.todayCalendar = [91, 12];
   return { url: canvas.toDataURL('image/webp', .88), image };
 }
 

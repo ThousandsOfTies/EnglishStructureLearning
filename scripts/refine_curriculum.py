@@ -22,12 +22,15 @@ ROBOT_ACTIONS = {'go', 'come', 'walk', 'run', 'jump', 'move', 'stop', 'start',
 NO_PROGRESSIVE = {'find'}
 # Refer to the people visible in the illustration when kinship has no visual cue.
 PICTURE_PERSON_REFERENCES = {
-    'build-wait-3': ('女の人を', 'the woman'),
+    'build-wait-2': ('彼の友だちを', 'his friend'),
+    'build-wait-3': ('その女性を', 'the woman'),
     'build-give-1': ('彼に', 'him'),
+    'build-give-2': ('私に', 'me'),
     'build-give-3': ('彼女に', 'her'),
     'build-show-3': ('彼に', 'him'),
     'build-tell-1': ('私に', 'me'),
     'build-help-3': ('彼女を', 'her'),
+    'build-invite-3': ('私を', 'me'),
     'build-meet-2': ('私に', 'me'),
     'build-visit-2': ('彼のところに', 'him'),
     'build-teach-1': ('彼に', 'him'),
@@ -35,6 +38,38 @@ PICTURE_PERSON_REFERENCES = {
     'build-follow-2': ('男の人に', 'the man'),
     'build-make-3': ('彼女を', 'her'),
 }
+# Recurring times for particular activities. Other routines retain their existing cues.
+ROUTINE_TIMES = {
+    ('毎日', 'every day'): 'come-1 run-2 bring-1 speak-1 speak-2 speak-3',
+    ('運動会の日に', 'on sports day'): 'pull-1',
+    ('工作が終わったら', 'when I finish a project'): 'close-2',
+    ('授業の終わりに', 'at the end of class'): 'close-1',
+    ('誕生日に', 'on birthdays'): 'sing-2 give-3',
+    ('毎朝', 'every morning'): 'eat-1 drink-1 drink-2 wash-1 open-3 walk-1 run-1 walk-2 listen-3 pour-2 mix-1 change-1',
+    ('週末に', 'on weekends'): (
+        'start-1 start-3 cook-1 cook-3 bake-1 bake-2 bake-3 play-3 watch-3 '
+        'climb-1 build-1 build-2 build-3 buy-2 buy-3 walk-3 fly-1 climb-2 meet-3 fix-1 take-2 try-2 make-1 fix-3 take-1 take-3'
+    ),
+    ('放課後に', 'after school'): (
+        'start-2 practice-1 practice-2 practice-3 play-1 dance-1 read-3 '
+        'help-2 share-2 share-3 teach-1 teach-2 teach-3 wait-2 wait-3 '
+        'listen-1 draw-2 sing-3 swim-1 study-1 study-2 talk-1 jump-2 fly-3 play-2 show-1 clean-3 meet-2 come-2 dance-3 climb-3'
+    ),
+    ('お昼ごはんのときに', 'at lunchtime'): 'eat-2 eat-3 drink-3 share-1 talk-2 open-1 taste-2 pour-3 sit-1 use-3 choose-2',
+    ('夕食のあとに', 'after dinner'): 'watch-1 watch-2 read-1 read-2 wash-3 ask-2 thank-2 talk-3 rest-2 show-3 send-3 check-2 open-2 choose-3',
+    ('授業中に', 'in class'): 'write-1 write-2 draw-1 color-2 spell-1 spell-2 answer-1 answer-2 learn-1 learn-2 write-3 draw-3 spell-3 study-3 count-2 ask-1 answer-3 color-1 cut-2 color-3 count-3',
+    ('夏に', 'in summer'): 'swim-2 swim-3 run-3 sit-3 rest-1 fly-2',
+    ('雨の日に', 'on rainy days'): 'jump-1 listen-2 hold-2',
+    ('夜に', 'at night'): 'count-1 look-1 carry-3',
+    ('夕食の前に', 'before dinner'): 'cook-2 taste-1 taste-3 peel-3 mix-2 help-1',
+    ('朝食のときに', 'at breakfast'): 'cut-1 cut-3 peel-1 peel-2 pour-1 wash-2',
+    ('登校前に', 'before school'): 'wait-1 check-1 check-3 change-2 change-3 make-2',
+    ('週に一度', 'once a week'): (
+        'come-3 dance-2 learn-3 meet-1 bring-2 send-1 send-2 get-3 '
+        'fix-2 buy-1 save-1 save-2 save-3 try-3'
+    ),
+}
+TIME_BY_SCENE = {f'build-{scene}': time for time, scenes in ROUTINE_TIMES.items() for scene in scenes.split()}
 IRREGULAR_PAST = dict(zip(
     'go come run swim fly ride sit stand sleep wake eat drink cut read write draw sing hear see feel hold put take give get bring send tell speak meet teach choose make build wear buy pay keep find'.split(),
     'went came ran swam flew rode sat stood slept woke ate drank cut read wrote drew sang heard saw felt held put took gave got brought sent told spoke met taught chose made built wore bought paid kept found'.split()))
@@ -96,7 +131,7 @@ def ja_ongoing(text):
 
 
 def japanese_sentence(values, frame, *, lead='', question=False, **replacements):
-    parameters = ('P2', 'P1') if frame in {'object-location', 'object-companion'} else ('P1', 'P2')
+    parameters = ('P2', 'P1') if frame in {'object-location', 'object-companion', 'object-purpose'} else ('P1', 'P2')
     subject = replacements.get('S', values['S']['ja'])
     parts = (replacements.get(role, values[role]['ja']) for role in ('time', 'place', *parameters, 'predicate'))
     return ''.join((subject, lead, *parts, 'か' if question else '', '。'))
@@ -156,6 +191,10 @@ def refine(rows, groups):
         family = re.search(r'\b(?:sister|brother|Mom|Dad|Grandma|Grandpa|cousin|friend|neighbor|birthday)\b', q['en'])
         if subject_index == 4 and (family or q['group'] not in ROBOT_ACTIONS):
             subject_index = 2
+        if q['id'] == 'build-share-1':
+            subject_index = SUBJECTS.index(('私たちは', 'We'))
+            q['slots']['P2'] = pair()
+            q['frame'] = 'one-parameter'
         ja_s, en_s = SUBJECTS[subject_index]
         previous_possessive = ['my', 'her', 'our'][q['variant'] - 1]
         possessive = POSSESSIVES[subject_index]
@@ -164,6 +203,8 @@ def refine(rows, groups):
             value['en'] = re.sub(r'\b' + previous_possessive + r'\b', possessive, value['en'])
         if q['id'] in PICTURE_PERSON_REFERENCES:
             q['slots']['P1'] = pair(*PICTURE_PERSON_REFERENCES[q['id']])
+        if q['id'] == 'build-give-2':
+            q['slots']['predicate']['ja'] = 'くれます'
         if q['group'] == 'wear' and en_s in {'We', 'They'}:
             item = q['slots']['P1']
             item['en'] = item['en'].removeprefix('a ') + 's'
@@ -195,14 +236,41 @@ def refine(rows, groups):
             q['meaning'] = 'state' if stative else 'routine'
             if not stative:
                 time = q['slots']['time']
-                if verb == 'invite':
-                    q['slots']['time'] = pair('年に一度', 'once a year')
+                if verb == 'sleep':
+                    q['slots']['time'] = pair()
+                elif verb == 'wake':
+                    # The source gives each morning scene a specific wake-up time.
+                    q['slots']['place'] = pair()
+                elif q['id'] == 'build-help-3':
+                    q['slots']['place'] = pair()
+                    q['slots']['time'] = pair('彼女の両手がふさがっているときに', 'when her hands are full')
+                elif q['id'] == 'build-close-3':
+                    q['slots']['time'] = pair('願いごとをするときに', 'when you make a wish')
+                    q['slots']['place'] = pair()
+                elif q['id'] == 'build-lift-2':
+                    q['frame'] = 'object-companion'
+                    q['slots']['P1'] = pair('かばんを', 'the bag')
+                    q['slots']['P2'] = pair('いっしょに', 'together')
+                    q['slots']['place'] = pair()
+                    q['slots']['time'] = pair()
+                elif q['id'] in {'build-turn-2', 'build-lift-3'}:
+                    q['frame'] = 'object-purpose'
+                    q['slots']['P2'] = (pair('部屋に入るために', 'to get into the room') if q['id'] == 'build-turn-2'
+                                        else pair('おもちゃを取り出すために', 'to get their toys out'))
+                    q['slots']['place'] = pair()
+                    q['slots']['time'] = pair()
+                elif q['id'] == 'build-give-2':
+                    q['slots']['time'] = pair('私の誕生日に', 'on my birthday')
+                elif verb == 'invite':
+                    q['slots']['time'] = pair()
                 elif verb == 'join' and q['variant'] in {2, 3}:
-                    q['slots']['time'] = pair('新学期に', 'at the start of the school year')
+                    q['slots']['time'] = pair()
                 elif q['id'] == 'build-ask-3':
                     q['slots']['time'] = pair('登校初日に', 'on the first day of school')
-                elif not re.search(r'\b(?:every|on Sundays|on Saturdays)\b', time['en']):
-                    q['slots']['time'] = pair('毎日', 'every day')
+                elif q['id'] in TIME_BY_SCENE and time['en'] not in {'on Sundays', 'on Saturdays'}:
+                    q['slots']['time'] = pair(*TIME_BY_SCENE[q['id']])
+                elif time['en'] not in {'on Sundays', 'on Saturdays'}:
+                    q['slots']['time'] = pair()
         if q['meaning'] == 'state' and q['slots']['time']['en'] not in {'today', ''}:
             q['slots']['time'] = pair()
         if q['group'] == 'call' and q['frame'] == 'object-description':
@@ -236,6 +304,8 @@ def refine(rows, groups):
             changed = deepcopy(q)
             changed['id'] = q['id'] + '-' + mode
             changed['meaning'] = mode
+            if q['id'] == 'build-close-3' and mode == 'ongoing':
+                changed['slots']['place'] = original['slots']['place'].copy()
             verb = q['group']
             rest = q['slots']['predicate']['en'].partition(' ')[2]
             if mode == 'ongoing':
@@ -255,7 +325,14 @@ def refine(rows, groups):
                 # Polite Japanese: 食べます -> 食べました, not 食べした.
                 if jp.endswith('ます'):
                     changed['slots']['predicate']['ja'] = jp[:-2] + 'ました'
-                changed['slots']['time'] = pair('昨日', 'yesterday')
+                if verb == 'wake':
+                    changed['slots']['time'] = q['slots']['time'].copy()
+                elif q['id'] == 'build-close-3':
+                    changed['slots']['time'] = pair('願いごとをしたときに', 'when you made a wish')
+                elif q['id'] == 'build-sleep-3':
+                    changed['slots']['time'] = pair('昨夜', 'last night')
+                else:
+                    changed['slots']['time'] = pair('昨日', 'yesterday')
                 if verb == 'read':
                     changed['note'] = '過去のreadは、つづりは同じですが /red/ と読みます。'
             changed['slots']['predicate']['en'] = ' '.join(x for x in (pred, rest) if x)

@@ -22,7 +22,7 @@
     },
     "build-give-1": {
       "file": "assets/construction/build-give-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で彼にシールをあげます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは家で彼にシールをあげます。",
       "clue": "シールを受け取るのは青いしま模様の服の男の子です。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -88,7 +88,7 @@
     },
     "build-come-2": {
       "file": "assets/construction/build-come-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日この部屋に来ます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後にこの部屋に来ます。",
       "clue": "話し手のいる場所へ近づいてきます。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -109,7 +109,7 @@
     },
     "build-come-3": {
       "file": "assets/construction/build-come-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日公園に来ます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度公園に来ます。",
       "clue": "話し手のいる場所へ近づいてきます。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -127,7 +127,7 @@
     },
     "build-walk-1": {
       "file": "assets/construction/build-walk-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日川のそばを歩きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは毎朝川のそばを歩きます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -148,7 +148,7 @@
     },
     "build-walk-2": {
       "file": "assets/construction/build-walk-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日学校まで歩きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は毎朝学校まで歩きます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -184,7 +184,7 @@
     },
     "build-run-1": {
       "file": "assets/construction/build-run-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で走ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は毎朝公園で走ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -226,7 +226,7 @@
     },
     "build-run-3": {
       "file": "assets/construction/build-run-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日浜辺で走ります。",
+      "alt": "左側の話し手が右の場面を紹介する。それは夏に浜辺で走ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -247,7 +247,7 @@
     },
     "build-jump-1": {
       "file": "assets/construction/build-jump-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日公園で小さな水たまりをとびこえます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは雨の日に公園で小さな水たまりをとびこえます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -279,7 +279,7 @@
     },
     "build-jump-3": {
       "file": "assets/construction/build-jump-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日公園で線をとびこえます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は公園で線をとびこえます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -297,14 +297,14 @@
     },
     "build-jump-2": {
       "file": "assets/construction/build-jump-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日公園でロープをとびこえます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に公園でロープをとびこえます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
     },
     "build-swim-1": {
       "file": "assets/construction/build-swim-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日プールで泳ぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後にプールで泳ぎます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -322,7 +322,7 @@
     },
     "build-swim-2": {
       "file": "assets/construction/build-swim-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日海で泳ぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夏に海で泳ぎます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -343,7 +343,7 @@
     },
     "build-swim-3": {
       "file": "assets/construction/build-swim-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日湖で泳ぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は夏に湖で泳ぎます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -378,7 +378,7 @@
     },
     "build-fly-1": {
       "file": "assets/construction/build-fly-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で赤いたこを飛ばします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週末に公園で赤いたこを飛ばします。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -397,7 +397,7 @@
     },
     "build-fly-2": {
       "file": "assets/construction/build-fly-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日公園で青いたこを飛ばします。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夏に公園で青いたこを飛ばします。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -417,7 +417,7 @@
     },
     "build-fly-3": {
       "file": "assets/construction/build-fly-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日公園で紙飛行機を飛ばします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に公園で紙飛行機を飛ばします。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -481,7 +481,7 @@
     },
     "build-climb-1": {
       "file": "assets/construction/build-climb-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日公園で小さな丘に登ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週末に公園で小さな丘に登ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -502,7 +502,7 @@
     },
     "build-climb-2": {
       "file": "assets/construction/build-climb-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で木に登ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週末に公園で木に登ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -523,7 +523,7 @@
     },
     "build-climb-3": {
       "file": "assets/construction/build-climb-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日公園ではしごに登ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に公園ではしごに登ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -541,7 +541,7 @@
     },
     "build-sit-1": {
       "file": "assets/construction/build-sit-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日ベンチに座ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはお昼ごはんのときにベンチに座ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -574,7 +574,7 @@
     },
     "build-sit-3": {
       "file": "assets/construction/build-sit-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日芝生に座ります。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは夏に芝生に座ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -592,7 +592,7 @@
     },
     "build-stand-1": {
       "file": "assets/construction/build-stand-1-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日ドアのそばに立ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼はドアのそばに立ちます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -613,7 +613,7 @@
     },
     "build-stand-2": {
       "file": "assets/construction/build-stand-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日木の下に立ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は木の下に立ちます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -634,7 +634,7 @@
     },
     "build-stand-3": {
       "file": "assets/construction/build-stand-3-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日先生のとなりに立ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は先生のとなりに立ちます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。",
       "revision": "listener-2"
@@ -655,7 +655,7 @@
     },
     "build-sit-2": {
       "file": "assets/construction/build-sit-2-rect.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日いすに座ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私はいすに座ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
@@ -901,7 +901,7 @@
     },
     "build-sleep-1": {
       "file": "assets/construction/build-sleep-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日ベッドでねます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちはベッドでねます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -919,7 +919,7 @@
     },
     "build-sleep-2": {
       "file": "assets/construction/build-sleep-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日テントでねます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはテントでねます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -940,7 +940,7 @@
     },
     "build-sleep-3": {
       "file": "assets/construction/build-sleep-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日ふとんでねます。",
+      "alt": "左側の話し手が右の場面を紹介する。私はふとんでねます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -952,73 +952,73 @@
     },
     "build-sleep-3-past": {
       "file": "assets/construction/build-sleep-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日ふとんでねました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨夜ふとんでねました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wake-1": {
       "file": "assets/construction/build-wake-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で起きます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは7時に起きます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wake-1-ongoing": {
       "file": "assets/construction/build-wake-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で目を覚ましかけています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今目を覚ましかけています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wake-1-past": {
       "file": "assets/construction/build-wake-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で起きました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは7時に起きました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wake-2": {
       "file": "assets/construction/build-wake-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で起きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は6時に起きます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-wake-2-ongoing": {
       "file": "assets/construction/build-wake-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で目を覚ましかけています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今目を覚ましかけています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-wake-2-past": {
       "file": "assets/construction/build-wake-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家で起きました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は6時に起きました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-wake-3": {
       "file": "assets/construction/build-wake-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で起きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は8時に起きます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-wake-3-ongoing": {
       "file": "assets/construction/build-wake-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で目を覚ましかけています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今目を覚ましかけています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-wake-3-past": {
       "file": "assets/construction/build-wake-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で起きました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は8時に起きました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-rest-1": {
       "file": "assets/construction/build-rest-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日木の下で休みます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夏に木の下で休みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1039,52 +1039,42 @@
     },
     "build-rest-2": {
       "file": "assets/construction/build-rest-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日ソファで休みます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとにソファで休みます。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "rest-sofa"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-rest-2-ongoing": {
       "file": "assets/construction/build-rest-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今ソファで休んでいます。",
       "clue": "時間のヒント：今。",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "rest-sofa",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-rest-2-past": {
       "file": "assets/construction/build-rest-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日ソファで休みました。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "rest-sofa",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-rest-3": {
       "file": "assets/construction/build-rest-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日ベンチで休みます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはベンチで休みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "rest-bench"
+      "revision": "listener-2"
     },
     "build-rest-3-ongoing": {
       "file": "assets/construction/build-rest-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今ベンチで休んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "rest-bench",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-rest-3-past": {
       "file": "assets/construction/build-rest-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼らは昨日ベンチで休みました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "rest-bench",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-stay-1": {
       "file": "assets/construction/build-stay-1.png",
@@ -1144,28 +1134,26 @@
       "revision": "listener-2"
     },
     "build-live-1": {
-      "file": "assets/construction/build-live-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は小さな家に住んでいます。",
+      "file": "assets/construction/build-live-1-home.png",
+      "alt": "小さな家の中で彼女がくつろいでいる。ベッドのそばには家族写真と彼女のかばんがある。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-live-2": {
-      "file": "assets/construction/build-live-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は海の近くに住んでいます。",
+      "file": "assets/construction/build-live-2-seaside-home.png",
+      "alt": "家族写真とランドセルのある自分の部屋で、男の子がベッドに座っている。窓のすぐ外に砂浜と海が見える。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-live-3": {
-      "file": "assets/construction/build-live-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは公園の近くに住んでいます。",
+      "file": "assets/construction/build-live-3-park-home.png",
+      "alt": "星の髪飾りの話し手と紫の服の女の子が、二人の写真とランドセルのある居間にいる。窓のすぐ外に公園のブランコとすべり台が見える。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-move-1": {
       "file": "assets/construction/build-move-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で箱を動かします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは家で箱を動かします。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1186,7 +1174,7 @@
     },
     "build-move-2": {
       "file": "assets/construction/build-move-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でいすを動かします。",
+      "alt": "左側の話し手が右の場面を紹介する。私は家でいすを動かします。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -1204,7 +1192,7 @@
     },
     "build-move-3": {
       "file": "assets/construction/build-move-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で小さな机を動かします。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家で小さな机を動かします。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -1222,7 +1210,7 @@
     },
     "build-stop-1": {
       "file": "assets/construction/build-stop-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でおもちゃの電車を止めます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家でおもちゃの電車を止めます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1243,7 +1231,7 @@
     },
     "build-stop-2": {
       "file": "assets/construction/build-stop-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で音楽を止めます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家で音楽を止めます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1264,7 +1252,7 @@
     },
     "build-stop-3": {
       "file": "assets/construction/build-stop-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家でタイマーを止めます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家でタイマーを止めます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1285,79 +1273,64 @@
     },
     "build-start-1": {
       "file": "assets/construction/build-start-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でゲームを始めます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週末に居間でゲームを始めます。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-game"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-1-ongoing": {
       "file": "assets/construction/build-start-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でゲームを始めています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でゲームを始めています。",
       "clue": "時間のヒント：今。",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-game",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-1-past": {
       "file": "assets/construction/build-start-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でゲームを始めました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でゲームを始めました。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-game",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-2": {
       "file": "assets/construction/build-start-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で宿題を始めます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に机で宿題を始めます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "start-homework"
+      "revision": "listener-2"
     },
     "build-start-2-ongoing": {
       "file": "assets/construction/build-start-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で宿題を始めています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今机で宿題を始めています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "start-homework",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-start-2-past": {
       "file": "assets/construction/build-start-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で宿題を始めました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日机で宿題を始めました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "start-homework",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-start-3": {
       "file": "assets/construction/build-start-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でパズルを始めます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は週末にひとりでパズルを始めます。女の子が空のパズル枠の隅に最初の1ピースを置く。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-puzzle"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-3-ongoing": {
       "file": "assets/construction/build-start-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家でパズルを始めています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今ひとりでパズルを始めています。女の子が空のパズル枠の隅に最初の1ピースを置く。",
       "clue": "時間のヒント：今。",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-puzzle",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-3-past": {
       "file": "assets/construction/build-start-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家でパズルを始めました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日ひとりでパズルを始めました。女の子が空のパズル枠の隅に最初の1ピースを置く。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "detail": "start-puzzle",
-      "detailSide": "left"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wait-1": {
       "file": "assets/construction/build-wait-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日バス停でバスを待ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは登校前にバス停でバスを待ちます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -1375,59 +1348,49 @@
     },
     "build-wait-2": {
       "file": "assets/construction/build-wait-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日ここで友だちを待ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後にここで彼の友だちを待ちます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here"
+      "revision": "listener-2"
     },
     "build-wait-2-ongoing": {
       "file": "assets/construction/build-wait-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今ここで友だちを待っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今ここで彼の友だちを待っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-wait-2-past": {
       "file": "assets/construction/build-wait-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日ここで友だちを待ちました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日ここで彼の友だちを待ちました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-wait-3": {
       "file": "assets/construction/build-wait-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日ここで女の人を待ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は放課後にここでその女性を待ちます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here"
+      "revision": "listener-2"
     },
     "build-wait-3-ongoing": {
       "file": "assets/construction/build-wait-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今ここで女の人を待っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今ここでその女性を待っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-wait-3-past": {
       "file": "assets/construction/build-wait-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日ここで女の人を待ちました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日ここでその女性を待ちました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
-      "revision": "listener-2",
-      "detail": "wait-here",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-eat-1": {
       "file": "assets/construction/build-eat-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でおにぎりを食べます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は毎朝家でおにぎりを食べます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1448,7 +1411,7 @@
     },
     "build-eat-2": {
       "file": "assets/construction/build-eat-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でバナナを食べます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに家でバナナを食べます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
@@ -1466,7 +1429,7 @@
     },
     "build-eat-3": {
       "file": "assets/construction/build-eat-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でにんじんを食べます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはお昼ごはんのときに家でにんじんを食べます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
@@ -1487,316 +1450,301 @@
     },
     "build-drink-1": {
       "file": "assets/construction/build-drink-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で水を飲みます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は毎朝窓のそばで水を飲みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-1-ongoing": {
       "file": "assets/construction/build-drink-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家で水を飲んでいます。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今窓のそばで水を飲んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-1-past": {
       "file": "assets/construction/build-drink-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家で水を飲みました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日窓のそばで水を飲みました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-2": {
       "file": "assets/construction/build-drink-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で牛乳を飲みます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは毎朝牛乳を飲みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-2-ongoing": {
       "file": "assets/construction/build-drink-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で牛乳を飲んでいます。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今牛乳を飲んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-2-past": {
       "file": "assets/construction/build-drink-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で牛乳を飲みました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは昨日牛乳を飲みました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-3": {
       "file": "assets/construction/build-drink-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でりんごジュースを飲みます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼はお昼ごはんのときにテーブルでりんごジュースを飲みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-drink-3-ongoing": {
       "file": "assets/construction/build-drink-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でりんごジュースを飲んでいます。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今テーブルでりんごジュースを飲んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-drink-3-past": {
       "file": "assets/construction/build-drink-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でりんごジュースを飲みました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日テーブルでりんごジュースを飲みました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-1": {
       "file": "assets/construction/build-cook-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でお父さんとカレーを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週末に台所でお父さんとカレーを作ります。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-1-ongoing": {
       "file": "assets/construction/build-cook-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家でお父さんとカレーを作っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今台所でお父さんとカレーを作っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-1-past": {
       "file": "assets/construction/build-cook-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家でお父さんとカレーを作りました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日台所でお父さんとカレーを作りました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-2": {
       "file": "assets/construction/build-cook-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でお父さんとスープを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食の前に台所でお父さんとスープを作ります。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-2-ongoing": {
       "file": "assets/construction/build-cook-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でお父さんとスープを作っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今台所でお父さんとスープを作っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-2-past": {
       "file": "assets/construction/build-cook-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でお父さんとスープを作りました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日台所でお父さんとスープを作りました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
       "revision": "listener-2"
     },
     "build-cook-3": {
       "file": "assets/construction/build-cook-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でお父さんとごはんを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週末に台所でお父さんとごはんを作ります。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-cook-3-ongoing": {
       "file": "assets/construction/build-cook-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でお父さんとごはんを作っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今台所でお父さんとごはんを作っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-cook-3-past": {
       "file": "assets/construction/build-cook-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でお父さんとごはんを作りました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日台所でお父さんとごはんを作りました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-bake-1": {
       "file": "assets/construction/build-bake-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でお母さんとバナナケーキを焼きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは週末に台所でお母さんとバナナケーキを焼きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-bake-1-ongoing": {
       "file": "assets/construction/build-bake-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家でお母さんとバナナケーキを焼いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今台所でお母さんとバナナケーキを焼いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-bake-1-past": {
       "file": "assets/construction/build-bake-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家でお母さんとバナナケーキを焼きました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日台所でお母さんとバナナケーキを焼きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-bake-2": {
       "file": "assets/construction/build-bake-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でお母さんとクッキーを焼きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は週末に台所でお母さんとクッキーを焼きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-2-ongoing": {
       "file": "assets/construction/build-bake-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家でお母さんとクッキーを焼いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今台所でお母さんとクッキーを焼いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-2-past": {
       "file": "assets/construction/build-bake-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家でお母さんとクッキーを焼きました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日台所でお母さんとクッキーを焼きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-3": {
       "file": "assets/construction/build-bake-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でお母さんとパンを焼きます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは週末に台所でお母さんとパンを焼きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-3-ongoing": {
       "file": "assets/construction/build-bake-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でお母さんとパンを焼いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今台所でお母さんとパンを焼いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-3-past": {
       "file": "assets/construction/build-bake-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家でお母さんとパンを焼きました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは昨日台所でお母さんとパンを焼きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-taste-1": {
       "file": "assets/construction/build-taste-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でスープを味見します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食の前に窓のそばでスープを味見します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste"
+      "revision": "listener-2"
     },
     "build-taste-1-ongoing": {
       "file": "assets/construction/build-taste-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でスープを味見しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今窓のそばでスープを味見しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-taste-1-past": {
       "file": "assets/construction/build-taste-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でスープを味見しました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日窓のそばでスープを味見しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-taste-2": {
       "file": "assets/construction/build-taste-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でカレーを味見します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女はお昼ごはんのときにテーブルでカレーを味見します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste"
+      "revision": "listener-2"
     },
     "build-taste-2-ongoing": {
       "file": "assets/construction/build-taste-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家でカレーを味見しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今テーブルでカレーを味見しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-taste-2-past": {
       "file": "assets/construction/build-taste-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家でカレーを味見しました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日テーブルでカレーを味見しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-taste-3": {
       "file": "assets/construction/build-taste-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でソースを味見します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食の前に台所でソースを味見します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste"
+      "revision": "listener-2"
     },
     "build-taste-3-ongoing": {
       "file": "assets/construction/build-taste-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でソースを味見しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今台所でソースを味見しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-taste-3-past": {
       "file": "assets/construction/build-taste-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でソースを味見しました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日台所でソースを味見しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "taste",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-cut-1": {
       "file": "assets/construction/build-cut-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でりんごを切ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは朝食のときにまな板の上でりんごを切ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-1-ongoing": {
       "file": "assets/construction/build-cut-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でりんごを切っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今まな板の上でりんごを切っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-1-past": {
       "file": "assets/construction/build-cut-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でりんごを切りました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日まな板の上でりんごを切りました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-2": {
       "file": "assets/construction/build-cut-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で紙を切ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは授業中にテーブルで紙を切ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-cut-2-ongoing": {
       "file": "assets/construction/build-cut-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で紙を切っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今テーブルで紙を切っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-cut-2-past": {
       "file": "assets/construction/build-cut-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で紙を切りました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日テーブルで紙を切りました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-cut-3": {
       "file": "assets/construction/build-cut-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でパンを切ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私は朝食のときにまな板の上でパンを切ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-3-ongoing": {
       "file": "assets/construction/build-cut-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家でパンを切っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今まな板の上でパンを切っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-3-past": {
       "file": "assets/construction/build-cut-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家でパンを切りました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日まな板の上でパンを切りました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-peel-1": {
       "file": "assets/construction/build-peel-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でバナナの皮をむきます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは朝食のときに家でバナナの皮をむきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -1814,7 +1762,7 @@
     },
     "build-peel-2": {
       "file": "assets/construction/build-peel-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でみかんの皮をむきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は朝食のときに家でみかんの皮をむきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -1835,7 +1783,7 @@
     },
     "build-peel-3": {
       "file": "assets/construction/build-peel-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でじゃがいもの皮をむきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は夕食の前に家でじゃがいもの皮をむきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -1856,67 +1804,67 @@
     },
     "build-mix-1": {
       "file": "assets/construction/build-mix-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で卵を混ぜます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は毎朝台所で卵を混ぜます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-mix-1-ongoing": {
       "file": "assets/construction/build-mix-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で卵を混ぜています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今台所で卵を混ぜています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-mix-1-past": {
       "file": "assets/construction/build-mix-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家で卵を混ぜました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日台所で卵を混ぜました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-mix-2": {
       "file": "assets/construction/build-mix-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でサラダを混ぜます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夕食の前に窓のそばでサラダを混ぜます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-mix-2-ongoing": {
       "file": "assets/construction/build-mix-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でサラダを混ぜています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今窓のそばでサラダを混ぜています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-mix-2-past": {
       "file": "assets/construction/build-mix-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でサラダを混ぜました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日窓のそばでサラダを混ぜました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-mix-3": {
       "file": "assets/construction/build-mix-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で絵の具を混ぜます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは本棚のそばで絵の具を混ぜます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-mix-3-ongoing": {
       "file": "assets/construction/build-mix-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で絵の具を混ぜています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今本棚のそばで絵の具を混ぜています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-mix-3-past": {
       "file": "assets/construction/build-mix-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で絵の具を混ぜました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日本棚のそばで絵の具を混ぜました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-pour-1": {
       "file": "assets/construction/build-pour-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日コップに水をそそぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は朝食のときにコップに水をそそぎます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -1934,7 +1882,7 @@
     },
     "build-pour-2": {
       "file": "assets/construction/build-pour-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日コップに牛乳をそそぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは毎朝コップに牛乳をそそぎます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -1952,7 +1900,7 @@
     },
     "build-pour-3": {
       "file": "assets/construction/build-pour-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日コップにジュースをそそぎます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼はお昼ごはんのときにコップにジュースをそそぎます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -1973,88 +1921,88 @@
     },
     "build-wash-1": {
       "file": "assets/construction/build-wash-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で手を洗います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は毎朝流し台で手を洗います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-1-ongoing": {
       "file": "assets/construction/build-wash-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で手を洗っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今流し台で手を洗っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-1-past": {
       "file": "assets/construction/build-wash-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で手を洗いました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日流し台で手を洗いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-2": {
       "file": "assets/construction/build-wash-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でりんごを洗います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は朝食のときに流し台でりんごを洗います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-2-ongoing": {
       "file": "assets/construction/build-wash-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でりんごを洗っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今流し台でりんごを洗っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-2-past": {
       "file": "assets/construction/build-wash-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でりんごを洗いました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日流し台でりんごを洗いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-wash-3": {
       "file": "assets/construction/build-wash-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でコップを洗います。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに流し台でコップを洗います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wash-3-ongoing": {
       "file": "assets/construction/build-wash-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でコップを洗っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今流し台でコップを洗っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wash-3-past": {
       "file": "assets/construction/build-wash-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でコップを洗いました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日流し台でコップを洗いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-read-1": {
       "file": "assets/construction/build-read-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で動物の本を読みます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは夕食のあとにソファで動物の本を読みます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-read-1-ongoing": {
       "file": "assets/construction/build-read-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で動物の本を読んでいます。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今ソファで動物の本を読んでいます。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-read-1-past": {
       "file": "assets/construction/build-read-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で動物の本を読みました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日ソファで動物の本を読みました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-read-2": {
       "file": "assets/construction/build-read-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で短いお話を読みます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は夕食のあとに家で短いお話を読みます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2072,7 +2020,7 @@
     },
     "build-read-3": {
       "file": "assets/construction/build-read-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でまんがを読みます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に家でまんがを読みます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2090,11 +2038,19 @@
     },
     "build-write-1": {
       "file": "assets/construction/build-write-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で名前を書きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で名前を書きます。",
       "clue": "机の紙は自分の名札です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "name"
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          269,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      }
     },
     "build-write-1-ongoing": {
       "file": "assets/construction/build-write-1-ongoing.png",
@@ -2102,8 +2058,15 @@
       "clue": "時間のヒント：今。机の紙は自分の名札です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "name",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          198,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      }
     },
     "build-write-1-past": {
       "file": "assets/construction/build-write-1-past.png",
@@ -2111,12 +2074,19 @@
       "clue": "机の紙は自分の名札です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "name",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          122,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      }
     },
     "build-write-2": {
       "file": "assets/construction/build-write-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校で短い手紙を書きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は授業中に学校で短い手紙を書きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2137,11 +2107,19 @@
     },
     "build-write-3": {
       "file": "assets/construction/build-write-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日学校で英語の単語を書きます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは授業中に学校で英語の単語を書きます。",
       "clue": "ロボットは英語のことばを一つ書きます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "word"
+      "handwriting": {
+        "text": "apple",
+        "position": [
+          265,
+          143
+        ],
+        "angle": 4,
+        "size": 10
+      }
     },
     "build-write-3-ongoing": {
       "file": "assets/construction/build-write-3-ongoing.png",
@@ -2149,8 +2127,15 @@
       "clue": "時間のヒント：今。ロボットは英語のことばを一つ書きます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "word",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "apple",
+        "position": [
+          194,
+          143
+        ],
+        "angle": 4,
+        "size": 10
+      }
     },
     "build-write-3-past": {
       "file": "assets/construction/build-write-3-past.png",
@@ -2158,12 +2143,19 @@
       "clue": "ロボットは英語のことばを一つ書きます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "word",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "apple",
+        "position": [
+          118,
+          143
+        ],
+        "angle": 4,
+        "size": 10
+      }
     },
     "build-draw-1": {
       "file": "assets/construction/build-draw-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日学校でうさぎをかきます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校でうさぎをかきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2181,7 +2173,7 @@
     },
     "build-draw-2": {
       "file": "assets/construction/build-draw-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日学校で虹をかきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に学校で虹をかきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2202,7 +2194,7 @@
     },
     "build-draw-3": {
       "file": "assets/construction/build-draw-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日学校でロボットをかきます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は授業中に学校でロボットをかきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2220,7 +2212,7 @@
     },
     "build-color-1": {
       "file": "assets/construction/build-color-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日学校で花の絵に色をぬります。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは授業中に学校で花の絵に色をぬります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2238,7 +2230,7 @@
     },
     "build-color-2": {
       "file": "assets/construction/build-color-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で星の絵に色をぬります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で星の絵に色をぬります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2259,7 +2251,7 @@
     },
     "build-color-3": {
       "file": "assets/construction/build-color-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校で魚の絵に色をぬります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は授業中に学校で魚の絵に色をぬります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2280,7 +2272,7 @@
     },
     "build-count-1": {
       "file": "assets/construction/build-count-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日庭で星を数えます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは夜に庭で星を数えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2301,7 +2293,7 @@
     },
     "build-count-2": {
       "file": "assets/construction/build-count-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日学校でビー玉を数えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校でビー玉を数えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2319,7 +2311,7 @@
     },
     "build-count-3": {
       "file": "assets/construction/build-count-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日学校でカードを数えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは授業中に学校でカードを数えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2340,25 +2332,37 @@
     },
     "build-study-1": {
       "file": "assets/construction/build-study-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日学校で英語を勉強します。",
+      "alt": "左側の話し手が右の場面を紹介する。私は放課後に学校で英語を勉強します。",
       "clue": "絵カードは英語の授業で使います。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordCardOrigin": [
+        205,
+        138
+      ]
     },
     "build-study-1-ongoing": {
       "file": "assets/construction/build-study-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今学校で英語を勉強しています。",
       "clue": "時間のヒント：今。絵カードは英語の授業で使います。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordCardOrigin": [
+        134,
+        138
+      ]
     },
     "build-study-1-past": {
       "file": "assets/construction/build-study-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は昨日学校で英語を勉強しました。",
       "clue": "絵カードは英語の授業で使います。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordCardOrigin": [
+        57,
+        138
+      ]
     },
     "build-study-2": {
       "file": "assets/construction/build-study-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日学校で算数を勉強します。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に学校で算数を勉強します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2376,7 +2380,7 @@
     },
     "build-study-3": {
       "file": "assets/construction/build-study-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で理科を勉強します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で理科を勉強します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2397,37 +2401,40 @@
     },
     "build-learn-1": {
       "file": "assets/construction/build-learn-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校で新しい歌を覚えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は授業中に学校で新しい歌を習います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "learn-song"
+      "revision": "listener-2"
     },
     "build-learn-1-ongoing": {
       "file": "assets/construction/build-learn-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今学校で新しい歌を覚えています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今学校で新しい歌を習っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "learn-song",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-learn-1-past": {
       "file": "assets/construction/build-learn-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日学校で新しい歌を覚えました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日学校で新しい歌を習いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "learn-song",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-learn-2": {
       "file": "assets/construction/build-learn-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で新しい単語を覚えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で新しい単語を覚えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "learn-word"
+      "handwriting": {
+        "text": "squirrel",
+        "position": [
+          338,
+          88
+        ],
+        "angle": 1,
+        "size": 10.5
+      }
     },
     "build-learn-2-ongoing": {
       "file": "assets/construction/build-learn-2-ongoing.png",
@@ -2435,8 +2442,15 @@
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "learn-word",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "squirrel",
+        "position": [
+          267,
+          88
+        ],
+        "angle": 1,
+        "size": 10.5
+      }
     },
     "build-learn-2-past": {
       "file": "assets/construction/build-learn-2-past.png",
@@ -2444,35 +2458,37 @@
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "learn-word",
-      "detailSide": "left"
+      "handwriting": {
+        "text": "squirrel",
+        "position": [
+          191,
+          88
+        ],
+        "angle": 1,
+        "size": 10.5
+      }
     },
     "build-learn-3": {
       "file": "assets/construction/build-learn-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日学校で新しいダンスを覚えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度学校で新しいダンスを習います。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "learn-dance"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-learn-3-ongoing": {
       "file": "assets/construction/build-learn-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校で新しいダンスを覚えています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校で新しいダンスを習っています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "learn-dance",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-learn-3-past": {
       "file": "assets/construction/build-learn-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校で新しいダンスを覚えました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校で新しいダンスを習いました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "learn-dance",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-practice-1": {
       "file": "assets/construction/build-practice-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でピアノを練習します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に家でピアノを練習します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2493,47 +2509,65 @@
     },
     "build-practice-2": {
       "file": "assets/construction/build-practice-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で英語を練習します。",
+      "alt": "左側の話し手が右の場面を紹介する。私は放課後に机で英語を練習します。",
       "clue": "ヘッドホンから聞こえるのは英語です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordBookOrigin": [
+        204,
+        164
+      ]
     },
     "build-practice-2-ongoing": {
       "file": "assets/construction/build-practice-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家で英語を練習しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今机で英語を練習しています。",
       "clue": "時間のヒント：今。ヘッドホンから聞こえるのは英語です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordBookOrigin": [
+        133,
+        164
+      ]
     },
     "build-practice-2-past": {
       "file": "assets/construction/build-practice-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家で英語を練習しました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日机で英語を練習しました。",
       "clue": "ヘッドホンから聞こえるのは英語です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "wordBookOrigin": [
+        57,
+        164
+      ]
     },
     "build-practice-3": {
       "file": "assets/construction/build-practice-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でダンスを練習します。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に居間でダンスを練習します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-practice-3-ongoing": {
       "file": "assets/construction/build-practice-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でダンスを練習しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今居間でダンスを練習しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-practice-3-past": {
       "file": "assets/construction/build-practice-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家でダンスを練習しました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは昨日居間でダンスを練習しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-spell-1": {
       "file": "assets/construction/build-spell-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で「ねこ」を表す英単語のつづりを言います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で「ねこ」を表す英単語のつづりを言います。",
       "clue": " カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-cat"
+      "letterCards": {
+        "text": "CAT",
+        "origin": [
+          283,
+          130
+        ]
+      }
     },
     "build-spell-1-ongoing": {
       "file": "assets/construction/build-spell-1-ongoing.png",
@@ -2541,8 +2575,13 @@
       "clue": "時間のヒント：今。 カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-cat",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "CAT",
+        "origin": [
+          212,
+          130
+        ]
+      }
     },
     "build-spell-1-past": {
       "file": "assets/construction/build-spell-1-past.png",
@@ -2550,16 +2589,29 @@
       "clue": "カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-cat",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "CAT",
+        "origin": [
+          136,
+          130
+        ]
+      }
     },
     "build-spell-2": {
       "file": "assets/construction/build-spell-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校で「いぬ」を表す英単語のつづりを言います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は授業中に学校で「いぬ」を表す英単語のつづりを言います。",
       "clue": " カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-dog"
+      "letterCards": {
+        "text": "DOG",
+        "origin": [
+          283,
+          132
+        ],
+        "spacing": 21,
+        "angle": 5
+      }
     },
     "build-spell-2-ongoing": {
       "file": "assets/construction/build-spell-2-ongoing.png",
@@ -2567,8 +2619,15 @@
       "clue": "時間のヒント：今。 カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-dog",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "DOG",
+        "origin": [
+          212,
+          132
+        ],
+        "spacing": 21,
+        "angle": 5
+      }
     },
     "build-spell-2-past": {
       "file": "assets/construction/build-spell-2-past.png",
@@ -2576,16 +2635,31 @@
       "clue": "カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-dog",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "DOG",
+        "origin": [
+          136,
+          132
+        ],
+        "spacing": 21,
+        "angle": 5
+      }
     },
     "build-spell-3": {
       "file": "assets/construction/build-spell-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日学校で「とり」を表す英単語のつづりを言います。",
+      "alt": "左側の話し手が右の場面を紹介する。それは授業中に学校で「とり」を表す英単語のつづりを言います。",
       "clue": " カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-bird"
+      "letterCards": {
+        "text": "BIRD",
+        "origin": [
+          253,
+          123
+        ],
+        "spacing": 22.7,
+        "angle": 7
+      }
     },
     "build-spell-3-ongoing": {
       "file": "assets/construction/build-spell-3-ongoing.png",
@@ -2593,8 +2667,15 @@
       "clue": "時間のヒント：今。 カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-bird",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "BIRD",
+        "origin": [
+          182,
+          123
+        ],
+        "spacing": 22.7,
+        "angle": 7
+      }
     },
     "build-spell-3-past": {
       "file": "assets/construction/build-spell-3-past.png",
@@ -2602,12 +2683,19 @@
       "clue": "カードに描かれた動物の英単語を、一文字ずつ口に出す練習です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2",
-      "detail": "spell-bird",
-      "detailSide": "left"
+      "letterCards": {
+        "text": "BIRD",
+        "origin": [
+          106,
+          123
+        ],
+        "spacing": 22.7,
+        "angle": 7
+      }
     },
     "build-answer-1": {
       "file": "assets/construction/build-answer-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日学校で先生の質問に答えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校で先生の質問に答えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2625,28 +2713,28 @@
     },
     "build-answer-2": {
       "file": "assets/construction/build-answer-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日学校でかんたんな質問に答えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは授業中に学校でかんたんな質問に答えます。",
       "clue": " りんごを数えるだけの問題です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-answer-2-ongoing": {
       "file": "assets/construction/build-answer-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今学校でかんたんな質問に答えています。",
       "clue": "時間のヒント：今。 りんごを数えるだけの問題です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-answer-2-past": {
       "file": "assets/construction/build-answer-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼らは昨日学校でかんたんな質問に答えました。",
       "clue": "りんごを数えるだけの問題です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-answer-3": {
       "file": "assets/construction/build-answer-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日学校で最後の質問に答えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は授業中に学校で最後の質問に答えます。",
       "clue": " プリントのいちばん下の問いに注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2664,7 +2752,7 @@
     },
     "build-play-1": {
       "file": "assets/construction/build-play-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日公園で友だちとサッカーをします。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に公園で友だちとサッカーをします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2682,7 +2770,7 @@
     },
     "build-play-2": {
       "file": "assets/construction/build-play-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で友だちとかくれんぼをします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後に公園で友だちとかくれんぼをします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2703,28 +2791,40 @@
     },
     "build-play-3": {
       "file": "assets/construction/build-play-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で友だちとカードゲームをします。",
+      "alt": "矢印は中央の紫の服の女の子を指している。左側の話し手が右の場面を紹介する。彼女は週末に家で友だちとカードゲームをします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "subjectPointer": [
+        271,
+        30
+      ]
     },
     "build-play-3-ongoing": {
       "file": "assets/construction/build-play-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で友だちとカードゲームをしています。",
+      "alt": "矢印は中央の紫の服の女の子を指している。話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で友だちとカードゲームをしています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "subjectPointer": [
+        201,
+        30
+      ]
     },
     "build-play-3-past": {
       "file": "assets/construction/build-play-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で友だちとカードゲームをしました。",
+      "alt": "矢印は中央の紫の服の女の子を指している。右の話し手が左の場面を振り返る。彼女は昨日家で友だちとカードゲームをしました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "subjectPointer": [
+        124,
+        30
+      ]
     },
     "build-sing-1": {
       "file": "assets/construction/build-sing-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で好きな歌を歌います。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家で好きな歌を歌います。",
       "clue": " ハートの印は、ロボットのお気に入りを表します。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2745,7 +2845,7 @@
     },
     "build-sing-2": {
       "file": "assets/construction/build-sing-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で誕生日の歌を歌います。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは誕生日に家で誕生日の歌を歌います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2763,7 +2863,7 @@
     },
     "build-sing-3": {
       "file": "assets/construction/build-sing-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で楽しい歌を歌います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に家で楽しい歌を歌います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2784,7 +2884,7 @@
     },
     "build-dance-1": {
       "file": "assets/construction/build-dance-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で音楽に合わせておどります。",
+      "alt": "左側の話し手が右の場面を紹介する。私は放課後に家で音楽に合わせておどります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2802,7 +2902,7 @@
     },
     "build-dance-2": {
       "file": "assets/construction/build-dance-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日ステージでおどります。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは週に一度ステージでおどります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2820,7 +2920,7 @@
     },
     "build-dance-3": {
       "file": "assets/construction/build-dance-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日部屋でおどります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後に部屋でおどります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2841,67 +2941,67 @@
     },
     "build-watch-1": {
       "file": "assets/construction/build-watch-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でテレビ番組を見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は夕食のあとに居間でテレビ番組を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-1-ongoing": {
       "file": "assets/construction/build-watch-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家でテレビ番組を見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今居間でテレビ番組を見ています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-1-past": {
       "file": "assets/construction/build-watch-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家でテレビ番組を見ました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日居間でテレビ番組を見ました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-2": {
       "file": "assets/construction/build-watch-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でアニメを見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食のあとに居間でアニメを見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-2-ongoing": {
       "file": "assets/construction/build-watch-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でアニメを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今居間でアニメを見ています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-2-past": {
       "file": "assets/construction/build-watch-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でアニメを見ました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日居間でアニメを見ました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-watch-3": {
       "file": "assets/construction/build-watch-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でサッカーの試合を見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週末に居間でサッカーの試合を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-watch-3-ongoing": {
       "file": "assets/construction/build-watch-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でサッカーの試合を見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でサッカーの試合を見ています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-watch-3-past": {
       "file": "assets/construction/build-watch-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でサッカーの試合を見ました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でサッカーの試合を見ました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-listen-1": {
       "file": "assets/construction/build-listen-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で音楽を聞きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは放課後に家で音楽を聞きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2922,7 +3022,7 @@
     },
     "build-listen-2": {
       "file": "assets/construction/build-listen-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で雨の音を聞きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は雨の日に家で雨の音を聞きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -2940,25 +3040,25 @@
     },
     "build-listen-3": {
       "file": "assets/construction/build-listen-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で鳥の歌を聞きます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは毎朝家で鳥がさえずっているのを聞きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-listen-3-ongoing": {
       "file": "assets/construction/build-listen-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で鳥の歌を聞いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で鳥がさえずっているのを聞いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-listen-3-past": {
       "file": "assets/construction/build-listen-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で鳥の歌を聞きました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で鳥がさえずっているのを聞きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-look-1": {
       "file": "assets/construction/build-look-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日庭で月を見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夜に庭で月を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -2979,7 +3079,7 @@
     },
     "build-look-2": {
       "file": "assets/construction/build-look-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で小さな虫を見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家で小さな虫を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3000,7 +3100,7 @@
     },
     "build-look-3": {
       "file": "assets/construction/build-look-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で地図を見ます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家で地図を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3021,13 +3121,13 @@
     },
     "build-hear-1": {
       "file": "assets/construction/build-hear-1.png",
-      "alt": "左側の話し手が、聞こえるものや見えるものを右側に示す。私たちは鳥の歌が聞こえます。",
+      "alt": "左側の話し手が、聞こえるものや見えるものを右側に示す。私たちは鳥がさえずっているのが聞こえます。",
       "clue": "鳥の声がふと耳に入ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-hear-2": {
       "file": "assets/construction/build-hear-2.png",
-      "alt": "左側の話し手が、聞こえるものや見えるものを右側に示す。彼らは犬の声が聞こえます。",
+      "alt": "左側の話し手が、聞こえるものや見えるものを右側に示す。彼らは犬がほえているのが聞こえます。",
       "clue": "犬の声がふと耳に入ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3060,7 +3160,7 @@
     },
     "build-touch-1": {
       "file": "assets/construction/build-touch-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家でやわらかい毛布にさわります。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家でやわらかい毛布にさわります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3081,7 +3181,7 @@
     },
     "build-touch-2": {
       "file": "assets/construction/build-touch-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で冷たい水にさわります。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは家で冷たい水にさわります。",
       "clue": " 水の中の氷に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3099,7 +3199,7 @@
     },
     "build-touch-3": {
       "file": "assets/construction/build-touch-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で木の葉にさわります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは家で木の葉にさわります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3120,7 +3220,7 @@
     },
     "build-open-1": {
       "file": "assets/construction/build-open-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校でお弁当箱を開けます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女はお昼ごはんのときに学校でお弁当箱を開けます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3141,33 +3241,28 @@
     },
     "build-open-2": {
       "file": "assets/construction/build-open-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で本を開けます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食のあとに家で本を開けます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "open-book"
+      "revision": "listener-2"
     },
     "build-open-2-ongoing": {
       "file": "assets/construction/build-open-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で本を開けています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "open-book",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-open-2-past": {
       "file": "assets/construction/build-open-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日家で本を開けました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "open-book",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-open-3": {
       "file": "assets/construction/build-open-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で窓を開けます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは毎朝家で窓を開けます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3185,52 +3280,42 @@
     },
     "build-close-1": {
       "file": "assets/construction/build-close-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で本を閉じます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは授業の終わりに教科書を閉じます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "close-book"
+      "revision": "class-textbooks"
     },
     "build-close-1-ongoing": {
       "file": "assets/construction/build-close-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で本を閉じています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今教科書を閉じています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "close-book",
-      "detailSide": "left"
+      "revision": "class-textbooks"
     },
     "build-close-1-past": {
       "file": "assets/construction/build-close-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で本を閉じました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日教科書を閉じました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "close-book",
-      "detailSide": "left"
+      "revision": "class-textbooks"
     },
     "build-close-2": {
       "file": "assets/construction/build-close-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で箱を閉じます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は工作が終わったら工作の道具箱を閉じます。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "close-box"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-close-2-ongoing": {
       "file": "assets/construction/build-close-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家で箱を閉じています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今工作の道具箱を閉じています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "close-box",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-close-2-past": {
       "file": "assets/construction/build-close-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私は昨日家で箱を閉じました。",
+      "alt": "右の話し手が左の場面を振り返る。私は昨日工作の道具箱を閉じました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "close-box",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-close-3": {
       "file": "assets/construction/build-close-3.png",
@@ -3252,7 +3337,7 @@
     },
     "build-push-1": {
       "file": "assets/construction/build-push-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で青いボタンを押します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家で青いボタンを押します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3273,7 +3358,7 @@
     },
     "build-push-2": {
       "file": "assets/construction/build-push-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で小さなカートを押します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家で小さなカートを押します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3294,7 +3379,7 @@
     },
     "build-push-3": {
       "file": "assets/construction/build-push-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家でおもちゃの車を押します。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家でおもちゃの車を押します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3315,25 +3400,25 @@
     },
     "build-pull-1": {
       "file": "assets/construction/build-pull-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でロープを引きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは運動会の日に校庭で綱を引きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pull-1-ongoing": {
       "file": "assets/construction/build-pull-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でロープを引いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今校庭で綱を引いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pull-1-past": {
       "file": "assets/construction/build-pull-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でロープを引きました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日校庭で綱を引きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pull-2": {
       "file": "assets/construction/build-pull-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で小さなワゴンを引きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは家で小さなワゴンを引きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3354,7 +3439,7 @@
     },
     "build-pull-3": {
       "file": "assets/construction/build-pull-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でいすを引きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は家でいすを引きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3372,7 +3457,7 @@
     },
     "build-turn-1": {
       "file": "assets/construction/build-turn-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でハンドルを回します。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家でハンドルを回します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3393,28 +3478,28 @@
     },
     "build-turn-2": {
       "file": "assets/construction/build-turn-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でドアのつまみを回します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は部屋に入るためにドアのつまみを回します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-turn-2-ongoing": {
       "file": "assets/construction/build-turn-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家でドアのつまみを回しています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今部屋に入るためにドアのつまみを回しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-turn-2-past": {
       "file": "assets/construction/build-turn-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家でドアのつまみを回しました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日部屋に入るためにドアのつまみを回しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-turn-3": {
       "file": "assets/construction/build-turn-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でおもちゃの車輪を回します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家でおもちゃの車輪を回します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3435,7 +3520,7 @@
     },
     "build-lift-1": {
       "file": "assets/construction/build-lift-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で小さな箱を持ち上げます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家で小さな箱を持ち上げます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3456,49 +3541,49 @@
     },
     "build-lift-2": {
       "file": "assets/construction/build-lift-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でかばんを持ち上げます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちはいっしょにかばんを持ち上げます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-lift-2-ongoing": {
       "file": "assets/construction/build-lift-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でかばんを持ち上げています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今いっしょにかばんを持ち上げています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-lift-2-past": {
       "file": "assets/construction/build-lift-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でかばんを持ち上げました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日いっしょにかばんを持ち上げました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-lift-3": {
       "file": "assets/construction/build-lift-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でふたを持ち上げます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはおもちゃを取り出すためにふたを持ち上げます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-lift-3-ongoing": {
       "file": "assets/construction/build-lift-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家でふたを持ち上げています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今おもちゃを取り出すためにふたを持ち上げています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-lift-3-past": {
       "file": "assets/construction/build-lift-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家でふたを持ち上げました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日おもちゃを取り出すためにふたを持ち上げました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
     },
     "build-carry-1": {
       "file": "assets/construction/build-carry-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で本を運びます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は家で本を運びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3519,7 +3604,7 @@
     },
     "build-carry-2": {
       "file": "assets/construction/build-carry-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でかごを運びます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家でかごを運びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3540,7 +3625,7 @@
     },
     "build-carry-3": {
       "file": "assets/construction/build-carry-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で毛布を運びます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夜に家で毛布を運びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "scene-crop-3"
@@ -3561,7 +3646,7 @@
     },
     "build-hold-1": {
       "file": "assets/construction/build-hold-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日外で赤い風船を持ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は外で赤い風船を持ちます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3582,7 +3667,7 @@
     },
     "build-hold-2": {
       "file": "assets/construction/build-hold-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日外でかさを持ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は雨の日に外でかさを持ちます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3603,7 +3688,7 @@
     },
     "build-hold-3": {
       "file": "assets/construction/build-hold-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日外で小さな旗を持ちます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは外で小さな旗を持ちます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3621,7 +3706,7 @@
     },
     "build-put-1": {
       "file": "assets/construction/build-put-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日机の上に本を置きます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは机の上に本を置きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3642,7 +3727,7 @@
     },
     "build-put-2": {
       "file": "assets/construction/build-put-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日机の上にコップを置きます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は机の上にコップを置きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3660,7 +3745,7 @@
     },
     "build-put-3": {
       "file": "assets/construction/build-put-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日机の上に鉛筆を置きます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは机の上に鉛筆を置きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3697,7 +3782,7 @@
     },
     "build-take-1": {
       "file": "assets/construction/build-take-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日通りで赤い車の写真をとります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週末に通りで赤い車の写真をとります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3718,7 +3803,7 @@
     },
     "build-take-2": {
       "file": "assets/construction/build-take-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日通りで猫の写真をとります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週末に通りで猫の写真をとります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3739,7 +3824,7 @@
     },
     "build-take-3": {
       "file": "assets/construction/build-take-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日通りで花の写真をとります。",
+      "alt": "左側の話し手が右の場面を紹介する。それは週末に通りで花の写真をとります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3772,28 +3857,28 @@
     },
     "build-give-2": {
       "file": "assets/construction/build-give-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で友だちにカードをあげます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは私の誕生日に家で私にカードをくれます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-give-2-ongoing": {
       "file": "assets/construction/build-give-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で友だちにカードをあげています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で私にカードをくれています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-give-2-past": {
       "file": "assets/construction/build-give-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で友だちにカードをあげました。",
+      "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で私にカードをくれました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-give-3": {
       "file": "assets/construction/build-give-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で彼女に花をあげます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は誕生日に家で彼女に花をあげます。",
       "clue": "花を受け取るのは紫の服の女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3811,7 +3896,7 @@
     },
     "build-get-1": {
       "file": "assets/construction/build-get-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で新しい鉛筆をもらいます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家で新しい鉛筆をもらいます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3829,7 +3914,7 @@
     },
     "build-get-2": {
       "file": "assets/construction/build-get-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でシールをもらいます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家でシールをもらいます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3850,7 +3935,7 @@
     },
     "build-get-3": {
       "file": "assets/construction/build-get-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で絵はがきをもらいます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週に一度家で絵はがきをもらいます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3892,56 +3977,25 @@
     },
     "build-bring-2": {
       "file": "assets/construction/build-bring-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日学校にお気に入りの本を持ってきます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度学校にお気に入りの本を持ってきます。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "bring-book"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bring-2-ongoing": {
       "file": "assets/construction/build-bring-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校にお気に入りの本を持ってきています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "bring-book",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bring-2-past": {
       "file": "assets/construction/build-bring-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校にお気に入りの本を持ってきました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "bring-book",
-      "detailSide": "left"
-    },
-    "build-bring-3": {
-      "file": "assets/construction/build-bring-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日学校に青いボールを持ってきます。",
-      "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "bring-ball"
-    },
-    "build-bring-3-ongoing": {
-      "file": "assets/construction/build-bring-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今学校に青いボールを持ってきています。",
-      "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "bring-ball",
-      "detailSide": "left"
-    },
-    "build-bring-3-past": {
-      "file": "assets/construction/build-bring-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼らは昨日学校に青いボールを持ってきました。",
-      "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "bring-ball",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-send-1": {
       "file": "assets/construction/build-send-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でおばあちゃんにカードを送ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私は週に一度家でおばあちゃんにカードを送ります。",
       "clue": " 写真の人がおばあちゃんです。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3959,7 +4013,7 @@
     },
     "build-send-2": {
       "file": "assets/construction/build-send-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で友だちに手紙を送ります。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは週に一度家で友だちに手紙を送ります。",
       "clue": " 写真に写っている友だちに送ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3977,7 +4031,7 @@
     },
     "build-send-3": {
       "file": "assets/construction/build-send-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でお父さんに写真を送ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は夕食のあとに家でお父さんに写真を送ります。",
       "clue": " 写真に写っているお父さんに送ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -3998,7 +4052,7 @@
     },
     "build-show-1": {
       "file": "assets/construction/build-show-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でお母さんに絵を見せます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は放課後に家でお母さんに絵を見せます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4019,7 +4073,7 @@
     },
     "build-show-2": {
       "file": "assets/construction/build-show-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で友だちに地図を見せます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家で友だちに地図を見せます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4040,7 +4094,7 @@
     },
     "build-show-3": {
       "file": "assets/construction/build-show-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で彼にロボットを見せます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに家で彼にロボットを見せます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4058,46 +4112,49 @@
     },
     "build-tell-1": {
       "file": "assets/construction/build-tell-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で私に予定を伝えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは家で私に予定を伝えます。",
       "clue": "予定を聞いているのは、吹き出しの外にもいる星の髪飾りの女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-tell-1-ongoing": {
       "file": "assets/construction/build-tell-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今家で私に予定を伝えています。",
       "clue": "時間のヒント：今。 予定を聞いているのは、吹き出しの外にもいる星の髪飾りの女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-tell-1-past": {
       "file": "assets/construction/build-tell-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼らは昨日家で私に予定を伝えました。",
       "clue": "予定を聞いているのは、吹き出しの外にもいる星の髪飾りの女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-tell-2": {
       "file": "assets/construction/build-tell-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で友だちに答えを伝えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は家で友だちに答えを伝えます。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-tell-2-ongoing": {
       "file": "assets/construction/build-tell-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家で友だちに答えを伝えています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-tell-2-past": {
       "file": "assets/construction/build-tell-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は昨日家で友だちに答えを伝えました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-tell-3": {
       "file": "assets/construction/build-tell-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家でお父さんに時刻を伝えます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家でお父さんに時刻を伝えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4115,7 +4172,7 @@
     },
     "build-ask-1": {
       "file": "assets/construction/build-ask-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で先生に質問をします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は授業中に学校で先生に質問をします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4136,7 +4193,7 @@
     },
     "build-ask-2": {
       "file": "assets/construction/build-ask-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家でお父さんに質問をします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は夕食のあとに家でお父さんに質問をします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4160,25 +4217,25 @@
       "alt": "左側の話し手が右の場面を紹介する。彼は登校初日に新しいクラスメートに名前をたずねます。",
       "clue": "時間のヒント：登校初日。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-ask-3-ongoing": {
       "file": "assets/construction/build-ask-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今新しいクラスメートに名前をたずねています。",
       "clue": "時間のヒント：今。 相手がつけている名札に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-ask-3-past": {
       "file": "assets/construction/build-ask-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日新しいクラスメートに名前をたずねました。",
       "clue": "相手がつけている名札に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-talk-1": {
       "file": "assets/construction/build-talk-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で友だちと話します。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に家で友だちと話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4196,7 +4253,7 @@
     },
     "build-talk-2": {
       "file": "assets/construction/build-talk-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でお母さんと話します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らはお昼ごはんのときに家でお母さんと話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4217,7 +4274,7 @@
     },
     "build-talk-3": {
       "file": "assets/construction/build-talk-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でおじいちゃんと話します。",
+      "alt": "左側の話し手が右の場面を紹介する。私は夕食のあとに家でおじいちゃんと話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4237,61 +4294,64 @@
       "file": "assets/construction/build-speak-1.png",
       "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で英語を話します。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-speak-1-ongoing": {
       "file": "assets/construction/build-speak-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で英語を話しています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-speak-1-past": {
       "file": "assets/construction/build-speak-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で英語を話しました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-speak-2": {
       "file": "assets/construction/build-speak-2.png",
       "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で日本語を話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-japanese-1"
     },
     "build-speak-2-ongoing": {
       "file": "assets/construction/build-speak-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で日本語を話しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-japanese-1"
     },
     "build-speak-2-past": {
       "file": "assets/construction/build-speak-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日家で日本語を話しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-japanese-1"
     },
     "build-speak-3": {
       "file": "assets/construction/build-speak-3.png",
       "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で英語を話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-speak-3-ongoing": {
       "file": "assets/construction/build-speak-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で英語を話しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-speak-3-past": {
       "file": "assets/construction/build-speak-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で英語を話しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-call-1": {
       "file": "assets/construction/build-call-1.png",
@@ -4337,11 +4397,11 @@
       "alt": "左側の話し手が右の場面を紹介する。彼らは自分たちの犬をポチと呼びます。",
       "clue": "犬の名前はポチです。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "call-pochi-1"
     },
     "build-help-1": {
       "file": "assets/construction/build-help-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でお父さんを手伝います。",
+      "alt": "左側の話し手が右の場面を紹介する。私は夕食の前に家でお父さんを手伝います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4359,46 +4419,49 @@
     },
     "build-help-2": {
       "file": "assets/construction/build-help-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で友だちを手伝います。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に家で友だちを手伝います。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "help-pencil-case-1"
     },
     "build-help-2-ongoing": {
       "file": "assets/construction/build-help-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で友だちを手伝っています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "help-pencil-case-1"
     },
     "build-help-2-past": {
       "file": "assets/construction/build-help-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で友だちを手伝いました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "help-pencil-case-1"
     },
     "build-help-3": {
       "file": "assets/construction/build-help-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で彼女を手伝います。",
+      "alt": "箱を両手に抱えた女の子が通れるように、青い服の男の子がドアを開けて支えている。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "help-hold-door-1"
     },
     "build-help-3-ongoing": {
       "file": "assets/construction/build-help-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で彼女を手伝っています。",
-      "clue": "時間のヒント：今。",
+      "alt": "箱を両手に抱えた女の子が通れるように、青い服の男の子がドアを開けて支えている。",
+      "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "help-hold-door-1"
     },
     "build-help-3-past": {
       "file": "assets/construction/build-help-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家で彼女を手伝いました。",
+      "alt": "箱を両手に抱えた女の子が通れるように、青い服の男の子がドアを開けて支えている。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "help-hold-door-1"
     },
     "build-choose-1": {
       "file": "assets/construction/build-choose-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で青いカードを選びます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは家で青いカードを選びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4419,7 +4482,7 @@
     },
     "build-choose-2": {
       "file": "assets/construction/build-choose-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で小さなりんごを選びます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに家で小さなりんごを選びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4437,7 +4500,7 @@
     },
     "build-choose-3": {
       "file": "assets/construction/build-choose-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で動物の本を選びます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは夕食のあとに家で動物の本を選びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4458,79 +4521,64 @@
     },
     "build-try-1": {
       "file": "assets/construction/build-try-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日学校で新しいゲームをやってみます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は学校で新しいゲームをやってみます。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-game"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-1-ongoing": {
       "file": "assets/construction/build-try-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今学校で新しいゲームを試しています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-game",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-1-past": {
       "file": "assets/construction/build-try-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は昨日学校で新しいゲームをやってみました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-game",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-2": {
       "file": "assets/construction/build-try-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日学校でパズルをやってみます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは週末に学校でパズルをやってみます。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-puzzle"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-2-ongoing": {
       "file": "assets/construction/build-try-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今学校でパズルを試しています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-puzzle",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-2-past": {
       "file": "assets/construction/build-try-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日学校でパズルをやってみました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "try-puzzle",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-3": {
       "file": "assets/construction/build-try-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校で新しいスポーツをやってみます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週に一度学校で新しいスポーツをやってみます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "try-sport"
+      "revision": "listener-2"
     },
     "build-try-3-ongoing": {
       "file": "assets/construction/build-try-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今学校で新しいスポーツを試しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "try-sport",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-try-3-past": {
       "file": "assets/construction/build-try-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日学校で新しいスポーツをやってみました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "try-sport",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-make-1": {
       "file": "assets/construction/build-make-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で紙のぼうしを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週末に家で紙のぼうしを作ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4551,7 +4599,7 @@
     },
     "build-make-2": {
       "file": "assets/construction/build-make-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家でサンドイッチを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は登校前に家でサンドイッチを作ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4572,7 +4620,7 @@
     },
     "build-make-3": {
       "file": "assets/construction/build-make-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で彼女をうれしい気持ちにします。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは家で彼女をうれしい気持ちにします。",
       "clue": "二人の間で喜んでいるのは紫の服の女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4590,7 +4638,7 @@
     },
     "build-build-1": {
       "file": "assets/construction/build-build-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日浜辺で砂のお城を作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは週末に浜辺で砂のお城を作ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4611,7 +4659,7 @@
     },
     "build-build-2": {
       "file": "assets/construction/build-build-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で小さな家を作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。私は週末に家で小さな家を作ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4629,7 +4677,7 @@
     },
     "build-build-3": {
       "file": "assets/construction/build-build-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で高いタワーを作ります。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは週末に家で高いタワーを作ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4647,7 +4695,7 @@
     },
     "build-use-1": {
       "file": "assets/construction/build-use-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で赤いペンを使います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家で赤いペンを使います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4668,7 +4716,7 @@
     },
     "build-use-2": {
       "file": "assets/construction/build-use-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で定規を使います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家で定規を使います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4689,7 +4737,7 @@
     },
     "build-use-3": {
       "file": "assets/construction/build-use-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で小さなスプーンを使います。",
+      "alt": "左側の話し手が右の場面を紹介する。それはお昼ごはんのときに家で小さなスプーンを使います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4710,7 +4758,7 @@
     },
     "build-fix-1": {
       "file": "assets/construction/build-fix-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家でお父さんとおもちゃの車を直します。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週末に家でお父さんとおもちゃの車を直します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4728,7 +4776,7 @@
     },
     "build-fix-2": {
       "file": "assets/construction/build-fix-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家でお父さんと小さなロボットを直します。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは週に一度家でお父さんと小さなロボットを直します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4749,7 +4797,7 @@
     },
     "build-fix-3": {
       "file": "assets/construction/build-fix-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でお父さんとこわれた箱を直します。",
+      "alt": "左側の話し手が右の場面を紹介する。私は週末に家でお父さんとこわれた箱を直します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4806,7 +4854,7 @@
     },
     "build-clean-3": {
       "file": "assets/construction/build-clean-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日学校で黒板をそうじします。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は放課後に学校で黒板をそうじします。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4887,7 +4935,7 @@
     },
     "build-change-1": {
       "file": "assets/construction/build-change-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でシャツを着がえます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は毎朝家でシャツを着がえます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4905,7 +4953,7 @@
     },
     "build-change-2": {
       "file": "assets/construction/build-change-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で靴下をはきかえます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは登校前に家で靴下をはきかえます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -4923,7 +4971,7 @@
     },
     "build-change-3": {
       "file": "assets/construction/build-change-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で上着を着がえます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は登校前に家で上着を着がえます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -4944,154 +4992,124 @@
     },
     "build-buy-1": {
       "file": "assets/construction/build-buy-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日お店でお母さんとノートを買います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週に一度お店でお母さんとノートを買います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy"
+      "revision": "listener-2"
     },
     "build-buy-1-ongoing": {
       "file": "assets/construction/build-buy-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今お店でお母さんとノートを買っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-buy-1-past": {
       "file": "assets/construction/build-buy-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼女は昨日お店でお母さんとノートを買いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-buy-2": {
       "file": "assets/construction/build-buy-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日お店でお母さんと消しゴムを買います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週末にお店でお母さんと消しゴムを買います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy"
+      "revision": "listener-2"
     },
     "build-buy-2-ongoing": {
       "file": "assets/construction/build-buy-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今お店でお母さんと消しゴムを買っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-buy-2-past": {
       "file": "assets/construction/build-buy-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日お店でお母さんと消しゴムを買いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "buy",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-buy-3": {
       "file": "assets/construction/build-buy-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日お店でお母さんと小さなパンを買います。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは週末にお店でお母さんと小さなパンを買います。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "buy"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-buy-3-ongoing": {
       "file": "assets/construction/build-buy-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今お店でお母さんと小さなパンを買っています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "buy",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-buy-3-past": {
       "file": "assets/construction/build-buy-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日お店でお母さんと小さなパンを買いました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "buy",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-1": {
       "file": "assets/construction/build-pay-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日駅で切符のお金を払います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは駅で切符のお金を払います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "pay"
+      "revision": "listener-2"
     },
     "build-pay-1-ongoing": {
       "file": "assets/construction/build-pay-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼らは今駅で切符のお金を払っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "pay",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-pay-1-past": {
       "file": "assets/construction/build-pay-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼らは昨日駅で切符のお金を払いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "pay",
-      "detailSide": "left"
+      "revision": "listener-2"
     },
     "build-pay-2": {
       "file": "assets/construction/build-pay-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日お店でおやつのお金を払います。",
+      "alt": "左側の話し手が右の場面を紹介する。私はお店でおやつのお金を払います。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-2-ongoing": {
       "file": "assets/construction/build-pay-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今お店でおやつのお金を払っています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-2-past": {
       "file": "assets/construction/build-pay-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は昨日お店でおやつのお金を払いました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-3": {
       "file": "assets/construction/build-pay-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日お店でノートのお金を払います。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたはお店でノートのお金を払います。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-3-ongoing": {
       "file": "assets/construction/build-pay-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今お店でノートのお金を払っています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-3-past": {
       "file": "assets/construction/build-pay-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日お店でノートのお金を払いました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "pay",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-save-1": {
       "file": "assets/construction/build-save-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日新しい本のためにおこづかいをためます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週に一度新しい本のためにおこづかいをためます。",
       "clue": " 貯金箱のそばには、買いたい本の絵があります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5112,7 +5130,7 @@
     },
     "build-save-2": {
       "file": "assets/construction/build-save-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日自転車のためにおこづかいをためます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は週に一度自転車のためにおこづかいをためます。",
       "clue": " 貯金箱のそばには、買いたい自転車の絵があります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5133,7 +5151,7 @@
     },
     "build-save-3": {
       "file": "assets/construction/build-save-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日ゲームのためにおこづかいをためます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週に一度ゲームのためにおこづかいをためます。",
       "clue": " 貯金箱のそばには、買いたいゲームの絵があります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5154,67 +5172,67 @@
     },
     "build-share-1": {
       "file": "assets/construction/build-share-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日家で友だちとクッキーを分け合います。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに居間でクッキーを分け合います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-1-ongoing": {
       "file": "assets/construction/build-share-1-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で友だちとクッキーを分け合っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でクッキーを分け合っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-1-past": {
       "file": "assets/construction/build-share-1-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で友だちとクッキーを分け合いました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でクッキーを分け合いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-2": {
       "file": "assets/construction/build-share-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で友だちと色鉛筆を分け合います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後に本棚のそばで友だちと色鉛筆を分け合います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-2-ongoing": {
       "file": "assets/construction/build-share-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で友だちと色鉛筆を分け合っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今本棚のそばで友だちと色鉛筆を分け合っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-2-past": {
       "file": "assets/construction/build-share-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼は昨日家で友だちと色鉛筆を分け合いました。",
+      "alt": "右の話し手が左の場面を振り返る。彼は昨日本棚のそばで友だちと色鉛筆を分け合いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
     "build-share-3": {
       "file": "assets/construction/build-share-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で友だちとシールを分け合います。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に友だちとシールを分け合います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-share-3-ongoing": {
       "file": "assets/construction/build-share-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で友だちとシールを分け合っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今友だちとシールを分け合っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-share-3-past": {
       "file": "assets/construction/build-share-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で友だちとシールを分け合いました。",
+      "alt": "右の話し手が左の場面を振り返る。私たちは昨日友だちとシールを分け合いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-thank-1": {
       "file": "assets/construction/build-thank-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日学校で先生にお礼を言います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは学校で先生にお礼を言います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5235,7 +5253,7 @@
     },
     "build-thank-2": {
       "file": "assets/construction/build-thank-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家でお母さんにお礼を言います。",
+      "alt": "左側の話し手が右の場面を紹介する。私は夕食のあとに家でお母さんにお礼を言います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5253,7 +5271,7 @@
     },
     "build-thank-3": {
       "file": "assets/construction/build-thank-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日学校で友だちにお礼を言います。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは学校で友だちにお礼を言います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5271,7 +5289,7 @@
     },
     "build-meet-1": {
       "file": "assets/construction/build-meet-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日駅で友だちに会います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週に一度駅で友だちに会います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5292,7 +5310,7 @@
     },
     "build-meet-2": {
       "file": "assets/construction/build-meet-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日駅で私に会います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は放課後に駅で私に会います。",
       "clue": "駅で迎えているのは、吹き出しの外にもいる星の髪飾りの女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5313,24 +5331,24 @@
     },
     "build-meet-3": {
       "file": "assets/construction/build-meet-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日駅でおばあちゃんに会います。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は週末に駅でおばあちゃんに会います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "station-reunion-1"
     },
     "build-meet-3-ongoing": {
       "file": "assets/construction/build-meet-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今駅でおばあちゃんに会っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "station-reunion-1"
     },
     "build-meet-3-past": {
       "file": "assets/construction/build-meet-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日駅でおばあちゃんに会いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "station-reunion-1"
     },
     "build-visit-1": {
       "file": "assets/construction/build-visit-1.png",
@@ -5391,111 +5409,115 @@
     },
     "build-invite-1": {
       "file": "assets/construction/build-invite-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは年に一度家で誕生日会に友だちを招きます。",
-      "clue": "時間のヒント：年に一度。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "alt": "左側の話し手が右の場面を紹介する。あなたは家で誕生日会に友だちを招きます。",
+      "clue": "",
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-invite-1-ongoing": {
       "file": "assets/construction/build-invite-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で誕生日会に友だちを招いています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-invite-1-past": {
       "file": "assets/construction/build-invite-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で誕生日会に友だちを招きました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "spoken-scenes-2"
     },
     "build-invite-2": {
       "file": "assets/construction/build-invite-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は年に一度家で誕生日会に友だちを招きます。",
-      "clue": "時間のヒント：年に一度。 招待状を受け取るのは緑の服の男の子です。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は家で誕生日会に友だちを招きます。",
+      "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-invite-2-ongoing": {
       "file": "assets/construction/build-invite-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で誕生日会に友だちを招いています。",
       "clue": "時間のヒント：今。 招待状を受け取るのは緑の服の男の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-invite-2-past": {
       "file": "assets/construction/build-invite-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日家で誕生日会に友だちを招きました。",
       "clue": "招待状を受け取るのは緑の服の男の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-2"
     },
     "build-invite-3": {
       "file": "assets/construction/build-invite-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は年に一度家で誕生日会におとなりさんを招きます。",
-      "clue": "時間のヒント：年に一度。  招待状を受け取る女の子は近所に住んでいます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は家で誕生日会に私を招きます。",
+      "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-invite-3-ongoing": {
       "file": "assets/construction/build-invite-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で誕生日会におとなりさんを招いています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で誕生日会に私を招いています。",
       "clue": "時間のヒント：今。 招待状を受け取る女の子は近所に住んでいます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-invite-3-past": {
       "file": "assets/construction/build-invite-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で誕生日会におとなりさんを招きました。",
+      "alt": "右の話し手が左の場面を振り返る。彼女は昨日家で誕生日会に私を招きました。",
       "clue": "招待状を受け取る女の子は近所に住んでいます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "spoken-scenes-3"
     },
     "build-join-1": {
       "file": "assets/construction/build-join-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日学校でゲームに加わります。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は学校でゲームに加わります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "join-game-team-1"
     },
     "build-join-1-ongoing": {
       "file": "assets/construction/build-join-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今学校でゲームに加わっています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "join-game-team-1"
     },
     "build-join-1-past": {
       "file": "assets/construction/build-join-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日学校でゲームに加わりました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "join-game-team-1"
     },
     "build-join-2": {
       "file": "assets/construction/build-join-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは新学期に学校でチームに加わります。",
-      "clue": "時間のヒント：新学期に。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは学校でチームに加わります。",
+      "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "term"
+      "revision": "join-game-team-1"
     },
     "build-join-2-ongoing": {
       "file": "assets/construction/build-join-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校でチームに加わっています。",
       "clue": "時間のヒント：今。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "join-game-team-1"
     },
     "build-join-2-past": {
       "file": "assets/construction/build-join-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校でチームに加わりました。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "join-game-team-1"
     },
     "build-join-3": {
       "file": "assets/construction/build-join-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは新学期に学校でダンスクラブに加わります。",
-      "clue": "時間のヒント：新学期に。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは学校でダンスクラブに加わります。",
+      "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
-      "detail": "term"
+      "revision": "listener-2"
     },
     "build-join-3-ongoing": {
       "file": "assets/construction/build-join-3-ongoing.png",
@@ -5513,74 +5535,67 @@
     },
     "build-teach-1": {
       "file": "assets/construction/build-teach-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日家で彼に新しいゲームを教えます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は放課後に家で彼に新しいゲームを教えます。",
       "clue": "ゲームを教わるのは男の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-game"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-teach-1-ongoing": {
       "file": "assets/construction/build-teach-1-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私は今家で彼に新しいゲームを教えています。",
       "clue": "時間のヒント：今。 ゲームを教わるのは男の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-game",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-teach-1-past": {
       "file": "assets/construction/build-teach-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は昨日家で彼に新しいゲームを教えました。",
       "clue": "ゲームを教わるのは男の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-game",
-      "detailSide": "left"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-teach-2": {
       "file": "assets/construction/build-teach-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で友だちに歌を教えます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは放課後に家で友だちに歌を教えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-song"
+      "revision": "song-lesson-2"
     },
     "build-teach-2-ongoing": {
       "file": "assets/construction/build-teach-2-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で友だちに歌を教えています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-song",
-      "detailSide": "left"
+      "revision": "song-lesson-2"
     },
     "build-teach-2-past": {
       "file": "assets/construction/build-teach-2-past.png",
       "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で友だちに歌を教えました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "detail": "teach-song",
-      "detailSide": "left"
+      "revision": "song-lesson-2"
     },
     "build-teach-3": {
       "file": "assets/construction/build-teach-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日家で彼女にダンスを教えます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は放課後に家で彼女にダンスを教えます。",
       "clue": "ダンスを教わるのは紫の服の女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "dance-lesson-1"
     },
     "build-teach-3-ongoing": {
       "file": "assets/construction/build-teach-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼は今家で彼女にダンスを教えています。",
       "clue": "時間のヒント：今。 ダンスを教わるのは紫の服の女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "dance-lesson-1"
     },
     "build-teach-3-past": {
       "file": "assets/construction/build-teach-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。彼は昨日家で彼女にダンスを教えました。",
       "clue": "ダンスを教わるのは紫の服の女の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "dance-lesson-1"
     },
     "build-follow-1": {
       "file": "assets/construction/build-follow-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日公園で先生についていきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は公園で先生についていきます。",
       "clue": " 先に歩いている大人は先生です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5601,7 +5616,7 @@
     },
     "build-follow-2": {
       "file": "assets/construction/build-follow-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で男の人についていきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は公園で男の人についていきます。",
       "clue": "ついていく相手は、前を歩く男の人です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5622,7 +5637,7 @@
     },
     "build-follow-3": {
       "file": "assets/construction/build-follow-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日公園で友だちについていきます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは公園で友だちについていきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5725,7 +5740,7 @@
     },
     "build-keep-2": {
       "file": "assets/construction/build-keep-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日小さな箱に石をしまっておきます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは小さな箱に石をしまっておきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5746,7 +5761,7 @@
     },
     "build-keep-3": {
       "file": "assets/construction/build-keep-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は毎日小さな箱に宝物をしまっておきます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は小さな箱に宝物をしまっておきます。",
       "clue": " 箱の中は女の子の宝物です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5764,7 +5779,7 @@
     },
     "build-find-1": {
       "file": "assets/construction/build-find-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日公園で赤い葉っぱを見つけます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは公園で赤い葉っぱを見つけます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5776,7 +5791,7 @@
     },
     "build-find-2": {
       "file": "assets/construction/build-find-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼は毎日公園で小さな石を見つけます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼は公園で小さな石を見つけます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5790,7 +5805,7 @@
     },
     "build-find-3": {
       "file": "assets/construction/build-find-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は毎日公園で松ぼっくりを見つけます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼女は公園で松ぼっくりを見つけます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5804,7 +5819,7 @@
     },
     "build-check-1": {
       "file": "assets/construction/build-check-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。それは毎日家で自分のかばんを確かめます。",
+      "alt": "左側の話し手が右の場面を紹介する。それは登校前に家で自分のかばんを確かめます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -5825,7 +5840,7 @@
     },
     "build-check-2": {
       "file": "assets/construction/build-check-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは毎日家で答えを確かめます。",
+      "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに家で答えを確かめます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -5843,7 +5858,7 @@
     },
     "build-check-3": {
       "file": "assets/construction/build-check-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼らは毎日家で時間割を確かめます。",
+      "alt": "左側の話し手が右の場面を紹介する。彼らは登校前に家で時間割を確かめます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
@@ -6016,10 +6031,6 @@
         24,
         58
       ],
-      "todayCalendar": [
-        24,
-        26
-      ],
       "alt": "男の子が、星の髪飾りを付けた女の子にたずねています。吹き出しの中で、同じ女の子がにっこり笑っています。",
       "clue": "",
       "review": "笑顔の女の子、地球儀の中央を矢印で指すカレンダー、話し手のそばの疑問符で場面を表す。"
@@ -6059,8 +6070,7 @@
       "file": "assets/construction/level3-08-cleaning-time-question.png",
       "alt": "女の子が部屋をそうじしています。そばのカレンダーには日付の代わりに「？」が描かれています。",
       "clue": "",
-      "review": "そうじする様子を残し、いつかをカレンダーの疑問符で示した。",
-      "questionMarkInArt": true
+      "review": "そうじする様子を残し、いつかをカレンダーの疑問符で示した。"
     },
     "level3-09": {
       "file": "assets/construction/level3-09-phone-person-question.png",
@@ -6580,8 +6590,7 @@
       "file": "assets/construction/level3-28-phone-time-question.png",
       "alt": "電話をかける女の子の横に「？」の入ったカレンダーがあります。",
       "clue": "",
-      "review": "電話をかける動作を残し、日時を疑問符のカレンダーで隠した。",
-      "questionMarkInArt": true
+      "review": "電話をかける動作を残し、日時を疑問符のカレンダーで隠した。"
     },
     "level3-29": {
       "file": "assets/construction/level3-29-handing-object-question.png",
@@ -6648,8 +6657,7 @@
       "file": "assets/construction/level3-34.png",
       "alt": "女の子がじょうろで花に水をやっています。そのそばに「？」の付いたカレンダーがあります。",
       "clue": "",
-      "review": "水をやる動作を見せ、時をたずねる疑問符をカレンダーに置いた。",
-      "questionMarkInArt": true
+      "review": "水をやる動作を見せ、時をたずねる疑問符をカレンダーに置いた。"
     },
     "level3-35": {
       "file": "assets/construction/level3-35-centered.webp",
@@ -6749,7 +6757,7 @@
     },
     "level2-can-cook-2": {
       "file": "assets/construction/derived/level2-can-cook-2.webp",
-      "alt": "彼は家でお父さんとスープを作ることができます。",
+      "alt": "彼は台所でお父さんとスープを作ることができます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-cook-2.png"
@@ -6763,14 +6771,14 @@
     },
     "level2-can-watch-1": {
       "file": "assets/construction/derived/level2-can-watch-1.webp",
-      "alt": "彼女は家でテレビ番組を見ることができます。",
+      "alt": "彼女は居間でテレビ番組を見ることができます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-watch-1.png"
     },
     "level2-can-share-2": {
       "file": "assets/construction/derived/level2-can-share-2.webp",
-      "alt": "彼は家で友だちと色鉛筆を分け合うことができます。",
+      "alt": "彼は本棚のそばで友だちと色鉛筆を分け合うことができます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-share-2.png"
@@ -6780,8 +6788,7 @@
       "alt": "私は家で彼に新しいゲームを教えることができます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-teach-1.png",
-      "detail": "teach-game"
+      "source": "assets/construction/build-teach-1.png"
     },
     "level2-can-make-2": {
       "file": "assets/construction/derived/level2-can-make-2.webp",
@@ -6813,15 +6820,14 @@
     },
     "level2-might-taste-2": {
       "file": "assets/construction/derived/level2-might-taste-2.webp",
-      "alt": "彼女は家でカレーを味見するかもしれません。",
+      "alt": "彼女はテーブルでカレーを味見するかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-taste-2.png",
-      "detail": "taste"
+      "source": "assets/construction/build-taste-2.png"
     },
     "level2-might-mix-1": {
       "file": "assets/construction/derived/level2-might-mix-1.webp",
-      "alt": "彼は家で卵を混ぜるかもしれません。",
+      "alt": "彼は台所で卵を混ぜるかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-mix-1.png"
@@ -6832,7 +6838,15 @@
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-write-1.png",
-      "detail": "name"
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          269,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      }
     },
     "level2-might-thank-2": {
       "file": "assets/construction/derived/level2-might-thank-2.webp",
@@ -6853,15 +6867,15 @@
       "alt": "彼は学校でゲームに加わるかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-join-1.png"
+      "source": "assets/construction/build-join-1.png",
+      "revision": "join-game-team-1"
     },
     "level2-might-try-3": {
       "file": "assets/construction/derived/level2-might-try-3.webp",
       "alt": "彼は学校で新しいスポーツをやってみるかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-try-3.png",
-      "detail": "try-sport"
+      "source": "assets/construction/build-try-3.png"
     },
     "level2-might-change-1": {
       "file": "assets/construction/derived/level2-might-change-1.webp",
@@ -6875,8 +6889,7 @@
       "alt": "彼はお店でお母さんと消しゴムを買うかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-buy-2.png",
-      "detail": "buy"
+      "source": "assets/construction/build-buy-2.png"
     },
     "level2-must-wait-1": {
       "file": "assets/construction/derived/level2-must-wait-1.webp",
@@ -6894,7 +6907,7 @@
     },
     "level2-must-bake-3": {
       "file": "assets/construction/derived/level2-must-bake-3.webp",
-      "alt": "あなたは家でお母さんとパンを焼かなければなりません。",
+      "alt": "あなたは台所でお母さんとパンを焼かなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-bake-3.png"
@@ -6908,11 +6921,10 @@
     },
     "level2-must-learn-3": {
       "file": "assets/construction/derived/level2-must-learn-3.webp",
-      "alt": "私たちは学校で新しいダンスを覚えなければなりません。",
+      "alt": "私たちは学校で新しいダンスを習わなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-learn-3.png",
-      "detail": "learn-dance"
+      "source": "assets/construction/build-learn-3.png"
     },
     "level2-must-open-3": {
       "file": "assets/construction/derived/level2-must-open-3.webp",
@@ -6933,8 +6945,7 @@
       "alt": "私たちは学校にお気に入りの本を持ってこなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-bring-2.png",
-      "detail": "bring-book"
+      "source": "assets/construction/build-bring-2.png"
     },
     "level2-must-call-2": {
       "file": "assets/construction/derived/level2-must-call-2.webp",
@@ -6966,7 +6977,7 @@
     },
     "level2-should-drink-2": {
       "file": "assets/construction/derived/level2-should-drink-2.webp",
-      "alt": "あなたは家で牛乳を飲んだほうがいいです。",
+      "alt": "あなたは牛乳を飲んだほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-drink-2.png"
@@ -6987,7 +6998,7 @@
     },
     "level2-should-listen-3": {
       "file": "assets/construction/derived/level2-should-listen-3.webp",
-      "alt": "あなたは家で鳥の歌を聞いたほうがいいです。",
+      "alt": "あなたは家で鳥がさえずっているのを聞いたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-listen-3.png"
@@ -7012,7 +7023,8 @@
       "alt": "あなたは家で友だちを手伝ったほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-help-2.png"
+      "source": "assets/construction/build-help-2.png",
+      "revision": "help-pencil-case-1"
     },
     "level2-should-build-3": {
       "file": "assets/construction/derived/level2-should-build-3.webp",
@@ -7031,17 +7043,15 @@
     },
     "level2-might-ing-start-2-ongoing": {
       "file": "assets/construction/derived/level2-might-ing-start-2-ongoing.webp",
-      "alt": "彼らは今家で宿題を始めているかもしれません。",
+      "alt": "彼らは今机で宿題を始めているかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-start-2-ongoing.png",
-      "revision": "centered-1",
-      "detail": "start-homework",
-      "detailSide": "left"
+      "revision": "centered-1"
     },
     "level2-might-ing-wash-1-ongoing": {
       "file": "assets/construction/derived/level2-might-ing-wash-1-ongoing.webp",
-      "alt": "彼女は今家で手を洗っているかもしれません。",
+      "alt": "彼女は今流し台で手を洗っているかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-wash-1-ongoing.png",
@@ -7061,17 +7071,15 @@
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-answer-2-ongoing.png",
-      "revision": "centered-1"
+      "revision": "spoken-scenes-3"
     },
     "level2-might-ing-close-1-ongoing": {
       "file": "assets/construction/derived/level2-might-ing-close-1-ongoing.webp",
-      "alt": "彼らは今家で本を閉じているかもしれません。",
+      "alt": "彼らは今教科書を閉じているかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-close-1-ongoing.png",
-      "revision": "centered-1",
-      "detail": "close-book",
-      "detailSide": "left"
+      "revision": "class-textbooks"
     },
     "level2-might-ing-push-1-ongoing": {
       "file": "assets/construction/derived/level2-might-ing-push-1-ongoing.webp",
@@ -7083,7 +7091,7 @@
     },
     "level2-might-ing-give-2-ongoing": {
       "file": "assets/construction/derived/level2-might-ing-give-2-ongoing.webp",
-      "alt": "彼らは今家で友だちにカードをあげているかもしれません。",
+      "alt": "彼らは今家で私にカードをくれているかもしれません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-give-2-ongoing.png",
@@ -7121,10 +7129,14 @@
     },
     "level2-not-study-1": {
       "file": "assets/construction/derived/level2-not-study-1.webp",
-      "alt": "私は学校で英語を勉強しません。",
+      "alt": "私は放課後に学校で英語を勉強しません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-study-1.png"
+      "source": "assets/construction/build-study-1.png",
+      "wordCardOrigin": [
+        205,
+        138
+      ]
     },
     "level2-not-see-1": {
       "file": "assets/construction/derived/level2-not-see-1.webp",
@@ -7135,7 +7147,7 @@
     },
     "level2-not-take-3": {
       "file": "assets/construction/derived/level2-not-take-3.webp",
-      "alt": "それは通りで花の写真をとりません。",
+      "alt": "それは週末に通りで花の写真をとりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-take-3.png"
@@ -7304,7 +7316,7 @@
     },
     "level2-not-ing-lift-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-lift-3-ongoing.webp",
-      "alt": "彼らは今家でふたを持ち上げていません。",
+      "alt": "彼らは今おもちゃを取り出すためにふたを持ち上げていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-lift-3-ongoing.png",
@@ -7320,11 +7332,11 @@
     },
     "level2-not-ing-invite-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-invite-3-ongoing.webp",
-      "alt": "彼女は今家で誕生日会におとなりさんを招いていません。",
+      "alt": "彼女は今家で誕生日会に私を招いていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-invite-3-ongoing.png",
-      "revision": "centered-1"
+      "revision": "spoken-scenes-3"
     },
     "level2-be-not-be-noun-1": {
       "file": "assets/construction/derived/level2-be-not-be-noun-1.webp",
@@ -7345,10 +7357,6 @@
       "alt": "彼女は今日家でうれしくありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "todayCalendar": [
-        91,
-        12
-      ],
       "source": "assets/construction/build-be-adjective-1.png"
     },
     "level2-be-not-be-adjective-2-past": {
@@ -7486,7 +7494,7 @@
     },
     "level2-often-fly-1": {
       "file": "assets/construction/derived/level2-often-fly-1.webp",
-      "alt": "彼はときどき公園で赤いたこを飛ばします。",
+      "alt": "彼はときどき週末に公園で赤いたこを飛ばします。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-fly-1-rect.png"
@@ -7496,48 +7504,55 @@
       "alt": "彼らはよくベンチで休みます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-rest-3.png",
-      "detail": "rest-bench"
+      "source": "assets/construction/build-rest-3.png"
     },
     "level2-often-cut-2": {
       "file": "assets/construction/derived/level2-often-cut-2.webp",
-      "alt": "彼らはたいてい家で紙を切ります。",
+      "alt": "彼らはたいてい授業中にテーブルで紙を切ります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-cut-2.png"
     },
     "level2-often-pour-3": {
       "file": "assets/construction/derived/level2-often-pour-3.webp",
-      "alt": "彼はときどきコップにジュースをそそぎます。",
+      "alt": "彼はときどきお昼ごはんのときにコップにジュースをそそぎます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-pour-3.png"
     },
     "level2-often-write-3": {
       "file": "assets/construction/derived/level2-often-write-3.webp",
-      "alt": "それはいつも学校で英語の単語を書きます。",
+      "alt": "それはいつも授業中に学校で英語の単語を書きます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-write-3.png",
-      "detail": "word"
+      "handwriting": {
+        "text": "apple",
+        "position": [
+          265,
+          143
+        ],
+        "angle": 4,
+        "size": 10
+      }
     },
     "level2-often-draw-1": {
       "file": "assets/construction/derived/level2-often-draw-1.webp",
-      "alt": "私たちはたいてい学校でうさぎをかきます。",
+      "alt": "私たちはたいてい授業中に学校でうさぎをかきます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-draw-1.png"
     },
     "level2-often-dance-3": {
       "file": "assets/construction/derived/level2-often-dance-3.webp",
-      "alt": "彼はいつも部屋でおどります。",
+      "alt": "彼はいつも放課後に部屋でおどります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-dance-3.png"
     },
     "level2-often-clean-3": {
       "file": "assets/construction/derived/level2-often-clean-3.webp",
-      "alt": "彼女はいつも学校で黒板をそうじします。",
+      "alt": "彼女はいつも放課後に学校で黒板をそうじします。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-clean-3.png"
@@ -7579,7 +7594,7 @@
     },
     "level3-q-do-run-3": {
       "file": "assets/construction/derived/level3-q-do-run-3.webp",
-      "alt": "それは毎日浜辺で走りますか。 話し手のそばに「？」があります。",
+      "alt": "それは夏に浜辺で走りますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7590,7 +7605,7 @@
     },
     "level3-q-do-practice-1": {
       "file": "assets/construction/derived/level3-q-do-practice-1.webp",
-      "alt": "彼らは毎日家でピアノを練習しますか。 話し手のそばに「？」があります。",
+      "alt": "彼らは放課後に家でピアノを練習しますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7623,7 +7638,7 @@
     },
     "level3-q-do-pull-2": {
       "file": "assets/construction/derived/level3-q-do-pull-2.webp",
-      "alt": "彼らは毎日家で小さなワゴンを引きますか。 話し手のそばに「？」があります。",
+      "alt": "彼らは家で小さなワゴンを引きますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7645,7 +7660,7 @@
     },
     "level3-q-do-hold-2": {
       "file": "assets/construction/derived/level3-q-do-hold-2.webp",
-      "alt": "彼は毎日外でかさを持ちますか。 話し手のそばに「？」があります。",
+      "alt": "彼は雨の日に外でかさを持ちますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7711,7 +7726,7 @@
     },
     "level3-q-did-cut-2-past": {
       "file": "assets/construction/derived/level3-q-did-cut-2-past.webp",
-      "alt": "彼らは昨日家で紙を切りましたか。 話し手のそばに「？」があります。",
+      "alt": "彼らは昨日テーブルで紙を切りましたか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7722,7 +7737,7 @@
     },
     "level3-q-did-wash-1-past": {
       "file": "assets/construction/derived/level3-q-did-wash-1-past.webp",
-      "alt": "彼女は昨日家で手を洗いましたか。 話し手のそばに「？」があります。",
+      "alt": "彼女は昨日流し台で手を洗いましたか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -7795,7 +7810,8 @@
         76,
         64
       ],
-      "source": "assets/construction/build-invite-2-past.png"
+      "source": "assets/construction/build-invite-2-past.png",
+      "revision": "spoken-scenes-2"
     },
     "level3-q-ing-swim-1-ongoing": {
       "file": "assets/construction/derived/level3-q-ing-swim-1-ongoing.webp",
@@ -7959,10 +7975,6 @@
         26,
         64
       ],
-      "todayCalendar": [
-        91,
-        12
-      ],
       "source": "assets/construction/build-be-adjective-1.png"
     },
     "level3-q-be-be-adjective-1-past": {
@@ -7984,10 +7996,6 @@
       "questionMark": [
         26,
         64
-      ],
-      "todayCalendar": [
-        91,
-        12
       ],
       "source": "assets/construction/build-be-adjective-2.png"
     },
@@ -8059,7 +8067,7 @@
     },
     "level3-q-can-drink-2": {
       "file": "assets/construction/derived/level3-q-can-drink-2.webp",
-      "alt": "あなたは家で牛乳を飲むことができますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは牛乳を飲むことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8070,7 +8078,7 @@
     },
     "level3-q-can-bake-3": {
       "file": "assets/construction/derived/level3-q-can-bake-3.webp",
-      "alt": "あなたは家でお母さんとパンを焼くことができますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは台所でお母さんとパンを焼くことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8313,7 +8321,7 @@
     },
     "level3-what-do-fly-1": {
       "file": "assets/construction/derived/level3-what-do-fly-1.webp",
-      "alt": "彼は毎日公園で何を飛ばしますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼は週末に公園で何を飛ばしますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8345,7 +8353,7 @@
     },
     "level3-what-do-study-3": {
       "file": "assets/construction/derived/level3-what-do-study-3.webp",
-      "alt": "彼は毎日学校で何を勉強しますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼は授業中に学校で何を勉強しますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8400,8 +8408,6 @@
       "review": "新しいページと鉛筆の先が見えるよう小さな対象マスクを置いた。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-start-2-past.png",
-      "detail": "first-step",
-      "detailSide": "left",
       "revision": "action-3"
     },
     "level3-what-did-cut-2-past": {
@@ -8415,7 +8421,7 @@
     },
     "level3-what-did-mix-1-past": {
       "file": "assets/construction/derived/level3-what-did-mix-1-past.webp",
-      "alt": "彼は昨日家で何を混ぜましたか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼は昨日台所で何を混ぜましたか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8448,7 +8454,7 @@
     },
     "level3-what-did-watch-1-past": {
       "file": "assets/construction/derived/level3-what-did-watch-1-past.webp",
-      "alt": "彼女は昨日家で何を見ましたか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼女は昨日居間で何を見ましたか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8495,13 +8501,11 @@
       "review": "スプーンの先と口元を残し、対象を器の中央で示した。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-taste-1-ongoing.png",
-      "revision": "action-3",
-      "detail": "taste-unknown",
-      "detailSide": "left"
+      "revision": "action-3"
     },
     "level3-what-ing-mix-1-ongoing": {
       "file": "assets/construction/derived/level3-what-ing-mix-1-ongoing.webp",
-      "alt": "彼は今家で何を混ぜていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼は今台所で何を混ぜていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8510,7 +8514,7 @@
     },
     "level3-what-ing-wash-2-ongoing": {
       "file": "assets/construction/derived/level3-what-ing-wash-2-ongoing.webp",
-      "alt": "彼は今家で何を洗っていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼は今流し台で何を洗っていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8542,13 +8546,11 @@
       "review": "先生の指と譜面を残して、歌の内容に小さな疑問符を置いた。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-learn-1-ongoing.png",
-      "revision": "action-3",
-      "detail": "recall",
-      "detailSide": "left"
+      "revision": "action-3"
     },
     "level3-what-ing-watch-1-ongoing": {
       "file": "assets/construction/derived/level3-what-ing-watch-1-ongoing.webp",
-      "alt": "彼女は今家で何を見ていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "彼女は今居間で何を見ていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8575,7 +8577,7 @@
     },
     "level3-what-can-drink-2": {
       "file": "assets/construction/derived/level3-what-can-drink-2.webp",
-      "alt": "あなたは家で何を飲むことができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "あなたは何を飲むことができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8601,7 +8603,7 @@
     },
     "level3-what-can-practice-3": {
       "file": "assets/construction/derived/level3-what-can-practice-3.webp",
-      "alt": "あなたは家で何を練習することができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
+      "alt": "あなたは居間で何を練習することができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8643,7 +8645,7 @@
     },
     "level3-who-do-sit-1": {
       "file": "assets/construction/derived/level3-who-do-sit-1.webp",
-      "alt": "だれが毎日ベンチに座りますか。 人物の顔に「？」があります。",
+      "alt": "だれがお昼ごはんのときにベンチに座りますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8651,7 +8653,7 @@
     },
     "level3-who-do-stand-2": {
       "file": "assets/construction/derived/level3-who-do-stand-2.webp",
-      "alt": "だれが毎日木の下に立ちますか。 人物の顔に「？」があります。",
+      "alt": "だれが木の下に立ちますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8659,7 +8661,7 @@
     },
     "level3-who-do-draw-1": {
       "file": "assets/construction/derived/level3-who-do-draw-1.webp",
-      "alt": "だれが毎日学校でうさぎをかきますか。 人物の顔に「？」があります。",
+      "alt": "だれが授業中に学校でうさぎをかきますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8675,7 +8677,7 @@
     },
     "level3-who-do-pull-3": {
       "file": "assets/construction/derived/level3-who-do-pull-3.webp",
-      "alt": "だれが毎日家でいすを引きますか。 人物の顔に「？」があります。",
+      "alt": "だれが家でいすを引きますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8683,7 +8685,7 @@
     },
     "level3-who-do-turn-3": {
       "file": "assets/construction/derived/level3-who-do-turn-3.webp",
-      "alt": "だれが毎日家でおもちゃの車輪を回しますか。 人物の顔に「？」があります。",
+      "alt": "だれが家でおもちゃの車輪を回しますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8692,11 +8694,12 @@
     },
     "level3-who-do-tell-1": {
       "file": "assets/construction/derived/level3-who-do-tell-1.webp",
-      "alt": "だれが毎日家で私に予定を伝えますか。 人物の顔に「？」があります。",
+      "alt": "だれが家で私に予定を伝えますか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-tell-1.png"
+      "source": "assets/construction/build-tell-1.png",
+      "revision": "spoken-scenes-3"
     },
     "level3-who-do-like-2": {
       "file": "assets/construction/derived/level3-who-do-like-2.webp",
@@ -8749,7 +8752,7 @@
     },
     "level3-who-did-turn-2-past": {
       "file": "assets/construction/derived/level3-who-did-turn-2-past.webp",
-      "alt": "だれが昨日家でドアのつまみを回しましたか。 人物の顔に「？」があります。",
+      "alt": "だれが昨日部屋に入るためにドアのつまみを回しましたか。 人物の顔に「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8868,17 +8871,6 @@
       "source": "assets/construction/build-get-1-ongoing.png",
       "revision": "centered-1"
     },
-    "level3-who-ing-bring-3-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-bring-3-ongoing.webp",
-      "alt": "学校の前で青いボールを抱えた二人の子どもが歩いています。二人の顔の上部に「？」があります。",
-      "clue": "",
-      "review": "ボールを運ぶ両手や周囲の校舎が見えるよう、人物マスクを縮めた。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-bring-3-ongoing.png",
-      "revision": "action-3",
-      "detail": "ball-route",
-      "detailSide": "left"
-    },
     "level3-who-ing-teach-1-ongoing": {
       "file": "assets/construction/derived/level3-who-ing-teach-1-ongoing.webp",
       "alt": "一人がゲーム盤のマスを指し、向かいの子がその手を見ています。指している人の顔の上側に「？」があります。",
@@ -8886,9 +8878,7 @@
       "review": "指さす手と教わる子の視線や表情を残し、人物の印を小さくした。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-teach-1-ongoing.png",
-      "revision": "action-3",
-      "detail": "teach-game-hands",
-      "detailSide": "left"
+      "revision": "action-3"
     },
     "level3-who-ing-pay-1-ongoing": {
       "file": "assets/construction/derived/level3-who-ing-pay-1-ongoing.webp",
@@ -8919,7 +8909,7 @@
     },
     "level3-where-do-climb-1": {
       "file": "assets/construction/derived/level3-where-do-climb-1.webp",
-      "alt": "彼女は毎日どこで小さな丘に登りますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼女は週末にどこで小さな丘に登りますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8927,7 +8917,7 @@
     },
     "level3-where-do-rest-3": {
       "file": "assets/construction/derived/level3-where-do-rest-3.webp",
-      "alt": "彼らは毎日どこで休みますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らはどこで休みますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8935,7 +8925,7 @@
     },
     "level3-where-do-move-1": {
       "file": "assets/construction/derived/level3-where-do-move-1.webp",
-      "alt": "彼らは毎日どこで箱を動かしますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らはどこで箱を動かしますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8943,7 +8933,7 @@
     },
     "level3-where-do-peel-3": {
       "file": "assets/construction/derived/level3-where-do-peel-3.webp",
-      "alt": "彼女は毎日どこでじゃがいもの皮をむきますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼女は夕食の前にどこでじゃがいもの皮をむきますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8951,7 +8941,7 @@
     },
     "level3-where-do-color-3": {
       "file": "assets/construction/derived/level3-where-do-color-3.webp",
-      "alt": "彼女は毎日どこで魚の絵に色をぬりますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼女は授業中にどこで魚の絵に色をぬりますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8959,7 +8949,7 @@
     },
     "level3-where-do-listen-1": {
       "file": "assets/construction/derived/level3-where-do-listen-1.webp",
-      "alt": "彼らは毎日どこで音楽を聞きますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らは放課後にどこで音楽を聞きますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8967,7 +8957,7 @@
     },
     "level3-where-do-look-2": {
       "file": "assets/construction/derived/level3-where-do-look-2.webp",
-      "alt": "彼女は毎日どこで小さな虫を見ますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼女はどこで小さな虫を見ますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8975,7 +8965,7 @@
     },
     "level3-where-do-talk-2": {
       "file": "assets/construction/derived/level3-where-do-talk-2.webp",
-      "alt": "彼らは毎日どこでお母さんと話しますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らはお昼ごはんのときにどこでお母さんと話しますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -8991,11 +8981,12 @@
     },
     "level3-where-do-help-2": {
       "file": "assets/construction/derived/level3-where-do-help-2.webp",
-      "alt": "あなたは毎日どこで友だちを手伝いますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "あなたは放課後にどこで友だちを手伝いますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-help-2.png"
+      "source": "assets/construction/build-help-2.png",
+      "revision": "help-pencil-case-1"
     },
     "level3-where-did-sleep-2-past": {
       "file": "assets/construction/derived/level3-where-did-sleep-2-past.webp",
@@ -9019,11 +9010,12 @@
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-answer-2-past.png"
+      "source": "assets/construction/build-answer-2-past.png",
+      "revision": "spoken-scenes-3"
     },
     "level3-where-did-give-2-past": {
       "file": "assets/construction/derived/level3-where-did-give-2-past.webp",
-      "alt": "彼らは昨日どこで友だちにカードをあげましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らは昨日どこで私にカードをくれましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -9039,7 +9031,7 @@
     },
     "level3-where-did-share-1-past": {
       "file": "assets/construction/derived/level3-where-did-share-1-past.webp",
-      "alt": "彼女は昨日どこで友だちとクッキーを分け合いましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "私たちは昨日どこでクッキーを分け合いましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -9051,7 +9043,8 @@
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-meet-3-past.png"
+      "source": "assets/construction/build-meet-3-past.png",
+      "revision": "station-reunion-1"
     },
     "level3-where-did-follow-2-past": {
       "file": "assets/construction/derived/level3-where-did-follow-2-past.webp",
@@ -9133,7 +9126,7 @@
     },
     "level3-where-ing-give-2-ongoing": {
       "file": "assets/construction/derived/level3-where-ing-give-2-ongoing.webp",
-      "alt": "彼らは今どこで友だちにカードをあげていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "alt": "彼らは今どこで私にカードをくれていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
@@ -9180,7 +9173,6 @@
       "alt": "彼はいつプールに行きますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-go-3-rect.png"
     },
     "level3-when-do-ride-2": {
@@ -9188,7 +9180,6 @@
       "alt": "あなたはいつ公園で小さな馬に乗りますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-ride-2-rect.png"
     },
     "level3-when-do-stay-2": {
@@ -9196,7 +9187,6 @@
       "alt": "あなたはいつテントにとまりますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-stay-2.png"
     },
     "level3-when-do-call-1": {
@@ -9204,7 +9194,6 @@
       "alt": "彼はいつおばあちゃんに電話しますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-call-1.png"
     },
     "level3-when-do-visit-2": {
@@ -9212,7 +9201,6 @@
       "alt": "彼らはいつ彼のところに遊びに行きますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-visit-2.png"
     },
     "level3-when-do-clean-2": {
@@ -9220,7 +9208,6 @@
       "alt": "彼はいつ家で机をそうじしますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-clean-2.png"
     },
     "level3-when-do-wear-1": {
@@ -9228,7 +9215,6 @@
       "alt": "彼はいつ公園で赤いぼうしをかぶっていますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-wear-1.png"
     },
     "level3-when-did-come-1-past": {
@@ -9236,7 +9222,6 @@
       "alt": "彼女はいつここに来ましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-come-1-past-rect.png"
     },
     "level3-when-did-walk-3-past": {
@@ -9244,43 +9229,28 @@
       "alt": "あなたはいつ森の中を歩きましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-walk-3-past-rect.png"
     },
     "level3-when-did-close-1-past": {
       "file": "assets/construction/derived/level3-when-did-close-1-past.webp",
-      "alt": "彼らはいつ家で本を閉じましたか。 時をたずねる「？」付きのカレンダーがあります。",
+      "alt": "彼らはいつ教科書を閉じましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-close-1-past.png",
-      "detail": "close-book",
-      "detailSide": "left"
+      "revision": "class-textbooks"
     },
     "level3-when-did-get-1-past": {
       "file": "assets/construction/derived/level3-when-did-get-1-past.webp",
       "alt": "あなたはいつ家で新しい鉛筆をもらいましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-get-1-past.png"
-    },
-    "level3-when-did-bring-3-past": {
-      "file": "assets/construction/derived/level3-when-did-bring-3-past.webp",
-      "alt": "彼らはいつ学校に青いボールを持ってきましたか。 時をたずねる「？」付きのカレンダーがあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-bring-3-past.png",
-      "detail": "bring-ball",
-      "detailSide": "left"
     },
     "level3-when-did-thank-1-past": {
       "file": "assets/construction/derived/level3-when-did-thank-1-past.webp",
       "alt": "彼らはいつ学校で先生にお礼を言いましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-thank-1-past.png"
     },
     "level3-when-did-join-1-past": {
@@ -9288,15 +9258,14 @@
       "alt": "彼はいつ学校でゲームに加わりましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-join-1-past.png"
+      "source": "assets/construction/build-join-1-past.png",
+      "revision": "join-game-team-1"
     },
     "level3-when-did-try-2-past": {
       "file": "assets/construction/derived/level3-when-did-try-2-past.webp",
       "alt": "あなたはいつ学校でパズルをやってみましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-try-2-past.png"
     },
     "level3-when-did-buy-2-past": {
@@ -9304,7 +9273,6 @@
       "alt": "彼はいつお店でお母さんと消しゴムを買いましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-buy-2-past.png"
     },
     "level3-when-did-save-2-past": {
@@ -9312,7 +9280,6 @@
       "alt": "彼女はいつ自転車のためにおこづかいをためましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-save-2-past.png"
     },
     "level3-two-when-must-be-adjective-5": {
@@ -9320,7 +9287,6 @@
       "alt": "彼らはいつ準備万端でいなければなりませんか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
       "source": "assets/construction/build-be-adjective-5.png"
     },
     "level3-two-why-must-be-adjective-3": {
@@ -9333,177 +9299,11 @@
     }
   },
   "details": {
-    "taste": {
-      "file": "assets/construction/action-details/taste.webp",
-      "label": "口と手の動き",
-      "alt": "ひとさじ味を確かめ、鍋に調味料を足す。"
-    },
-    "taste-unknown": {
-      "file": "assets/construction/action-details/taste-unknown.webp",
-      "label": "口と手の動き",
-      "alt": "小さなスプーンで少し口にし、指で調味料をつまむ。"
-    },
-    "learn-song": {
-      "file": "assets/construction/action-details/learn-song.webp",
-      "label": "お手本を閉じたあと",
-      "alt": "楽譜を閉じて、覚えた旋律を思い出す。"
-    },
-    "recall": {
-      "file": "assets/construction/action-details/recall.webp",
-      "label": "お手本を閉じたあと",
-      "alt": "目を閉じて、習ったことを思い出すしぐさ。"
-    },
-    "learn-dance": {
-      "file": "assets/construction/action-details/learn-dance.webp",
-      "label": "お手本のあと",
-      "alt": "お手本のポーズを思い出して、自分でも同じ動きをする。"
-    },
-    "teach-song": {
-      "file": "assets/construction/action-details/teach-song.webp",
-      "label": "お手本の場面",
-      "alt": "教える人が楽譜を指し、相手がそれを見て聞く。"
-    },
-    "teach-game": {
-      "file": "assets/construction/action-details/teach-game.webp",
-      "label": "駒の動かし方",
-      "alt": "指で盤の道筋を示し、相手に駒の動かし方を説明する。"
-    },
-    "teach-game-hands": {
-      "file": "assets/construction/action-details/teach-game-hands.webp",
-      "label": "駒の動かし方",
-      "alt": "指と矢印で、駒をどこへ進めるか相手に示す。"
-    },
-    "rest-bench": {
-      "file": "assets/construction/action-details/rest-bench.webp",
-      "label": "ひと息つく場面",
-      "alt": "汗をかいた子どもが肩の力を抜いてベンチでひと息つく。"
-    },
-    "pay": {
-      "file": "assets/construction/action-details/pay.webp",
-      "label": "手もと",
-      "alt": "硬貨を相手の手のひらに渡す。"
-    },
-    "buy": {
-      "file": "assets/construction/action-details/buy.webp",
-      "label": "手もと",
-      "alt": "代金を出した客が、店員から商品入りの袋を受け取る。"
-    },
-    "try-puzzle": {
-      "file": "assets/construction/action-details/try-puzzle.webp",
-      "label": "手もと",
-      "alt": "ピースをつまみ、どこのくぼみに合うか試す。"
-    },
-    "start-game": {
-      "file": "assets/construction/action-details/start-game.webp",
-      "label": "最初の一手",
-      "alt": "駒をゲーム盤の最初のマスに置く。"
-    },
-    "start-homework": {
-      "file": "assets/construction/action-details/start-homework.webp",
-      "label": "最初のひと筆",
-      "alt": "白いノートを開き、一行目に鉛筆を下ろす。"
-    },
-    "start-puzzle": {
-      "file": "assets/construction/action-details/start-puzzle.webp",
-      "label": "最初のピース",
-      "alt": "空のパズル枠の隅に最初のピースを置く。"
-    },
-    "try-game": {
-      "file": "assets/construction/action-details/try-game.webp",
-      "label": "初めての場面",
-      "alt": "遊び方の紙を見ながら、差し出された駒に手を伸ばす。"
-    },
-    "try-sport": {
-      "file": "assets/construction/action-details/try-sport.webp",
-      "label": "初めての場面",
-      "alt": "コーチからボールを受け取り、初めてシュートを試そうとする。"
-    },
-    "rest-sofa": {
-      "file": "assets/construction/action-details/rest-sofa.webp",
-      "label": "ひと息つく場面",
-      "alt": "汗をかいた子どもがソファに体を預けて息をつく。"
-    },
-    "bring-book": {
-      "file": "assets/construction/action-details/bring-book.webp",
-      "label": "移動の道すじ",
-      "alt": "本を携えて家から学校に向かう足跡。"
-    },
-    "bring-ball": {
-      "file": "assets/construction/action-details/bring-ball.webp",
-      "label": "移動の道すじ",
-      "alt": "青いボールを携えて家から学校に向かう足跡。"
-    },
-    "learn-word": {
-      "file": "assets/construction/action-details/learn-word.webp",
-      "label": "カードをふせたあと",
-      "alt": "絵カードを裏返し、さっき見たことばを思い出す。"
-    },
-    "open-book": {
-      "file": "assets/construction/action-details/open-book.png",
-      "label": "表紙の動き",
-      "alt": "閉じた本から開いた本へ、矢印が向かう。"
-    },
-    "close-book": {
-      "file": "assets/construction/action-details/close-book.png",
-      "label": "表紙の動き",
-      "alt": "開いた本から閉じた本へ、矢印が向かう。"
-    },
-    "close-box": {
-      "file": "assets/construction/action-details/close-box.png",
-      "label": "ふたの動き",
-      "alt": "ふたの開いた箱からふたの閉じた箱へ、矢印が向かう。"
-    },
-    "wait-here": {
-      "file": "assets/construction/action-details/wait-here.png",
-      "label": "待ち合わせの目印",
-      "alt": "待っている人の足元に、現在地を示すピン。"
-    },
-    "first-step": {
-      "file": "assets/construction/action-details/first-step.png",
-      "label": "動きの目印",
-      "alt": "スタートの旗の所に、最初の足跡がつく。"
-    },
-    "spell-cat": {
-      "kind": "spell",
-      "label": "声に出す順番",
-      "text": "cat",
-      "alt": "一文字ずつ順に声に出している。c・a・t"
-    },
-    "spell-dog": {
-      "kind": "spell",
-      "label": "声に出す順番",
-      "text": "dog",
-      "alt": "一文字ずつ順に声に出している。d・o・g"
-    },
-    "spell-bird": {
-      "kind": "spell",
-      "label": "声に出す順番",
-      "text": "bird",
-      "alt": "一文字ずつ順に声に出している。b・i・r・d"
-    },
-    "name": {
-      "kind": "name",
-      "label": "名札の記入欄",
-      "text": "Ken",
-      "alt": "名札に名前を書き込んでいる。"
-    },
-    "word": {
-      "kind": "word",
-      "label": "絵カードの記入欄",
-      "text": "apple",
-      "alt": "リンゴの絵に対応する英語のことばを書き込んでいる。"
-    },
     "term": {
       "kind": "term",
       "label": "学校のカレンダー",
       "text": "4月\n始業式",
       "alt": "学校のカレンダーには4月の始業式。"
-    },
-    "ball-route": {
-      "kind": "route",
-      "label": "ボールを持って",
-      "text": "🏠 → 🏫",
-      "alt": "青いボールを家から学校まで持ってくる道のり。"
     }
   }
 }

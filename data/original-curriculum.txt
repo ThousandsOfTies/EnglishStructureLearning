@@ -23,7 +23,7 @@ stop|止めます|おもちゃの電車を=a toy train;音楽を=the music;タ�
 start|始めます|ゲームを=a game;宿題を=my homework;パズルを=a puzzle|夕食のあとに=after dinner
 wait|待ちます|バスを=for the bus;友だちを=for a friend;お母さんを=for Mom|バス停で=at the bus stop;ここで=here;ここで=here
 @食べものと料理
-eat|食べます|おにぎりを=a rice ball;バナナを=a banana;にんじんを=a carrot|昼食に=for lunch
+eat|食べます|おにぎりを=a rice ball;バナナを=a banana;にんじんを=carrots|昼食に=for lunch
 drink|飲みます|水を=water;牛乳を=milk;りんごジュースを=apple juice|朝食のときに=at breakfast
 cook|作ります|カレーを=curry;スープを=soup;ごはんを=rice|お父さんと=with Dad
 bake|焼きます|バナナケーキを=a banana cake;クッキーを=cookies;パンを=bread|お母さんと=with Mom
@@ -57,9 +57,9 @@ touch|さわります|やわらかい毛布に=a soft blanket;冷たい水に=co
 feel|感じます|風を=the wind;雨のしずくを=raindrops;太陽のあたたかさを=the warmth of the sun
 @ものを動かす
 open|開けます|お弁当箱を=my lunch box;本を=a book;窓を=a window
-close|閉じます|本を=my book;箱を=a box;目を=my eyes
+close|閉じます|教科書を=my textbooks;工作の道具箱を=my craft box;目を=my eyes
 push|押します|青いボタンを=a blue button;小さなカートを=a small cart;おもちゃの車を=a toy car
-pull|引きます|ロープを=a rope;小さなワゴンを=a little wagon;いすを=a chair
+pull|引きます|綱を=the rope;小さなワゴンを=a little wagon;いすを=a chair
 turn|回します|ハンドルを=the handle;ドアのつまみを=the doorknob;おもちゃの車輪を=a toy wheel|ゆっくり=slowly
 lift|持ち上げます|小さな箱を=a small box;かばんを=a bag;ふたを=the lid
 carry|運びます|本を=books;かごを=a basket;毛布を=a blanket

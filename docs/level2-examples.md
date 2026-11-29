@@ -315,7 +315,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **She can swim in the lake.**
 
-元の文：She swims in the lake every day.
+元の文：She swims in the lake in summer.
 
 | S | 助動詞 | 述語 | 場所 |
 | --- | --- | --- | --- |
@@ -328,7 +328,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **She can stop the music at home.**
 
-元の文：She stops the music at home every day.
+元の文：She stops the music at home.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -337,16 +337,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 26　can：できる
 
-彼は家でお父さんとスープを作ることができます。
+彼は台所でお父さんとスープを作ることができます。
 
-**He can cook soup with Dad at home.**
+**He can cook soup with Dad in the kitchen.**
 
-元の文：He cooks soup with Dad at home every day.
+元の文：He cooks soup with Dad in the kitchen before dinner.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| 彼 | 〜できる（可能だと言える） | 作る | お父さんとスープ | 家で |
-| He | can | cook | soup with Dad | at home |
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| 彼 | 〜できる（可能だと言える） | 作る | スープ | お父さんと | 台所で |
+| He | can | cook | soup | with Dad | in the kitchen |
 
 ### 27　can：できる
 
@@ -354,7 +354,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **They can practice the piano at home.**
 
-元の文：They practice the piano at home every day.
+元の文：They practice the piano at home after school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -363,29 +363,29 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 28　can：できる
 
-彼女は家でテレビ番組を見ることができます。
+彼女は居間でテレビ番組を見ることができます。
 
-**She can watch a TV show at home.**
+**She can watch a TV show in the living room.**
 
-元の文：She watches a TV show at home every day.
+元の文：She watches a TV show in the living room after dinner.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
-| 彼女 | 〜できる（可能だと言える） | 見る | テレビ番組 | 家で |
-| She | can | watch | a TV show | at home |
+| 彼女 | 〜できる（可能だと言える） | 見る | テレビ番組 | 居間で |
+| She | can | watch | a TV show | in the living room |
 
 ### 29　can：できる
 
-彼は家で友だちと色鉛筆を分け合うことができます。
+彼は本棚のそばで友だちと色鉛筆を分け合うことができます。
 
-**He can share colored pencils with a friend at home.**
+**He can share colored pencils with a friend by the bookcase.**
 
-元の文：He shares colored pencils with a friend at home every day.
+元の文：He shares colored pencils with a friend by the bookcase after school.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| 彼 | 〜できる（可能だと言える） | 分け合う | 友だちと色鉛筆 | 家で |
-| He | can | share | colored pencils with a friend | at home |
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| 彼 | 〜できる（可能だと言える） | 分け合う | 色鉛筆 | 友だちと | 本棚のそばで |
+| He | can | share | colored pencils | with a friend | by the bookcase |
 
 ### 30　can：できる
 
@@ -393,7 +393,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **I can teach him a new game at home.**
 
-元の文：I teach him a new game at home every day.
+元の文：I teach him a new game at home after school.
 
 | S | 助動詞 | 述語 | P1 | P2 | 場所 |
 | --- | --- | --- | --- | --- | --- |
@@ -406,7 +406,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He can make a sandwich at home.**
 
-元の文：He makes a sandwich at home every day.
+元の文：He makes a sandwich at home before school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -419,7 +419,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He can save his pocket money for a new book.**
 
-元の文：He saves his pocket money for a new book every day.
+元の文：He saves his pocket money for a new book once a week.
 
 | S | 助動詞 | 述語 | P1 |
 | --- | --- | --- | --- |
@@ -432,7 +432,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **They can check their timetable at home.**
 
-元の文：They check their timetable at home every day.
+元の文：They check their timetable at home before school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -454,29 +454,29 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 35　might：するかもしれない
 
-彼女は家でカレーを味見するかもしれません。
+彼女はテーブルでカレーを味見するかもしれません。
 
-**She might taste the curry at home.**
+**She might taste the curry at the table.**
 
-元の文：She tastes the curry at home every day.
+元の文：She tastes the curry at the table at lunchtime.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
-| 彼女 | 〜するかもしれない（言い切れないが、ありえる） | 味見する | カレー | 家で |
-| She | might | taste | the curry | at home |
+| 彼女 | 〜するかもしれない（言い切れないが、ありえる） | 味見する | カレー | テーブルで |
+| She | might | taste | the curry | at the table |
 
 ### 36　might：するかもしれない
 
-彼は家で卵を混ぜるかもしれません。
+彼は台所で卵を混ぜるかもしれません。
 
-**He might mix the eggs at home.**
+**He might mix the eggs in the kitchen.**
 
-元の文：He mixes the eggs at home every day.
+元の文：He mixes the eggs in the kitchen every morning.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
-| 彼 | 〜するかもしれない（言い切れないが、ありえる） | 混ぜる | 卵 | 家で |
-| He | might | mix | the eggs | at home |
+| 彼 | 〜するかもしれない（言い切れないが、ありえる） | 混ぜる | 卵 | 台所で |
+| He | might | mix | the eggs | in the kitchen |
 
 ### 37　might：するかもしれない
 
@@ -484,7 +484,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He might write his name at school.**
 
-元の文：He writes his name at school every day.
+元の文：He writes his name at school in class.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -497,7 +497,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **I might thank Mom at home.**
 
-元の文：I thank Mom at home every day.
+元の文：I thank Mom at home after dinner.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -510,7 +510,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He might meet a friend at the station.**
 
-元の文：He meets a friend at the station every day.
+元の文：He meets a friend at the station once a week.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -523,7 +523,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He might join the game at school.**
 
-元の文：He joins the game at school every day.
+元の文：He joins the game at school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -536,7 +536,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He might try a new sport at school.**
 
-元の文：He tries a new sport at school every day.
+元の文：He tries a new sport at school once a week.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -549,7 +549,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **I might change my shirt at home.**
 
-元の文：I change my shirt at home every day.
+元の文：I change my shirt at home every morning.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -562,12 +562,12 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **He might buy an eraser with Mom at a shop.**
 
-元の文：He buys an eraser with Mom at a shop every day.
+元の文：He buys an eraser with Mom at a shop on weekends.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| 彼 | 〜するかもしれない（言い切れないが、ありえる） | 買う | お母さんと消しゴム | お店で |
-| He | might | buy | an eraser with Mom | at a shop |
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| 彼 | 〜するかもしれない（言い切れないが、ありえる） | 買う | 消しゴム | お母さんと | お店で |
+| He | might | buy | an eraser | with Mom | at a shop |
 
 ### 44　must：しなければならない
 
@@ -575,7 +575,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You must wait for the bus at the bus stop.**
 
-元の文：You wait for the bus at the bus stop every day.
+元の文：You wait for the bus at the bus stop before school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -588,7 +588,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **We must eat a banana at home.**
 
-元の文：We eat a banana at home every day.
+元の文：We eat a banana at home at lunchtime.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -597,16 +597,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 46　must：しなければならない
 
-あなたは家でお母さんとパンを焼かなければなりません。
+あなたは台所でお母さんとパンを焼かなければなりません。
 
-**You must bake bread with Mom at home.**
+**You must bake bread with Mom in the kitchen.**
 
-元の文：You bake bread with Mom at home every day.
+元の文：You bake bread with Mom in the kitchen on weekends.
 
 | S | 助動詞 | 述語 | P1 | P2 | 場所 |
 | --- | --- | --- | --- | --- | --- |
-| あなた | 〜しなければならない（必要だと言える） | 焼く | パン | お母さんと | 家で |
-| You | must | bake | bread | with Mom | at home |
+| あなた | 〜しなければならない（必要だと言える） | 焼く | パン | お母さんと | 台所で |
+| You | must | bake | bread | with Mom | in the kitchen |
 
 ### 47　must：しなければならない
 
@@ -614,7 +614,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You must pour milk into a cup.**
 
-元の文：You pour milk into a cup every day.
+元の文：You pour milk into a cup every morning.
 
 | S | 助動詞 | 述語 | P1 | P2 |
 | --- | --- | --- | --- | --- |
@@ -623,15 +623,15 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 48　must：しなければならない
 
-私たちは学校で新しいダンスを覚えなければなりません。
+私たちは学校で新しいダンスを習わなければなりません。
 
 **We must learn a new dance at school.**
 
-元の文：We learn a new dance at school every day.
+元の文：We learn a new dance at school once a week.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
-| 私たち | 〜しなければならない（必要だと言える） | 覚える | 新しいダンス | 学校で |
+| 私たち | 〜しなければならない（必要だと言える） | 習う | 新しいダンス | 学校で |
 | We | must | learn | a new dance | at school |
 
 ### 49　must：しなければならない
@@ -640,7 +640,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **We must open a window at home.**
 
-元の文：We open a window at home every day.
+元の文：We open a window at home every morning.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -653,7 +653,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You must put a pencil on the desk.**
 
-元の文：You put a pencil on the desk every day.
+元の文：You put a pencil on the desk.
 
 | S | 助動詞 | 述語 | P1 | P2 |
 | --- | --- | --- | --- | --- |
@@ -666,7 +666,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **We must bring our favorite book to school.**
 
-元の文：We bring our favorite book to school every day.
+元の文：We bring our favorite book to school once a week.
 
 | S | 助動詞 | 述語 | P1 | P2 |
 | --- | --- | --- | --- | --- |
@@ -692,12 +692,12 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **We must fix a toy car with Dad at home.**
 
-元の文：We fix a toy car with Dad at home every day.
+元の文：We fix a toy car with Dad at home on weekends.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| 私たち | 〜しなければならない（必要だと言える） | 直す | お父さんとおもちゃの車 | 家で |
-| We | must | fix | a toy car with Dad | at home |
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| 私たち | 〜しなければならない（必要だと言える） | 直す | おもちゃの車 | お父さんと | 家で |
+| We | must | fix | a toy car | with Dad | at home |
 
 ### 54　should：したほうがいい
 
@@ -705,7 +705,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should walk through the woods.**
 
-元の文：You walk through the woods every day.
+元の文：You walk through the woods on weekends.
 
 | S | 助動詞 | 述語 | P1 |
 | --- | --- | --- | --- |
@@ -718,7 +718,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should move a small desk at home.**
 
-元の文：You move a small desk at home every day.
+元の文：You move a small desk at home.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -727,16 +727,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 56　should：したほうがいい
 
-あなたは家で牛乳を飲んだほうがいいです。
+あなたは牛乳を飲んだほうがいいです。
 
-**You should drink milk at home.**
+**You should drink milk.**
 
-元の文：You drink milk at home every day.
+元の文：You drink milk every morning.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| あなた | 〜したほうがいい（そう考えるのが自然） | 飲む | 牛乳 | 家で |
-| You | should | drink | milk | at home |
+| S | 助動詞 | 述語 | P1 |
+| --- | --- | --- | --- |
+| あなた | 〜したほうがいい（そう考えるのが自然） | 飲む | 牛乳 |
+| You | should | drink | milk |
 
 ### 57　should：したほうがいい
 
@@ -744,7 +744,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should peel a banana at home.**
 
-元の文：You peel a banana at home every day.
+元の文：You peel a banana at home at breakfast.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -757,7 +757,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should read a comic at home.**
 
-元の文：You read a comic at home every day.
+元の文：You read a comic at home after school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -766,16 +766,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 59　should：したほうがいい
 
-あなたは家で鳥の歌を聞いたほうがいいです。
+あなたは家で鳥がさえずっているのを聞いたほうがいいです。
 
 **You should listen to birds singing at home.**
 
-元の文：You listen to birds singing at home every day.
+元の文：You listen to birds singing at home every morning.
 
-| S | 助動詞 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| あなた | 〜したほうがいい（そう考えるのが自然） | 聞く | 鳥の歌 | 家で |
-| You | should | listen to | birds singing | at home |
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| あなた | 〜したほうがいい（そう考えるのが自然） | 聞く | 鳥 | さえずっている | 家で |
+| You | should | listen to | birds | singing | at home |
 
 ### 60　should：したほうがいい
 
@@ -783,7 +783,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should carry a basket at home.**
 
-元の文：You carry a basket at home every day.
+元の文：You carry a basket at home.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -796,7 +796,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should tell Dad the time at home.**
 
-元の文：You tell Dad the time at home every day.
+元の文：You tell Dad the time at home.
 
 | S | 助動詞 | 述語 | P1 | P2 | 場所 |
 | --- | --- | --- | --- | --- | --- |
@@ -809,7 +809,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should help a friend at home.**
 
-元の文：You help a friend at home every day.
+元の文：You help a friend at home after school.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -822,7 +822,7 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 **You should build a tall tower at home.**
 
-元の文：You build a tall tower at home every day.
+元の文：You build a tall tower at home on weekends.
 
 | S | 助動詞 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -844,29 +844,29 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 65　might＋be＋ing：しているかもしれない
 
-彼らは今家で宿題を始めているかもしれません。
+彼らは今机で宿題を始めているかもしれません。
 
-**They might be starting their homework at home now.**
+**They might be starting their homework at a desk now.**
 
-元の文：They are starting their homework at home now.
+元の文：They are starting their homework at a desk now.
 
 | S | 助動詞 | be | 述語 | P1 | 場所 | 時 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | 始めている | 宿題 | 家で | 今 |
-| They | might | be | starting | their homework | at home | now |
+| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | 始めている | 宿題 | 机で | 今 |
+| They | might | be | starting | their homework | at a desk | now |
 
 ### 66　might＋be＋ing：しているかもしれない
 
-彼女は今家で手を洗っているかもしれません。
+彼女は今流し台で手を洗っているかもしれません。
 
-**She might be washing her hands at home now.**
+**She might be washing her hands at the sink now.**
 
-元の文：She is washing her hands at home now.
+元の文：She is washing her hands at the sink now.
 
 | S | 助動詞 | be | 述語 | P1 | 場所 | 時 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 彼女 | 〜かもしれない（言い切れないが、ありえる） | である | 洗っている | 手 | 家で | 今 |
-| She | might | be | washing | her hands | at home | now |
+| 彼女 | 〜かもしれない（言い切れないが、ありえる） | である | 洗っている | 手 | 流し台で | 今 |
+| She | might | be | washing | her hands | at the sink | now |
 
 ### 67　might＋be＋ing：しているかもしれない
 
@@ -896,16 +896,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 69　might＋be＋ing：しているかもしれない
 
-彼らは今家で本を閉じているかもしれません。
+彼らは今教科書を閉じているかもしれません。
 
-**They might be closing their book at home now.**
+**They might be closing their textbooks now.**
 
-元の文：They are closing their book at home now.
+元の文：They are closing their textbooks now.
 
-| S | 助動詞 | be | 述語 | P1 | 場所 | 時 |
-| --- | --- | --- | --- | --- | --- | --- |
-| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | 閉じている | 本 | 家で | 今 |
-| They | might | be | closing | their book | at home | now |
+| S | 助動詞 | be | 述語 | P1 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | 閉じている | 教科書 | 今 |
+| They | might | be | closing | their textbooks | now |
 
 ### 70　might＋be＋ing：しているかもしれない
 
@@ -922,16 +922,16 @@ can・might・must・should のグループから始め、そのあとで「ふ�
 
 ### 71　might＋be＋ing：しているかもしれない
 
-彼らは今家で友だちにカードをあげているかもしれません。
+彼らは今家で私にカードをくれているかもしれません。
 
-**They might be giving their friend a card at home now.**
+**They might be giving me a card at home now.**
 
-元の文：They are giving their friend a card at home now.
+元の文：They are giving me a card at home now.
 
 | S | 助動詞 | be | 述語 | P1 | P2 | 場所 | 時 |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | あげている | 友だち | カード | 家で | 今 |
-| They | might | be | giving | their friend | a card | at home | now |
+| 彼ら | 〜かもしれない（言い切れないが、ありえる） | である | くれている | 私 | カード | 家で | 今 |
+| They | might | be | giving | me | a card | at home | now |
 
 ### 72　might＋be＋ing：しているかもしれない
 
@@ -982,7 +982,7 @@ doesが付くと、drinksはdrinkになります。
 
 **He does not stand next to the teacher.**
 
-元の文：He stands next to the teacher every day.
+元の文：He stands next to the teacher.
 
 | S | 否定 | 述語 | 場所 |
 | --- | --- | --- | --- |
@@ -1004,16 +1004,16 @@ doesが付くと、drinksはdrinkになります。
 
 ### 77　do not・does not：しない
 
-私は学校で英語を勉強しません。
+私は放課後に学校で英語を勉強しません。
 
-**I do not study English at school.**
+**I do not study English at school after school.**
 
-元の文：I study English at school every day.
+元の文：I study English at school after school.
 
-| S | 否定 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| 私 | 〜しない | 勉強する | 英語 | 学校で |
-| I | do not | study | English | at school |
+| S | 否定 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| 私 | 〜しない | 勉強する | 英語 | 学校で | 放課後に |
+| I | do not | study | English | at school | after school |
 
 ### 78　do not・does not：しない
 
@@ -1030,16 +1030,16 @@ doesが付くと、drinksはdrinkになります。
 
 ### 79　do not・does not：しない
 
-それは通りで花の写真をとりません。
+それは週末に通りで花の写真をとりません。
 
-**It does not take a photo of a flower on the street.**
+**It does not take a photo of a flower on the street on weekends.**
 
-元の文：It takes a photo of a flower on the street every day.
+元の文：It takes a photo of a flower on the street on weekends.
 
-| S | 否定 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- |
-| それ | 〜しない | とる | 花の写真 | 通りで |
-| It | does not | take | a photo of a flower | on the street |
+| S | 否定 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| それ | 〜しない | とる | 花の写真 | 通りで | 週末に |
+| It | does not | take | a photo of a flower | on the street | on weekends |
 
 ### 80　do not・does not：しない
 
@@ -1047,7 +1047,7 @@ doesが付くと、drinksはdrinkになります。
 
 **He does not get a sticker at home.**
 
-元の文：He gets a sticker at home every day.
+元の文：He gets a sticker at home.
 
 | S | 否定 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -1073,7 +1073,7 @@ doesが付くと、drinksはdrinkになります。
 
 **She does not follow her teacher in the park.**
 
-元の文：She follows her teacher in the park every day.
+元の文：She follows her teacher in the park.
 
 | S | 否定 | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -1333,16 +1333,16 @@ doesが付くと、drinksはdrinkになります。
 
 ### 102　be＋not＋ing：していない
 
-彼らは今家でふたを持ち上げていません。
+彼らは今おもちゃを取り出すためにふたを持ち上げていません。
 
-**They are not lifting the lid at home now.**
+**They are not lifting the lid to get their toys out now.**
 
-元の文：They are lifting the lid at home now.
+元の文：They are lifting the lid to get their toys out now.
 
-| S | 否定 | 述語 | P1 | 場所 | 時 |
+| S | 否定 | 述語 | P1 | P2 | 時 |
 | --- | --- | --- | --- | --- | --- |
-| 彼ら | 〜ではない | 持ち上げている | ふた | 家で | 今 |
-| They | are not | lifting | the lid | at home | now |
+| 彼ら | 〜ではない | 持ち上げている | ふた | おもちゃを取り出すために | 今 |
+| They | are not | lifting | the lid | to get their toys out | now |
 
 ### 103　be＋not＋ing：していない
 
@@ -1359,16 +1359,16 @@ doesが付くと、drinksはdrinkになります。
 
 ### 104　be＋not＋ing：していない
 
-彼女は今家で誕生日会におとなりさんを招いていません。
+彼女は今家で誕生日会に私を招いていません。
 
-**She is not inviting her neighbor to her birthday party at home now.**
+**She is not inviting me to her birthday party at home now.**
 
-元の文：She is inviting her neighbor to her birthday party at home now.
+元の文：She is inviting me to her birthday party at home now.
 
 | S | 否定 | 述語 | P1 | P2 | 場所 | 時 |
 | --- | --- | --- | --- | --- | --- | --- |
-| 彼女 | 〜ではない | 招いている | おとなりさん | 誕生日会に | 家で | 今 |
-| She | is not | inviting | her neighbor | to her birthday party | at home | now |
+| 彼女 | 〜ではない | 招いている | 私 | 誕生日会に | 家で | 今 |
+| She | is not | inviting | me | to her birthday party | at home | now |
 
 ## 〜ではない・〜ではなかった
 
@@ -1722,7 +1722,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 
 **We often come to the park.**
 
-元の文：We come to the park every day.
+元の文：We come to the park once a week.
 
 | S | 助述部 | 頻度 | 述語 | P1 |
 | --- | --- | --- | --- | --- |
@@ -1731,16 +1731,16 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 
 ### 132　sometimes：ときどきする
 
-彼はときどき公園で赤いたこを飛ばします。
+彼はときどき週末に公園で赤いたこを飛ばします。
 
-**He sometimes flies a red kite in the park.**
+**He sometimes flies a red kite in the park on weekends.**
 
-元の文：He flies a red kite in the park every day.
+元の文：He flies a red kite in the park on weekends.
 
-| S | 助述部 | 頻度 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- | --- |
-| 彼 | する | ときどき | 飛ばす | 赤いたこ | 公園で |
-| He | （発音なし） | sometimes | flies | a red kite | in the park |
+| S | 助述部 | 頻度 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 彼 | する | ときどき | 飛ばす | 赤いたこ | 公園で | 週末に |
+| He | （発音なし） | sometimes | flies | a red kite | in the park | on weekends |
 
 ### 133　often：よくする
 
@@ -1748,7 +1748,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 
 **They often rest on a bench.**
 
-元の文：They rest on a bench every day.
+元の文：They rest on a bench.
 
 | S | 助述部 | 頻度 | 述語 | 場所 |
 | --- | --- | --- | --- | --- |
@@ -1757,81 +1757,81 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 
 ### 134　usually：たいていする
 
-彼らはたいてい家で紙を切ります。
+彼らはたいてい授業中にテーブルで紙を切ります。
 
-**They usually cut paper at home.**
+**They usually cut paper at the table in class.**
 
-元の文：They cut paper at home every day.
+元の文：They cut paper at the table in class.
 
-| S | 助述部 | 頻度 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- | --- |
-| 彼ら | する | たいてい | 切る | 紙 | 家で |
-| They | （発音なし） | usually | cut | paper | at home |
+| S | 助述部 | 頻度 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 彼ら | する | たいてい | 切る | 紙 | テーブルで | 授業中に |
+| They | （発音なし） | usually | cut | paper | at the table | in class |
 
 ### 135　sometimes：ときどきする
 
-彼はときどきコップにジュースをそそぎます。
+彼はときどきお昼ごはんのときにコップにジュースをそそぎます。
 
-**He sometimes pours juice into a cup.**
+**He sometimes pours juice into a cup at lunchtime.**
 
-元の文：He pours juice into a cup every day.
+元の文：He pours juice into a cup at lunchtime.
 
-| S | 助述部 | 頻度 | 述語 | P1 | P2 |
-| --- | --- | --- | --- | --- | --- |
-| 彼 | する | ときどき | そそぐ | ジュース | コップに |
-| He | （発音なし） | sometimes | pours | juice | into a cup |
+| S | 助述部 | 頻度 | 述語 | P1 | P2 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 彼 | する | ときどき | そそぐ | ジュース | コップに | お昼ごはんのときに |
+| He | （発音なし） | sometimes | pours | juice | into a cup | at lunchtime |
 
 ### 136　always：いつもする
 
-それはいつも学校で英語の単語を書きます。
+それはいつも授業中に学校で英語の単語を書きます。
 
-**It always writes an English word at school.**
+**It always writes an English word at school in class.**
 
-元の文：It writes an English word at school every day.
+元の文：It writes an English word at school in class.
 
-| S | 助述部 | 頻度 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- | --- |
-| それ | する | いつも | 書く | 英語の単語 | 学校で |
-| It | （発音なし） | always | writes | an English word | at school |
+| S | 助述部 | 頻度 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| それ | する | いつも | 書く | 英語の単語 | 学校で | 授業中に |
+| It | （発音なし） | always | writes | an English word | at school | in class |
 
 ### 137　usually：たいていする
 
-私たちはたいてい学校でうさぎをかきます。
+私たちはたいてい授業中に学校でうさぎをかきます。
 
-**We usually draw a rabbit at school.**
+**We usually draw a rabbit at school in class.**
 
-元の文：We draw a rabbit at school every day.
+元の文：We draw a rabbit at school in class.
 
-| S | 助述部 | 頻度 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- | --- |
-| 私たち | する | たいてい | かく | うさぎ | 学校で |
-| We | （発音なし） | usually | draw | a rabbit | at school |
+| S | 助述部 | 頻度 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 私たち | する | たいてい | かく | うさぎ | 学校で | 授業中に |
+| We | （発音なし） | usually | draw | a rabbit | at school | in class |
 
 ### 138　always：いつもする
 
-彼はいつも部屋でおどります。
+彼はいつも放課後に部屋でおどります。
 
-**He always dances in his room.**
+**He always dances in his room after school.**
 
-元の文：He dances in his room every day.
+元の文：He dances in his room after school.
 
-| S | 助述部 | 頻度 | 述語 | 場所 |
-| --- | --- | --- | --- | --- |
-| 彼 | する | いつも | おどる | 部屋で |
-| He | （発音なし） | always | dances | in his room |
+| S | 助述部 | 頻度 | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| 彼 | する | いつも | おどる | 部屋で | 放課後に |
+| He | （発音なし） | always | dances | in his room | after school |
 
 ### 139　always：いつもする
 
-彼女はいつも学校で黒板をそうじします。
+彼女はいつも放課後に学校で黒板をそうじします。
 
-**She always cleans the board at school.**
+**She always cleans the board at school after school.**
 
-元の文：She cleans the board at school every day.
+元の文：She cleans the board at school after school.
 
-| S | 助述部 | 頻度 | 述語 | P1 | 場所 |
-| --- | --- | --- | --- | --- | --- |
-| 彼女 | する | いつも | そうじする | 黒板 | 学校で |
-| She | （発音なし） | always | cleans | the board | at school |
+| S | 助述部 | 頻度 | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 彼女 | する | いつも | そうじする | 黒板 | 学校で | 放課後に |
+| She | （発音なし） | always | cleans | the board | at school | after school |
 
 ### 140　be＋always：いつも〜である
 

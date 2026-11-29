@@ -45,7 +45,9 @@ test('cards keep the relation expressed inside each English phrase and drop Japa
     ['build-dance-1', 'P1', 'the music', '音楽'], ['build-live-1', 'P1', 'in a small house', '小さな家に'],
     ['build-read-3', 'P1', 'a comic', 'まんが'], ['level3-01', 'P1', 'strawberries', 'いちご'],
     ['level2-01', '場所', 'in the park', '公園で'], ['build-wait-2', 'place', 'here', 'ここ'],
-    ['level3-q-ing-play-2-ongoing', 'P1', 'hide-and-seek with friends', '友だちとかくれんぼ'],
+    ['build-play-1', 'P1', 'soccer', 'サッカー'], ['build-play-1', 'P2', 'with friends', '友だちと'],
+    ['level3-q-ing-play-2-ongoing', 'P1', 'hide-and-seek', 'かくれんぼ'],
+    ['level3-q-ing-play-2-ongoing', 'P2', 'with friends', '友だちと'],
     ['pronoun-independent-1', 'predicate', 'mine', '私のもの'], ['level3-19', 'いるもの', 'two birds', '二羽の鳥'],
   ]) {
     assert.deepEqual(app.cardsFor(get(id)).find(card => card.role === role), { role, en: english, text: label }, id);
@@ -99,6 +101,27 @@ test('place menus retain the correct location and avoid visually overlapping cho
     if (correct) assert.ok(options.includes(correct.text), q.id);
     assert.ok(!(options.includes('家で') && options.includes('部屋で')), q.id);
     assert.ok(!(options.includes('バス停で') && options.includes('ここ')), q.id);
+  }
+});
+
+test('picture menus compare recipients, information, purposes and clock times with their peers', () => {
+  for (const q of data.examples) {
+    const scene = q.level === 1 ? q : get(q.derivedFrom);
+    for (const [index, card] of app.cardsFor(q).entries()) {
+      let peers;
+      if (card.role === 'P1' && ['tell', 'ask', 'teach'].includes(scene?.group)) {
+        peers = '私 彼 彼女 あなた お母さん お父さん 友だち おじいちゃん おばあちゃん 先生 新しいクラスメート';
+      } else if (card.role === 'P2' && ['tell', 'ask'].includes(scene?.group)) {
+        peers = '予定 答え 時刻 質問 名前 値段 住所 日付';
+      } else if (card.role === 'P2' && card.text.endsWith('ために')) {
+        peers = '部屋に入るために おもちゃを取り出すために 本を取り出すために 猫を外に出すために';
+      } else if (['time', '時'].includes(card.role) && /^\d+時に$/.test(card.text)) {
+        peers = '6時に 7時に 8時に 9時に';
+      } else continue;
+      const options = app.choicesFor(data, q, app.expectedTarget(q, index));
+      assert.equal(options.length, 4, q.id);
+      assert.ok(options.every(label => peers.split(' ').includes(label)), q.id);
+    }
   }
 });
 
@@ -316,7 +339,8 @@ test('the level one action support is required in Japanese and silent in English
 test('level one past actions keep their Japanese predicate and use the natural English past form', () => {
   for (const q of data.examples.filter(q => q.level === 1 && q.meaning === 'past' && !q.slots.support.en)) {
     assert.deepEqual(q.slots.support, { ja: 'した', en: '' }, q.id);
-    assert.equal(q.slots.predicate.ja, get(q.contrastFamily).slots.predicate.ja, q.id);
+    const expectedPredicate = get(q.contrastFamily).slots.predicate.ja;
+    assert.equal(q.slots.predicate.ja, expectedPredicate, q.id);
     const support = q.group === 'tense-pictures' ? ['する', 'した', 'である', 'であった', 'ことがある'] : ['する', 'した', 'である', 'であった'];
     assert.deepEqual(app.choicesFor(data, q, 'support'), support, q.id);
   }
@@ -747,7 +771,7 @@ test('yes-or-no questions mark the speaker and other questions mark the unknown 
       assert.ok(mark.every(value => Number.isFinite(value) && value > 0 && value < 100), q.id);
       assert.equal(questionMarkInArt, undefined, q.id);
     } else if (q.question) {
-      assert.equal(questionMarkInArt, true, q.id);
+      assert.equal(questionMarkInArt, q.question.token === 'when' ? undefined : true, q.id);
       assert.equal(mark, undefined, q.id);
       assert.equal(images[q.id].clue, '', q.id);
       assert.ok(!q.pictureHint, q.id);
@@ -758,22 +782,16 @@ test('yes-or-no questions mark the speaker and other questions mark the unknown 
   }
 });
 
-test('picture details distinguish opposing actions and preserve the unknown in questions', () => {
+test('scene aids keep spelling, writing and calendar clues without extra action illustrations', () => {
   const { images, details } = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/construction-illustrations.json'), 'utf8'));
   for (const [id, entry] of Object.entries(images)) {
     if (!entry.detail) continue;
     const detail = details[entry.detail];
     assert.ok(detail?.label && detail.alt, id);
-    assert.ok(detail.file ? fs.existsSync(path.join(__dirname, '..', detail.file)) : detail.text, id);
+    assert.ok(detail.text && ['spell', 'name', 'word', 'term'].includes(detail.kind), id);
+    assert.equal(detail.file, undefined, id);
     assert.ok(!entry.detailSide || ['left', 'right'].includes(entry.detailSide), id);
   }
-  for (const suffix of ['', '-past', '-ongoing']) {
-    assert.equal(images['build-open-2' + suffix].detail, 'open-book');
-    assert.equal(images['build-close-1' + suffix].detail, 'close-book');
-  }
-  assert.equal(images['level3-what-did-start-2-past'].detail, 'first-step');
-  assert.equal(images['level3-what-ing-taste-1-ongoing'].detail, 'taste-unknown');
-  assert.equal(images['level3-who-ing-teach-1-ongoing'].detail, 'teach-game-hands');
   assert.notEqual(images['level2-17'].file, images['level2-05'].file);
   assert.equal(images['level2-17'].speakerPose, undefined);
   for (const [id, count] of [['level2-07', 5], ['level2-08', 8], ['level2-09', 3]]) {

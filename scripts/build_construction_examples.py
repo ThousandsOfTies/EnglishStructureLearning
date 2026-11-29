@@ -88,6 +88,10 @@ SCENE_CONTEXTS = {
     'pay': {'place': ('お店で', 'at a shop')},
 }
 VARIANT_CONTEXTS = {
+    ('pull', 1): {'place': ('校庭で', 'on the school field')},
+    ('close', 1): {'place': ('', '')},
+    ('close', 2): {'place': ('', '')},
+    ('start', 3): {'P2': ('ひとりで', 'by myself'), 'place': ('', '')},
     ('count', 1): {'place': ('庭で', 'in the garden'), 'time': ('夜に', 'at night')},
     ('look', 1): {'place': ('庭で', 'in the garden'), 'time': ('夜に', 'at night')},
     ('play', 3): {'place': ('家で', 'at home')},
@@ -98,6 +102,22 @@ VARIANT_CONTEXTS = {
     ('clean', 3): {'place': ('学校で', 'at school'), 'time': ('放課後に', 'after school')},
     ('pay', 1): {'place': ('駅で', 'at the station')},
 }
+
+
+# Settings visible in the existing pictures of these activities.
+PICTURED_PLACES = {
+    ('台所で', 'in the kitchen'): 'cook-1 cook-2 cook-3 bake-1 bake-2 bake-3 taste-3 mix-1',
+    ('流し台で', 'at the sink'): 'wash-1 wash-2 wash-3',
+    ('テーブルで', 'at the table'): 'drink-3 taste-2 cut-2',
+    ('窓のそばで', 'by the window'): 'drink-1 taste-1 mix-2',
+    ('まな板の上で', 'on a cutting board'): 'cut-1 cut-3',
+    ('本棚のそばで', 'by the bookcase'): 'mix-3 share-2',
+    ('', ''): 'drink-2 share-3',
+    ('机で', 'at a desk'): 'start-2 practice-2',
+    ('居間で', 'in the living room'): 'watch-1 watch-2 watch-3 practice-3 start-1 share-1',
+    ('ソファで', 'on the sofa'): 'read-1',
+}
+PLACE_BY_SCENE = {scene: place for place, scenes in PICTURED_PLACES.items() for scene in scenes.split()}
 
 
 def own(text, variant):
@@ -118,7 +138,7 @@ def make_example(key, group, number, values):
     frame = 'one-parameter' if values['P1']['en'] else 'no-parameter'
     if group == 'invite':
         frame = 'object-location'
-    if group == 'bake' and values['P2']['en']:
+    if values['P2']['en'].startswith('with ') or values['P2']['en'] == 'by myself':
         frame = 'object-companion'
     if group in double:
         j1, e1, j2, e2 = double[group][number - 1]
@@ -137,6 +157,12 @@ def make_example(key, group, number, values):
     if group == 'make' and number == 3:
         values['predicate'] = slot('します', 'make')
         values['P1'], values['P2'] = slot('妹を', 'our sister'), slot('うれしい気持ちに', 'happy')
+        frame = 'object-description'
+    if group in {'listen', 'hear'} and values['P1']['en'] in {'birds singing', 'a dog barking'}:
+        animal, action = values['P1']['en'].rsplit(' ', 1)
+        subject, activity = ('鳥が', 'さえずっている') if animal == 'birds' else ('犬が', 'ほえている')
+        values['P1'] = slot(subject, animal)
+        values['P2'] = slot(activity + ('のを' if group == 'listen' else 'のが'), action)
         frame = 'object-description'
     if group in {'put', 'pour', 'bring'} or (group == 'keep' and number != 1):
         values['P2'], values['place'] = values['place'], slot()
@@ -269,6 +295,10 @@ def japanese_card_label(role, english, japanese):
     if role == 'S':
         return re.sub(r'[はが]$', '', japanese)
     if role in {'P1', 'P2'} and not english.lower().startswith(PREPOSITION_PREFIXES):
+        if role == 'P2' and english == 'together':
+            return japanese
+        if role == 'P2' and english in {'singing', 'barking'}:
+            return re.sub(r'の[をが]$', '', japanese)
         if english == 'happy' and japanese == 'うれしい気持ちに':
             return 'うれしい'
         return re.sub(r'(?:に合わせて|まで|[をにがとの])$', '', japanese)
@@ -328,6 +358,8 @@ def build_examples():
                 en_v += ' up'
             values['S'] = slot(ja_s, en_s)
             values['predicate'] = slot(ja_v, en_v)
+            if verb == 'learn' and en_p in {'a new song', 'a new dance'}:
+                values['predicate']['ja'] = '習います'
             en_p = own(en_p, i)
             if verb == 'play' and i == 0:
                 ja_p, en_p = 'サッカーを', 'soccer'
@@ -347,9 +379,9 @@ def build_examples():
                         break
 
             if en_m:
-                if verb == 'bake' and en_m.startswith('with '):
+                if en_m.startswith('with ') and ja_m.endswith('と'):
                     values['P2'] = slot(ja_m, en_m)
-                elif en_m.startswith(('with ', 'for a new ', 'for a bike', 'for a game')) and not (verb == 'wash' and en_m == 'with water'):
+                elif en_m.startswith(('for a new ', 'for a bike', 'for a game')):
                     # P may be a phrase, including another participant or a
                     # purpose. It need not be one noun or a direct object.
                     ja_p = ja_m + ja_p
@@ -376,6 +408,8 @@ def build_examples():
                     values['time'] = slot('授業中に', 'in class') if verb in SCHOOL_VERBS else slot('放課後に', 'after school')
 
             context = SCENE_CONTEXTS.get(verb, {}) | VARIANT_CONTEXTS.get((verb, i + 1), {})
+            if (pictured_place := PLACE_BY_SCENE.get(f'{verb}-{i+1}')):
+                context['place'] = pictured_place
             values.update({role: slot(*text) for role, text in context.items()})
             if verb == 'ask' and i < 2:
                 values['predicate']['ja'] = 'します'
@@ -456,6 +490,11 @@ def build_examples():
     # Replace individual awkward examples after selection, so revising one scene
     # does not reshuffle the other illustrated exercises.
     assert replacements.keys() <= {q['id'] for q in derived2 + derived3}, 'Unknown derived exercise replacement'
+    # Select variants first so retiring a scene does not reshuffle unrelated lessons.
+    retired = {q['id'] for q in rows if q.get('contrastFamily') == 'build-bring-3'}
+    rows = [q for q in rows if q['id'] not in retired]
+    derived2 = [q for q in derived2 if q.get('derivedFrom') not in retired]
+    derived3 = [q for q in derived3 if q.get('derivedFrom') not in retired]
     advanced['level2'] += [replacements.get(q['id'], q) for q in derived2]
     advanced['level3'] += [replacements.get(q['id'], q) for q in derived3]
     # Derivation uses the particles in the full Japanese sentence. Convert to
@@ -466,6 +505,12 @@ def build_examples():
     for q in advanced['level2'] + advanced['level3']:
         q['blocks'] = [[role, en, japanese_card_label(role, en, ja)] for role, en, ja in q['blocks']]
     level2_choices = build_level2_choices(advanced)
+    # Picture menus share the bilingual scene vocabulary across all levels.
+    for q in rows:
+        for role, menu in [('P1', 'P1'), ('P2', 'P2'), ('place', '場所'), ('time', '時')]:
+            part = q['slots'][role]
+            if part['en']:
+                level2_choices[menu].setdefault(part['en'], part['ja'])
     for q in advanced['level2']:
         q.setdefault('unit', level2_unit(q))
     for q in advanced['level3']:

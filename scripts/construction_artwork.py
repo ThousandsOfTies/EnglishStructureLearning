@@ -20,7 +20,7 @@ PROMPTS = ROOT / 'docs/illustration-prompts.json'
 STAGED = ROOT / '.review-tmp/construction-artwork'
 WEEKDAY_ICONS = {'月曜日': 'crescent moon', '火曜日': 'flame', '水曜日': 'water droplet',
                  '木曜日': 'tree', '金曜日': 'gold coin', '土曜日': 'planet Saturn with a clearly visible ring',
-                 '日曜日': 'orange-red sun disk with eight rays'}
+                 '日曜日': 'bright yellow sun disk with eight golden rays'}
 
 STYLE = ('Use case: illustration-story. Single landscape 3:2 wordless educational illustration for a Japanese 10-year-old. '
          'Polished warm children\'s book watercolor/gouache, soft dark outlines, cream background, large readable figures, '
@@ -75,7 +75,6 @@ def prompt_for(q):
         'they': 'The subject group includes the lavender ponytail girl and a green-shirt boy, distinct from the speaker. ',
     }.get(subject.casefold(), 'Use the exact subject and participants in the brief. ' + scene.get('viewpoint', ''))
     meaning = q.get('meaning', '')
-    weekday = next((day for day in WEEKDAY_ICONS if day in q.get('slots', {}).get('time', {}).get('ja', '')), None)
     if meaning == 'past':
         layout = ('Place the NOW narrator(s) at the RIGHT, with body facing right and head looking back LEFT. '
                   'Large balloon on LEFT contains the past event. No bars or timeline. ')
@@ -90,12 +89,7 @@ def prompt_for(q):
     else:
         layout = ('Small outside present-day speaker on LEFT; one large balloon on RIGHT illustrates the action concept or state. '
                   'Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. '
-                  + ('' if weekday else 'No calendar. Exact frequency/day will be supplied outside the picture. '))
-    if weekday:
-        layout += ('Inside the event balloon, include ONE clear calendar icon: coral-red binding/header, two ring loops, '
-                   'cream paper, and in its center one large ' + WEEKDAY_ICONS[weekday] + ' pictogram. '
-                   'This pictogram is printed ON the calendar page to communicate the weekday, not weather or a background object. '
-                   'No date grid, words, letters or numbers. Keep it away from faces/hands; preserve the large event scene. ')
+                  'The app displays the calendar outside the illustration. ')
     if q.get('group') == 'come':
         layout += ('COMING, not going away: show actor(s) APPROACHING the viewer/narrator location, '
                    'entering the room or arriving through the park gate TOWARD the foreground. '

@@ -8,10 +8,41 @@
     "might not": "言い切れないが、ありえる"
   },
   "level2ExtraChoices": {
+    "P1": {
+      "Grandma": "おばあちゃん", "a newspaper": "新聞", "a postcard": "はがき", "a letter": "手紙",
+      "Chinese": "中国語", "French": "フランス語", "the table": "テーブル", "a drum": "太鼓", "a bell": "ベル",
+      "the word for fish": "「さかな」を表す英単語", "a balloon": "風船", "a quiz": "クイズ",
+      "some stairs": "階段", "an apple peel": "りんごの皮", "your feet": "足", "your mouth": "口", "your ears": "耳",
+      "a shopping list": "買い物リスト", "a diary entry": "日記", "a poem": "詩", "the phone": "電話",
+      "a play": "劇", "fireworks": "花火", "a magic show": "手品", "a dance contest": "ダンス大会",
+      "a choir": "合唱団", "a seashell": "貝がら", "a bell ringing": "ベルの音",
+      "her teacher's house": "先生のところ", "her mother's house": "お母さんのところ", "her aunt's house": "おばさんのところ",
+      "his pocket money for a camera": "カメラのためにおこづかい", "a skateboard": "スケートボード",
+      "a radio program": "ラジオ番組", "a peach peel": "桃の皮", "grape juice": "ぶどうジュース",
+      "a national anthem": "国歌", "the school song": "校歌", "a lullaby": "子守歌", "a key": "鍵",
+      "ink": "インク", "dye": "染料", "colored sand": "色砂", "a pizza": "ピザ", "the dough": "生地", "cold air": "冷たい空気", "a photo of a dog": "犬の写真",
+      "a picture of a boat": "船の絵", "a taxi": "タクシー", "a train": "電車", "a plane": "飛行機",
+      "a fallen branch": "落ちた枝", "a seedling": "苗", "the grass": "芝生", "the vegetables": "野菜",
+      "a suitcase": "スーツケース", "a drawer": "引き出し", "the curtains": "カーテン"
+    },
+    "場所": {"on a cushion": "クッションに", "on a step": "階段に", "beside the gate": "門のそばに", "in a hammock": "ハンモックで"},
+    "時": {"on the day of the school trip": "遠足の日に", "at nine": "9時に", "on Mondays": "月曜日に", "on Fridays": "金曜日に", "in spring": "春に", "in autumn": "秋に", "in winter": "冬に", "last week": "先週", "next week": "来週", "tomorrow": "明日", "on snowy days": "雪の日に", "on windy days": "風の強い日に", "on sunny days": "晴れの日に"},
     "助動詞": {"might": "〜するかもしれない"},
     "助動詞＋否定": {"might not": "〜しないかもしれない"},
     "support": {"did": "した", "be": "です", "was": "だった"},
-    "P2": {"a sticker": "シールを", "a card": "カードを", "a photo": "写真を"}
+    "P2": {"a ball": "ボール", "a book": "本", "a teddy bear": "くまのぬいぐるみ", "a sticker": "シールを", "a card": "カードを", "a photo": "写真を", "on the shelf": "棚の上に", "in the box": "箱の中に", "under the desk": "机の下に",
+      "into a bowl": "ボウルに", "into a bottle": "びんに", "into a pitcher": "ピッチャーに",
+      "to the park": "公園に", "to the library": "図書館に", "to the gym": "体育館に",
+      "to a picnic": "ピクニックに", "to a concert": "コンサートに", "to a barbecue": "バーベキューに",
+      "in a drawer": "引き出しの中に", "in a jar": "びんの中に", "in a pouch": "小袋の中に",
+      "with her sister": "お姉さんと", "the price": "値段", "the address": "住所", "the date": "日付",
+      "swimming": "水泳", "origami": "折り紙", "chess": "チェス",
+      "barking": "ほえている", "crying": "泣いている", "laughing": "笑っている",
+      "to get a book": "本を取り出すために", "to let the cat out": "猫を外に出すために",
+      "warm": "あたたかい状態", "quiet": "静か", "dry": "乾いた状態",
+      "sad": "悲しい", "angry": "怒った様子", "sleepy": "眠そう",
+      "Koro": "コロ", "Momo": "モモ", "Hana": "ハナ"
+    }
   },
   "derivedReplacements": {
     "level3-q-do-open-1": {"id":"level3-q-do-eat-lunch-at-school","theme":"theme-eat","level":3,"focus":"かどうか＋Does","ja":"彼女は毎日学校でお弁当を食べますか。","en":"Does she eat her lunch at school every day?","base":"She eats her lunch at school every day.","unit":"whether","question":{"token":"whether","spoken":false,"target":"truth"},"blocks":[["疑問の支え","Does","する"],["S","she","彼女は"],["述語","eat","食べる"],["P1","her lunch","お弁当を"],["場所","at school","学校で"],["時","every day","毎日"]]},
