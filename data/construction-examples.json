@@ -29,7 +29,7 @@
   "levels": [
     {
       "id": 1,
-      "label": "レベル1：現在形の骨組み",
+      "label": "レベル1：基本形の骨組み",
       "modals": false,
       "negation": false,
       "frequency": false,

@@ -4,7 +4,7 @@
 
 ## 作業の目的
 
-現在の教材は4段階。レベル1は現在形の骨組み、レベル2は時と場面、レベル3は助動詞・否定・頻度、レベル4は疑問文を扱う。入門の原稿と出題順は `../data/foundation-lessons.json` にあり、現在形の存在文4問がその後に続く。新しい出題順でも既存の問題IDを保つ。全体とテーマ別の作画数は `construction-artwork-status.md`、個々の登録は `../data/construction-artwork-plan.json` を参照する。以下の作業履歴の番号は各作業当時のもの。
+現在の教材は4段階。レベル1は基本形の骨組み、レベル2は時と場面、レベル3は助動詞・否定・頻度、レベル4は疑問文を扱う。入門の原稿と出題順は `../data/foundation-lessons.json` にあり、現在形の存在文4問がその後に続く。新しい出題順でも既存の問題IDを保つ。全体とテーマ別の作画数は `construction-artwork-status.md`、個々の登録は `../data/construction-artwork-plan.json` を参照する。以下の作業履歴の番号は各作業当時のもの。
 
 ## 維持する操作と教材方針
 

@@ -696,7 +696,7 @@ def build_examples():
             '同じ場面で過去形の次に現在完了を置く。過去から今につながる結果・経験・状態を表す。',
         ],
         'levels': [
-            {'id': 1, 'label': 'レベル1：現在形の骨組み', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
+            {'id': 1, 'label': 'レベル1：基本形の骨組み', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
             {'id': 2, 'label': 'レベル2：時と場面を加える', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
             {'id': 3, 'label': 'レベル3：助動詞・否定・頻度', 'modals': True, 'negation': True, 'frequency': True, 'questions': False},
             {'id': 4, 'label': 'レベル4：疑問文と倒置', 'modals': True, 'negation': True, 'frequency': True, 'questions': True},
@@ -712,7 +712,8 @@ def build_examples():
         'themes': themes, 'groups': groups, 'examples': all_examples,
     }
     (ROOT / 'data/construction-examples.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    lines = ['# レベル1：現在形の骨組み', '']
+    foundation_title = result['levels'][0]['label']
+    lines = [f'# {foundation_title}', '']
     lines.extend(f"- {q['en']} — {q['ja']}" for q in all_examples if q['level'] == 1)
     lines += ['', '# レベル2：時と場面を加える', '',
              '基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。', '',
@@ -724,7 +725,7 @@ def build_examples():
              '場面全体の場所は［場所］へ入れます。come の行き先や live の居住先は［対象１］、put の置き先は［対象２］へ入れます。', '',
              '場所と時の両方を常に付ける必要はありません。主語に合う述語の形をそのまま練習します。', '',
              '現在完了の絵では、過去の出来事から今の話し手へ4本の縦線が伸びます。', '',
-             'レベル1：現在形の骨組み。レベル2：時と場面。レベル3：助動詞・否定・頻度。レベル4：疑問文。', '',
+             f'{foundation_title}。レベル2：時と場面。レベル3：助動詞・否定・頻度。レベル4：疑問文。', '',
              '「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。', '',
              f"追加例文：[レベル3・{result['counts']['level3']}文](level2-examples.md) / [レベル4・{result['counts']['level4']}文](level3-examples.md)", '']
     for group in groups:
