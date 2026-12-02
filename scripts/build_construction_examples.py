@@ -5,19 +5,21 @@ syntactic constituents. Empty slots are meaningful and remain empty.
 """
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
 
 from compile_original import SUBJECTS, pair, third_person
-from refine_curriculum import SLOTS as SOURCE_SLOTS, annotate_scene, japanese_sentence, past, refine, third
+from refine_curriculum import SLOTS as SOURCE_SLOTS, annotate_scene, has_second_person, japanese_sentence, past, refine, third
 from refine_curriculum import pair as slot
 from advanced_variants import PER_CELL, card, derive
+from present_perfect import present_perfect
 
 ROOT = Path(__file__).resolve().parents[1]
 SLOTS = ('S', 'support', *SOURCE_SLOTS[1:])
 BE_FORMS = {'am', 'is', 'are', 'was', 'were', 'be', 'being', 'been'}
 # Lesson list headings. Level 2 follows tense x support, Level 3 the question part.
 UNITS = {
-    'degree': 'できる・かもしれない・必要・おすすめ',
+    'degree': 'かもしれない・できる・おすすめ・必要',
     'not-routine': 'ふだん〜しない',
     'not-past': '〜しなかった',
     'not-ongoing': '今〜していない',
@@ -31,7 +33,7 @@ UNITS = {
     'when': 'いつ（何時）',
     'which': 'どれ・どの',
     'why': 'なぜ（何故）',
-    'how': 'どうやって',
+    'how': 'どう',
     'there': 'ほら、〜がいる（There）',
 }
 
@@ -138,6 +140,8 @@ def make_example(key, group, number, values):
     frame = 'one-parameter' if values['P1']['en'] else 'no-parameter'
     if group == 'invite':
         frame = 'object-location'
+    if group == 'save' and values['P2']['en']:
+        frame = 'object-purpose'
     if values['P2']['en'].startswith('with ') or values['P2']['en'] == 'by myself':
         frame = 'object-companion'
     if group in double:
@@ -194,8 +198,8 @@ def tense_picture_examples():
     }
     for number, (key, ja_object, en_object, ja, en) in enumerate(actions, 1):
         family = 'tense-' + key
-        forms = [('routine', ja[0], en[0]), ('past', ja[1], en[1]),
-                 ('ongoing', ja[2], 'am ' + en[2]), ('experience', ja[1] + 'ことがある', 'have ' + en[3])]
+        forms = [('routine', ja[0], en[0]), ('ongoing', ja[2], 'am ' + en[2]),
+                 ('past', ja[1], en[1]), ('experience', ja[1] + 'ことがある', 'have ' + en[3])]
         for meaning, verb_ja, verb_en in forms:
             example_id = family if meaning == 'routine' else family + '-' + meaning
             q = make_example(example_id, 'tense-pictures', number, {
@@ -205,12 +209,16 @@ def tense_picture_examples():
             if key == 'rope':
                 action = {'routine': 'する', 'past': 'した', 'ongoing': 'している', 'experience': 'したことがある'}
                 q['ja'] = f"私がなわとびを{action[meaning]}。"
+            if meaning == 'experience':
+                activity = 'なわとびをした' if key == 'rope' else ja_object + ja[1]
+                q['ja'] = ('私は花に水をやって、今も水やりが済んだ状態が続いている。' if key == 'flowers'
+                           else f'私はこれまでに{activity}ことがあり、今もその経験をもっている。')
             yield q
 
 
 def additional_be_examples():
     scenes = [
-        ('be-noun', 4, ('私は', 'I'), ('クラスの当番です', 'am the class helper'), ('クラスの当番でした', 'was the class helper')),
+        ('be-noun', 4, ('私は', 'I'), ('クラスの当番です', 'am a class helper'), ('クラスの当番でした', 'was a class helper')),
         ('be-adjective', 4, ('彼女は', 'She'), ('眠いです', 'is sleepy'), ('眠かったです', 'was sleepy')),
         ('be-adjective', 5, ('彼らは', 'They'), ('準備万端です', 'are ready'), ('準備万端でした', 'were ready')),
     ]
@@ -237,8 +245,11 @@ def set_predicate_support(q, predicate_labels):
     be, _, rest = english.partition(' ')
     if q['meaning'] == 'experience':
         assert be == 'have' and values['predicate']['ja'].endswith('ことがある'), q['id']
-        values['support'] = slot('ことがある', be)
-        values['predicate'] = slot(values['predicate']['ja'].removesuffix('ことがある'), rest)
+        values['support'] = slot('もっている', be)
+        participle = values['predicate']['ja'].removesuffix('ことがある')
+        if q['contrastFamily'] == 'tense-flowers':
+            participle = '水やりした'
+        values['predicate'] = slot(participle, rest)
         return
     if be not in BE_FORMS:
         if q['meaning'] == 'past':
@@ -330,6 +341,81 @@ def build_level2_choices(advanced):
     return choices
 
 
+def foundation_lessons(rows):
+    models = {q['id']: q for q in rows}
+    # Pronoun contrasts use the same English "You" for one listener and several.
+    # The foundation specifies plural listeners explicitly as ["You", "あなたたち"].
+    subjects = {q['slots']['S']['en']: q['slots']['S'] for q in rows if not q.get('pronounFocus')}
+    lessons = []
+    for spec in json.loads((ROOT / 'data/foundation-lessons.json').read_text(encoding='utf-8')):
+        model = models[spec['model']]
+        slots = {k: dict(v) for k, v in model['slots'].items()}
+        slots.update(place=slot(), time=slot())
+        if 'subject' in spec:
+            subject = spec['subject']
+            if isinstance(subject, str):
+                slots['S'] = subjects[subject]
+            else:
+                en, ja = subject
+                slots['S'] = slot(ja, en)
+        for role in ('support', 'predicate'):
+            if role in spec:
+                slots[role]['en'] = spec[role]
+        if 'predicateJa' in spec:
+            slots['predicate']['ja'] = spec['predicateJa']
+        for role in ('P1', 'P2'):
+            if role in spec:
+                en, ja = spec[role]
+                slots[role] = slot(ja, en)
+        q = {k: spec.get(k, model[k]) for k in ('group', 'theme', 'frame', 'meaning')}
+        if spec.get('omitP2'):
+            assert slots['P1']['en'] and slots['P2']['en'], spec['key']
+            slots['P2'] = slot()
+            q['frame'] = 'one-parameter'
+        blocks = [[k, slots[k]['en']] for k in SLOTS if slots[k]['en']]
+        q.update(id='intro-' + spec['key'], level=1, practiceFormat='slots', slots=slots,
+                 blocks=blocks, ja=spec['ja'], en=' '.join(word for _, word in blocks) + '.')
+        annotate_scene(q)
+        if has_second_person(q['en']):
+            q['scene']['speaker'] = '青い服の男の子'
+            q['scene']['listener'] = ('星の髪飾りの女の子と紫の服の女の子' if slots['S']['ja'] == 'あなたたち'
+                                      else '星の髪飾りの女の子')
+            if slots['S']['en'] == 'I':
+                q['scene']['viewpoint'] = '外で話す男の子が枠の中でも主役。星の髪飾りの女の子が聞き手。'
+            elif slots['S']['ja'] == 'あなたたち':
+                q['scene']['viewpoint'] = '男の子が二人に話し、枠の中にはその二人を一緒に描く。'
+        q['scene']['timeCue'] = '時の手がかりは使わない。'
+        lessons.append(q)
+    return lessons
+
+
+def link_foundations(examples):
+    """Tense and modal variants inherit the reviewed link of their source scene."""
+    by_id = {q['id']: q for q in examples}
+    links = {}
+    families = json.loads((ROOT / 'data/foundation-links.json').read_text(encoding='utf-8'))
+    for foundation, originals in families.items():
+        if foundation not in by_id or by_id[foundation]['level'] != 1:
+            raise ValueError(f'Unknown Level 1 foundation: {foundation}')
+        for original in originals:
+            if original not in by_id or by_id[original]['level'] == 1 or original in links:
+                raise ValueError(f'Invalid or repeated upper-level source: {original}')
+            links[original] = foundation
+
+    for q in examples:
+        if q['level'] == 1:
+            continue
+        source = q['id']
+        visited = set()
+        while source not in links:
+            if source not in by_id or source in visited:
+                raise ValueError(f'Missing Level 1 link for {q["id"]} (source {source})')
+            visited.add(source)
+            scene = by_id[source]
+            source = scene.get('derivedFrom') or scene.get('contrastFamily')
+        q['foundationId'] = links[source]
+
+
 def build_examples():
     rows, groups = [], []
     themes = []
@@ -381,11 +467,8 @@ def build_examples():
             if en_m:
                 if en_m.startswith('with ') and ja_m.endswith('と'):
                     values['P2'] = slot(ja_m, en_m)
-                elif en_m.startswith(('for a new ', 'for a bike', 'for a game')):
-                    # P may be a phrase, including another participant or a
-                    # purpose. It need not be one noun or a direct object.
-                    ja_p = ja_m + ja_p
-                    en_p = ' '.join(t for t in (en_p, en_m) if t)
+                elif verb == 'save' and en_m.startswith('for '):
+                    values['P2'] = slot(ja_m, en_m)
                 elif en_m in {'slowly', 'carefully'} or (verb == 'wash' and en_m == 'with water'):
                     # The requested five slots have no manner column. Keep
                     # this draft focused rather than hiding manner in time.
@@ -497,22 +580,57 @@ def build_examples():
     derived3 = [q for q in derived3 if q.get('derivedFrom') not in retired]
     advanced['level2'] += [replacements.get(q['id'], q) for q in derived2]
     advanced['level3'] += [replacements.get(q['id'], q) for q in derived3]
+    # The illustrated questions in Levels 3 and 4 have already been selected.
+    # Insert new Level 2 comparisons without changing their source population.
+    scenes_by_id = {q['id']: q for q in rows}
+    tense_comparisons = []
+    for q in rows:
+        tense_comparisons.append(q)
+        if q['meaning'] == 'past' and q['group'] != 'tense-pictures':
+            tense_comparisons.append(present_perfect(scenes_by_id[q['contrastFamily']], q))
+    rows = tense_comparisons
     # Derivation uses the particles in the full Japanese sentence. Convert to
     # stand-alone cards only after every exercise and its translation exist.
     for q in rows:
         for role, part in q['slots'].items():
+            if role == 'predicate' and q['meaning'] == 'experience':
+                continue  # The participle has its own Japanese card, including forms like 歩いて通った.
             part['ja'] = japanese_card_label(role, part['en'], part['ja'])
     for q in advanced['level2'] + advanced['level3']:
         q['blocks'] = [[role, en, japanese_card_label(role, en, ja)] for role, en, ja in q['blocks']]
+    modal_order = ('might', 'can', 'should', 'must')
+    for q in advanced['level2']:
+        q.setdefault('unit', level2_unit(q))
     level2_choices = build_level2_choices(advanced)
+    modal_labels = level2_choices['助動詞']
+    level2_choices['助動詞'] = {word: modal_labels[word] for word in modal_order}
+    scenes = defaultdict(list)
+    other_units = []
+    for q in advanced['level2']:
+        if q['unit'] == 'degree':
+            scenes[q['base']].append(q)
+        else:
+            other_units.append(q)
+
+    comparisons = []
+    singles = defaultdict(list)
+    for lessons in scenes.values():
+        if len(lessons) > 1:
+            comparisons.extend(sorted(lessons, key=lambda q: modal_order.index(q['blocks'][1][1])))
+        else:
+            q = lessons[0]
+            singles[q['blocks'][1][1]].append(q)
+    # Space each modal's standalone scenes across the remainder of the unit.
+    standalone = sorted((i / len(singles[word]), rank, q)
+                        for rank, word in enumerate(modal_order)
+                        for i, q in enumerate(singles[word]))
+    advanced['level2'] = comparisons + [q for _, _, q in standalone] + other_units
     # Picture menus share the bilingual scene vocabulary across all levels.
     for q in rows:
         for role, menu in [('P1', 'P1'), ('P2', 'P2'), ('place', '場所'), ('time', '時')]:
             part = q['slots'][role]
             if part['en']:
                 level2_choices[menu].setdefault(part['en'], part['ja'])
-    for q in advanced['level2']:
-        q.setdefault('unit', level2_unit(q))
     for q in advanced['level3']:
         q.setdefault('unit', q['question']['token'] if q.get('question') else 'there')
     for level in (2, 3):
@@ -533,8 +651,25 @@ def build_examples():
             if question:
                 assert question['spoken'] == (question['token'] != 'whether'), q['id']
                 assert 'whether' not in q['en'].lower()
-    all_examples = rows + advanced['level2'] + advanced['level3']
+    intro = foundation_lessons(rows)
+    for q in rows:
+        q.update(level=2, practiceFormat='slots')
+    for q in advanced['level2']:
+        q.update(level=3, practiceFormat='modifiers')
+    there = []
+    questions = []
+    for q in advanced['level3']:
+        q['practiceFormat'] = 'ordered'
+        if q['unit'] == 'there':
+            q['level'] = 2 if q['en'].startswith('There was ') else 1
+            there.append(q)
+        else:
+            q['level'] = 4
+            questions.append(q)
+    all_examples = (intro + [q for q in there if q['level'] == 1] + rows +
+                    [q for q in there if q['level'] == 2] + advanced['level2'] + questions)
     assert len(all_examples) == len({q['id'] for q in all_examples})
+    link_foundations(all_examples)
     for q in all_examples:
         assert q['theme'] in theme_ids, q['id']
 
@@ -549,7 +684,7 @@ def build_examples():
             '使わない欄は空欄にする。',
             'go to / look at / listen to などは、つなぎ方まで述語に含める。',
             '一般動詞の助述部は現在の「する」と過去の「した」。過去の肯定文では ate など、述語に過去形を使う。',
-            '全レベルの日本語の動詞カードは現在・過去とも辞書形。進行形は「食べている」、現在完了の経験は「食べた」の形にする。',
+            '全レベルの日本語の動詞カードは現在・過去とも辞書形。進行形は「食べている」、現在完了は「もっている（have / has）」＋「食べた（過去分詞）」の形にする。',
             '主語と対象のカードでは日本語の文をつなぐ助詞を外す。with Mom の「お母さんと」のように、同じカードの英語が表す関係は残す。',
             '状態や進行形の be は「である」、過去の状態は「であった」を助述部に置く。「食べている」などは述語に入れる。',
             'PはParameter。P1・P2の役割は述語の部品ごとに決まる。',
@@ -558,42 +693,46 @@ def build_examples():
             '述語は主語に合わせた形で渡す。三単現やbeの活用を推測させない。',
             '動作の現在形は「いつもの動き」。今している動作はbe＋動作ingという「今の状態」で扱う。',
             'like・want・needなどは現在形で状態を表す。何でも進行形に変えない。',
-            'いつも・今・昨日の例は同じcontrastFamilyで対応させ、話し手の今を基準に場面を描く。',
+            '同じ場面で過去形の次に現在完了を置く。過去から今につながる結果・経験・状態を表す。',
         ],
         'levels': [
-            {'id': 1, 'label': 'レベル1：基本の文', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
-            {'id': 2, 'label': 'レベル2：助動詞・否定・頻度', 'modals': True, 'negation': True, 'frequency': True, 'questions': False},
-            {'id': 3, 'label': 'レベル3：疑問文と倒置', 'modals': True, 'negation': True, 'frequency': True, 'questions': True},
+            {'id': 1, 'label': 'レベル1：現在形の骨組み', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
+            {'id': 2, 'label': 'レベル2：時と場面を加える', 'modals': False, 'negation': False, 'frequency': False, 'questions': False},
+            {'id': 3, 'label': 'レベル3：助動詞・否定・頻度', 'modals': True, 'negation': True, 'frequency': True, 'questions': False},
+            {'id': 4, 'label': 'レベル4：疑問文と倒置', 'modals': True, 'negation': True, 'frequency': True, 'questions': True},
         ],
         'silentQuestionWord': silent_question,
         'level2Choices': level2_choices,
         'units': UNITS,
-        'counts': {'level1': len(rows), 'level2': len(advanced['level2']), 'level3': len(advanced['level3']), 'total': len(all_examples),
+        'counts': {**{f'level{n}': sum(q['level'] == n for q in all_examples) for n in range(1, 5)}, 'total': len(all_examples),
                    'core': sum(q.get('contrastFamily') == q['id'] for q in rows), 'pronounPractice': 39,
                    'ongoing': sum(q['meaning'] == 'ongoing' and not q.get('pronounFocus') for q in rows),
-                   'past': sum(q['meaning'] == 'past' for q in rows)},
+                   'past': sum(q['meaning'] == 'past' for q in rows),
+                   'presentPerfect': sum(q['meaning'] == 'experience' for q in rows)},
         'themes': themes, 'groups': groups, 'examples': all_examples,
     }
     (ROOT / 'data/construction-examples.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    lines = [f'# レベル1：英文を組み立てる{len(rows)}文', '',
-             '基本動詞98種類と「be＋名詞」「be＋形容詞」の原型300文を土台に、いつもの動き・今の動き・昨日の動きを対比し、代名詞の39文も加えました。', '',
-             f"内訳：基本{result['counts']['core']}文＋今の動き{result['counts']['ongoing']}文＋過去{result['counts']['past']}文＋経験10文＋代名詞39文。レベル2は{result['counts']['level2']}文、レベル3は{result['counts']['level3']}文です。", '',
-             '全部を一度に練習する必要はありません。まず「いつもの動き／状態」の原型を使い、同じcontrastFamilyの「今」「昨日」と比べます。再帰代名詞8文は発展扱いです。', '',
+    lines = ['# レベル1：現在形の骨組み', '']
+    lines.extend(f"- {q['en']} — {q['ja']}" for q in all_examples if q['level'] == 1)
+    lines += ['', '# レベル2：時と場面を加える', '',
+             '基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。', '',
+             f"内訳：基本{result['counts']['core']}文＋今の動き{result['counts']['ongoing']}文＋過去{result['counts']['past']}文＋現在完了{result['counts']['presentPerfect']}文＋代名詞39文。過去の There 文も収録します。", '',
+             '同じ場面の「いつも」「今」「過去」を比べ、過去形のすぐ後で「過去から今につながる」現在完了を練習します。再帰代名詞8文は発展扱いです。', '',
              'S → 助述部 → 述語 → P1 → P2 → 場所 → 時。使わない欄は「—」。これは英文を作るための教材上の区切りです。', '',
              '一般動詞の文は、助述部で現在の「する」か過去の「した」を選びます。どちらも日本語の述語は「食べる」のような辞書形で、英文では eat / ate と変わります。現在進行形の述語は「食べている」、現在完了の経験は「乗った」の形です。状態や進行形の be は「である」、過去の状態は「であった」を助述部で選びます。', '',
              'PはParameter（引数）の教材独自の呼び名です。go to の to は述語側、school はP1側。give は「だれに→何を」、keep は「何を→どんな状態に」をP1・P2に入れます。be＋名詞・形容詞の文ではP1・P2を空欄にします。', '',
              '場面全体の場所は［場所］へ入れます。come の行き先や live の居住先は［対象１］、put の置き先は［対象２］へ入れます。', '',
              '場所と時の両方を常に付ける必要はありません。主語に合う述語の形をそのまま練習します。', '',
-             '例文は本教材用に新しく作成したものです。画像の更新は行っていません。', '',
-             'レベル1：基本の文。レベル2：助動詞・否定・頻度。レベル3：疑問文と倒置。', '',
+             '現在完了の絵では、過去の出来事から今の話し手へ4本の縦線が伸びます。', '',
+             'レベル1：現在形の骨組み。レベル2：時と場面。レベル3：助動詞・否定・頻度。レベル4：疑問文。', '',
              '「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。', '',
-             f"追加例文：[レベル2・{result['counts']['level2']}文](level2-examples.md) / [レベル3・{result['counts']['level3']}文](level3-examples.md)", '']
+             f"追加例文：[レベル3・{result['counts']['level3']}文](level2-examples.md) / [レベル4・{result['counts']['level4']}文](level3-examples.md)", '']
     for group in groups:
         lines.extend([f"## {group['label']}：{group['ja']}", '',
                       '| 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |', '| --- | --- | --- | --- | --- | --- | --- | --- |'])
         examples = [q for q in rows if q['group'] == group['key']]
         for q in examples:
-            label = {'routine': 'いつもの動き', 'ongoing': '今している', 'past': '過去の動き' if q['group'] == 'tense-pictures' else '昨日した', 'experience': 'したことがある', 'state': '状態'}[q['meaning']]
+            label = {'routine': 'いつもの動き', 'ongoing': '今している', 'past': '過去', 'experience': '現在完了（今につながる）', 'state': '状態'}[q['meaning']]
             parts = [q['slots'][k]['en'] or q['slots'][k]['ja'] or '—' for k in SLOTS]
             lines.append('| ' + label + ' | ' + ' | '.join(parts) + ' |')
         lines.append('')
@@ -604,22 +743,23 @@ def build_examples():
             if q.get('pronounFocus'):
                 lines.append('  場面：' + q['scene']['viewpoint'])
         lines.append('')
+    lines.extend(f"- {q['en']} — {q['ja']}" for q in there if q['level'] == 2)
     (ROOT / 'docs/construction-examples.md').write_text('\n'.join(lines), encoding='utf-8')
     for level in (2, 3):
         title = '助動詞・否定・頻度' if level == 2 else '疑問文と倒置'
-        exercises = advanced[f'level{level}']
-        lines = [f'# レベル{level}：{title}・{len(exercises)}文', '',
+        exercises = advanced['level2'] if level == 2 else questions
+        lines = [f'# レベル{level + 1}：{title}・{len(exercises)}文', '',
                  '日本語のカードを、できあがる英文の順に並べます。', '',
-                 f'「元の文」がある例の多くは、レベル1の場面から組み合わせごとに{PER_CELL}文ずつ自動で作りました。これらにはまだ絵がありません。', '']
+                 f'「元の文」がある例の多くは、レベル2の場面から組み合わせごとに{PER_CELL}文ずつ自動で作りました。', '']
         if level == 2:
-            lines.extend(['can・might・must・should のグループから始め、そのあとで「ふだん・過去・今・状態・経験」の否定と、頻度を練習します。', '',
+            lines.extend(['同じ場面で might・can・should・must を比べる練習から始め、そのあとで「ふだん・過去・今・状態・経験」の否定と、頻度を練習します。', '',
                           '助動詞は、場面に合う日本語に、その助動詞に共通する意味を括弧で添えます。', ''])
         else:
             lines.extend(['疑問文の練習では、先頭に「なに（何）」「だれ（誰）」「かどうか」などの疑問主部を置きます。主語以外をたずねる文では、その次に最初の助述部を置きます。', '',
                           '前へ出るのは助述部１だけです。画面では主語のあとに元の席を「空席」の枠として残し、「いつも」や助述部２（Can you always be happy? の always と be）はその空席のところに残します。', '',
                           '「かどうか」（黙疑問主部 whether）は練習用の目印です。完成英文や読み上げには含めません。', '',
                           'Who が主語で一般動詞が続く文では、練習で黙助述部の「する」を置きます。完成英文は Who gives … のように続きます。Who can ride a bike? の can は声に出します。', '',
-                          'There で始まる文では、主部（仮）の「ほら」、助述部の「いる」、続いて見つけたものを置きます。There は疑問主部と同じく、先頭で主語の場所をふさぐ部品です。', ''])
+                          ])
         active_unit = None
         for number, q in enumerate(exercises, 1):
             if q['unit'] != active_unit:
@@ -630,21 +770,21 @@ def build_examples():
             lines.extend([f"{heading} {number:02}　{q['focus']}{review_mark}", '', q['ja'], '', f"**{q['en']}**", ''])
             if q.get('base'):
                 lines.extend([f"元の文：{q['base']}", ''])
-            labels = {'question-marker': '疑問主部', 'support': '助述部', 'there': '主部（仮）'}
-            lines.extend(['| ' + ' | '.join(labels.get(role, role) for role, _, _ in q['blocks']) + ' |',
+            labels = {'question-marker': '疑問主部１', 'support': '助述部', 'there': '主部（仮）'}
+            lines.extend(['| ' + ' | '.join(labels.get(role, role.replace('疑問主部＝', '疑問主部１＝')) for role, _, _ in q['blocks']) + ' |',
                           '| ' + ' | '.join('---' for _ in q['blocks']) + ' |',
                           '| ' + ' | '.join(japanese for _, _, japanese in q['blocks']) + ' |',
                           '| ' + ' | '.join(text or '（発音なし）' for _, text, _ in q['blocks']) + ' |', ''])
             if q.get('note'):
                 lines.extend([q['note'], ''])
         (ROOT / f'docs/level{level}-examples.md').write_text('\n'.join(lines), encoding='utf-8')
-    comparison = ['# いつもの動き・今の動き・昨日の動き', '',
+    comparison = ['# いつもの動き・今の動き・過去の動き・現在完了', '',
                   '話し手の「今」を基準にします。現在形をすべて「今の動作」と解釈せず、動作と状態を分けます。', '',
-                  '| いつもの動き | 今の動き（今の状態） | 昨日の動き |', '| --- | --- | --- |']
+                  '| いつもの動き | 今の動き（今の状態） | 過去 | 現在完了（今につながる） |', '| --- | --- | --- | --- |']
     for key in ('go', 'swim', 'read', 'write', 'give', 'make'):
         family = next(q['contrastFamily'] for q in rows if q['group'] == key and q['meaning'] == 'routine')
-        trio = {q['meaning']: q for q in rows if q.get('contrastFamily') == family}
-        comparison.append('| ' + ' | '.join(trio[mode]['en'] for mode in ('routine', 'ongoing', 'past')) + ' |')
+        forms = {q['meaning']: q for q in rows if q.get('contrastFamily') == family}
+        comparison.append('| ' + ' | '.join(forms[mode]['en'] for mode in ('routine', 'ongoing', 'past', 'experience')) + ' |')
     comparison.extend(['', '## 状態を述べる文', '',
                        'like・love・want・need・liveなどの文や、be＋名詞・形容詞の文は、そのまま現在の状態を述べます。今回は機械的に進行形にしません。', '',
                        '## 絵の共通ルール', '',
@@ -656,7 +796,7 @@ def build_examples():
                        '- 所有を表すitsは名詞とセットにする。独立した「それのもの」にitsを使う練習は作らない。', '',
                        '各例文のsceneに描画用の人物関係・時間の目印を保存しています。', ''])
     (ROOT / 'docs/action-state-contrasts.md').write_text('\n'.join(comparison), encoding='utf-8')
-    print(f"Wrote level 1: {len(rows)} examples; level 2: {result['counts']['level2']}; level 3: {result['counts']['level3']}. Total: {len(all_examples)}.")
+
     print(json.dumps(result['counts'], ensure_ascii=False))
 
 

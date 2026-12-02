@@ -13336,7 +13336,7 @@
       "layout": "state",
       "prompt": "Use case: illustration-story. Single landscape 3:2 wordless educational illustration for a Japanese 10-year-old. Polished warm children's book watercolor/gouache, soft dark outlines, cream background, large readable figures, cohesive dense composition. Absolutely no text, letters, numerals, signage, logos or watermarks, even on books/buildings. Main speaker character: chestnut bob-haired girl, yellow star hairclip, coral cardigan, cream shirt, teal skirt. Use supporting characters ONLY when explicitly required by the viewpoint below. Never add companions to a solo actor. Use a rectangular speech balloon with four sharp 90-degree corners and a triangular tail to the speaker. Never round the balloon corners. Border and fill colors may vary. Keep identities/outfits consistent across the scene and temporal variants. Small outside present-day speaker/listener on LEFT; one large balloon on RIGHT illustrates the action concept or state. Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. No calendar. Exact frequency/day will be supplied outside the picture. Illustrate the communicative situation; do not turn the English sentence or grammar into visual text. Use the exact subject and participants in the brief.  Event details: {\"intended_sentence_DO_NOT_WRITE\": \"I often read an animal book at home after school.\", \"Japanese_scene_brief_DO_NOT_WRITE\": \"私は放課後、家でよく動物の本を読みます。\", \"focus_DO_NOT_WRITE\": \"often：よくする\"} Show exact action/state, destination, objects, recipient and ownership. No unrelated extra actions or objects. Do not reverse giver/recipient. Use plausible hands, feet and object contact. For going/coming, show approach to the destination, not walking away. For states like like/want/need, convey feeling/desire without replacing with an ongoing action. For negative/modal sentences convey the intended situation without text; UI supplies disambiguating hints. Fill frame with clear characters and scene; no tiny figures, large empty margins, or decorative collage.",
       "generationMethod": "Generated event art using sceneAtlas prompt and composed rectangular balloon with narrator poses.",
-      "visualCue": "学習画面で8マス中5マスにチェックを表示。"
+      "visualCue": "学習画面で10マス中8マスにチェックを表示。"
     },
     {
       "exampleId": "level2-08",
@@ -13352,7 +13352,7 @@
       "layout": "state",
       "prompt": "Use case: illustration-story. Single landscape 3:2 wordless educational illustration for a Japanese 10-year-old. Polished warm children's book watercolor/gouache, soft dark outlines, cream background, large readable figures, cohesive dense composition. Absolutely no text, letters, numerals, signage, logos or watermarks, even on books/buildings. Main speaker character: chestnut bob-haired girl, yellow star hairclip, coral cardigan, cream shirt, teal skirt. Use supporting characters ONLY when explicitly required by the viewpoint below. Never add companions to a solo actor. Use a rectangular speech balloon with four sharp 90-degree corners and a triangular tail to the speaker. Never round the balloon corners. Border and fill colors may vary. Keep identities/outfits consistent across the scene and temporal variants. Small outside present-day speaker/listener on LEFT; one large balloon on RIGHT illustrates the action concept or state. Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. No calendar. Exact frequency/day will be supplied outside the picture. Illustrate the communicative situation; do not turn the English sentence or grammar into visual text. Use the exact subject and participants in the brief.  Event details: {\"intended_sentence_DO_NOT_WRITE\": \"My sister always checks her bag in the morning.\", \"Japanese_scene_brief_DO_NOT_WRITE\": \"姉は朝、いつも自分のかばんを確かめます。\", \"focus_DO_NOT_WRITE\": \"always：いつもする\"} Show exact action/state, destination, objects, recipient and ownership. No unrelated extra actions or objects. Do not reverse giver/recipient. Use plausible hands, feet and object contact. For going/coming, show approach to the destination, not walking away. For states like like/want/need, convey feeling/desire without replacing with an ongoing action. For negative/modal sentences convey the intended situation without text; UI supplies disambiguating hints. Fill frame with clear characters and scene; no tiny figures, large empty margins, or decorative collage.",
       "generationMethod": "Generated event art using sceneAtlas prompt and composed rectangular balloon with narrator poses.",
-      "visualCue": "学習画面で8マス中8マスにチェックを表示。"
+      "visualCue": "学習画面で10マス中10マスにチェックを表示。"
     },
     {
       "exampleId": "level2-10",
@@ -14118,7 +14118,7 @@
       "layout": "state",
       "prompt": "Use case: illustration-story. Single landscape 3:2 wordless educational illustration for a Japanese 10-year-old. Polished warm children's book watercolor/gouache, soft dark outlines, cream background, large readable figures, cohesive dense composition. Absolutely no text, letters, numerals, signage, logos or watermarks, even on books/buildings. Main speaker character: chestnut bob-haired girl, yellow star hairclip, coral cardigan, cream shirt, teal skirt. Use supporting characters ONLY when explicitly required by the viewpoint below. Never add companions to a solo actor. Use a rectangular speech balloon with four sharp 90-degree corners and a triangular tail to the speaker. Never round the balloon corners. Border and fill colors may vary. Keep identities/outfits consistent across the scene and temporal variants. Small outside present-day speaker/listener on LEFT; one large balloon on RIGHT illustrates the action concept or state. Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. No calendar. Exact frequency/day will be supplied outside the picture. Illustrate the communicative situation; do not turn the English sentence or grammar into visual text. Use the exact subject and participants in the brief.  Event details: {\"intended_sentence_DO_NOT_WRITE\": \"We sometimes give our sister a flower at home.\", \"Japanese_scene_brief_DO_NOT_WRITE\": \"私たちは家で、ときどき妹に花をあげます。\", \"focus_DO_NOT_WRITE\": \"sometimes＋P1・P2：ときどきする\"} Show exact action/state, destination, objects, recipient and ownership. No unrelated extra actions or objects. Do not reverse giver/recipient. Use plausible hands, feet and object contact. For going/coming, show approach to the destination, not walking away. For states like like/want/need, convey feeling/desire without replacing with an ongoing action. For negative/modal sentences convey the intended situation without text; UI supplies disambiguating hints. Fill frame with clear characters and scene; no tiny figures, large empty margins, or decorative collage.",
       "generationMethod": "Generated event art using sceneAtlas prompt and composed rectangular balloon with narrator poses.",
-      "visualCue": "学習画面で8マス中3マスにチェックを表示。"
+      "visualCue": "学習画面で10マス中3マスにチェックを表示。"
     },
     {
       "exampleId": "level2-01",
@@ -14202,12 +14202,12 @@
     {
       "exampleId": "build-be-noun-4",
       "file": "assets/construction/build-be-noun-4.png",
-      "prompt": "Warm high-quality watercolor/gouache illustration, original Japanese children's book style, thin warm brown outlines, landscape 3:2 composition, cream field around the scene, simple color palette and expressive naturally drawn figures, keep all characters recognizable. ONE big rectangular outlined speech balloon with four sharp 90-degree corners and one simple triangular tail pointing visibly to the actual speaker's mouth, no rounded or cloud shapes. Nothing written anywhere: zero text, numbers, punctuation, logos, watermarks, calendars, arrows or decorative symbols. Frame a clear readable scene, not a timeline, not a strip of panels. Class helper. NOW composition: put the outside speaker on the lower LEFT, with any required listener next to them, and the large, sharp rectangular event balloon up and to their RIGHT. The single tail angles down and left to the speaker. OUTSIDE the balloon only the narrator, a chestnut bob-haired schoolgirl with a yellow star hairclip, coral cardigan over cream shirt and teal skirt, clearly gesturing toward herself. INSIDE the balloon the same girl with exactly the same star clip and outfit is the class helper. In a simple classroom, she stands beside a low table and holds a small neat stack of blank notebooks ready to hand out. Give her a simple small blank round helper badge. She smiles proudly. A faint writing-free classroom background supports the role. Exactly one instance of the girl outside and one matching instance inside, no other children."
+      "prompt": "Warm high-quality watercolor/gouache illustration, original Japanese children's book style, thin warm brown outlines, landscape 3:2 composition, cream field around the scene, simple color palette and expressive naturally drawn figures, keep all characters recognizable. ONE big rectangular outlined speech balloon with four sharp 90-degree corners and one simple triangular tail pointing visibly to the actual speaker's mouth, no rounded or cloud shapes. Nothing written anywhere: zero text, numbers, punctuation, logos, watermarks, calendars, arrows or decorative symbols. Frame a clear readable scene, not a timeline, not a strip of panels. Class helper. NOW composition: put the outside speaker on the lower LEFT, with any required listener next to them, and the large, sharp rectangular event balloon up and to their RIGHT. The single tail angles down and left to the speaker. OUTSIDE the balloon only the narrator, a chestnut bob-haired schoolgirl with a yellow star hairclip, coral cardigan over cream shirt and teal skirt, clearly gesturing toward herself. INSIDE the balloon the same girl with exactly the same star clip and outfit is a class helper. In a simple classroom, she stands beside a low table and holds a small neat stack of blank notebooks ready to hand out. Give her a simple small blank round helper badge. She smiles proudly. A faint writing-free classroom background supports the role. Exactly one instance of the girl outside and one matching instance inside, no other children."
     },
     {
       "exampleId": "build-be-noun-4-past",
       "file": "assets/construction/build-be-noun-4-past.png",
-      "prompt": "Warm high-quality watercolor/gouache illustration, original Japanese children's book style, thin warm brown outlines, landscape 3:2 composition, cream field around the scene, simple color palette and expressive naturally drawn figures, keep all characters recognizable. ONE big rectangular outlined speech balloon with four sharp 90-degree corners and one simple triangular tail pointing visibly to the actual speaker's mouth, no rounded or cloud shapes. Nothing written anywhere: zero text, numbers, punctuation, logos, watermarks, calendars, arrows or decorative symbols. Frame a clear readable scene, not a timeline, not a strip of panels. Class helper. YESTERDAY composition: put the outside speaker on the lower RIGHT with any required listener next to them, looking left toward a large, sharp rectangular balloon in the upper LEFT. The single tail angles down and right to the speaker. Leave the upper right corner mostly cream so the app can add its own small calendar. Yesterday's scene is clear and large inside the rectangle. OUTSIDE the balloon only the narrator, a chestnut bob-haired schoolgirl with a yellow star hairclip, coral cardigan over cream shirt and teal skirt, clearly gesturing toward herself. INSIDE the balloon the same girl with exactly the same star clip and outfit is the class helper. In a simple classroom, she stands beside a low table and holds a small neat stack of blank notebooks ready to hand out. Give her a simple small blank round helper badge. She smiles proudly. A faint writing-free classroom background supports the role. Exactly one instance of the girl outside and one matching instance inside, no other children."
+      "prompt": "Warm high-quality watercolor/gouache illustration, original Japanese children's book style, thin warm brown outlines, landscape 3:2 composition, cream field around the scene, simple color palette and expressive naturally drawn figures, keep all characters recognizable. ONE big rectangular outlined speech balloon with four sharp 90-degree corners and one simple triangular tail pointing visibly to the actual speaker's mouth, no rounded or cloud shapes. Nothing written anywhere: zero text, numbers, punctuation, logos, watermarks, calendars, arrows or decorative symbols. Frame a clear readable scene, not a timeline, not a strip of panels. Class helper. YESTERDAY composition: put the outside speaker on the lower RIGHT with any required listener next to them, looking left toward a large, sharp rectangular balloon in the upper LEFT. The single tail angles down and right to the speaker. Leave the upper right corner mostly cream so the app can add its own small calendar. Yesterday's scene is clear and large inside the rectangle. OUTSIDE the balloon only the narrator, a chestnut bob-haired schoolgirl with a yellow star hairclip, coral cardigan over cream shirt and teal skirt, clearly gesturing toward herself. INSIDE the balloon the same girl with exactly the same star clip and outfit is a class helper. In a simple classroom, she stands beside a low table and holds a small neat stack of blank notebooks ready to hand out. Give her a simple small blank round helper badge. She smiles proudly. A faint writing-free classroom background supports the role. Exactly one instance of the girl outside and one matching instance inside, no other children."
     },
     {
       "exampleId": "build-be-adjective-4",
@@ -16960,6 +16960,1335 @@
       "reference": "assets/construction/level2-05.png",
       "generationMethod": "built-in image_gen",
       "prompt": "女の子が朝食のパンを前に、牛乳の入った透明なコップを傾けて実際に飲む。外側の話し手は考え込む姿。"
+    },
+    {
+      "exampleId": "level3-42",
+      "file": "assets/construction/derived/level3-42.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. A girl with brown bob yellow star hairclip and coral cardigan happily imagines fruits she likes, looking affectionately up at an open-ended thought cloud containing a sampling of apples, bananas, grapes and a single prominent ? among the illustrated fruits, more could be imagined. No physical selection between laid out choices.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-43",
+      "file": "assets/construction/derived/level3-43.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. The star-clip girl thinks of her favorite color. Swirling rainbow paint swatches in a single open-ended imagined cluster by her face, blank favorite paint swatch with ? at center; she smiles thoughtfully.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-44",
+      "file": "assets/construction/derived/level3-44.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl in school sportswear after school on a school field thinking about sports she plays. Imagined vignettes of soccer, tennis, basketball in a single light cloud with ? at its center. Not choosing actual equipment.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-45",
+      "file": "assets/construction/derived/level3-45.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl scanning a park through binoculars. In her imagined field of view, sample park wildlife silhouettes and recognizable squirrel, rabbit, bird, question mark among them. A park path and trees establish place.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-46",
+      "file": "assets/construction/derived/level3-46.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Girl with dark ponytail and lavender shirt stands singing in a school music room, mouth open. A speech balloon from her contains small vignettes suggesting different songs (a bird, a lullaby moon) and a large ? for the unknown melody; no written musical notation or words.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-47",
+      "file": "assets/construction/derived/level3-47.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl in bed waking up stretching, early light. In foreground a prominent classic twin-bell alarm clock next to bed. Its entire dial shows a single large ?; no hands, numerals or markings indicating time.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-48",
+      "file": "assets/construction/derived/level3-48.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl considering her favorite KIND of animal. Show a visual taxonomy in one imagined cloud: grouped mammals (rabbit and cat), birds (sparrow and duck), fish (goldfish and carp) neatly arranged in separate clusters, with a large ? between the groups.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-49",
+      "file": "assets/construction/derived/level3-49.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Brown-haired boy blue hoodie reading at home by sofa. Unknown book genre: imagined grouped illustrated book covers featuring outer space science, fairy-tale castle fiction, animal nature books. Large ? between the genre groups. Absolutely no writing on covers.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-50",
+      "file": "assets/construction/derived/level3-50.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Two children wearing headphones together listening to music. Imagined ensembles representing types of music: small classical strings, rock guitar and drums, jazz brass, separated by space with a prominent ? between genres. No notation.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-51",
+      "file": "assets/construction/derived/level3-51.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl actively baking a cake in kitchen, oven, cake tin, apron. In her thought bubble a sampling of kinds of cake: strawberry shortcake, chocolate layer cake, plain sponge, with ? among the examples; the cake actually being baked cannot yet be identified.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-52",
+      "file": "assets/construction/derived/level3-52.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl wants one of two quite DIFFERENT toys on a table: plush rabbit on left, wooden train on right. Her hands hover without touching either, ? halfway between toys. Only two options.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-53",
+      "file": "assets/construction/derived/level3-53.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl searching for her own bag in a school cloakroom, indicates herself with one hand; two clearly different schoolbags standing together visibly, neither marked as hers, ? precisely between bags.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-54",
+      "file": "assets/construction/derived/level3-54.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Lavender-shirt ponytail girl in hat shop weighing a blue cap and a straw sunhat as alternatives, hands paused, large ? between the two hats. Neither worn.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-55",
+      "file": "assets/construction/derived/level3-55.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl at her home kitchen table considering two distinct cups side by side, blue mug and red polka-dot cup. Her hand hovers midway. Single ? floating in the gap between them.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-56",
+      "file": "assets/construction/derived/level3-56.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl and blue-hoodie boy at home on rug looking at two actual games, a checkerboard set and wooden block tower game, separate piles, ? in between. No writing or pips or numbers.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-57",
+      "file": "assets/construction/derived/level3-57.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Boy in blue hoodie in classroom holds colored pencils, two separate coloring pages side by side each partly colored, one fish and one flower, his hand paused between them with ? in gap. No text.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-58",
+      "file": "assets/construction/derived/level3-58.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Two girls (star-clip coral girl and lavender ponytail girl) standing side by side equally close to a single piano behind them, neither playing nor revealing skill. Large ? centered between their FACES, piano keyboard clearly visible. Unknown is WHO.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-59",
+      "file": "assets/construction/derived/level3-59.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl washing her hands under running tap, close up clear soap lather on both hands, an elementary school washroom, no hint of a reason.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-60",
+      "file": "assets/construction/derived/level3-60.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Lavender ponytailed girl reaching for a pair of safety scissors she needs, open empty hand, scissors conspicuous, uncluttered craft room. Hide the reason: no material to cut in view.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. ",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-61",
+      "file": "assets/construction/derived/level3-61.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Blue hoodie boy stepping through open door of school library, many bookshelves and reading tables evident, no titles. Do not depict reason for visit.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. ",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-62",
+      "file": "assets/construction/derived/level3-62.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Two children actively wearing warm coats, one in red wool coat, one in blue with visible lapels, cuffs and buttons, in neutral interior; hide weather and any reason.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. Keep the real two children wearing their coats, remove the entire floating cloud and coats inside it.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-63",
+      "file": "assets/construction/derived/level3-63.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Lavender ponytail girl sleepy at classroom desk, eyes drooping mid-yawn, other desks and chalkboard, no visible cause of tiredness.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. ",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-64",
+      "file": "assets/construction/derived/level3-64.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Portrait of star-hairclip girl in coral cardigan checking how she feels, hand on chest. Face thoughtful, neither sick nor happy. A small bubble immediately beside her face holds ? and subtle contrasting expressions as possibilities. Ask about condition.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-65",
+      "file": "assets/construction/derived/level3-65.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Prominent bowl of soup with vegetables, a child tastes a spoonful and pauses. Small reaction bubble attached by child's cheek contains just a large ?; give no clear positive or negative verdict.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-66",
+      "file": "assets/construction/derived/level3-66.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Children after a soccer game, goal net and soccer ball clear in midground; one child remembering the match and wondering how it went, reaction bubble near face with a prominent ?, ambiguous outcome, no scoreboard digits.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-67",
+      "file": "assets/construction/derived/level3-67.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Two endpoints in a simple single panoramic landscape: cozy house on far LEFT, elementary school entrance on far RIGHT, sheltered courtyards. Empty neutral open gap in CENTER for a diagram. No people walking, transportation, route or arrows.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. ",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-68",
+      "file": "assets/construction/derived/level3-68.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Blue hoodie boy's closed wooden keepsake box at LEFT and SAME box open at RIGHT. His face watching in upper background. Present clear endpoints with clean horizontal space BETWEEN boxes; no tools, lock, key, or other solutions.\nRevision: Edit this square watercolor artwork. Completely ERASE every floating question mark, every thought bubble and its contents and all arrows and rays. Smoothly restore continuous painted background behind the erased marks. Keep the original characters, location, action and objects, in exactly the same places. Produce just the square illustration; no graphic symbols. ",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-69",
+      "file": "assets/construction/derived/level3-69.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Blue hoodie boy on the left offering to help, hand on his own chest and looking at the STAR HAIRCLIP girl in a coral cardigan on the right who struggles to manage a pile of fallen books. Clear visual distinction of helper and recipient. Empty central gap for a composited arrow. No solution depicted, no text or question marks.\nRevision: A SQUARE children's-book WATERCOLOR AND GOUACHE illustration, same warm Japanese elementary school reader style as reference illustration. Inside one square classroom panel, a ten year old boy in blue hoodie stands left, hand on own chest offering help and looking at the chestnut bob girl wearing a yellow star hairclip and coral cardigan ON THE RIGHT who is having trouble carrying a pile of books. Natural child anatomy. Empty center for a later arrow. NO photo, NO text, NO question mark, NO arrow or diagram.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-70",
+      "file": "assets/construction/derived/level3-70.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Child in foreground indicating a dog a few steps away. Dog fully visible side-on. Draw simple HORIZONTAL double-ended measurement arrow bracketing the dog's whole body from rump to chest, single large ? at midpoint of measurement, no ruler numerals. Ask body size.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-71",
+      "file": "assets/construction/derived/level3-71.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Entire tree viewed from ground to crown. Beside trunk ONE VERTICAL double-headed dimension arrow running from ground to treetop with a prominent ? in middle of the measurement. No other symbols.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-72",
+      "file": "assets/construction/derived/level3-72.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-hairclip girl's heavy school bag on a weighing scale, her two hands lifting it slightly with visible effort, the scale's dial is large and has only ? instead of a value, no numerals or graduations.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-73",
+      "file": "assets/construction/derived/level3-73.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl celebrating her birthday at cake, several candles and a conspicuous central question-mark birthday candle to signal unknown AGE, small framed portraits of her as baby and younger child in background showing growth. No numeral or writing.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-74",
+      "file": "assets/construction/derived/level3-74.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl at home proudly holding several books in front of a small bookcase. A dotted enclosing frame around all the books being counted, one large ? next to bracket ending, not on a cover. No titles. Ask number of books.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-75",
+      "file": "assets/construction/derived/level3-75.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Lavender ponytailed girl looking longingly at several loose colorful stickers (flowers, stars and hearts) she wants. Group of stickers enclosed by one dotted outline, a large ? beside the group for total quantity.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-76",
+      "file": "assets/construction/derived/level3-76.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Star-clip girl looking up at a tree with several small birds perched in its branches. A dotted enclosing outline around the birds together with one ? at the edge of the group to ask how many. No individually hidden bird.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-77",
+      "file": "assets/construction/derived/level3-77.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Exactly ONE bright red playground ball resting clearly on sunlit green grass. Quiet lawn, no people, no other balls, no question marks.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-78",
+      "file": "assets/construction/derived/level3-78.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Exactly THREE clearly separate closed books stacked on the seat of ONE wooden chair. Distinct blue green red covers, three visible spines and page blocks, nothing else, no titles. No question marks.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "level3-79",
+      "file": "assets/construction/derived/level3-79.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "A single square edge-to-edge scene for Japanese elementary English textbook. Delicate warm hand-painted watercolor, colored pencil contours, cheerful natural Japanese picture book style, soft warm paper. Clear readable silhouettes at 250px. No surrounding page, outer narrator, outer border, letters, words, numerals, labels or time/calendar icons. Only the specifically requested question mark and teaching cues allowed. Exactly ONE white cat curled on the ground under the canopy of a tree, trunk behind it, simple warm watercolor outdoor scene. No other animals, no question mark.",
+      "generationMethod": "個別に作画した場面に、共通の話し手・吹き出し・時制と疑問の手がかりを合成。"
+    },
+    {
+      "exampleId": "intro-swim-i",
+      "file": "assets/construction/derived/intro-swim-i.webp",
+      "referenceImage": "assets/construction/build-swim-1-rect.png",
+      "prompt": "既存の場面を再使用。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-student",
+      "file": "assets/construction/build-be-noun-1.png",
+      "referenceImage": "assets/construction/build-be-noun-1.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-happy-i",
+      "file": "assets/construction/derived/intro-happy-i.webp",
+      "referenceImage": "assets/construction/level3-03-today.png",
+      "prompt": "既存の場面を再使用。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-swim-you",
+      "file": "assets/construction/build-swim-1-rect.png",
+      "referenceImage": "assets/construction/build-swim-1-rect.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-swim-she",
+      "file": "assets/construction/build-swim-3-rect.png",
+      "referenceImage": "assets/construction/build-swim-3-rect.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-happy-you",
+      "file": "assets/construction/level3-03-today.png",
+      "referenceImage": "assets/construction/level3-03-today.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-quiet-we",
+      "file": "assets/construction/build-be-adjective-3.png",
+      "referenceImage": "assets/construction/build-be-adjective-3.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-helper",
+      "file": "assets/construction/build-be-noun-4.png",
+      "referenceImage": "assets/construction/build-be-noun-4.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-wake",
+      "file": "assets/construction/derived/intro-wake.webp",
+      "referenceImage": "assets/construction/build-wake-1.png",
+      "prompt": "既存の場面を再使用。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-like-i",
+      "file": "assets/construction/derived/intro-like-i.webp",
+      "referenceImage": "assets/construction/level3-01-strawberry-hearts.png",
+      "prompt": "既存の場面を再使用。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-like-they",
+      "file": "assets/construction/build-like-1.png",
+      "referenceImage": "assets/construction/build-like-1.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-school",
+      "file": "assets/construction/derived/intro-school.webp",
+      "referenceImage": "assets/character-materials/original-scenes/intro-school.webp",
+      "prompt": "学校へ向かう星の髪飾りの女の子。文字・記号なし。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-scissors",
+      "file": "assets/construction/derived/intro-scissors.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "既存の場面を再使用。現在形の話し手・聞き手に合わせて構成。"
+    },
+    {
+      "exampleId": "intro-carry",
+      "file": "assets/construction/build-carry-1.png",
+      "referenceImage": "assets/construction/build-carry-1.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-help",
+      "file": "assets/construction/build-help-3.png",
+      "referenceImage": "assets/construction/build-help-3.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-show",
+      "file": "assets/construction/build-show-2.png",
+      "referenceImage": "assets/construction/build-show-2.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-flower",
+      "file": "assets/construction/level2-09.png",
+      "referenceImage": "assets/construction/level2-09.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-make-happy",
+      "file": "assets/construction/build-make-3.png",
+      "referenceImage": "assets/construction/build-make-3.png",
+      "prompt": "既存の場面を再使用。"
+    },
+    {
+      "exampleId": "intro-soccer",
+      "file": "assets/construction/build-play-1.png",
+      "referenceImage": "assets/construction/build-play-1.png",
+      "prompt": "既存の場面を再使用。あなたはサッカーをします。"
+    },
+    {
+      "exampleId": "intro-soccer-she",
+      "file": "assets/construction/derived/intro-soccer-she.webp",
+      "referenceImage": "assets/construction/level3-02.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。星の髪飾りの女の子が、サッカーをする紫の服の女の子について話している。"
+    },
+    {
+      "exampleId": "intro-run",
+      "file": "assets/construction/build-run-1-rect.png",
+      "referenceImage": "assets/construction/build-run-1-rect.png",
+      "prompt": "既存の場面を再使用。彼は走ります。"
+    },
+    {
+      "exampleId": "intro-walk",
+      "file": "assets/construction/build-walk-1-rect.png",
+      "referenceImage": "assets/construction/build-walk-1-rect.png",
+      "prompt": "既存の場面を再使用。彼らは歩きます。"
+    },
+    {
+      "exampleId": "intro-sit",
+      "file": "assets/construction/build-sit-2-rect.png",
+      "referenceImage": "assets/construction/build-sit-2-rect.png",
+      "prompt": "既存の場面を再使用。私は座ります。"
+    },
+    {
+      "exampleId": "intro-stand",
+      "file": "assets/construction/build-stand-1-rect.png",
+      "referenceImage": "assets/construction/build-stand-1-rect.png",
+      "prompt": "既存の場面を再使用。彼は立ちます。"
+    },
+    {
+      "exampleId": "intro-sleep",
+      "file": "assets/construction/build-sleep-3.png",
+      "referenceImage": "assets/construction/build-sleep-3.png",
+      "prompt": "既存の場面を再使用。私は眠ります。"
+    },
+    {
+      "exampleId": "intro-sleepy",
+      "file": "assets/construction/build-be-adjective-4.png",
+      "referenceImage": "assets/construction/build-be-adjective-4.png",
+      "prompt": "既存の場面を再使用。彼女は眠いです。"
+    },
+    {
+      "exampleId": "intro-rest",
+      "file": "assets/construction/build-rest-2.png",
+      "referenceImage": "assets/construction/build-rest-2.png",
+      "prompt": "既存の場面を再使用。私たちは休みます。"
+    },
+    {
+      "exampleId": "intro-tired",
+      "file": "assets/construction/derived/intro-tired.webp",
+      "referenceImage": "assets/construction/level2-27.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。ベンチで肩を落として疲れた顔をしている女の子を話し手が紹介する。"
+    },
+    {
+      "exampleId": "intro-busy",
+      "file": "assets/construction/build-be-adjective-2.png",
+      "referenceImage": "assets/construction/build-be-adjective-2.png",
+      "prompt": "既存の場面を再使用。彼はいそがしいです。"
+    },
+    {
+      "exampleId": "intro-cold",
+      "file": "assets/construction/level3-41.png",
+      "referenceImage": "assets/construction/level3-41.png",
+      "prompt": "既存の場面を再使用。あなたは寒いです。"
+    },
+    {
+      "exampleId": "intro-cry",
+      "file": "assets/construction/derived/intro-cry.webp",
+      "referenceImage": "assets/construction/level3-35.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。吹き出しの中でも、話し手と同じ星の髪飾りの女の子が涙を流している。"
+    },
+    {
+      "exampleId": "intro-ready",
+      "file": "assets/construction/build-be-adjective-5.png",
+      "referenceImage": "assets/construction/build-be-adjective-5.png",
+      "prompt": "既存の場面を再使用。彼らは準備ができています。"
+    },
+    {
+      "exampleId": "intro-library-helper",
+      "file": "assets/construction/build-be-noun-2.png",
+      "referenceImage": "assets/construction/build-be-noun-2.png",
+      "prompt": "既存の場面を再使用。あなたはお手伝い係です。"
+    },
+    {
+      "exampleId": "intro-teammate",
+      "file": "assets/construction/build-be-noun-3.png",
+      "referenceImage": "assets/construction/build-be-noun-3.png",
+      "prompt": "既存の場面を再使用。彼はチームの仲間です。"
+    },
+    {
+      "exampleId": "intro-tall",
+      "file": "assets/construction/derived/intro-tall.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。話し手が、草地にそびえる木を指し示している。"
+    },
+    {
+      "exampleId": "intro-heavy",
+      "file": "assets/construction/derived/intro-heavy.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。青い服の男の子が聞き手に話しかけ、吹き出しの中で同じ女の子が重いかばんを持ち上げようと力を入れている。"
+    },
+    {
+      "exampleId": "intro-kick",
+      "file": "assets/construction/tense-ball.png",
+      "referenceImage": "assets/construction/tense-ball.png",
+      "prompt": "既存の場面を再使用。私はボールをけります。"
+    },
+    {
+      "exampleId": "intro-watch-soccer",
+      "file": "assets/construction/build-watch-3.png",
+      "referenceImage": "assets/construction/build-watch-3.png",
+      "prompt": "既存の場面を再使用。私たちはサッカーの試合を見ます。"
+    },
+    {
+      "exampleId": "intro-join",
+      "file": "assets/construction/build-join-2.png",
+      "referenceImage": "assets/construction/build-join-2.png",
+      "prompt": "入部場面の現在形を共用。左の話し手本人と紫の服の子がそろって一着ずつユニフォームを持ち、右のチームに加わる。"
+    },
+    {
+      "exampleId": "intro-jump",
+      "file": "assets/construction/tense-rope.png",
+      "referenceImage": "assets/construction/tense-rope.png",
+      "prompt": "既存の場面を再使用。私はなわとびをします。"
+    },
+    {
+      "exampleId": "intro-ride",
+      "file": "assets/construction/tense-bicycle.png",
+      "referenceImage": "assets/construction/tense-bicycle.png",
+      "prompt": "既存の場面を再使用。私は自転車に乗ります。"
+    },
+    {
+      "exampleId": "intro-fly",
+      "file": "assets/construction/tense-kite.png",
+      "referenceImage": "assets/construction/tense-kite.png",
+      "prompt": "既存の場面を再使用。私はたこをあげます。"
+    },
+    {
+      "exampleId": "intro-climb",
+      "file": "assets/construction/build-climb-2-rect.png",
+      "referenceImage": "assets/construction/build-climb-2-rect.png",
+      "prompt": "既存の場面を再使用。彼は木に登ります。"
+    },
+    {
+      "exampleId": "intro-dance",
+      "file": "assets/construction/build-dance-3.png",
+      "referenceImage": "assets/construction/build-dance-3.png",
+      "prompt": "既存の場面を再使用。彼はおどります。"
+    },
+    {
+      "exampleId": "intro-practice",
+      "file": "assets/construction/build-practice-3.png",
+      "referenceImage": "assets/construction/build-practice-3.png",
+      "prompt": "既存の場面を再使用。あなたはダンスを練習します。"
+    },
+    {
+      "exampleId": "intro-sing",
+      "file": "assets/construction/build-sing-2.png",
+      "referenceImage": "assets/construction/build-sing-2.png",
+      "prompt": "既存の場面を再使用。私たちは誕生日の歌を歌います。"
+    },
+    {
+      "exampleId": "intro-piano",
+      "file": "assets/construction/tense-piano.png",
+      "referenceImage": "assets/construction/tense-piano.png",
+      "prompt": "既存の場面を再使用。私はピアノを弾きます。"
+    },
+    {
+      "exampleId": "intro-listen",
+      "file": "assets/construction/build-listen-1.png",
+      "referenceImage": "assets/construction/build-listen-1.png",
+      "prompt": "既存の場面を再使用。彼らは音楽を聞きます。"
+    },
+    {
+      "exampleId": "intro-hear",
+      "file": "assets/construction/build-hear-3.png",
+      "referenceImage": "assets/construction/build-hear-3.png",
+      "prompt": "既存の場面を再使用。私にはピアノの音が聞こえます。"
+    },
+    {
+      "exampleId": "intro-cards",
+      "file": "assets/construction/build-play-3.png",
+      "referenceImage": "assets/construction/build-play-3.png",
+      "prompt": "トランプの場面の現在形を共用。左の紫の服の子だけが一枚出し、右の星の髪飾りの子と青い服の子は手札を持って待つ。"
+    },
+    {
+      "exampleId": "intro-start",
+      "file": "assets/construction/build-start-1.png",
+      "referenceImage": "assets/construction/build-start-1.png",
+      "prompt": "既存の場面を再使用。私たちはゲームを始めます。"
+    },
+    {
+      "exampleId": "intro-love",
+      "file": "assets/construction/build-love-3.png",
+      "referenceImage": "assets/construction/build-love-3.png",
+      "prompt": "既存の場面を再使用。彼はうさぎが大好きです。"
+    },
+    {
+      "exampleId": "intro-want",
+      "file": "assets/construction/build-want-3.png",
+      "referenceImage": "assets/construction/build-want-3.png",
+      "prompt": "既存の場面を再使用。私は新しいノートがほしいです。"
+    },
+    {
+      "exampleId": "intro-have",
+      "file": "assets/construction/pronoun-independent-1.png",
+      "referenceImage": "assets/construction/pronoun-independent-1.png",
+      "prompt": "既存の場面を再使用。私はかばんを持っています。"
+    },
+    {
+      "exampleId": "intro-read",
+      "file": "assets/construction/build-read-3.png",
+      "referenceImage": "assets/construction/build-read-3.png",
+      "prompt": "既存の場面を再使用。あなたはまんがを読みます。"
+    },
+    {
+      "exampleId": "intro-write",
+      "file": "assets/construction/build-write-1.png",
+      "referenceImage": "assets/construction/build-write-1.png",
+      "prompt": "既存の場面を再使用。彼は自分の名前を書きます。"
+    },
+    {
+      "exampleId": "intro-spell",
+      "file": "assets/construction/build-spell-1.png",
+      "referenceImage": "assets/construction/build-spell-1.png",
+      "prompt": "既存の場面を再使用。彼は「ねこ」を表す英単語のつづりを言います。"
+    },
+    {
+      "exampleId": "intro-draw",
+      "file": "assets/construction/build-draw-1.png",
+      "referenceImage": "assets/construction/build-draw-1.png",
+      "prompt": "既存の場面を再使用。私たちはうさぎの絵をかきます。"
+    },
+    {
+      "exampleId": "intro-paint",
+      "file": "assets/construction/tense-paint.png",
+      "referenceImage": "assets/construction/tense-paint.png",
+      "prompt": "既存の場面を再使用。私は絵の具で絵をかきます。"
+    },
+    {
+      "exampleId": "intro-color",
+      "file": "assets/construction/build-color-1.png",
+      "referenceImage": "assets/construction/build-color-1.png",
+      "prompt": "既存の場面を再使用。あなたは花の絵に色をぬります。"
+    },
+    {
+      "exampleId": "intro-cut",
+      "file": "assets/construction/build-cut-2.png",
+      "referenceImage": "assets/construction/build-cut-2.png",
+      "prompt": "既存の場面を再使用。彼らは紙を切ります。"
+    },
+    {
+      "exampleId": "intro-make-hat",
+      "file": "assets/construction/build-make-1.png",
+      "referenceImage": "assets/construction/build-make-1.png",
+      "prompt": "既存の場面を再使用。彼女は紙のぼうしを作ります。"
+    },
+    {
+      "exampleId": "intro-build",
+      "file": "assets/construction/build-build-1.png",
+      "referenceImage": "assets/construction/build-build-1.png",
+      "prompt": "既存の場面を再使用。彼らは砂のお城を作ります。"
+    },
+    {
+      "exampleId": "intro-try",
+      "file": "assets/construction/build-try-2.png",
+      "referenceImage": "assets/construction/build-try-2.png",
+      "prompt": "既存の場面を再使用。あなたはパズルをやってみます。"
+    },
+    {
+      "exampleId": "intro-choose",
+      "file": "assets/construction/build-choose-1.png",
+      "referenceImage": "assets/construction/build-choose-1.png",
+      "prompt": "既存の場面を再使用。それは青いカードを選びます。"
+    },
+    {
+      "exampleId": "intro-use",
+      "file": "assets/construction/build-use-2.png",
+      "referenceImage": "assets/construction/build-use-2.png",
+      "prompt": "既存の場面を再使用。彼女は定規を使います。"
+    },
+    {
+      "exampleId": "intro-count",
+      "file": "assets/construction/build-count-2.png",
+      "referenceImage": "assets/construction/build-count-2.png",
+      "prompt": "既存の場面を再使用。私たちはビー玉を数えます。"
+    },
+    {
+      "exampleId": "intro-study",
+      "file": "assets/construction/build-study-2.png",
+      "referenceImage": "assets/construction/build-study-2.png",
+      "prompt": "既存の場面を再使用。あなたは算数を勉強します。"
+    },
+    {
+      "exampleId": "intro-learn",
+      "file": "assets/construction/build-learn-1.png",
+      "referenceImage": "assets/construction/build-learn-1.png",
+      "prompt": "既存の場面を再使用。彼女は新しい歌を習います。"
+    },
+    {
+      "exampleId": "intro-answer",
+      "file": "assets/construction/build-answer-1.png",
+      "referenceImage": "assets/construction/build-answer-1.png",
+      "prompt": "既存の場面を再使用。私たちは先生の質問に答えます。"
+    },
+    {
+      "exampleId": "intro-wash",
+      "file": "assets/construction/build-wash-1.png",
+      "referenceImage": "assets/construction/build-wash-1.png",
+      "prompt": "既存の場面を再使用。彼女は手を洗います。"
+    },
+    {
+      "exampleId": "intro-eat",
+      "file": "assets/construction/build-eat-1.png",
+      "referenceImage": "assets/construction/build-eat-1.png",
+      "prompt": "既存の場面を再使用。彼はおにぎりを食べます。"
+    },
+    {
+      "exampleId": "intro-drink",
+      "file": "assets/construction/build-drink-2.png",
+      "referenceImage": "assets/construction/build-drink-2.png",
+      "prompt": "既存の場面を再使用。あなたは牛乳を飲みます。"
+    },
+    {
+      "exampleId": "intro-cook",
+      "file": "assets/construction/build-cook-1.png",
+      "referenceImage": "assets/construction/build-cook-1.png",
+      "prompt": "既存の場面を再使用。彼女はカレーを作ります。"
+    },
+    {
+      "exampleId": "intro-bake",
+      "file": "assets/construction/build-bake-2.png",
+      "referenceImage": "assets/construction/build-bake-2.png",
+      "prompt": "既存の場面を再使用。私はクッキーを焼きます。"
+    },
+    {
+      "exampleId": "intro-taste",
+      "file": "assets/construction/build-taste-1.png",
+      "referenceImage": "assets/construction/build-taste-1.png",
+      "prompt": "既存の場面を再使用。彼はスープを味見します。"
+    },
+    {
+      "exampleId": "intro-peel",
+      "file": "assets/construction/build-peel-1.png",
+      "referenceImage": "assets/construction/build-peel-1.png",
+      "prompt": "既存の場面を再使用。あなたはバナナの皮をむきます。"
+    },
+    {
+      "exampleId": "intro-mix",
+      "file": "assets/construction/build-mix-1.png",
+      "referenceImage": "assets/construction/build-mix-1.png",
+      "prompt": "既存の場面を再使用。彼は卵を混ぜます。"
+    },
+    {
+      "exampleId": "intro-share",
+      "file": "assets/construction/build-share-1.png",
+      "referenceImage": "assets/construction/build-share-1.png",
+      "prompt": "既存の場面を再使用。私たちはクッキーを分け合います。"
+    },
+    {
+      "exampleId": "intro-water",
+      "file": "assets/construction/tense-flowers.png",
+      "referenceImage": "assets/construction/tense-flowers.png",
+      "prompt": "既存の場面を再使用。私は花に水をやります。"
+    },
+    {
+      "exampleId": "intro-look",
+      "file": "assets/construction/build-look-2.png",
+      "referenceImage": "assets/construction/build-look-2.png",
+      "prompt": "既存の場面を再使用。彼女は小さな虫を見ます。"
+    },
+    {
+      "exampleId": "intro-see",
+      "file": "assets/construction/build-see-2.png",
+      "referenceImage": "assets/construction/build-see-2.png",
+      "prompt": "既存の場面を再使用。彼は白い猫を見かけます。"
+    },
+    {
+      "exampleId": "intro-touch",
+      "file": "assets/construction/build-touch-3.png",
+      "referenceImage": "assets/construction/build-touch-3.png",
+      "prompt": "既存の場面を再使用。彼らは木の葉にさわります。"
+    },
+    {
+      "exampleId": "intro-feel",
+      "file": "assets/construction/build-feel-1.png",
+      "referenceImage": "assets/construction/build-feel-1.png",
+      "prompt": "既存の場面を再使用。私は風を感じます。"
+    },
+    {
+      "exampleId": "intro-find",
+      "file": "assets/construction/build-find-1.png",
+      "referenceImage": "assets/construction/build-find-1.png",
+      "prompt": "既存の場面を再使用。あなたは赤い葉っぱを見つけます。"
+    },
+    {
+      "exampleId": "intro-photo",
+      "file": "assets/construction/build-take-2.png",
+      "referenceImage": "assets/construction/build-take-2.png",
+      "prompt": "既存の場面を再使用。彼女は猫の写真をとります。"
+    },
+    {
+      "exampleId": "intro-open",
+      "file": "assets/construction/build-open-3.png",
+      "referenceImage": "assets/construction/build-open-3.png",
+      "prompt": "既存の場面を再使用。私たちは窓を開けます。"
+    },
+    {
+      "exampleId": "intro-close",
+      "file": "assets/construction/build-close-1.png",
+      "referenceImage": "assets/construction/build-close-1.png",
+      "prompt": "既存の場面を再使用。彼らは教科書を閉じます。"
+    },
+    {
+      "exampleId": "intro-push",
+      "file": "assets/construction/build-push-1.png",
+      "referenceImage": "assets/construction/build-push-1.png",
+      "prompt": "既存の場面を再使用。彼は青いボタンを押します。"
+    },
+    {
+      "exampleId": "intro-pull",
+      "file": "assets/construction/build-pull-2.png",
+      "referenceImage": "assets/construction/build-pull-2.png",
+      "prompt": "既存の場面を再使用。彼らは小さなワゴンを引きます。"
+    },
+    {
+      "exampleId": "intro-turn",
+      "file": "assets/construction/build-turn-1.png",
+      "referenceImage": "assets/construction/build-turn-1.png",
+      "prompt": "既存の場面を再使用。あなたはハンドルを回します。"
+    },
+    {
+      "exampleId": "intro-stop",
+      "file": "assets/construction/build-stop-1.png",
+      "referenceImage": "assets/construction/build-stop-1.png",
+      "prompt": "既存の場面を再使用。彼はおもちゃの電車を止めます。"
+    },
+    {
+      "exampleId": "intro-move",
+      "file": "assets/construction/build-move-1.png",
+      "referenceImage": "assets/construction/build-move-1.png",
+      "prompt": "既存の場面を再使用。彼らは箱を動かします。"
+    },
+    {
+      "exampleId": "intro-lift",
+      "file": "assets/construction/build-lift-1.png",
+      "referenceImage": "assets/construction/build-lift-1.png",
+      "prompt": "既存の場面を再使用。それは小さな箱を持ち上げます。"
+    },
+    {
+      "exampleId": "intro-hold",
+      "file": "assets/construction/build-hold-1.png",
+      "referenceImage": "assets/construction/build-hold-1.png",
+      "prompt": "既存の場面を再使用。彼女は赤い風船を持ちます。"
+    },
+    {
+      "exampleId": "intro-fix",
+      "file": "assets/construction/build-fix-1.png",
+      "referenceImage": "assets/construction/build-fix-1.png",
+      "prompt": "既存の場面を再使用。私たちはおもちゃの車を直します。"
+    },
+    {
+      "exampleId": "intro-clean",
+      "file": "assets/construction/build-clean-1.png",
+      "referenceImage": "assets/construction/build-clean-1.png",
+      "prompt": "既存の場面を再使用。あなたは自分の部屋をそうじします。"
+    },
+    {
+      "exampleId": "intro-wear",
+      "file": "assets/construction/build-wear-1.png",
+      "referenceImage": "assets/construction/build-wear-1.png",
+      "prompt": "既存の場面を再使用。彼は赤いぼうしをかぶっています。"
+    },
+    {
+      "exampleId": "intro-change",
+      "file": "assets/construction/build-change-1.png",
+      "referenceImage": "assets/construction/build-change-1.png",
+      "prompt": "既存の場面を再使用。私はシャツを着がえます。"
+    },
+    {
+      "exampleId": "intro-helmet",
+      "file": "assets/construction/derived/intro-helmet.webp",
+      "referenceImage": "assets/construction/level2-30.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。聞き手の女の子が自転車のそばでヘルメットをかぶる。"
+    },
+    {
+      "exampleId": "intro-fasten",
+      "file": "assets/construction/derived/intro-fasten.webp",
+      "referenceImage": "assets/construction/level2-23.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。聞き手の女の子が車の座席でシートベルトを留める。"
+    },
+    {
+      "exampleId": "intro-umbrella",
+      "file": "assets/construction/derived/intro-umbrella.webp",
+      "referenceImage": "assets/construction/level2-25.png",
+      "prompt": "既存の場面のうち、この肯定文が表す部分を使い、話し手・聞き手を現在形の配置に合わせた。聞き手の女の子が、出かけるときに雨を見て傘を手に取る。"
+    },
+    {
+      "exampleId": "intro-check",
+      "file": "assets/construction/build-check-1.png",
+      "referenceImage": "assets/construction/build-check-1.png",
+      "prompt": "既存の場面を再使用。それは自分のかばんを確かめます。"
+    },
+    {
+      "exampleId": "intro-come",
+      "file": "assets/construction/build-come-1-rect.png",
+      "referenceImage": "assets/construction/build-come-1-rect.png",
+      "prompt": "既存の場面を再使用。彼女はここに来ます。"
+    },
+    {
+      "exampleId": "intro-wait",
+      "file": "assets/construction/build-wait-1.png",
+      "referenceImage": "assets/construction/build-wait-1.png",
+      "prompt": "既存の場面を再使用。あなたはバスを待ちます。"
+    },
+    {
+      "exampleId": "intro-follow",
+      "file": "assets/construction/build-follow-1.png",
+      "referenceImage": "assets/construction/build-follow-1.png",
+      "prompt": "既存の場面を再使用。彼女は先生についていきます。"
+    },
+    {
+      "exampleId": "intro-stay",
+      "file": "assets/construction/build-stay-2.png",
+      "referenceImage": "assets/construction/build-stay-2.png",
+      "prompt": "既存の場面を再使用。あなたはテントに泊まります。"
+    },
+    {
+      "exampleId": "intro-live",
+      "file": "assets/construction/build-live-1-home.png",
+      "referenceImage": "assets/construction/build-live-1-home.png",
+      "prompt": "既存の場面を再使用。彼女は小さな家に住んでいます。"
+    },
+    {
+      "exampleId": "intro-buy",
+      "file": "assets/construction/build-buy-1.png",
+      "referenceImage": "assets/construction/build-buy-1.png",
+      "prompt": "既存の場面を再使用。彼女はノートを買います。"
+    },
+    {
+      "exampleId": "intro-pay",
+      "file": "assets/construction/build-pay-1.png",
+      "referenceImage": "assets/construction/build-pay-1.png",
+      "prompt": "既存の場面を再使用。彼らは切符のお金を払います。"
+    },
+    {
+      "exampleId": "intro-save",
+      "file": "assets/construction/build-save-1.png",
+      "referenceImage": "assets/construction/build-save-1.png",
+      "prompt": "既存の場面を再使用。彼はおこづかいをためます。"
+    },
+    {
+      "exampleId": "intro-get",
+      "file": "assets/construction/build-get-2.png",
+      "referenceImage": "assets/construction/build-get-2.png",
+      "prompt": "既存の場面を再使用。彼はシールをもらいます。"
+    },
+    {
+      "exampleId": "intro-speak",
+      "file": "assets/construction/build-speak-1.png",
+      "referenceImage": "assets/construction/build-speak-1.png",
+      "prompt": "既存の場面を再使用。あなたは英語を話します。"
+    },
+    {
+      "exampleId": "intro-talk",
+      "file": "assets/construction/build-talk-3.png",
+      "referenceImage": "assets/construction/build-talk-3.png",
+      "prompt": "既存の場面を再使用。私はおじいちゃんと話します。"
+    },
+    {
+      "exampleId": "intro-call",
+      "file": "assets/construction/build-call-1.png",
+      "referenceImage": "assets/construction/build-call-1.png",
+      "prompt": "既存の場面を再使用。彼はおばあちゃんに電話します。"
+    },
+    {
+      "exampleId": "intro-meet",
+      "file": "assets/construction/build-meet-3.png",
+      "referenceImage": "assets/construction/build-meet-3.png",
+      "prompt": "既存の場面を再使用。彼はおばあちゃんに会います。"
+    },
+    {
+      "exampleId": "intro-visit",
+      "file": "assets/construction/build-visit-1.png",
+      "referenceImage": "assets/construction/build-visit-1.png",
+      "prompt": "既存の場面を再使用。私たちはおばあちゃんのところに遊びに行きます。"
+    },
+    {
+      "exampleId": "intro-thank",
+      "file": "assets/construction/build-thank-2.png",
+      "referenceImage": "assets/construction/build-thank-2.png",
+      "prompt": "既存の場面を再使用。私はお母さんにお礼を言います。"
+    },
+    {
+      "exampleId": "intro-pour",
+      "file": "assets/construction/build-pour-1.png",
+      "referenceImage": "assets/construction/build-pour-1.png",
+      "prompt": "既存の場面を再使用。私はコップに水をそそぎます。"
+    },
+    {
+      "exampleId": "intro-put",
+      "file": "assets/construction/build-put-2.png",
+      "referenceImage": "assets/construction/build-put-2.png",
+      "prompt": "既存の場面を再使用。私はコップを机の上に置きます。"
+    },
+    {
+      "exampleId": "intro-bring",
+      "file": "assets/construction/build-bring-1.png",
+      "referenceImage": "assets/construction/build-bring-1.png",
+      "prompt": "既存の場面を再使用。それはお弁当を学校に持ってきます。"
+    },
+    {
+      "exampleId": "intro-invite",
+      "file": "assets/construction/build-invite-1.png",
+      "referenceImage": "assets/construction/build-invite-1.png",
+      "prompt": "既存の場面を再使用。あなたは友だちを誕生日会に招きます。"
+    },
+    {
+      "exampleId": "intro-send",
+      "file": "assets/construction/build-send-1.png",
+      "referenceImage": "assets/construction/build-send-1.png",
+      "prompt": "既存の場面を再使用。私はおばあちゃんにカードを送ります。"
+    },
+    {
+      "exampleId": "intro-teach",
+      "file": "assets/construction/build-teach-2.png",
+      "referenceImage": "assets/construction/build-teach-2.png",
+      "prompt": "既存の場面を再使用。あなたは友だちに歌を教えます。"
+    },
+    {
+      "exampleId": "intro-tell",
+      "file": "assets/construction/build-tell-2.png",
+      "referenceImage": "assets/construction/build-tell-2.png",
+      "prompt": "既存の場面を再使用。私は友だちに答えを伝えます。"
+    },
+    {
+      "exampleId": "intro-ask",
+      "file": "assets/construction/build-ask-1.png",
+      "referenceImage": "assets/construction/build-ask-1.png",
+      "prompt": "既存の場面を再使用。彼は先生に質問をします。"
+    },
+    {
+      "exampleId": "intro-keep",
+      "file": "assets/construction/build-keep-1.png",
+      "referenceImage": "assets/construction/build-keep-1.png",
+      "prompt": "既存の場面を再使用。私たちは自分の部屋をきれいに保ちます。"
+    },
+    {
+      "exampleId": "intro-call-name",
+      "file": "assets/construction/build-call-3.png",
+      "referenceImage": "assets/construction/build-call-3.png",
+      "prompt": "既存の場面を再使用。彼らは自分たちの犬をポチと呼びます。"
+    },
+    {
+      "exampleId": "intro-walk-to",
+      "file": "assets/construction/build-walk-2-rect.png",
+      "referenceImage": "assets/construction/build-walk-2-rect.png",
+      "prompt": "私は学校まで歩きます。"
+    },
+    {
+      "exampleId": "intro-walk-through",
+      "file": "assets/construction/build-walk-3-rect.png",
+      "referenceImage": "assets/construction/build-walk-3-rect.png",
+      "prompt": "あなたは森の中を歩いていきます。"
+    },
+    {
+      "exampleId": "intro-fine",
+      "file": "assets/construction/derived/intro-fine.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "星の髪飾りの女の子が元気な顔で親指を立てている。"
+    },
+    {
+      "exampleId": "intro-big-dog",
+      "file": "assets/construction/derived/intro-big-dog.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "同じ地面に立つ子どもと犬を全身で並べ、犬の大きさを示す。"
+    },
+    {
+      "exampleId": "intro-age",
+      "file": "assets/construction/derived/intro-age.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "女の子の誕生日ケーキに、5本ずつ2列で計10本のろうそくが立つ。"
+    },
+    {
+      "exampleId": "intro-game-fun",
+      "file": "assets/construction/derived/intro-game-fun.webp",
+      "referenceImage": "assets/character-materials/original-scenes/soccer-match-overview.webp",
+      "prompt": "One square full-bleed scene illustration for a Japanese elementary English workbook, to be printed at 250px square. The intended SUBJECT is the WHOLE SOCCER MATCH. Show a friendly joyful organized small-sided soccer match as a whole event, seen at a moderately elevated three-quarter angle from a sideline. Show the whole compact grass pitch receding just enough to see BOTH goals, their nets, touchlines and a center circle, without excessive tiny detail. Two teams of 3 or 4 children, one in turquoise uniforms and the other in orange, are spread across the pitch playing a lively passing game with ONE easily recognizable black-and-white football. All players are approximately the same modest size, spaced in a readable triangular pattern. Lively smiling faces and gestures of enjoyment on BOTH teams. A few small, delighted spectators along the far side are clapping and smiling too. Make the game feel joyful and friendly on every side, during play, without a win or trophy, not glum or frightening. Warm soft watercolor and colored pencil, crisp brown linework, cream paper texture, sunny school athletics field, simple muted background, clearly legible at thumbnail size. The field and teams fill the composition. No hero, no foreground portrait, no single player doing a dramatic close-up kick; no one in front of the pitch, no star hairclips, no familiar bob-haired girl in coral and no blue hoodies. No text, no jersey numbers, no scoreboard, no signs, no smiley icons, no symbols, no comic frame or speech bubbles, no clock. Compose this as just the painted square inset, we will add the narrator and border separately."
+    },
+    {
+      "exampleId": "intro-jump-over",
+      "file": "assets/construction/build-jump-3-rect.png",
+      "referenceImage": "assets/construction/build-jump-3-rect.png",
+      "prompt": "私は線をとびこえます。"
+    },
+    {
+      "exampleId": "intro-ride-pony",
+      "file": "assets/construction/tense-pony.png",
+      "referenceImage": "assets/construction/tense-pony.png",
+      "prompt": "私はポニーに乗ります。"
+    },
+    {
+      "exampleId": "intro-dance-to",
+      "file": "assets/construction/build-dance-1.png",
+      "referenceImage": "assets/construction/build-dance-1.png",
+      "prompt": "私は音楽に合わせておどります。"
+    },
+    {
+      "exampleId": "intro-practice-piano",
+      "file": "assets/construction/build-practice-1.png",
+      "referenceImage": "assets/construction/build-practice-1.png",
+      "prompt": "彼らはピアノを練習します。"
+    },
+    {
+      "exampleId": "intro-violin",
+      "file": "assets/construction/tense-violin.png",
+      "referenceImage": "assets/construction/tense-violin.png",
+      "prompt": "私はバイオリンを弾きます。"
+    },
+    {
+      "exampleId": "intro-many-stickers",
+      "file": "assets/construction/derived/intro-many-stickers.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "紫の服の女の子が、売り場に並んだたくさんのシールをほしそうに指さす。"
+    },
+    {
+      "exampleId": "intro-many-books",
+      "file": "assets/construction/derived/intro-many-books.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "星の髪飾りの女の子が、片腕いっぱいに何冊もの本を抱えている。"
+    },
+    {
+      "exampleId": "intro-mine",
+      "file": "assets/construction/pronoun-independent-1.png",
+      "referenceImage": "assets/construction/pronoun-independent-1.png",
+      "prompt": "星の髪飾りの女の子と同じ星印のかばん。矢印で、このかばんの持ち主に着目する。"
+    },
+    {
+      "exampleId": "intro-your-bag",
+      "file": "assets/construction/pronoun-independent-2.png",
+      "referenceImage": "assets/construction/pronoun-independent-2.png",
+      "prompt": "男の子が星の髪飾りの女の子に話す。姿と星印の対応が分かるよう、かばんを指し示す。"
+    },
+    {
+      "exampleId": "intro-draw-myself",
+      "file": "assets/construction/derived/intro-draw-myself.webp",
+      "referenceImage": "assets/construction/pronoun-reflexive-1.png",
+      "prompt": "星の髪飾りの女の子が机で鏡を使って自分の顔を描いている。"
+    },
+    {
+      "exampleId": "intro-make-sushi",
+      "file": "assets/construction/tense-sushi.png",
+      "referenceImage": "assets/construction/tense-sushi.png",
+      "prompt": "私はのり巻きを作ります。"
+    },
+    {
+      "exampleId": "intro-soup-good",
+      "file": "assets/construction/derived/intro-soup-good.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "男の子がスープを味わい、うれしそうに目を閉じている。手前の器を矢印で示す。"
+    },
+    {
+      "exampleId": "intro-look-at-me",
+      "file": "assets/construction/derived/intro-look-at-me.webp",
+      "referenceImage": "assets/construction/pronoun-object-1.png",
+      "prompt": "黄色い服の女の子の目から、枠の外の話し手と同じ星の髪飾りの女の子へ視線が向く。"
+    },
+    {
+      "exampleId": "intro-see-birds",
+      "file": "assets/construction/derived/intro-see-birds.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "星の髪飾りの女の子の視線の先の枝に5羽の鳥がいる。"
+    },
+    {
+      "exampleId": "intro-stop-walking",
+      "file": "assets/construction/derived/intro-stop-walking.webp",
+      "referenceImage": "assets/construction/level2-26.png",
+      "prompt": "星の髪飾りの女の子が、赤信号の横断歩道の手前で立ち止まっている。"
+    },
+    {
+      "exampleId": "intro-carry-my-bag",
+      "file": "assets/construction/derived/intro-carry-my-bag.webp",
+      "referenceImage": "assets/construction/pronoun-possessive-1.png",
+      "prompt": "話し手と同じ星の髪飾りの女の子が、自分の星印のかばんを手で運ぶ。"
+    },
+    {
+      "exampleId": "intro-hold-ball",
+      "file": "assets/construction/derived/intro-hold-ball.webp",
+      "referenceImage": "assets/construction/pronoun-subject-1.png",
+      "prompt": "星の髪飾りの女の子が赤いボールを持つ。枠の外にも同じ話し手がいる。"
+    },
+    {
+      "exampleId": "intro-hold-ball-plural",
+      "file": "assets/construction/derived/intro-hold-ball-plural.webp",
+      "referenceImage": "assets/construction/pronoun-subject-8.png",
+      "prompt": "男の子の前に二人の聞き手がいる。枠の中ではその二人が一緒に赤いボールを持つ。"
+    },
+    {
+      "exampleId": "intro-take-bus",
+      "file": "assets/construction/derived/intro-take-bus.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "星の髪飾りの女の子が停留所で青いバスに乗り込む。"
+    },
+    {
+      "exampleId": "intro-come-to",
+      "file": "assets/construction/build-come-2-rect.png",
+      "referenceImage": "assets/construction/build-come-2-rect.png",
+      "prompt": "彼はこの部屋に来ます。"
+    },
+    {
+      "exampleId": "intro-stay-at",
+      "file": "assets/construction/build-stay-1.png",
+      "referenceImage": "assets/construction/build-stay-1.png",
+      "prompt": "私はおばあちゃんの家に泊まります。"
+    },
+    {
+      "exampleId": "intro-live-near",
+      "file": "assets/construction/build-live-2-seaside-home.png",
+      "referenceImage": "assets/construction/build-live-2-seaside-home.png",
+      "prompt": "彼は海の近くに住んでいます。"
+    },
+    {
+      "exampleId": "intro-soccer-with-friends",
+      "file": "assets/construction/build-play-1.png",
+      "referenceImage": "assets/construction/build-play-1.png",
+      "prompt": "あなたは友だちとサッカーをします。"
+    },
+    {
+      "exampleId": "intro-cards-with-friends",
+      "file": "assets/construction/build-play-3.png",
+      "referenceImage": "assets/construction/build-play-3.png",
+      "prompt": "同じトランプの場面を共用。左の紫の服の子が一枚出し、右の友だち二人は手札を持って待つ。人物の配置と動作で主語を示す。"
+    },
+    {
+      "exampleId": "intro-sing-with",
+      "file": "assets/construction/derived/intro-sing-with.webp",
+      "referenceImage": "assets/construction/derived/level3-q-can-teach-2.webp",
+      "prompt": "星の髪飾りの女の子と紫の服の友だちが、楽譜を見て一緒に歌っている。"
+    },
+    {
+      "exampleId": "intro-cook-with",
+      "file": "assets/construction/build-cook-1.png",
+      "referenceImage": "assets/construction/build-cook-1.png",
+      "prompt": "彼女はお父さんとカレーを作ります。"
+    },
+    {
+      "exampleId": "intro-bake-with",
+      "file": "assets/construction/build-bake-2.png",
+      "referenceImage": "assets/construction/build-bake-2.png",
+      "prompt": "私はお母さんとクッキーを焼きます。"
+    },
+    {
+      "exampleId": "intro-share-with",
+      "file": "assets/construction/build-share-2.png",
+      "referenceImage": "assets/construction/build-share-2.png",
+      "prompt": "彼は友だちと色鉛筆を分け合います。"
+    },
+    {
+      "exampleId": "intro-fix-with",
+      "file": "assets/construction/build-fix-1.png",
+      "referenceImage": "assets/construction/build-fix-1.png",
+      "prompt": "私たちはお父さんとおもちゃの車を直します。"
+    },
+    {
+      "exampleId": "intro-buy-with",
+      "file": "assets/construction/build-buy-1.png",
+      "referenceImage": "assets/construction/build-buy-1.png",
+      "prompt": "彼女はお母さんとノートを買います。"
+    },
+    {
+      "exampleId": "intro-lift-together",
+      "file": "assets/construction/build-lift-2.png",
+      "referenceImage": "assets/construction/build-lift-2.png",
+      "prompt": "私たちはいっしょにかばんを持ち上げます。"
+    },
+    {
+      "exampleId": "intro-start-alone",
+      "file": "assets/construction/build-start-3.png",
+      "referenceImage": "assets/construction/build-start-3.png",
+      "prompt": "私はひとりでパズルを始めます。"
+    },
+    {
+      "exampleId": "intro-school-by-bus",
+      "file": "assets/construction/derived/intro-school-by-bus.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "source": "assets/character-materials/original-scenes/bus-approaching-school.webp",
+      "prompt": "Edit the first reference, the square event illustration in a Japanese children's English workbook for 'You go to school by bus.' The second reference is for the SAME girl's recognizable outfit and her blue-and-white bus. Repaint this as ONE exterior, full-bleed square watercolor and colored-pencil picture. The child must be travelling TOWARD school. Set the camera on the near side of an approach driveway, just behind the passing bus, so its visible side recedes from the LEFT foreground toward its RIGHT-facing nose. The big blue-and-white bus is on the LEFT, still on the approach. Show the rear closest to us at the lower left, a visible rear wheel, a row of side windows, and the FRONT passenger door and right-facing nose further RIGHT; its nose points directly into an OPEN school gateway AHEAD at the upper right. Its back is farther from the school than its front is. Beyond the open gate at the END of that lane is a prominent recognizable Japanese elementary SCHOOL entrance and several rows of classroom windows. Reserve the right third for the open gate and school, clear of the bus. The bus has not yet reached the gate. The edges of the gently curving driveway visually connect the front of the vehicle to the gate. In the big nearest passenger window of the bus, show the ONE featured child: the elementary-school girl from the references with short chestnut bob, clearly visible yellow star hair clip and coral cardigan, visibly seated INSIDE the bus, seen in side profile FACING RIGHT towards the entrance. She is big enough to recognize at 250 px. Keep the glass clear, the window frames away from her face. A pupil with a backpack may be small in the distance walking into the school, with their back to the viewer. Friendly daylight, uncluttered warm illustration, modest Japanese school grounds. Distinct locations in this single continuous scene: passenger on the left, destination still ahead on the right. No view of a school through the SIDE windows, no school behind the vehicle, no home or intervening intersection. No boarding or getting off, no girl walking outside the bus, no competing action, no other large figures. No lettering, bus labels, signs, numerals, arrows, maps, time symbols, clocks, captions, frames, speech bubbles or narrator. Paint only this square panel at full bleed, matching the existing characters and children's-book style."
+    },
+    {
+      "exampleId": "intro-open-with-key",
+      "file": "assets/construction/derived/intro-open-with-key.webp",
+      "referenceImage": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "男の子が箱に差し込んだ鍵を回し、ふたを開けている。"
+    },
+    {
+      "exampleId": "intro-make-by-folding",
+      "file": "assets/construction/build-make-1.png",
+      "referenceImage": "assets/construction/build-make-1.png",
+      "prompt": "彼女は紙を折ってぼうしを作ります。"
+    },
+    {
+      "exampleId": "intro-keep-in",
+      "file": "assets/construction/build-keep-2.png",
+      "referenceImage": "assets/construction/build-keep-2.png",
+      "prompt": "彼らは小さな箱に石をしまっておきます。"
+    },
+    {
+      "exampleId": "intro-listen-birds",
+      "file": "assets/construction/build-listen-3.png",
+      "referenceImage": "assets/construction/build-listen-3.png",
+      "prompt": "あなたは鳥がさえずっているのを聞きます。"
+    },
+    {
+      "exampleId": "intro-hear-birds",
+      "file": "assets/construction/build-hear-1.png",
+      "referenceImage": "assets/construction/build-hear-1.png",
+      "prompt": "私たちには鳥がさえずっているのが聞こえます。"
+    },
+    {
+      "exampleId": "intro-save-for",
+      "file": "assets/construction/build-save-1.png",
+      "referenceImage": "assets/construction/build-save-1.png",
+      "prompt": "彼は新しい本を買うためにおこづかいをためます。"
+    },
+    {
+      "exampleId": "intro-turn-to",
+      "file": "assets/construction/build-turn-2.png",
+      "referenceImage": "assets/construction/build-turn-2.png",
+      "prompt": "彼は部屋に入るためにドアのつまみを回します。"
+    },
+    {
+      "exampleId": "intro-lift-to",
+      "file": "assets/construction/build-lift-3.png",
+      "referenceImage": "assets/construction/build-lift-3.png",
+      "prompt": "彼らはおもちゃを取り出すためにふたを持ち上げます。"
+    },
+    {
+      "exampleId": "intro-like-you",
+      "file": "assets/construction/level3-01-strawberry-hearts.png",
+      "referenceImage": "assets/construction/level3-01-strawberry-hearts.png",
+      "prompt": "話し手の男の子の前にいる女の子が、枠の中でいちごをうれしそうに見つめる。"
+    },
+    {
+      "exampleId": "intro-help-you",
+      "file": "assets/construction/derived/intro-help-you.webp",
+      "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
+      "prompt": "青い服の話し手が、何冊も本を抱えた聞き手の女の子に手を差し出す。"
     }
   ],
   "sceneAtlases": {
@@ -17021,6 +18350,9 @@
     },
     "spell-answer-play": {
       "file": "assets/character-materials/original-scenes/spell-answer-play.png",
+      "cellPrompts": {
+        "9": "Use case: illustration-story. Edit the attached square card-game illustration for a Japanese children's English workbook. It must read at 250 pixels as 'She plays a card game with friends.' Keep exactly the same three children, their hairstyles and clothes, warm home setting and watercolor with colored-pencil outlines. CHANGE the seating and the moment of play. On the LEFT, seated alone at the left end of a small wooden table, the lavender-shirt girl with the high dark ponytail is the clear, active subject. Show her in a readable three-quarter/profile view facing RIGHT. Her head is centered approximately one quarter of the way across, with a small area of unobstructed background just above her head for the workbook's own pointer. She holds a small fan of playing cards close to her chest in one hand; with the other hand she lowers one face-up card with a red heart pip onto the middle of the table. Keep her two forearms distinct and naturally attached. On the RIGHT HALF sit BOTH other children NEXT TO EACH OTHER on the same side of the table, the bob-haired girl with a yellow star hairclip and coral cardigan and the tousled brown-haired boy in a blue hoodie. Both of their heads are clearly to the right of center. They face slightly LEFT toward the purple girl. Both hold a small hand of cards close to themselves, watching her turn without reaching into the middle. The tabletop and her move connect the left player to the right pair. All faces, the separate hands of cards, and her played card should fit and read clearly inside a single square. A warm simple home living room with a lightly suggested sofa or curtain. Readable traditional playing cards with red patterned backs, simple suit pips without writing. No printed letters, numbers, arrows, pointer, border, UI or outer narrator; the workbook already supplies its narrator, frame and pointer. No extra children or arms, no board game, money, toys or other activities. One full-bleed square painted inset only."
+      },
       "prompt": "One square 3 by 3 contact sheet of nine independent Japanese children's book watercolor illustrations, exactly equally sized square cells aligned to thirds, thin white dividers. Each composition stays in its own cell with safe margins. Warm detailed hand-drawn scenes for a wordless elementary English app. Draw only the people involved in the event, not an outside narrator. No speech bubbles, labels, written letters, numbers, subtitles, watermarks, or frame ornaments. Character identities: R is the coral-cardigan girl with brown bob, yellow star barrette, white shirt and teal skirt; L is a lavender-shirt girl with dark ponytail; B is a short brown-haired boy in blue hoodie; G is a boy in green sweater with dark hair; T is a friendly little green toy robot. Clothes and hair distinguish the roles. Each scene readable at small size. Row-major cell assignments, never put the descriptions on the art:\n1. B sits at a SCHOOL desk, carefully placing three small alphabet tiles next to a large clearly drawn CAT on a vocabulary picture card. Tilt tiles so faces are oblique without readable letters. Distinct pet cat icon.\n2. L at a SCHOOL desk similarly arranging tiles in a row with a clear floppy-eared DOG picture card visible, NOT a cat. Tilt tiles so faces are oblique without readable letters.\n3. T, a friendly green toy robot at a SCHOOL desk, arranging tiles with a large clearly drawn small BIRD perched on a twig on his vocabulary picture card. Four tiles. No readable letters.\n4. At school, R and L respond to a female teacher's question. Teacher in foreground with open question gesture, R and L face her with hands raised, one speaks. Exactly two responding girls plus adult teacher.\n5. At school, L and G answer a simple question together. Both facing a teacher who holds up two red apples on a plain picture card; L and G smile and each show two fingers clearly, exactly two responding children and teacher.\n6. At school, R writing her answer beside ONLY the final empty square on a worksheet; above it three completed squares with small tick marks, hand at the bottom, blank writing area. Her eyes clearly on the very last problem. No readable letters.\n7. R playing soccer WITH two friends in a sunny park. A black and white soccer ball at her foot and a small goal, wide view, all three run together. No soccer uniforms needed.\n8. B plays hide-and-seek with friends in park. B covers eyes with both hands and faces trunk of big tree, two friends partly hiding behind a hedge and a bench. Game obvious. No soccer.\n9. L playing a CARD GAME with two friends at home. All three hold standard playing cards visibly and there is a small card pile, seated around living-room table. No board, no poker chips."
     },
     "sing-dance-watch": {
@@ -17085,6 +18417,9 @@
     },
     "visit-invite-join": {
       "file": "assets/character-materials/original-scenes/visit-invite-join.png",
+      "cellPrompts": {
+        "8": "Use case: illustration-story, educational picture edit. Input is the old painted square from the English drill. Recompose this as ONE square, edge-to-edge warm watercolor and colored-pencil illustration for the sentence 'We join the team.' The sentence must be readable from the scene at 250 px. Keep the identities of the two girls in the reference, clothing colors, elementary-school age, yellow star clip and art style. On the LEFT HALF place both girls side by side as an unmistakable pair of NEW members: girl with short chestnut bob, large yellow star hair clip, coral-red cardigan and teal skirt on the far left; her equal-sized friend with dark high ponytail, lavender clothes, immediately next to her to the right but still LEFT OF CENTER. Both girls are seen in three-quarter view facing RIGHT, both smiling and taking the same step into the team area. Give EACH girl her OWN clearly visible blue soccer jersey with a broad white chest band, each holding her own jersey to her own chest with both hands, as if trying it on. Their everyday clothes and both complete small jerseys must be distinguishable at thumbnail size. Exactly TWO jerseys held separately by the two girls. No arms or clothing overlapping from one girl to the other. A strip of visible floor separates the pair from the RIGHT THIRD. On the right, two existing teammates, visibly WEARING the exact same blue kit with the white chest band, are already in the school gym club area. One teammate smiles back with an open, welcoming EMPTY hand towards the incoming pair, the second stands slightly behind. No one passes an object. The two new girls are the largest, equally important figures, visibly together on the left, the team is their destination on the right. Simple gym entrance, polished floor and high school-gym windows with one soccer ball resting by the established team's bench. Room to show two feet moving right, hands anatomically natural. NO roster board, portraits, signing, desk, jersey pile, coach, playing game, trophies, ribbon or unrelated activity. No written text, letters, jersey numerals, arrows, calendars, diagram, border, additional panels, speech bubbles or outside narrator. Paint JUST the square scene, ready to fit inside the workbook's existing speech bubble."
+      },
       "prompt": "Exactly nine independent high-quality Japanese watercolor children's picture-book vignettes, one square contact sheet of three equally sized columns and rows with thin white dividing lines at exact thirds. Every vignette stays inside its cell with safe margins. Warm colors, gentle brown pencil outlines, unmistakable action, clear faces, hands and objects. Events only; no external narrator, speech balloons, calendar, printed lettering, numbers, or panel labels. Character shorthand for prompt only: R = chestnut bobbed girl with yellow star clip, coral cardigan and teal skirt; L = dark ponytail girl with purple hair tie and lavender shirt; B = tousled chestnut-haired boy in blue hoodie; G = dark-haired boy in green sweater; T = small friendly green toy robot. Row-major order exactly as listed:\n1. R and L visit their smiling silver-haired GRANDMOTHER at her front door. Grandma welcomes both girls inside, both stand at doorstep carrying a small gift bag.\n2. L and G visit their cousin B at his house. B opens door and welcomes the two visitors, exactly three happy children, L and G just outside, B inside, residential porch.\n3. R visits her friend L at L's house, R on doorstep with a small tote, L opens the door and smiles. Only the two girls.\n4. R invites her friend L to her upcoming BIRTHDAY PARTY while at home. R hands L a folded invitation decorated with a clear colorful birthday-cake icon and balloons, L accepts, no text.\n5. B gives his cousin G an invitation to his own BIRTHDAY PARTY at home, B holds a folded invitation showing a birthday cake and candles, G receives it, no party actually occurring.\n6. L gives a birthday invitation to her neighbor R at L's doorway. Lavender girl hands the invitation with a prominent candle-cake drawing to the red girl, who stands at her neighboring doorstep or path. No text.\n7. B joins an ongoing schoolyard ball game by running toward a pair of already playing kids who wave him over, school building visible, game with one red playground ball.\n8. R and L join a school sports TEAM. They walk up to the group and the coach hands them matching colored sports bibs, a couple of students already wear the same bibs, school field and building.\n9. L and G join a school DANCE CLUB, approaching an ongoing dance rehearsal and copying a friendly group that welcomes both, gym windows and polished floor."
     },
     "teach-follow-like": {
@@ -17134,6 +18469,10 @@
     "shared-flower-gift": {
       "file": "assets/character-materials/original-scenes/shared-flower-gift.png",
       "prompt": "Create ONE square polished watercolor and colored-pencil illustration from a Japanese children's picture book. Three related school-age children in a cozy home, waist-up in a horizontal composition, hands and faces fully in frame. Left: smiling sister with chestnut bob, gold star barrette, coral cardigan. Right: smiling brother with chestnut tousled hair and blue hoodie. In the middle: their slightly younger sister, with lavender top and dark ponytail. The left sister and right brother TOGETHER present ONE SINGLE long-stemmed yellow sunflower to their younger sister. All three hands meet at different positions on that SAME one green stem; central lavender girl joyfully receives it. Exactly ONE flower head and ONE stem in entire image. Neither giver has a second flower. Clear identities, naturally posed hands, warm light, no extra people, text, outlines, captions, bubble, calendar or pictograms. Frame includes all three faces and the single flower at chest level."
+    },
+    "foundation-complements": {
+      "file": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "prompt": "Warm watercolor square 3-by-3 atlas with no captions or punctuation. Row 1: a healthy star-clip girl giving a thumbs-up; a child savoring delicious soup; a joyful soccer match. Row 2: a very large Great Dane next to a child on the same ground; the girl and a birthday cake with a clear top for ten countable candles; the girl boarding a blue bus. Row 3: the girl reaches school by bus; a boy opening a wooden chest with a key; a purple-haired girl longing for stickers."
     }
   },
   "icons": {

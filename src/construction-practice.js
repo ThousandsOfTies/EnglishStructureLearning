@@ -4,6 +4,7 @@ const Construction = (() => {
   const roles = ['S', 'support', 'predicate', 'P1', 'P2', 'place', 'time'];
   const basicSupportChoices = ['する', 'した', 'である', 'であった'];
   const advancedOptionalRoles = ['P1', 'P2', '場所', '時'];
+  const allOptionalRoles = ['疑問主部２', ...advancedOptionalRoles];
   const predicateSupportRoles = ['support', '助動詞', '助動詞＋否定', '否定', 'be', '疑問の支え'];
   const predicateRoles = new Set([...predicateSupportRoles, 'predicate', '述語', '述語の残り']);
   function isSupportRole(role) { return role === '頻度' || predicateSupportRoles.includes(role); }
@@ -14,22 +15,25 @@ const Construction = (() => {
     return subject > 0 && roles.slice(0, subject).some(role => role !== '頻度' && isSupportRole(role)) ? subject : -1;
   }
   function cardsFor(q) {
-    return q.level === 1
+    return q.practiceFormat === 'slots'
       ? roles.filter(r => q.slots[r].ja).map(r => ({ text: q.slots[r].ja, role: r, en: q.slots[r].en }))
       : q.blocks.map(([role, en, text]) => ({ text, role, en }));
   }
   function targetsFor(q) {
-    if (q.level === 1) return roles;
+    if (q.practiceFormat === 'slots') return roles;
     const targets = q.blocks.map((_, i) => String(i));
     if (q.review) return targets;
     const core = targets.filter(id => !advancedOptionalRoles.includes(targetRole(q, id)));
+    if (q.question && !core.some(id => targetRole(q, id) === '疑問主部２')) {
+      core.splice(1, 0, '疑問主部２');
+    }
     const optional = advancedOptionalRoles.map(role => targets.find(id => targetRole(q, id) === role) ?? role);
     return [...core, ...optional];
   }
   function targetRole(q, id) {
-    return q.level === 1 || advancedOptionalRoles.includes(id) ? id : q.blocks[Number(id)][0];
+    return q.practiceFormat === 'slots' || allOptionalRoles.includes(id) ? id : q.blocks[Number(id)][0];
   }
-  function expectedTarget(q, i) { return q.level === 1 ? cardsFor(q)[i].role : String(i); }
+  function expectedTarget(q, i) { return q.practiceFormat === 'slots' ? cardsFor(q)[i].role : String(i); }
   function wrongCardTargets(q, placements) {
     const expected = cardsFor(q).map((_, i) => expectedTarget(q, i));
     return targetsFor(q).filter(target => placements.indexOf(target) !== expected.indexOf(target));
@@ -43,11 +47,12 @@ const Construction = (() => {
   }
   const questionChoices = {
     whether: 'かどうか', what: 'なに（何）', who: 'だれ（誰）', where: 'どこ（何処）',
-    when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どうやって'
+    when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう'
   };
   const subjectChoices = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
+  const frequencyChoiceOrder = new Map(['いつも', 'たいてい', 'よく', 'ときどき'].map((label, rank) => [label, rank]));
   const preferredChoiceOrder = new Map([
-    ...basicSupportChoices, 'ことがある', ...Object.values(questionChoices),
+    ...basicSupportChoices, 'もっている', ...Object.values(questionChoices),
     ...subjectChoices, '彼女たち',
   ].map((label, index) => [label, index]));
   const japaneseOrder = new Intl.Collator('ja');
@@ -106,7 +111,7 @@ const Construction = (() => {
     頻度: ['よく たいてい'],
     predicate: [
       'あげる あげます あげている くれる くれます くれている',
-      '行く 行きます 向かっている 来る 来ます 来ている 来る途中 歩く 歩きます 歩いている 歩いて通る 歩いて通っている 遊びに行く 遊びに行きます 遊びに行っている',
+      '行く 行きます 向かっている 行った 来る 来ます 来ている 来る途中 歩く 歩きます 歩いている 歩いて通る 歩いて通っている 遊びに行く 遊びに行きます 遊びに行っている',
       '遊ぶ 遊んでいる 遊びに行く 遊びに行っている',
       '持つ 持ちます 持っている 運ぶ 運びます 運んでいる 持ってくる 持ってきます 持ってきている 持っていく 持ち上げる 持ち上げます 持ち上げている',
       '持つ 持ちます 持っている 使う 使います 使っている', '持つ 持ちます 持っている 読む 読みます 読んでいる',
@@ -125,13 +130,30 @@ const Construction = (() => {
       '見る 見ます 見ている 見かける 見かけます', '聞く 聞きます 聞いている 聞こえます',
       'かく かきます かいている 描く 描いている 書く 書きます 書いている 色をぬる 色をぬります 色をぬっている',
       'する します している たずねる たずねます たずねている', '止まる とまる',
+      'お手伝い係だった クラスの当番だった 生徒だった',
     ],
   };
+  // At the introductory level the action or state must be identifiable before
+  // a learner has selected an object. Kicking the ball can also be playing soccer.
+  overlappingPictureLabels.foundationPredicate = [
+    ...overlappingPictureLabels.predicate,
+    'プレーする 遊ぶ ける 走る 練習する', '弾く 練習する',
+    'お手伝い係 クラスの当番 生徒', 'つかれた様子 眠い 静か',
+    '身につける かぶる 着がえる',
+    '元気 うれしい 楽しい', '回す 開ける',
+  ];
   const pictureConflicts = {};
   for (const [role, groups] of Object.entries(overlappingPictureLabels)) {
     const conflicts = new Map();
     for (const group of groups) {
-      const labels = group.split(' ');
+      const labels = new Set(group.split(' '));
+      // A picture that fits both actions in the progressive also fits both participles.
+      if (role === 'predicate') {
+        for (const label of group.split(' ')) {
+          if (label.endsWith('ている')) labels.add(label.slice(0, -3) + 'た');
+          if (label.endsWith('でいる')) labels.add(label.slice(0, -3) + 'だ');
+        }
+      }
       for (const label of labels) {
         if (!conflicts.has(label)) conflicts.set(label, new Set());
         for (const other of labels) conflicts.get(label).add(other);
@@ -155,14 +177,15 @@ const Construction = (() => {
     return selected;
   }
   function choiceLabel(q, target, value) {
-    // A Which question keeps its full phrase on the answer card and as the
-    // selected value. The visible menu names the type of question consistently.
-    const block = q.level === 3 && q.blocks[Number(target)];
-    return q.question?.token === 'which' && block?.[0].startsWith('疑問主部＝') && value === block[2]
-      ? questionChoices.which : value;
+    if (target === 'predicate' && q.group === 'make' && q.frame === 'object-description') {
+      if (value === 'させる') return '〜な気持ちにする';
+      if (value === 'させている') return '〜な気持ちにしている';
+      if (value === 'させた') return '〜な気持ちにした';
+    }
+    return value;
   }
   function predicateForm(q, [category, english]) {
-    if (q.level === 1) {
+    if (q.practiceFormat === 'slots') {
       if (q.meaning === 'ongoing' || q.meaning === 'experience') return q.meaning;
       if (q.slots.support.en) return 'complement';
     } else {
@@ -181,7 +204,7 @@ const Construction = (() => {
     const nearby = new Set();
     const other = new Set();
     for (const item of data.examples) {
-      if (item.level !== q.level && !(q.level === 3 && item.level === 2)) continue;
+      if (item.practiceFormat !== q.practiceFormat && !(q.practiceFormat === 'ordered' && item.practiceFormat === 'modifiers')) continue;
       const pool = item.theme === q.theme ? nearby : other;
       for (const part of item.blocks) {
         const [role, , text] = part;
@@ -257,7 +280,7 @@ const Construction = (() => {
       '自分 自分たち 私 あなた 彼 彼女 それ 私たち あなたたち 彼ら',
       '小さな丘 木 はしご 階段',
       '綱 ロープ 線 小さな水たまり 落ちた枝',
-      '新しい本のためにおこづかい 自転車のためにおこづかい ゲームのためにおこづかい カメラのためにおこづかい',
+      'おこづかい シール ビー玉 貝がら',
       '毛布 やわらかい毛布 シャツ コート 靴下',
       '自分の部屋 机 窓 黒板',
       '新しいゲーム チーム ダンスクラブ ゲーム 合唱団',
@@ -269,6 +292,7 @@ const Construction = (() => {
       'ビー玉 松ぼっくり 貝がら 小さな石',
     ],
     P2: [
+      '新しい本のために 自転車のために ゲームのために カメラのために',
       'ひとりで いっしょに お父さんと お母さんと 友だちと お姉さんと',
       'さえずっている ほえている 泣いている 笑っている',
       '部屋に入るために おもちゃを取り出すために 本を取り出すために 猫を外に出すために',
@@ -302,6 +326,7 @@ const Construction = (() => {
       '夏に 春に 秋に 冬に', '雨の日に 雪の日に 晴れの日に 風の強い日に',
       '今 昨日 明日 先週 来週 今日 昨夜 去年',
       '毎日 週に一度 年に一度 週末に 毎朝',
+      '4月から けさから 昨日から 先週から',
       '放課後に 登校前に 授業中に お昼ごはんのときに 授業の終わりに',
       '夕食のあとに 夕食の前に 朝食のときに 昼食の前に お昼ごはんのときに 朝ごはんに',
       '朝に 夜に 放課後に お昼ごはんのときに',
@@ -309,6 +334,21 @@ const Construction = (() => {
       '私の誕生日に 運動会の日に 登校初日に 土曜日に',
       '彼女の両手がふさがっているときに 工作が終わったら 願いごとをするときに 授業の終わりに 夕食のあとに',
       '願いごとをしたときに 工作が終わったら 夕食のあとに 放課後に',
+    ],
+    疑問主部２: [
+      '種類の動物 種類の本 種類の音楽 種類のケーキ',
+      'くだもの 色 スポーツ 時刻',
+      '動物 歌 くだもの スポーツ',
+      '大きい 高い 重い 年をとった',
+      'たくさんの本 たくさんのシール たくさんの鳥 たくさんの花',
+      '女の子 男の子 先生 友だち',
+      '本 新聞 手紙 はがき',
+      '傘 かばん かご 赤い風船',
+      'バス 電車 タクシー 飛行機',
+      'ぼうし シャツ コート 靴下',
+      'コップ 小さなスプーン 箱 ボウル',
+      'ゲーム パズル クイズ カードゲーム',
+      '絵 地図 写真 カード',
     ],
   };
   // Some objects belong to several everyday categories. In a riding lesson,
@@ -356,6 +396,28 @@ const Construction = (() => {
     check: '時間割 自分のかばん 答え 買い物リスト',
   };
   const vocabularyByAnswer = {};
+  // Compare like subjects and complements when the picture gives a specific visual cue.
+  const foundationChoices = {
+    S: {
+      'The soccer game': 'サッカーの試合 野球の試合 バスケットボールの試合 テニスの試合',
+    },
+    predicate: {
+      fine: '元気 気分が悪い 眠い つかれた様子', fun: '楽しい 退屈 こわい 悲しい',
+      'ten years old': '6歳 8歳 10歳 12歳', mine: '私のもの あなたのもの 彼のもの 彼女のもの',
+      'your bag': 'あなたのかばん 私のかばん 彼のかばん 彼らのかばん',
+    },
+    P1: {
+      'five birds': '2羽の鳥 3羽の鳥 4羽の鳥 5羽の鳥',
+      'many books': '何冊もの本 何本もの鉛筆 何枚ものシール いくつものボール',
+      'many stickers': '何枚ものシール 何冊もの本 何本もの鉛筆 いくつものボール',
+    },
+    P2: {
+      'by bus': 'バスで 自転車で 電車で 歩いて',
+      'with a key': '鍵で はさみで 缶切りで ドライバーで',
+      'by folding paper': '紙を折って 紙を切って 紙をちぎって 紙を貼って',
+      together: 'いっしょに ひとりで 交代で 目を閉じて',
+    },
+  };
   for (const [role, rows] of Object.entries(pictureVocabulary)) {
     const byAnswer = new Map();
     for (const row of rows) {
@@ -365,11 +427,19 @@ const Construction = (() => {
     vocabularyByAnswer[role] = byAnswer;
   }
   function choiceCandidates(data, q, role) {
-    const block = q.level > 1 && q.blocks[Number(role)];
+    if (q.level === 1 && q.slots?.[role]) {
+      const { en, ja } = q.slots[role];
+      let words = foundationChoices[role]?.[en];
+      if (role === 'P2' && q.frame === 'object-companion' && en !== 'together') {
+        words = 'ひとりで お父さんと お母さんと 友だちと 先生と';
+      }
+      if (words) return [ja, ...distinctAlternatives(ja, words.split(' ')).slice(0, 3)];
+    }
+    const block = q.practiceFormat !== 'slots' && q.blocks[Number(role)];
     const objectRole = block ? block[0] : role;
     let scene;
-    if ((q.level === 1 || block) && (objectRole === 'P1' || objectRole === 'P2')) {
-      scene = q.level === 1 ? q : data.examples.find(item => item.id === q.derivedFrom);
+    if ((q.practiceFormat === 'slots' || block) && (objectRole === 'P1' || objectRole === 'P2')) {
+      scene = q.practiceFormat === 'slots' ? q : data.examples.find(item => item.id === q.derivedFrom);
       let choices = scene?.frame === 'recipient-thing' && recipientThingChoices[scene.group];
       if (!scene && q.blocks.some(([category, en]) => category === '述語' && ['give', 'gives', 'gave', 'giving'].includes(en))) {
         choices = recipientThingChoices.give;
@@ -393,8 +463,16 @@ const Construction = (() => {
     const menuRole = { 場所: 'place', 時: 'time' }[objectRole] ?? objectRole;
     const answer = block ? block[2] : q.slots?.[role]?.ja;
     if (scene?.group === 'pronouns-object' && menuRole === 'P1') return [...subjectChoices];
+    if (scene?.group === 'pronouns-reflexive' && menuRole === 'P1') {
+      return [answer, 'お父さん', 'お母さん', '先生'];
+    }
     if (!answer && (menuRole === 'P1' || menuRole === 'P2')) {
       return menuRole === 'P1' ? ['鉛筆', '定規', '消しゴム', '色鉛筆'] : ['本', 'ボール', '花', 'くまのぬいぐるみ'];
+    }
+    if (menuRole === '疑問主部２') {
+      if (!answer) return ['くだもの', '色', 'スポーツ', '時刻'];
+      const peers = vocabularyByAnswer['疑問主部２']?.get(answer);
+      if (peers) return [answer, ...distinctAlternatives(answer, peers).slice(0, 3)];
     }
     const related = vocabularyByAnswer[menuRole]?.get(answer);
     if (related) {
@@ -403,67 +481,81 @@ const Construction = (() => {
       const base = scene?.group === 'tense-pictures' ? data.examples.find(item => item.id === scene.contrastFamily) : null;
       const verb = base?.slots.predicate.en ?? scene?.group ?? q.blocks?.find(([r]) => r === '述語')?.[1];
       let preferred = menuRole === 'P1' ? objectsByVerb[verb] : null;
+      if (q.level === 1 && menuRole === 'P1' && verb === 'play' && answer === 'サッカー') preferred = 'サッカー 野球 テニス バスケットボール';
+      if (q.level === 1 && menuRole === 'P1' && verb === 'take' && answer === '傘') preferred = '傘 レインコート 長ぐつ ぼうし';
       if (menuRole === 'P1' && verb === 'mix' && answer === '絵の具') preferred = '絵の具 インク 染料 色砂';
       if (menuRole === 'P1' && verb === 'wait' && answer === 'バス') preferred = 'バス 電車 タクシー 飛行機';
       if (menuRole === 'P1' && verb === 'close' && answer !== '目') preferred = '窓 ドア 引き出し カーテン';
       if (menuRole === 'P1' && verb === 'listen' && answer === '鳥') preferred = '鳥 犬 猫 小さな虫';
       const labels = preferred ? [...preferred.split(' '), ...related] : related;
-      const alternatives = distinctAlternatives(answer, labels.filter(label => q.level === 1 || available.has(label)));
+      const alternatives = distinctAlternatives(answer, labels.filter(label => q.practiceFormat === 'slots' || available.has(label)));
       return [answer, ...pictureAlternatives(menuRole, answer, alternatives, 3)];
     }
     if (targetRole(q, role) === 'S') {
-      const subject = q.level === 1 ? q.slots.S.ja : block[2];
+      const subject = q.practiceFormat === 'slots' ? q.slots.S.ja : block[2];
       return subject && !subjectChoices.includes(subject) ? [...subjectChoices, subject] : [...subjectChoices];
     }
     if (block && (block[0] === '述語' || block[0] === '述語の残り')) {
       return advancedPredicateChoices(data, q, role, block);
     }
-    if (q.level === 3) {
+    if (q.practiceFormat === 'ordered') {
       const token = q.question?.token;
       const [category, english, correct] = block ?? [role];
       if (Object.hasOwn(questionChoices, token) && (category === 'question-marker' || category.startsWith('疑問主部＝'))) {
         return Object.values({ ...questionChoices, [token]: correct });
       }
+      if (q.level === 1 && q.unit === 'there' && category === 'be') return ['いる', 'ある'];
       if (category === 'support' || category === '疑問の支え' || category === 'be') {
         return [...new Set([...basicSupportChoices, correct])];
       }
       if (isSupportRole(category)) return advancedChoices(data, category, english, correct, q.id + role);
-      const candidates = data.examples.filter(item => item.level === 3)
+      const candidates = data.examples.filter(item => item.practiceFormat === 'ordered')
         .flatMap(item => item.blocks.filter(([role]) => role === category)
           .map(([, , text]) => text));
       const others = distinctAlternatives(correct, [...candidates, ...Object.values(data.level2Choices[category] ?? {})]);
       const alternatives = pictureAlternatives(category, correct, rotateChoices(others, q.id + role), correct ? 3 : 4);
       return [correct, ...alternatives].filter(Boolean);
     }
-    if (q.level === 2) {
+    if (q.practiceFormat === 'modifiers') {
       const [category, english, correct] = block ?? [role];
       return advancedChoices(data, category, english, correct, q.id + role);
     }
     if (role === 'support') {
-      return q.group === 'tense-pictures' ? [...basicSupportChoices, 'ことがある'] : [...basicSupportChoices];
+      if (q.level === 1) return ['する', 'である'];
+      const hasPerfect = data.examples.some(item => item.contrastFamily === q.contrastFamily && item.meaning === 'experience');
+      return hasPerfect ? [...basicSupportChoices, 'もっている'] : [...basicSupportChoices];
     }
     const form = role === 'predicate'
       ? predicateForm(q, ['predicate', q.slots.predicate.en]) : null;
-    const candidates = [...data.examples.filter(item => item.level === 1 && item.group === q.group),
-      ...data.examples.filter(item => item.level === 1 && item.theme === q.theme),
-      ...data.examples.filter(item => item.level === 1)];
+    const pool = data.examples.filter(item => item.practiceFormat === 'slots' && item.level === q.level);
+    const candidates = [...pool.filter(item => item.group === q.group),
+      ...pool.filter(item => item.theme === q.theme),
+      ...pool];
     const correct = q.slots[role].ja;
     const labels = candidates.filter(item => {
       const slot = item.slots[role];
+      if (role === 'predicate' && q.group === 'make' && item.group === 'make') return false;
       if (q.group === 'tense-pictures' && slot.en === q.slots[role].en) return false;
       return !form || predicateForm(item, [role, slot.en]) === form;
     }).map(item => item.slots[role].ja);
     const ordered = distinctAlternatives(correct, labels);
-    const alternatives = pictureAlternatives(role, correct, ordered, 3);
+    const pictureRole = q.level === 1 && role === 'predicate' ? 'foundationPredicate' : role;
+    const alternatives = pictureAlternatives(pictureRole, correct, ordered, 3);
     return [correct, ...alternatives].filter(Boolean);
   }
   function choicesFor(data, q, role) {
+    const block = q.blocks?.[role];
+    if (q.practiceFormat !== 'slots' && block?.[0] === '助動詞') {
+      return Object.entries(data.level2Choices['助動詞']).map(([word, label]) =>
+        word === block[1].toLowerCase() ? block[2] : label);
+    }
     // Order by the displayed labels, including the shared label for Which questions.
+    const order = block?.[0] === '頻度' ? frequencyChoiceOrder : preferredChoiceOrder;
     return choiceCandidates(data, q, role).sort((a, b) => {
       const left = choiceLabel(q, role, a);
       const right = choiceLabel(q, role, b);
-      const last = preferredChoiceOrder.size;
-      const rank = (preferredChoiceOrder.get(left) ?? last) - (preferredChoiceOrder.get(right) ?? last);
+      const last = order.size;
+      const rank = (order.get(left) ?? last) - (order.get(right) ?? last);
       return rank || japaneseOrder.compare(left, right) || (left < right ? -1 : Number(left > right));
     });
   }
@@ -471,20 +563,20 @@ const Construction = (() => {
     return targetsFor(q).every(role => choiceMatches(q, choices, role));
   }
   function choiceMatches(q, choices, role) {
-    if (q.level !== 1 && advancedOptionalRoles.includes(role)) return !choices[role];
-    if (q.level !== 1) return choices[role] === q.blocks[Number(role)][2];
+    if (q.practiceFormat !== 'slots' && allOptionalRoles.includes(role)) return !choices[role];
+    if (q.practiceFormat !== 'slots') return choices[role] === q.blocks[Number(role)][2];
     if (['support', 'P1', 'P2', 'place', 'time'].includes(role) && !q.slots[role].ja) return !choices[role];
     return Object.hasOwn(choices, role) && choices[role] === q.slots[role].ja;
   }
   function enabledTargets(q, filled) {
-    const targets = targetsFor(q).filter(id => q.level === 1 ? q.slots[id].ja : !advancedOptionalRoles.includes(id));
-    if (q.level === 3) {
+    const targets = targetsFor(q).filter(id => q.practiceFormat === 'slots' ? q.slots[id].ja : !allOptionalRoles.includes(id));
+    if (q.practiceFormat === 'ordered') {
       const firstEmpty = targets.findIndex(id => !filled.includes(id));
       return firstEmpty < 0 ? targets : targets.slice(0, firstEmpty + 1);
     }
     const opening = targets.filter(id => targetRole(q, id) === 'S');
     if (opening.some(id => !filled.includes(id))) return opening;
-    if (q.level === 2) {
+    if (q.practiceFormat === 'modifiers') {
       const support = targets.filter(id => isSupportRole(targetRole(q, id)));
       const firstEmpty = support.findIndex(id => !filled.includes(id));
       if (support.length > 1 && firstEmpty >= 0) {
@@ -493,7 +585,7 @@ const Construction = (() => {
     }
     const predicates = targets.filter(id => {
       const role = targetRole(q, id);
-      return predicateRoles.has(role) || (q.level === 2 && role === '頻度');
+      return predicateRoles.has(role) || (q.practiceFormat === 'modifiers' && role === '頻度');
     });
     const missingPredicate = predicates.some(id => !filled.includes(id));
     return missingPredicate ? [...opening, ...predicates] : targets;
@@ -510,16 +602,32 @@ const Construction = (() => {
     const term = filters.search.trim().toLowerCase();
     const levels = filters.levels ?? [filters.level];
     return data.examples.filter(q => levels.includes(q.level) &&
-      (q.level !== 1 || filters.group === 'all' || q.group === filters.group) &&
+      (q.level > 2 || filters.group === 'all' || q.group === filters.group) &&
       (!term || [q.ja, q.en, q.focus || '', q.id].some(s => s.toLowerCase().includes(term))));
   }
   function sceneExamples(visible, theme) {
     return theme === 'all' ? visible : visible.filter(q => q.theme === theme);
   }
   function practiceSets(lessons) {
-    const count = Math.ceil(lessons.length / 10);
-    return Array.from({ length: count }, (_, index) =>
-      lessons.slice(Math.ceil(index * lessons.length / count), Math.ceil((index + 1) * lessons.length / count)));
+    const sets = [];
+    let start = 0;
+    while (start < lessons.length) {
+      const offset = start, remaining = lessons.length - offset;
+      const count = Math.ceil(remaining / 10);
+      for (let i = 1; i <= count; i++) {
+        const end = offset + Math.ceil(i * remaining / count);
+        const past = lessons[end - 1], next = lessons[end];
+        if (past.meaning === 'past' && next?.meaning === 'experience' && past.contrastFamily === next.contrastFamily) {
+          // Keep both in the next set, then rebalance the remaining sets.
+          sets.push(lessons.slice(start, end - 1));
+          start = end - 1;
+          break;
+        }
+        sets.push(lessons.slice(start, end));
+        start = end;
+      }
+    }
+    return sets;
   }
   function practiceCourse(data, filters) {
     const visible = visibleExamples(data, filters);
@@ -537,17 +645,27 @@ const Construction = (() => {
   }
   function englishReview(q) {
     return {
-      id: q.id + '-english', level: 3, review: true,
+      id: q.id + '-english', level: q.level, practiceFormat: 'ordered', review: true,
       blocks: cardsFor(q).filter(card => card.en).map(card => [card.role, card.en, card.en])
     };
   }
+  function migrateProgress(data, saved) {
+    if (saved?.version !== 1) return saved;
+    const shift = values => [1, 2, 3].filter(id => values.includes(id)).map(id => id + 1);
+    const levels = shift(Array.isArray(saved.levels) ? saved.levels : [saved.level ?? 1]);
+    const current = data.examples.find(q => q.id === saved.current);
+    if (levels.includes(4) && current?.unit === 'there' && !levels.includes(current.level)) levels.push(current.level);
+    return { ...saved, version: 2, levels, level: levels[0],
+      seenGuides: shift(Array.isArray(saved.seenGuides) ? saved.seenGuides : []) };
+  }
   function restore(data, saved) {
+    saved = migrateProgress(data, saved);
     const ids = new Set(data.examples.map(q => q.id));
     const initial = { current: data.examples[0].id, completed: [], seenGuides: [], level: 1, group: 'go', search: '', mode: 'cards' };
-    if (!saved || saved.version !== 1) return initial;
+    if (!saved || saved.version !== 2) return initial;
     initial.completed = [...new Set(Array.isArray(saved.completed) ? saved.completed.filter(id => ids.has(id)) : [])];
     if (Array.isArray(saved.seenGuides)) initial.seenGuides = data.levels.map(level => level.id).filter(id => saved.seenGuides.includes(id));
-    if ([1, 2, 3].includes(saved.level)) initial.level = saved.level;
+    if (data.levels.some(level => level.id === saved.level)) initial.level = saved.level;
     if (saved.mode === 'select') initial.mode = 'select';
     if (saved.group === 'all' || data.groups.some(g => g.key === saved.group)) initial.group = saved.group;
     if (typeof saved.search === 'string') initial.search = saved.search.slice(0, 200);
@@ -580,6 +698,6 @@ const Construction = (() => {
     if (indices.length > 1 && indices.every((value, i) => value === i)) indices.push(indices.shift());
     return indices;
   }
-  return { roles, cardsFor, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, restore, shuffledIndices, navigationIndex };
+  return { roles, cardsFor, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, migrateProgress, restore, shuffledIndices, navigationIndex };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = Construction;

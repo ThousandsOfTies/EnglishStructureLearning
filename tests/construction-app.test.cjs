@@ -68,13 +68,18 @@ test('cards keep the relation expressed inside each English phrase and drop Japa
   }
 });
 
-test('all subject menus share the basic pronouns and include the subject of the sentence', () => {
+test('the match subject is chosen among sporting events and other lessons retain their subject menus', () => {
   for (const q of data.examples) {
     for (const target of app.targetsFor(q).filter(id => app.targetRole(q, id) === 'S')) {
-      const correct = q.level === 1 ? q.slots.S.ja : q.blocks[Number(target)][2];
-      const expected = basicSubjects.includes(correct) ? basicSubjects : [...basicSubjects, correct];
-      assert.deepEqual(app.choicesFor(data, q, target), expected, q.id);
-      for (const subject of expected) {
+      const correct = q.practiceFormat === 'slots' ? q.slots.S.ja : q.blocks[Number(target)][2];
+      const offered = app.choicesFor(data, q, target);
+      if (q.id === 'intro-game-fun') {
+        assert.deepEqual(new Set(offered), new Set(['サッカーの試合', '野球の試合', 'バスケットボールの試合', 'テニスの試合']));
+      } else {
+        const expected = basicSubjects.includes(correct) ? basicSubjects : [...basicSubjects, correct];
+        assert.deepEqual(offered, expected, q.id);
+      }
+      for (const subject of offered) {
         assert.equal(app.choiceMatches(q, { [target]: subject }, target), subject === correct, q.id);
       }
     }
@@ -106,13 +111,18 @@ test('place menus retain the correct location and avoid visually overlapping cho
 
 test('picture menus compare recipients, information, purposes and clock times with their peers', () => {
   for (const q of data.examples) {
-    const scene = q.level === 1 ? q : get(q.derivedFrom);
+    const scene = q.practiceFormat === 'slots' ? q : get(q.derivedFrom);
     for (const [index, card] of app.cardsFor(q).entries()) {
       let peers;
       if (card.role === 'P1' && ['tell', 'ask', 'teach'].includes(scene?.group)) {
         peers = '私 彼 彼女 あなた お母さん お父さん 友だち おじいちゃん おばあちゃん 先生 新しいクラスメート';
       } else if (card.role === 'P2' && ['tell', 'ask'].includes(scene?.group)) {
         peers = '予定 答え 時刻 質問 名前 値段 住所 日付';
+      } else if (scene?.group === 'save' && card.role === 'P1') {
+        assert.equal(card.text, 'おこづかい', q.id);
+        peers = 'おこづかい シール ビー玉 貝がら';
+      } else if (scene?.group === 'save' && card.role === 'P2') {
+        peers = '新しい本のために 自転車のために ゲームのために カメラのために';
       } else if (card.role === 'P2' && card.text.endsWith('ために')) {
         peers = '部屋に入るために おもちゃを取り出すために 本を取り出すために 猫を外に出すために';
       } else if (['time', '時'].includes(card.role) && /^\d+時に$/.test(card.text)) {
@@ -193,7 +203,7 @@ test('level two unlocks by grammatical role and relocks after clearing a prerequ
 });
 
 test('level three starts with the first spoken block and unlocks the rest in English order', () => {
-  const q3 = data.examples.filter(q => q.level === 3);
+  const q3 = data.examples.filter(q => q.practiceFormat === 'ordered');
   for (const q of q3) {
     const targets = app.targetsFor(q);
     const required = q.blocks.map((_, index) => app.expectedTarget(q, index));
@@ -209,14 +219,16 @@ test('level three starts with the first spoken block and unlocks the rest in Eng
     } else if (q.question.target === 'S') {
       assert.equal(roles[0], '疑問主部＝S', q.id);
       assert.ok(!roles.includes('S') && !roles.includes('疑問の支え'), q.id);
-      assert.ok(app.isSupportRole(roles[1]), q.id);
+      assert.equal(roles[1], '疑問主部２', q.id);
+      assert.ok(app.isSupportRole(roles[2]), q.id);
       // Who keeps the statement order: supports (and いつも) first, then the predicate.
-      assert.equal(roles.find((role, i) => i > 0 && !app.isSupportRole(role)), '述語', q.id);
+      assert.equal(roles.find((role, i) => i > 1 && !app.isSupportRole(role)), '述語', q.id);
     } else {
       if (q.question.spoken) assert.match(roles[0], /^疑問主部＝/u, q.id);
       else assert.equal(roles[0], 'question-marker', q.id);
-      assert.ok(app.isSupportRole(roles[1]), q.id);
-      assert.equal(roles[2], 'S', q.id);
+      assert.equal(roles[1], '疑問主部２', q.id);
+      assert.ok(app.isSupportRole(roles[2]), q.id);
+      assert.equal(roles[3], 'S', q.id);
     }
   }
 });
@@ -241,7 +253,7 @@ test('questions leave the seat of the moved support right after the subject', ()
   for (const q of data.examples) {
     const order = roles(q);
     const seat = app.seatAfter(order);
-    if (q.level === 3 && q.question && q.question.target !== 'S') {
+    if (q.practiceFormat === 'ordered' && q.question && q.question.target !== 'S') {
       assert.equal(order[seat], 'S', q.id);
       assert.ok(app.isSupportRole(order[seat - 1]), q.id);
     } else {
@@ -252,7 +264,7 @@ test('questions leave the seat of the moved support right after the subject', ()
 });
 
 test('level three questions with two supports move only the first one', () => {
-  const twoSupports = data.examples.filter(q => q.level === 3 &&
+  const twoSupports = data.examples.filter(q => q.practiceFormat === 'ordered' &&
     q.blocks.filter(([role, en]) => en && ['助動詞', 'be'].includes(role)).length === 2);
   assert.equal(twoSupports.length, 10);
   assert.deepEqual(new Set(twoSupports.map(q => q.question.token)), new Set(['whether', 'why', 'where', 'when', 'who']));
@@ -300,7 +312,7 @@ test('level two simple frequency sentences require silent support before the mod
 });
 
 test('list practice accepts untouched unused slots while requiring every filled slot', () => {
-  for (const q of data.examples.filter(q => q.level === 1)) {
+  for (const q of data.examples.filter(q => q.practiceFormat === 'slots')) {
     const picks = {};
     assert.equal(app.choicesCorrect(q, picks), false, q.id);
     for (const role of app.roles) {
@@ -336,13 +348,12 @@ test('the level one action support is required in Japanese and silent in English
   }
 });
 
-test('level one past actions keep their Japanese predicate and use the natural English past form', () => {
-  for (const q of data.examples.filter(q => q.level === 1 && q.meaning === 'past' && !q.slots.support.en)) {
+test('level two past actions keep their Japanese predicate and use the natural English past form', () => {
+  for (const q of data.examples.filter(q => q.practiceFormat === 'slots' && q.meaning === 'past' && !q.slots.support.en)) {
     assert.deepEqual(q.slots.support, { ja: 'した', en: '' }, q.id);
     const expectedPredicate = get(q.contrastFamily).slots.predicate.ja;
     assert.equal(q.slots.predicate.ja, expectedPredicate, q.id);
-    const support = q.group === 'tense-pictures' ? ['する', 'した', 'である', 'であった', 'ことがある'] : ['する', 'した', 'である', 'であった'];
-    assert.deepEqual(app.choicesFor(data, q, 'support'), support, q.id);
+    assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した', 'である', 'であった', 'もっている'], q.id);
   }
   const q = get('build-eat-1-past');
   assert.deepEqual(q.slots.predicate, { ja: '食べる', en: 'ate' });
@@ -350,21 +361,30 @@ test('level one past actions keep their Japanese predicate and use the natural E
   assert.equal(get('build-be-noun-1-past').slots.support.en, 'was');
 });
 
-test('level one experience puts have in the support slot like be in the progressive', () => {
-  const experiences = data.examples.filter(q => q.level === 1 && q.meaning === 'experience');
-  assert.equal(experiences.length, 10);
+test('level two present perfect grades have or has plus the participle in both modes', () => {
+  const experiences = data.examples.filter(q => q.practiceFormat === 'slots' && q.meaning === 'experience');
+  assert.equal(experiences.length, 286);
   for (const q of experiences) {
-    assert.deepEqual(q.slots.support, { ja: 'ことがある', en: 'have' }, q.id);
+    const auxiliary = ['He', 'She', 'It'].includes(q.slots.S.en) ? 'has' : 'have';
+    assert.deepEqual(q.slots.support, { ja: 'もっている', en: auxiliary }, q.id);
     assert.doesNotMatch(q.slots.predicate.ja, /ことがある$/u, q.id);
-    assert.doesNotMatch(q.slots.predicate.en, /^have /, q.id);
-    assert.ok(app.choicesFor(data, q, 'support').includes('ことがある'), q.id);
+    assert.doesNotMatch(q.slots.predicate.en, /^(?:have|has) /, q.id);
+    assert.ok(app.choicesFor(data, q, 'support').includes('もっている'), q.id);
+    const cards = app.cardsFor(q);
+    assert.ok(app.isCorrect(q, cards.map((_, i) => app.expectedTarget(q, i))), q.id);
+    assert.equal(cards.map(c => c.en).filter(Boolean).join(' ') + '.', q.en, q.id);
+    const picks = Object.fromEntries(cards.map(card => [card.role, card.text]));
+    assert.ok(app.choicesCorrect(q, picks), q.id);
+    assert.equal(app.choicesCorrect(q, { ...picks, support: 'した' }), false, q.id);
   }
   const q = get('tense-bicycle-experience');
   assert.deepEqual(q.slots.predicate, { ja: '乗った', en: 'ridden' });
-  const picks = Object.fromEntries(app.roles.filter(role => q.slots[role].ja).map(role => [role, q.slots[role].ja]));
-  assert.ok(app.choicesCorrect(q, picks));
-  assert.equal(app.choicesCorrect(q, { ...picks, support: 'した' }), false);
-  assert.ok(!app.choicesFor(data, get('build-go-1'), 'support').includes('ことがある'));
+  assert.deepEqual(app.choicesFor(data, get('build-go-1'), 'support'), app.choicesFor(data, q, 'support'));
+  assert.ok(!app.choicesFor(data, get('build-like-1'), 'support').includes('もっている'));
+  for (const [id, ambiguous] of [['build-go-1', '歩いた'], ['build-walk-3', '行った'], ['build-write-2', '勉強した'],
+    ['build-be-noun-4', 'お手伝い係だった']]) {
+    assert.ok(!app.choicesFor(data, get(id + '-experience'), 'predicate').includes(ambiguous), id);
+  }
 });
 
 test('level one grades be in the support slot and rejects exchanging it with the predicate', () => {
@@ -383,7 +403,7 @@ test('level one grades be in the support slot and rejects exchanging it with the
 });
 
 test('level one progressive predicates keep the full Japanese expression with be in support', () => {
-  for (const q of data.examples.filter(q => q.level === 1 && q.meaning === 'ongoing')) {
+  for (const q of data.examples.filter(q => q.practiceFormat === 'slots' && q.meaning === 'ongoing')) {
     assert.equal(q.slots.support.ja, 'である', q.id);
     assert.match(q.slots.support.en, /^(am|is|are)$/);
     assert.match(q.slots.predicate.ja, /[てで]いる$/u, q.id);
@@ -391,12 +411,12 @@ test('level one progressive predicates keep the full Japanese expression with be
   const q = get('build-eat-1-ongoing');
   assert.deepEqual(q.slots.predicate, { ja: '食べている', en: 'eating' });
   assert.ok(app.choicesFor(data, q, 'support').includes('する'));
-  assert.ok(!app.choicesFor(data, q, 'support').some(text => text.includes('いる') || text.includes('途中')));
+  assert.ok(!app.choicesFor(data, q, 'support').some(text => /[てで]いる$|途中/u.test(text) && text !== 'もっている'));
   assert.equal(get('build-come-1-ongoing').slots.predicate.ja, '来ている');
 });
 
 test('all level one predicate options use the form for that lesson, including the tense pictures', () => {
-  for (const q of data.examples.filter(q => q.level === 1)) {
+  for (const q of data.examples.filter(q => q.practiceFormat === 'slots')) {
     const options = app.choicesFor(data, q, 'predicate');
     const card = app.cardsFor(q).find(part => part.role === 'predicate');
     assert.equal(options.length, 4, q.id);
@@ -423,7 +443,7 @@ test('all level one predicate options use the form for that lesson, including th
 });
 
 test('advanced picture choices and cards use Japanese with an English counterpart', () => {
-  for (const q of data.examples.filter(q => q.level > 1)) {
+  for (const q of data.examples.filter(q => q.practiceFormat !== 'slots')) {
     const targets = q.blocks.map((_, index) => app.expectedTarget(q, index));
     const answer = Object.fromEntries(targets.map((target, i) => [target, q.blocks[i][2]]));
     assert.deepEqual(app.cardsFor(q).map(card => card.text), Object.values(answer), q.id);
@@ -431,10 +451,10 @@ test('advanced picture choices and cards use Japanese with an English counterpar
     for (const [index, target] of targets.entries()) {
       const options = app.choicesFor(data, q, target);
       assert.ok(options.includes(answer[target]), q.id);
-      if (q.level === 2) {
+      if (q.practiceFormat === 'modifiers') {
         const [role] = q.blocks[index];
         const roleChoices = ['述語', '述語の残り'].includes(role)
-          ? data.examples.filter(item => item.level === 2).flatMap(item =>
+          ? data.examples.filter(item => item.practiceFormat === 'modifiers').flatMap(item =>
             item.blocks.filter(([category]) => role === category).map(([, , text]) => text))
           : Object.values(data.level2Choices[role]);
         const allowed = role === 'S' ? basicSubjects : roleChoices;
@@ -442,7 +462,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
       } else if (q.question && index === 0) {
         const questionWords = {
           whether: 'かどうか', what: 'なに（何）', who: 'だれ（誰）', where: 'どこ（何処）',
-          when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どうやって'
+          when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう'
         };
         assert.equal(app.choiceLabel(q, target, answer[target]), questionWords[q.question.token], q.id);
         assert.deepEqual(options.map(value => app.choiceLabel(q, target, value)), Object.values(questionWords), q.id);
@@ -450,12 +470,14 @@ test('advanced picture choices and cards use Japanese with an English counterpar
         assert.equal(app.choicesCorrect(q, { ...answer, [target]: distractor }), false, q.id);
       } else {
         const [role] = q.blocks[index];
-        if (role === 'support' || role === '疑問の支え' || role === 'be') {
-          const basic = app.choicesFor(data, get('build-go-1'), 'support');
+        if (q.level === 1 && q.unit === 'there' && role === 'be') {
+          assert.deepEqual(options, ['ある', 'いる']);
+        } else if (role === 'support' || role === '疑問の支え' || role === 'be') {
+          const basic = ['する', 'した', 'である', 'であった'];
           assert.deepEqual(options, [...new Set([...basic, answer[target]])], q.id);
         } else {
           const predicate = ['述語', '述語の残り'].includes(role);
-          const sameRole = data.examples.filter(item => item.level === 3 || (predicate && item.level === 2)).flatMap(item =>
+          const sameRole = data.examples.filter(item => item.practiceFormat === 'ordered' || (predicate && item.practiceFormat === 'modifiers')).flatMap(item =>
             item.blocks.filter(([category]) => category === role).map(([, , text]) => text));
           const expected = new Set([...sameRole, ...Object.values(data.level2Choices[role] ?? {})]);
           if (role === 'S') basicSubjects.forEach(text => expected.add(text));
@@ -478,7 +500,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
 test('regular predicate menus keep progressive, simple, and experience forms separate', () => {
   const predicateOptions = id => {
     const q = get(id);
-    const target = q.level === 1 ? 'predicate' : String(q.blocks.findIndex(([role]) => role === '述語'));
+    const target = q.practiceFormat === 'slots' ? 'predicate' : String(q.blocks.findIndex(([role]) => role === '述語'));
     return app.choicesFor(data, q, target);
   };
   for (const id of ['build-eat-1', 'level2-04', 'level3-q-did-stay-3-past', 'level3-q-do-need-3']) {
@@ -493,10 +515,10 @@ test('regular predicate menus keep progressive, simple, and experience forms sep
 });
 
 test('every level two and three predicate choice follows the English construction', () => {
-  for (const q of data.examples.filter(example => example.level > 1)) {
+  for (const q of data.examples.filter(example => example.practiceFormat !== 'slots')) {
     const index = q.blocks.findIndex(([role]) => role === '述語' || role === '述語の残り');
     if (index < 0) {
-      assert.equal(q.unit, 'there', q.id);
+      assert.ok(q.unit === 'there' || q.question?.target === 'predicate', q.id);
       continue;
     }
     const [role, english, correct] = q.blocks[index];
@@ -526,7 +548,7 @@ test('every level two and three predicate choice follows the English constructio
 
 test('levels two and three keep all four complement slots and grade unused slots as empty', () => {
   const optionalRoles = ['P1', 'P2', '場所', '時'];
-  for (const q of data.examples.filter(q => q.level > 1)) {
+  for (const q of data.examples.filter(q => q.practiceFormat !== 'slots')) {
     const targets = app.targetsFor(q);
     assert.deepEqual(targets.slice(-4).map(id => app.targetRole(q, id)), optionalRoles, q.id);
     assert.equal(new Set(targets).size, targets.length, q.id);
@@ -540,7 +562,7 @@ test('levels two and three keep all four complement slots and grade unused slots
       if (target === role) {
         const options = app.choicesFor(data, q, target);
         assert.ok(options.length > 0 && options.length <= 4, q.id);
-        if (q.level === 2) assert.ok(options.every(text => Object.values(data.level2Choices[role]).includes(text)), q.id);
+        if (q.practiceFormat === 'modifiers') assert.ok(options.every(text => Object.values(data.level2Choices[role]).includes(text)), q.id);
         assert.equal(app.choicesCorrect(q, { ...answer, [target]: options[0] }), false, q.id);
         assert.equal(app.isCorrect(q, app.place(q, placements, 0, target)), false, q.id);
       } else {
@@ -554,16 +576,17 @@ test('levels two and three keep all four complement slots and grade unused slots
 test('the strawberry question starts with a silent question block followed by do support', () => {
   const q = get('level3-01');
   assert.deepEqual(app.cardsFor(q).map(card => card.text), ['かどうか', 'する', 'あなた', '好き', 'いちご']);
-  assert.deepEqual(app.targetsFor(q), ['0', '1', '2', '3', '4', 'P2', '場所', '時']);
+  assert.deepEqual(app.targetsFor(q), ['0', '疑問主部２', '1', '2', '3', '4', 'P2', '場所', '時']);
   assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', 'である', 'であった']);
 });
 
 test('level three modal questions use the same choices and labels as level two', () => {
-  for (const q of data.examples.filter(q => q.level === 3 && q.blocks[1][0] === '助動詞')) {
-    const [, english, correct] = q.blocks[1];
+  for (const q of data.examples.filter(q => q.practiceFormat === 'ordered' && q.blocks.some(([role]) => role === '助動詞'))) {
+    const modalIndex = q.blocks.findIndex(([role]) => role === '助動詞');
+    const [, english, correct] = q.blocks[modalIndex];
     const choices = data.level2Choices['助動詞'];
     assert.equal(correct, choices[english.toLowerCase()], q.id);
-    assert.deepEqual(new Set(app.choicesFor(data, q, '1')), new Set(Object.values(choices)), q.id);
+    assert.deepEqual(new Set(app.choicesFor(data, q, String(modalIndex))), new Set(Object.values(choices)), q.id);
   }
 });
 
@@ -585,16 +608,32 @@ test('level two modal choices include the meaning labels and exclude other parts
 });
 
 test('level two begins with the four degree modals before negative and frequency exercises', () => {
-  const lessons = data.examples.filter(q => q.level === 2);
+  const lessons = data.examples.filter(q => q.practiceFormat === 'modifiers');
   assert.deepEqual([...new Set(lessons.map(q => q.unit))],
     ['degree', 'not-routine', 'not-past', 'not-ongoing', 'not-state', 'not-experience', 'frequency']);
-  assert.deepEqual([...new Set(data.examples.filter(q => q.level === 3).map(q => q.unit))],
-    ['whether', 'what', 'who', 'where', 'when', 'which', 'why', 'how', 'there']);
+  assert.deepEqual([...new Set(data.examples.filter(q => q.level === 4).map(q => q.unit))],
+    ['whether', 'what', 'who', 'where', 'when', 'which', 'why', 'how']);
   assert.ok(Object.keys(data.units).every(unit => data.units[unit]));
   assert.deepEqual(new Set(lessons.filter(q => q.unit === 'degree').map(q => q.blocks[1][1])),
     new Set(['can', 'might', 'must', 'should']));
   assert.deepEqual(Object.keys(data.level2Choices['助動詞']).sort(), ['can', 'might', 'must', 'should']);
   assert.deepEqual(Object.keys(data.level2Choices['助動詞＋否定']).sort(), ['cannot', 'might not']);
+});
+
+test('level two compares modals in consecutive exercises with the same sentence frame', () => {
+  const lessons = data.examples.filter(q => q.unit === 'degree');
+  const order = ['might', 'can', 'should', 'must'];
+  const groups = [...new Set(lessons.map(q => q.base))]
+    .map(base => lessons.filter(q => q.base === base))
+    .filter(group => group.length > 1);
+  assert.equal(groups.length, 15);
+  for (const group of groups) {
+    const start = lessons.indexOf(group[0]);
+    assert.deepEqual(lessons.slice(start, start + group.length), group);
+    const modals = group.map(q => q.blocks[1][1]);
+    assert.deepEqual(modals, order.filter(word => modals.includes(word)));
+    assert.equal(new Set(group.map(q => q.en.replace(/\b(might|can|should|must)\b/, '_'))).size, 1);
+  }
 });
 
 test('placing onto an occupied slot returns the previous card to the pool', () => {
@@ -610,7 +649,7 @@ test('placing onto an occupied slot returns the previous card to the pool', () =
 test('subject and object who use the same starting label and retain their different order', () => {
   assert.deepEqual(app.cardsFor(get('level3-06')).slice(0, 3).map(c => [c.text, c.en]), [['だれ（誰）', 'Who'], ['する', ''], ['くれる', 'gives']]);
   assert.deepEqual(app.cardsFor(get('level3-09')).slice(0, 3).map(c => [c.text, c.en]), [['だれ（誰）', 'Who'], ['する', 'do'], ['あなた', 'you']]);
-  for (const q of data.examples.filter(q => q.level === 3)) {
+  for (const q of data.examples.filter(q => q.practiceFormat === 'ordered')) {
     assert.ok(app.cardsFor(q).every(c => !/whether/i.test(c.en)));
     assert.equal(new Set(app.shuffledIndices(q)).size, q.blocks.length);
   }
@@ -627,7 +666,13 @@ test('removed negative questions are absent and their saved progress is safely i
 test('why, which and how questions place the full question phrase before the support', () => {
   const exercises = [
     ['level3-15', 'why', ['Why', 'are', 'you', 'happy']],
-    ['level3-16', 'which', ['Which book', 'do', 'you', 'want']],
+    ['level3-16', 'which', ['Which', 'book', 'do', 'you', 'want']],
+    ['level3-42', 'what', ['What', 'fruits', 'do', 'you', 'like']],
+    ['level3-48', 'what', ['What', 'kind of animal', 'do', 'you', 'like']],
+    ['level3-52', 'which', ['Which', 'do', 'you', 'want']],
+    ['level3-64', 'how', ['How', 'are', 'you', 'today']],
+    ['level3-70', 'how', ['How', 'big', 'is', 'that dog']],
+    ['level3-74', 'how', ['How', 'many books', 'do', 'you', 'have', 'at home']],
     ['level3-17', 'how', ['How', 'do', 'you', 'make', 'a paper hat']],
   ];
   for (const [id, token, parts] of exercises) {
@@ -635,7 +680,11 @@ test('why, which and how questions place the full question phrase before the sup
     const cards = app.cardsFor(q);
     assert.equal(q.question.token, token, id);
     assert.deepEqual(cards.map(card => card.en), parts, id);
-    assert.ok(app.isSupportRole(cards[1].role), id);
+    const supportIndex = cards[1].role === '疑問主部２' ? 2 : 1;
+    assert.ok(app.isSupportRole(cards[supportIndex].role), id);
+    assert.equal(app.targetsFor(q)[1], supportIndex === 2 ? '1' : '疑問主部２', id);
+    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '1'], id);
+    if (supportIndex === 1) assert.equal(app.choicesCorrect(q, { ...Object.fromEntries(cards.map((card, index) => [String(index), card.text])), 疑問主部２: '本' }), false, id);
     const answer = Object.fromEntries(cards.map((card, index) => [String(index), card.text]));
     assert.equal(app.choicesCorrect(q, { ...answer, 0: answer[1] }), false, id);
     assert.ok(app.choicesCorrect(q, answer), id);
@@ -676,7 +725,7 @@ test('navigation includes all examples from the selected level', () => {
   assert.equal(app.visibleExamples(data, filters).length, data.counts.level1);
   assert.equal(app.visibleExamples(data, { ...filters, level: 2 }).length, data.counts.level2);
   assert.equal(app.visibleExamples(data, { ...filters, level: 3 }).length, data.counts.level3);
-  assert.equal(app.visibleExamples(data, { ...filters, group: 'go' }).length, 9);
+  assert.equal(app.visibleExamples(data, { ...filters, level: 2, group: 'go' }).length, 12);
   assert.equal(app.visibleExamples(data, { ...filters, search: 'not-a-real-sentence' }).length, 0);
 });
 
@@ -700,22 +749,26 @@ test('progress uses stable IDs and ignores legacy, stale, and duplicate completi
 
 test('level guides are remembered per level and old saves can start them', () => {
   assert.deepEqual(app.restore(data, { version: 1, completed: ['build-go-1'] }).seenGuides, []);
-  assert.deepEqual(app.restore(data, { version: 1, seenGuides: [3, 1, 3, 9, '2'] }).seenGuides, [1, 3]);
+  assert.deepEqual(app.restore(data, { version: 1, seenGuides: [3, 1, 3, 9, '2'] }).seenGuides, [2, 4]);
 });
 
 test('next-scene navigation starts from the current tense variant', () => {
-  const visible = app.visibleExamples(data, { level: 1, group: 'go', search: '' });
+  const visible = app.visibleExamples(data, { level: 2, group: 'go', search: '' });
   const index = app.navigationIndex(visible, get('build-go-1-past'));
   assert.equal(visible[index].id, 'build-go-1-past');
-  assert.equal(visible[index + 1].id, 'build-go-2');
+  assert.equal(visible[index + 1].id, 'build-go-1-experience');
+  assert.equal(visible[index + 2].id, 'build-go-2');
+  const saved = app.restore(data, { version: 2, levels: [2], current: 'build-go-1-past', completed: ['build-go-1-past'] });
+  assert.equal(saved.current, 'build-go-1-past');
+  assert.deepEqual(saved.completed, ['build-go-1-past']);
   assert.equal(app.navigationIndex([], get('build-go-1')), -1);
 });
 
 test('mini sets partition the selected levels and scene themes into short ordered practices', () => {
-  const filters = { levels: [1, 2, 3], group: 'all', search: '' };
+  const filters = { levels: [1, 2, 3, 4], group: 'all', search: '' };
   assert.equal(new Set(data.themes.map(theme => theme.id)).size, data.themes.length);
   assert.ok(data.themes.every(theme => !/代名詞|時制|倒置|助動詞/.test(theme.label)));
-  for (const options of [filters, { ...filters, levels: [1] }]) {
+  for (const options of [filters, { ...filters, levels: [1] }, { ...filters, levels: [2] }]) {
     const visible = app.visibleExamples(data, options);
     const themes = data.themes.map(theme => app.sceneExamples(visible, theme.id));
     assert.deepEqual(themes.flat().map(q => q.id).sort(), visible.map(q => q.id).sort());
@@ -723,18 +776,23 @@ test('mini sets partition the selected levels and scene themes into short ordere
       const sets = app.practiceSets(lessons);
       assert.deepEqual(sets.flat(), lessons);
       assert.ok(sets.every(set => set.length >= Math.min(5, lessons.length) && set.length <= 10));
+      for (let i = 1; i < sets.length; i++) {
+        const before = sets[i - 1].at(-1), after = sets[i][0];
+        assert.ok(!(before.meaning === 'past' && after.meaning === 'experience' &&
+          before.contrastFamily === after.contrastFamily), before.id);
+      }
     }
   }
-  const foodAtLevel3 = app.sceneExamples(app.visibleExamples(data, { ...filters, levels: [3] }), 'theme-eat');
+  const foodAtLevel3 = app.sceneExamples(app.visibleExamples(data, { ...filters, levels: [4] }), 'theme-eat');
   assert.ok(['level3-01', 'level3-30'].every(id => foodAtLevel3.some(q => q.id === id)));
-  assert.ok(foodAtLevel3.every(q => q.level === 3 && q.theme === 'theme-eat'));
+  assert.ok(foodAtLevel3.every(q => q.level === 4 && q.theme === 'theme-eat'));
   const paperHat = [get('build-make-1'), get('level2-12'), get('level3-17')];
   assert.deepEqual(app.sceneExamples(paperHat, 'theme-like'), paperHat);
   assert.equal(get('pronoun-reflexive-1').theme, get('tense-paint').theme);
 });
 
 test('the position bar and lesson list follow the same filters across set boundaries', () => {
-  const filters = { levels: [1, 3], group: 'all', search: '', sceneTheme: 'theme-eat', courseView: 'mini' };
+  const filters = { levels: [2, 4], group: 'all', search: '', sceneTheme: 'theme-eat', courseView: 'mini' };
   const mini = app.practiceCourse(data, filters);
   const current = mini.sets[1][0];
   const visible = app.visibleExamples(data, filters);
@@ -794,8 +852,10 @@ test('scene aids keep spelling, writing and calendar clues without extra action 
   }
   assert.notEqual(images['level2-17'].file, images['level2-05'].file);
   assert.equal(images['level2-17'].speakerPose, undefined);
-  for (const [id, count] of [['level2-07', 5], ['level2-08', 8], ['level2-09', 3]]) {
-    assert.match(images[id].frequencyPattern, /^[01]{8}$/);
+  assert.equal(images['intro-cards-with-friends'].subjectPointer, undefined);
+  for (const [id, total, count] of [['level2-07', 10, 8], ['level2-08', 10, 10], ['level2-09', 10, 3]]) {
+    assert.equal(images[id].frequencyPattern.length, total);
+    assert.match(images[id].frequencyPattern, /^[01]+$/);
     assert.equal([...images[id].frequencyPattern].filter(cell => cell === '1').length, count);
   }
 });
@@ -847,5 +907,95 @@ test('the local-file page embeds the current curriculum and app source', () => {
       height = bytes.readUInt32BE(20);
     }
     assert.ok(width >= 512 && height >= 512, id);
+  }
+});
+
+test('a reused perfect illustration preserves its scene details and adds four marks towards the speaker', () => {
+  const { images } = require('../data/construction-illustrations.json');
+  const perfects = data.examples.filter(q => q.meaning === 'experience' && q.group !== 'tense-pictures');
+  for (const q of perfects) {
+    const art = images[q.id], past = images[q.contrastFamily + '-past'];
+    if (art.file !== past.file) continue;
+    assert.equal(art.reusedFrom, q.contrastFamily + '-past', q.id);
+    assert.deepEqual(past.perfectTrail, undefined, q.id);
+    const [first, face, top, bottom] = art.perfectTrail;
+    assert.ok(first > 50 && face > first && face < 100 && top >= 0 && bottom > top && bottom < 100, q.id);
+    for (const key of ['handwriting', 'wordCardOrigin', 'wordBookOrigin', 'letterCards', 'subjectPointer']) {
+      assert.deepEqual(art[key], past[key], q.id);
+    }
+  }
+});
+
+test('foundation begins with action and both complements, then changes viewpoint', () => {
+  const intro = data.examples.filter(q => q.level === 1);
+  assert.deepEqual(intro.slice(0, 5).map(q => q.en),
+    ['I swim.', 'I am a student.', 'I am happy.', 'You swim.', 'She swims.']);
+  for (const q of intro.filter(q => q.slots)) {
+    assert.equal(q.slots.time.en, '');
+    assert.deepEqual(new Set(app.choicesFor(data, q, 'support')), new Set(['する', 'である']));
+  }
+  assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
+  assert.equal(get('level3-79').level, 2);
+  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 253);
+});
+
+test('foundation pictures distinguish one or two listeners, a companion, a means, and a quantity', () => {
+  for (const q of data.examples.filter(q => q.level === 1 && q.slots?.S.en === 'You')) {
+    const plural = q.ja.startsWith('あなたたち');
+    assert.equal(q.slots.S.ja, plural ? 'あなたたち' : 'あなた', q.id);
+    assert.equal(q.scene.listener.includes('紫の服'), plural, q.id);
+  }
+  assert.equal(get('intro-hold-ball-plural').slots.S.ja, 'あなたたち');
+  assert.equal(get('intro-help-you').scene.speaker, '青い服の男の子');
+  for (const [id, role, words] of [
+    ['intro-school-by-bus', 'P2', ['バスで', '自転車で', '電車で', '歩いて']],
+    ['intro-open-with-key', 'P2', ['鍵で', 'はさみで', '缶切りで', 'ドライバーで']],
+    ['intro-age', 'predicate', ['6歳', '8歳', '10歳', '12歳']],
+    ['intro-see-birds', 'P1', ['2羽の鳥', '3羽の鳥', '4羽の鳥', '5羽の鳥']],
+  ]) assert.deepEqual(new Set(app.choicesFor(data, get(id), role)), new Set(words), id);
+  assert.ok(!app.choicesFor(data, get('intro-bake-with'), 'P2').includes('いっしょに'));
+  assert.ok(!app.choicesFor(data, get('intro-fine'), 'predicate').includes('うれしい'));
+});
+
+test('three-level saves retain completed exercises, filters and the moved current lesson', () => {
+  const old = { version: 1, levels: [3], seenGuides: [2], current: 'level3-79',
+    completed: ['level3-18', 'level3-79'], mode: 'cards' };
+  const migrated = app.migrateProgress(data, old);
+  assert.deepEqual(migrated.levels, [4, 2]);
+  assert.deepEqual(migrated.seenGuides, [3]);
+  assert.deepEqual(app.restore(data, migrated).completed, old.completed);
+  assert.equal(app.restore(data, migrated).current, old.current);
+  assert.deepEqual(app.migrateProgress(data, migrated), migrated);
+  assert.deepEqual(app.migrateProgress(data, { version: 1, levels: [] }).levels, []);
+});
+
+test('expanding the foundation resumes the saved exercise by ID and leaves new lessons uncompleted', () => {
+  const saved = { version: 2, level: 1, levels: [1], group: 'all', mode: 'select',
+    current: 'intro-flower', completed: ['intro-student', 'intro-wake', 'level3-18'] };
+  const state = app.restore(data, saved);
+  assert.equal(state.current, saved.current);
+  assert.deepEqual(state.completed, saved.completed);
+  const visible = app.visibleExamples(data, state);
+  const soccer = visible.findIndex(q => q.id === 'intro-soccer');
+  assert.ok(soccer >= 0 && soccer < visible.findIndex(q => q.id === state.current));
+  assert.ok(!state.completed.includes('intro-soccer'));
+});
+
+test('beginners can distinguish soccer, watching a match, and playing the piano in the pictures', () => {
+  const intro = data.examples.filter(q => q.level === 1);
+  const soccer = get('intro-soccer');
+  assert.deepEqual(intro.slice(intro.indexOf(soccer), intro.indexOf(soccer) + 2).map(q => q.en),
+    ['You play soccer.', 'She plays soccer.']);
+  assert.deepEqual(soccer.blocks, [['S', 'You'], ['predicate', 'play'], ['P1', 'soccer']]);
+  assert.deepEqual(new Set(app.choicesFor(data, soccer, 'P1')), new Set(['サッカー', '野球', 'テニス', 'バスケットボール']));
+  assert.equal(get('intro-watch-soccer').en, 'We watch a soccer game.');
+  assert.equal(get('intro-piano').en, 'I play the piano.');
+  for (const [id, ambiguous] of [['intro-soccer', ['ける', '遊ぶ', '練習する']],
+    ['intro-helper', ['お手伝い係', '生徒']], ['intro-tired', ['眠い']]]) {
+    const q = get(id);
+    const options = app.choicesFor(data, q, 'predicate');
+    assert.ok(options.includes(q.slots.predicate.ja), id);
+    assert.equal(options.length, 4, id);
+    for (const word of ambiguous) assert.ok(!options.includes(word), id + ' ' + word);
   }
 });

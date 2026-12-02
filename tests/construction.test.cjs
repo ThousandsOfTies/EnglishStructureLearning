@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const test = require('node:test');
 const draft = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/construction-examples.json'), 'utf8'));
-const basic = draft.examples.filter(q => q.level === 1);
+const basic = draft.examples.filter(q => q.level === 2 && q.practiceFormat === 'slots');
 const get = id => basic.find(q => q.id === 'build-' + id);
 
 test('the original 100 groups retain their active core scenes', () => {
@@ -38,7 +38,7 @@ test('be goes in the support slot and nouns and adjectives stay in the predicate
 
 test('the new be scenes pair present and past forms with the same subject and predicate', () => {
   const scenes = [
-    ['be-noun-4', 'I', 'am', 'was', 'the class helper'],
+    ['be-noun-4', 'I', 'am', 'was', 'a class helper'],
     ['be-adjective-4', 'She', 'is', 'was', 'sleepy'],
     ['be-adjective-5', 'They', 'are', 'were', 'ready'],
   ];
@@ -62,7 +62,7 @@ test('location and invitation targets cannot leak into the time slot', () => {
   for (const q of draft.examples.filter(q => q.derivedFrom === 'build-wait-1')) {
     assert.deepEqual(q.blocks.find(([role]) => role === '場所'), ['場所', 'at the bus stop', 'バス停で'], q.id);
   }
-  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|at (?:six|seven|eight)|on Sundays|on sports day|on birthdays|on my birthday|every day|every morning|in summer|on rainy days|at night|before dinner|at breakfast|before school|once a week|on weekends|after school|at lunchtime|after dinner|in class|on Saturdays|today|now|yesterday|last night|last year|once a year|when you (?:make|made) a wish|when her hands are full|when I finish a project|at the end of class|at the start of the school year|on the first day of school)$/);
+  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|at (?:six|seven|eight)|on Sundays|on sports day|on birthdays|on my birthday|every day|every morning|in summer|on rainy days|at night|before dinner|at breakfast|before school|once a week|on weekends|after school|at lunchtime|after dinner|in class|on Saturdays|today|now|yesterday|last night|last year|since April|since this morning|once a year|when you (?:make|made) a wish|when her hands are full|when I finish a project|at the end of class|at the start of the school year|on the first day of school)$/);
   for (const q of basic.filter(q => q.group === 'invite')) {
     const [person, party] = [
       ['your friend', 'to your birthday party'], ['a friend', 'to the birthday party'],
@@ -98,7 +98,7 @@ test('filled slots reconstruct the exact complete English sentence', () => {
   for (const q of basic) {
     const slots = ['S', 'support', 'predicate', 'P1', 'P2', 'place', 'time'].map(k => q.slots[k].en).filter(Boolean);
     assert.equal(slots.join(' ') + '.', q.en, q.id);
-    const leadingSupport = q.en.slice(q.slots.S.en.length + 1).match(/^(am|is|are|was|were|have)\b/);
+    const leadingSupport = q.en.slice(q.slots.S.en.length + 1).match(/^(am|is|are|was|were|have|has)\b/);
     assert.equal(q.slots.support.en, leadingSupport?.[0] ?? '', q.id);
     assert.ok(q.slots.support.ja, q.id);
     if (!leadingSupport) assert.equal(q.slots.support.ja, q.meaning === 'past' ? 'した' : 'する', q.id);
@@ -123,9 +123,63 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 });
 
 test('each selectable level has its requested number of examples', () => {
-  assert.deepEqual([1,2,3].map(level => draft.examples.filter(q => q.level === level).length), [921,144,220]);
-  assert.deepEqual(draft.levels.map(q => q.id), [1,2,3]);
-  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1285);
+  const foundation = require('../data/foundation-lessons.json');
+  assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
+    [foundation.length + 4, 1198, 176, 253]);
+  assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
+  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1355 + foundation.length + 276);
+});
+
+test('the foundation covers the core verbs, roles and states used in later lessons', () => {
+  const intro = draft.examples.filter(q => q.level === 1 && q.slots);
+  const core = basic.filter(q => q.id.startsWith('build-') && q.contrastFamily === q.id);
+  const families = new Set(intro.map(q => q.group));
+  for (const q of core) assert.ok(families.has(q.group), q.group);
+  assert.equal(new Set(intro.map(q => q.en)).size, intro.length);
+  const complements = new Set(intro.filter(q => q.slots.support.en).map(q => q.slots.predicate.en));
+  for (const q of core.filter(q => q.group.startsWith('be-'))) {
+    assert.ok(complements.has(q.slots.predicate.en), q.en);
+  }
+  for (const word of ['cold', 'tired', 'tall', 'heavy']) assert.ok(complements.has(word), word);
+  for (const q of intro) assert.equal(q.slots.place.en + q.slots.time.en, '', q.id);
+  for (const [id, p2] of [['intro-put', 'on the desk'], ['intro-flower', 'a flower'],
+    ['intro-make-happy', 'happy'], ['intro-keep', 'clean'], ['intro-call-name', 'Pochi']]) {
+    assert.equal(intro.find(q => q.id === id).slots.P2.en, p2);
+  }
+});
+
+test('every upper lesson points to a present foundation and keeps the structure of its source scene', () => {
+  const byId = new Map(draft.examples.map(q => [q.id, q]));
+  for (const q of draft.examples) {
+    if (q.level === 1) {
+      assert.equal(q.foundationId, undefined, q.id);
+      continue;
+    }
+    const foundation = byId.get(q.foundationId);
+    assert.equal(foundation?.level, 1, q.id);
+    const source = q.derivedFrom || q.contrastFamily;
+    if (source && source !== q.id) assert.equal(foundation.id, byId.get(source).foundationId, q.id);
+    if (q.id !== q.contrastFamily || !q.id.startsWith('build-')) continue;
+    assert.equal(foundation.group, q.group, q.id);
+    assert.equal(foundation.frame, q.frame, q.id);
+    const predicateEnding = lesson => lesson.slots.predicate.en.split(' ').slice(1);
+    assert.deepEqual(predicateEnding(foundation), predicateEnding(q), q.id);
+    if (q.group.startsWith('be-')) assert.equal(foundation.slots.predicate.en, q.slots.predicate.en, q.id);
+    if (q.frame === 'object-purpose' || q.frame === 'object-companion') {
+      assert.equal(foundation.slots.P2.en.split(' ')[0], q.slots.P2.en.split(' ')[0], q.id);
+    }
+  }
+  for (const [upper, basic] of Object.entries({
+    'build-hear-1': 'intro-hear-birds', 'build-hear-3': 'intro-hear',
+    'build-keep-1': 'intro-keep', 'build-keep-2': 'intro-keep-in',
+    'build-stop-1': 'intro-stop', 'level2-26': 'intro-stop-walking',
+    'build-practice-3': 'intro-practice', 'build-practice-1': 'intro-practice-piano',
+    'pronoun-reflexive-1': 'intro-draw-myself', 'pronoun-independent-1': 'intro-mine',
+    'level3-53': 'intro-your-bag', 'level3-65': 'intro-soup-good', 'level3-66': 'intro-game-fun',
+    'level3-67': 'intro-school-by-bus', 'level3-68': 'intro-open-with-key', 'level3-69': 'intro-help-you',
+    'level3-73': 'intro-age', 'level3-74': 'intro-many-books',
+    'level3-75': 'intro-many-stickers', 'level3-76': 'intro-see-birds', 'level3-79': 'level3-18',
+  })) assert.equal(byId.get(upper).foundationId, basic, upper);
 });
 
 test('derived practice fills every tense and support combination from the Level 1 scenes', () => {
@@ -169,6 +223,11 @@ test('derived practice fills every tense and support combination from the Level 
     'level3-where-did', 'level3-where-do', 'level3-where-ing', 'level3-who-did', 'level3-who-do', 'level3-who-ing',
   ].sort());
   for (const [cell, examples] of Object.entries(cells)) {
+    const modalCounts = { 'level2-can': 18, 'level2-might': 14, 'level2-should': 20, 'level2-must': 20 };
+    if (cell in modalCounts) {
+      assert.equal(examples.length, modalCounts[cell], cell);
+      continue;
+    }
     assert.ok(examples.length >= 5 && examples.length <= 10, cell);
     if (['level3-who-ing', 'level3-when-did'].includes(cell)) assert.equal(examples.length, 9, cell);
     else if (!/be-often|when-do|what-can/.test(cell)) assert.equal(examples.length, 10, cell);
@@ -224,6 +283,28 @@ test('contrast families preserve the scene participants and include real irregul
   }
 });
 
+test('every Level 2 tense comparison follows the simple past with the same scene in the present perfect', () => {
+  const pasts = basic.filter(q => q.meaning === 'past');
+  assert.equal(pasts.length, 286);
+  assert.equal(basic.filter(q => q.meaning === 'experience').length, pasts.length);
+  for (const past of pasts) {
+    const perfect = basic[basic.indexOf(past) + 1];
+    assert.equal(perfect.meaning, 'experience', past.id);
+    assert.equal(perfect.contrastFamily, past.contrastFamily, past.id);
+    assert.equal(perfect.foundationId, past.foundationId, past.id);
+    for (const role of ['S', 'P1', 'P2', 'place']) assert.deepEqual(perfect.slots[role], past.slots[role], past.id);
+    assert.doesNotMatch(perfect.en, /\b(?:yesterday|last year|last night|ago)\b/i, past.id);
+    assert.match(perfect.ja, /今/u, past.id);
+  }
+  for (const [id, en] of [['swim-1', 'swum'], ['give-3', 'given'], ['write-2', 'written'], ['wake-1', 'woken up'],
+    ['take-1', 'taken'], ['show-2', 'shown'], ['walk-3', 'walked through'], ['wait-1', 'waited for'],
+    ['go-1', 'been to'], ['go-3', 'gone to'], ['be-adjective-4', 'been sleepy']]) {
+    assert.equal(get(id + '-experience').slots.predicate.en, en, id);
+  }
+  assert.equal(get('wash-1-experience').ja, '彼女は流し台で手を洗って、今はきれいになっています。');
+  assert.equal(get('be-noun-1-experience').en, 'I have been a student since April.');
+});
+
 test('personal pronouns cover subject, object, possessive and reflexive forms with explicit viewpoints', () => {
   const expected = {
     subject: ['I','You','He','She','It','We','They'],
@@ -245,7 +326,7 @@ test('personal pronouns cover subject, object, possessive and reflexive forms wi
 });
 
 test('advanced blocks reconstruct English with silent question and support blocks omitted', () => {
-  for (const q of draft.examples.filter(q => q.level > 1)) {
+  for (const q of draft.examples.filter(q => q.practiceFormat !== 'slots')) {
     const silent = q.blocks.filter(([, text]) => !text);
     const expected = q.question?.spoken === false ? [['question-marker', '', 'かどうか']] : [];
     const firstSpokenAfterQuestion = q.blocks.slice(1).find(([, text]) => text);
@@ -286,18 +367,21 @@ test('each picture activity has four complete forms using the same participants 
   assert.equal(families.size, 10);
   for (const family of families) {
     const variants = pictures.filter(q => q.contrastFamily === family);
-    assert.deepEqual(variants.map(q => q.meaning), ['routine', 'past', 'ongoing', 'experience']);
+    assert.deepEqual(variants.map(q => q.meaning), ['routine', 'ongoing', 'past', 'experience']);
     assert.match(variants[3].en, /^I have /);
-    assert.match(variants[3].ja, /ことがある。$/u);
+    if (family === 'tense-flowers') {
+      assert.equal(variants[3].ja, '私は花に水をやって、今も水やりが済んだ状態が続いている。');
+      assert.deepEqual(variants[3].slots.predicate, {ja: '水やりした', en: 'watered'});
+    } else assert.match(variants[3].ja, /今もその経験をもっている。$/u);
     for (const q of variants) {
       assert.deepEqual(q.slots.P1, variants[0].slots.P1);
       assert.equal(q.slots.S.en, 'I');
     }
   }
   const rope = pictures.filter(q => q.contrastFamily === 'tense-rope');
-  assert.deepEqual(rope.map(q => q.slots.predicate.en), ['jump', 'jumped', 'jumping', 'jumped']);
+  assert.deepEqual(rope.map(q => q.slots.predicate.en), ['jump', 'jumping', 'jumped', 'jumped']);
   assert.deepEqual(rope[3].slots.P1, {ja: 'ロープ', en: 'rope'});
   const question = draft.examples.find(q => q.id === 'level3-q-have-tense-rope-experience');
   assert.deepEqual(question.blocks.slice(-2), [['述語', 'jumped', '跳んだ'], ['P1', 'rope', 'ロープ']]);
-  assert.equal(question.ja, 'あなたは今までになわとびをしたことがありますか。');
+  assert.equal(question.ja, 'あなたは今までになわとびをしたことがありますか。つまり、今、その経験をもっていますか。');
 });

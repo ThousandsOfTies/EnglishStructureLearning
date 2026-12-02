@@ -1,15 +1,15 @@
-# いつもの動き・今の動き・昨日の動き
+# いつもの動き・今の動き・過去の動き・現在完了
 
 話し手の「今」を基準にします。現在形をすべて「今の動作」と解釈せず、動作と状態を分けます。
 
-| いつもの動き | 今の動き（今の状態） | 昨日の動き |
-| --- | --- | --- |
-| I go to the park on Sundays. | I am going to the park now. | I went to the park yesterday. |
-| You swim in the pool after school. | You are swimming in the pool now. | You swam in the pool yesterday. |
-| They read an animal book on the sofa after dinner. | They are reading an animal book on the sofa now. | They read an animal book on the sofa yesterday. |
-| He writes his name at school in class. | He is writing his name at school now. | He wrote his name at school yesterday. |
-| We give him a sticker at home. | We are giving him a sticker at home now. | We gave him a sticker at home yesterday. |
-| She makes a paper hat at home on weekends. | She is making a paper hat at home now. | She made a paper hat at home yesterday. |
+| いつもの動き | 今の動き（今の状態） | 過去 | 現在完了（今につながる） |
+| --- | --- | --- | --- |
+| I go to the park on Sundays. | I am going to the park now. | I went to the park yesterday. | I have been to the park. |
+| You swim in the pool after school. | You are swimming in the pool now. | You swam in the pool yesterday. | You have swum in the pool. |
+| They read an animal book on the sofa after dinner. | They are reading an animal book on the sofa now. | They read an animal book on the sofa yesterday. | They have read an animal book on the sofa. |
+| He writes his name at school in class. | He is writing his name at school now. | He wrote his name at school yesterday. | He has written his name at school. |
+| We give him a sticker at home. | We are giving him a sticker at home now. | We gave him a sticker at home yesterday. | We have given him a sticker at home. |
+| She makes a paper hat at home on weekends. | She is making a paper hat at home now. | She made a paper hat at home yesterday. | She has made a paper hat at home. |
 
 ## 状態を述べる文
 

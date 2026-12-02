@@ -2791,35 +2791,35 @@
     },
     "build-play-3": {
       "file": "assets/construction/build-play-3.png",
-      "alt": "矢印は中央の紫の服の女の子を指している。左側の話し手が右の場面を紹介する。彼女は週末に家で友だちとカードゲームをします。",
+      "alt": "話し手が右の吹き出しで週末の家での遊びを紹介する。矢印が指す左の紫の服の女の子がトランプを一枚出し、右に並ぶ星の髪飾りの女の子と青い服の男の子が手札を持って見ている。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
+      "revision": "cards-left-1",
       "subjectPointer": [
-        271,
-        30
+        214,
+        44
       ]
     },
     "build-play-3-ongoing": {
       "file": "assets/construction/build-play-3-ongoing.png",
-      "alt": "矢印は中央の紫の服の女の子を指している。話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今家で友だちとカードゲームをしています。",
+      "alt": "話し手が真下から見上げる吹き出しの左外に4本の線がある。家で、矢印が指す左の紫の服の女の子がハートのカードを出している。右の友だち二人は手札を持って順番を待っている。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
+      "revision": "cards-left-1",
       "subjectPointer": [
-        201,
-        30
+        143,
+        44
       ]
     },
     "build-play-3-past": {
       "file": "assets/construction/build-play-3-past.png",
-      "alt": "矢印は中央の紫の服の女の子を指している。右の話し手が左の場面を振り返る。彼女は昨日家で友だちとカードゲームをしました。",
+      "alt": "右の話し手が昨日の家での遊びを振り返る。吹き出しの中では、矢印が指す左の紫の服の女の子がトランプを一枚出し、右に並んだ友だち二人がその手を見ている。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2",
+      "revision": "cards-left-1",
       "subjectPointer": [
-        124,
-        30
+        66,
+        44
       ]
     },
     "build-sing-1": {
@@ -4621,20 +4621,23 @@
     "build-make-3": {
       "file": "assets/construction/build-make-3.png",
       "alt": "左側の話し手が右の場面を紹介する。私たちは家で彼女をうれしい気持ちにします。",
-      "clue": "二人の間で喜んでいるのは紫の服の女の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "clue": "星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "puppet-show-1"
     },
     "build-make-3-ongoing": {
       "file": "assets/construction/build-make-3-ongoing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で彼女をうれしい気持ちにしています。",
-      "clue": "時間のヒント：今。 二人の間で喜んでいるのは紫の服の女の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "clue": "時間のヒント：今。 星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "puppet-show-1"
     },
     "build-make-3-past": {
       "file": "assets/construction/build-make-3-past.png",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で彼女をうれしい気持ちにしました。",
-      "clue": "二人の間で喜んでいるのは紫の服の女の子です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "clue": "星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "puppet-show-1"
     },
     "build-build-1": {
       "file": "assets/construction/build-build-1.png",
@@ -4737,24 +4740,24 @@
     },
     "build-use-3": {
       "file": "assets/construction/build-use-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。それはお昼ごはんのときに家で小さなスプーンを使います。",
+      "alt": "左側の話し手が右の場面を紹介する。それは登校前に家で小さなスプーンを使います。ロボットが小さなスプーンで豆をお弁当箱に移している。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "bento-spoon-1"
     },
     "build-use-3-ongoing": {
       "file": "assets/construction/build-use-3-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。それは今家で小さなスプーンを使っています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。それは今家で小さなスプーンを使っています。ロボットが小さなスプーンで豆をお弁当箱に移している。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "bento-spoon-1"
     },
     "build-use-3-past": {
       "file": "assets/construction/build-use-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。それは昨日家で小さなスプーンを使いました。",
+      "alt": "右の話し手が左の場面を振り返る。それは昨日家で小さなスプーンを使いました。ロボットが小さなスプーンで豆をお弁当箱に移している。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "bento-spoon-1"
     },
     "build-fix-1": {
       "file": "assets/construction/build-fix-1.png",
@@ -5493,24 +5496,24 @@
     },
     "build-join-2": {
       "file": "assets/construction/build-join-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私たちは学校でチームに加わります。",
+      "alt": "左側の話し手が右の場面を紹介する。学校の体育館で、星の髪飾りの女の子と紫の服の女の子が左から並んで入り、一人一着ずつ青いユニフォームを持つ。右側で同じ服のチームの仲間が迎える。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "join-game-team-1"
+      "revision": "join-team-pair-1"
     },
     "build-join-2-ongoing": {
       "file": "assets/construction/build-join-2-ongoing.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校でチームに加わっています。",
+      "alt": "話し手が真下から見上げ、吹き出しの左外に同じ長さの線が4本並ぶ。体育館では、星の髪飾りの女の子と紫の服の女の子がそれぞれ青いユニフォームを胸に持ち、左から一緒に右のチームに加わっている。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "join-game-team-1"
+      "revision": "join-team-pair-1"
     },
     "build-join-2-past": {
       "file": "assets/construction/build-join-2-past.png",
-      "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校でチームに加わりました。",
+      "alt": "右の話し手が左の場面を振り返る。星の髪飾りの女の子と紫の服の女の子は、青いユニフォームを一着ずつ持って並び、学校の体育館で右側のチームに迎えられた。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "join-game-team-1"
+      "revision": "join-team-pair-1"
     },
     "build-join-3": {
       "file": "assets/construction/build-join-3.png",
@@ -5881,13 +5884,15 @@
       "file": "assets/construction/build-be-noun-1.png",
       "alt": "左側の話し手が右の場面を紹介する。私は生徒です。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "student-class-1"
     },
     "build-be-noun-1-past": {
       "file": "assets/construction/build-be-noun-1-past.png",
       "alt": "右の話し手が左の場面を振り返る。私は去年生徒でした。",
       "clue": "時間のヒント：去年。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "revision": "student-class-1"
     },
     "build-be-noun-2": {
       "file": "assets/construction/build-be-noun-2.png",
@@ -5974,36 +5979,39 @@
       "review": "吹き出し内の絵と聞き手を保ち、吹き出しの先の話し手の表情と手の仕草を確認。"
     },
     "level2-05": {
-      "file": "assets/construction/level2-05.png",
-      "alt": "左側の話し手が右の場面を紹介する。彼女は朝食のときに牛乳を飲みません。",
+      "file": "assets/construction/derived/level2-05.webp",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は朝食のときに牛乳を飲みません。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "source": "assets/construction/level2-05.png"
     },
     "level2-06": {
-      "file": "assets/construction/level2-06.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は今日はいそがしくありません。",
+      "file": "assets/construction/derived/level2-06.webp",
+      "alt": "吹き出しの中の女の子は時計を気にしながら、本を抱えて急いでランドセルに筆箱を入れています。下の話し手はその場面を手で示し、首を横に振っています。",
       "clue": "",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。"
+      "review": "場面の人物・動作・対象と各時制の構図を確認。",
+      "source": "assets/construction/level2-06.png"
     },
     "level2-07": {
       "file": "assets/construction/level2-07.png",
-      "alt": "8つのマスのうち5つにチェック。私は放課後、家でよく動物の本を読みます。",
+      "alt": "10個のマスのうち8つにチェック。私は放課後、家でよく動物の本を読みます。",
       "clue": "",
-      "review": "ほかの頻度の場面と同じ8マスで回数を比較できる。",
-      "frequencyPattern": "11010110"
+      "review": "「よく」を10回中8回で示す。",
+      "frequencyPattern": "1110111011"
     },
     "level2-08": {
       "file": "assets/construction/level2-08.png",
-      "alt": "8つのマスのうち8つにチェック。彼女は朝、いつも自分のかばんを確かめます。",
+      "alt": "10マスすべてにチェック。彼女は朝、いつも自分のかばんを確かめます。",
       "clue": "",
-      "review": "ほかの頻度の場面と同じ8マスで回数を比較できる。",
-      "frequencyPattern": "11111111"
+      "review": "ほかの頻度の場面と同じ10マスで回数を比較できる。",
+      "frequencyPattern": "1111111111"
     },
     "level2-10": {
-      "file": "assets/construction/level2-10-visual.png",
-      "alt": "笑顔と元気のない顔が交互に並び、話し手は両手のひらを開いている。左側の話し手が右の場面を紹介する。私はいつもうれしい気持ちでいられるわけではありません。",
+      "file": "assets/construction/derived/level2-10.webp",
+      "alt": "話し手が親指を立て、眉を寄せて首を横に振っています。「いつも」を示す10マスすべてにチェックがあります。",
       "clue": "",
-      "review": "吹き出し内の場面と、文章なしで読める意味の手がかりを確認。"
+      "review": "吹き出し内の場面と、文章なしで読める意味の手がかりを確認。",
+      "source": "assets/construction/level2-10-visual.png"
     },
     "level3-01": {
       "file": "assets/construction/level3-01-strawberry-hearts.png",
@@ -6143,59 +6151,59 @@
     },
     "pronoun-object-1": {
       "file": "assets/construction/pronoun-object-1.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今私を見ています。",
+      "alt": "黄色い服の子の目元から、目を閉じた星の髪留めの子へ矢印が向いている。枠の下の話し手も同じ星の髪留めをつけている。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-2": {
       "file": "assets/construction/pronoun-object-2.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今あなたを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今あなたを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-3": {
       "file": "assets/construction/pronoun-object-3.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今彼を見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今彼を見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-4": {
       "file": "assets/construction/pronoun-object-4.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今彼女を見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。黄色い服の子は今彼女を見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-5": {
       "file": "assets/construction/pronoun-object-5.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今それを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今それを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-6": {
       "file": "assets/construction/pronoun-object-6.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今私たちを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今私たちを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-7": {
       "file": "assets/construction/pronoun-object-7.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今彼らを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今彼らを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-object-8": {
       "file": "assets/construction/pronoun-object-8.png",
-      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。ミナは今あなたたちを見ています。",
+      "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今あなたたちを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "gaze-arrow-1"
     },
     "pronoun-possessive-1": {
       "file": "assets/construction/pronoun-possessive-1.png",
@@ -6257,14 +6265,14 @@
       "alt": "左側の話し手が右の場面を紹介する。このかばんは私のものです。",
       "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "bag-pose-1"
     },
     "pronoun-independent-2": {
       "file": "assets/construction/pronoun-independent-2.png",
       "alt": "左側の話し手が右の場面を紹介する。このかばんはあなたのものです。",
       "clue": "吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
+      "revision": "bag-pose-1"
     },
     "pronoun-independent-3": {
       "file": "assets/construction/pronoun-independent-3.png",
@@ -6358,10 +6366,10 @@
     },
     "level2-09": {
       "file": "assets/construction/level2-09.png",
-      "alt": "8つのマスのうち3つにチェック。私たちは家で、ときどき彼女に花をあげます。",
+      "alt": "左の赤い服の女の子と青い服の男の子が、二人で一本のひまわりを差し出しています。右の紫の服の女の子が、花を受け取ろうと両手を伸ばしています。10マスのうち3つにチェックがあります。",
       "clue": "",
-      "review": "ほかの頻度の場面と同じ8マスで回数を比較できる。",
-      "frequencyPattern": "01001001"
+      "review": "ほかの頻度の場面と同じ10マスで回数を比較できる。",
+      "frequencyPattern": "0100100010"
     },
     "build-be-noun-4": {
       "file": "assets/construction/build-be-noun-4.png",
@@ -6507,10 +6515,11 @@
       "review": "話し手の開いた手で should を示し、日差しでぼうしを勧める理由を描いた。"
     },
     "level2-22": {
-      "file": "assets/construction/level2-22.png",
-      "alt": "汗を浮かべて両手を広げた女の子が話しています。吹き出しの中では、同じ女の子が海辺へ歩いています。",
+      "file": "assets/construction/derived/level2-22.webp",
+      "alt": "話し手の女の子がほおに手を当てて考えています。吹き出しの中では、同じ女の子が海辺へ歩いています。",
       "clue": "",
-      "review": "話し手の表情、汗、小さく広げた両手で might を示した。"
+      "review": "他の might の問題と同じ、ほおに手を当てる話し手を使用。",
+      "source": "assets/construction/level2-22.png"
     },
     "level2-23": {
       "file": "assets/construction/level2-23.png",
@@ -6648,10 +6657,11 @@
       "review": "赤信号と止まった足で行動を示し、話し手のしぐさで must を表した。"
     },
     "level2-27": {
-      "file": "assets/construction/level2-27.png",
-      "alt": "話し手の女の子が迷うように両手を広げています。吹き出しの中で、紫の服の女の子があくびをしています。",
+      "file": "assets/construction/derived/level2-27.webp",
+      "alt": "話し手の女の子がほおに手を当てて考えています。吹き出しの中で、紫の服の女の子があくびをしています。",
       "clue": "",
-      "review": "話し手を別の女の子にし、あくびと姿勢で疲れた様子を描いた。"
+      "review": "他の might の問題と同じ、ほおに手を当てる話し手を使用。",
+      "source": "assets/construction/level2-27.png"
     },
     "level3-34": {
       "file": "assets/construction/level3-34.png",
@@ -6704,10 +6714,11 @@
       "review": "話し手の人さし指で must を示し、ヘルメットをかぶる動作を描いた。"
     },
     "level2-31": {
-      "file": "assets/construction/level2-31.png",
-      "alt": "話し手の女の子が少し迷うように両手を広げています。吹き出しの中で、同じ女の子と紫の服の女の子が雪だるまを作っています。",
+      "file": "assets/construction/derived/level2-31.webp",
+      "alt": "話し手の女の子がほおに手を当てて考えています。吹き出しの中で、同じ女の子と紫の服の女の子が雪だるまを作っています。",
       "clue": "",
-      "review": "話し手の表情と汗で might を示し、吹き出しの中に話し手を含む二人を描いた。"
+      "review": "他の might の問題と同じ、ほおに手を当てる話し手を使用。",
+      "source": "assets/construction/level2-31.png"
     },
     "level3-38": {
       "file": "assets/construction/level3-38-centered.webp",
@@ -7115,21 +7126,21 @@
     },
     "level2-not-stand-3": {
       "file": "assets/construction/derived/level2-not-stand-3.webp",
-      "alt": "彼は先生のとなりに立ちません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は先生のとなりに立ちません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-stand-3-rect.png"
     },
     "level2-not-live-2": {
       "file": "assets/construction/derived/level2-not-live-2.webp",
-      "alt": "彼は海の近くに住んでいません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は海の近くに住んでいません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-live-2.png"
+      "source": "assets/construction/build-live-2-seaside-home.png"
     },
     "level2-not-study-1": {
       "file": "assets/construction/derived/level2-not-study-1.webp",
-      "alt": "私は放課後に学校で英語を勉強しません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は放課後に学校で英語を勉強しません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-study-1.png",
@@ -7140,77 +7151,77 @@
     },
     "level2-not-see-1": {
       "file": "assets/construction/derived/level2-not-see-1.webp",
-      "alt": "あなたは赤いバスを見かけません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。あなたは赤いバスを見かけません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-see-1.png"
     },
     "level2-not-take-3": {
       "file": "assets/construction/derived/level2-not-take-3.webp",
-      "alt": "それは週末に通りで花の写真をとりません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。それは週末に通りで花の写真をとりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-take-3.png"
     },
     "level2-not-get-2": {
       "file": "assets/construction/derived/level2-not-get-2.webp",
-      "alt": "彼は家でシールをもらいません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は家でシールをもらいません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-get-2.png"
     },
     "level2-not-visit-2": {
       "file": "assets/construction/derived/level2-not-visit-2.webp",
-      "alt": "彼らは日曜日に彼のところに遊びに行きません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは日曜日に彼のところに遊びに行きません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-visit-2.png"
     },
     "level2-not-follow-1": {
       "file": "assets/construction/derived/level2-not-follow-1.webp",
-      "alt": "彼女は公園で先生についていきません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は公園で先生についていきません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-follow-1.png"
     },
     "level2-not-wear-3": {
       "file": "assets/construction/derived/level2-not-wear-3.webp",
-      "alt": "彼らは日曜日に公園で黄色いコートを着ていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは日曜日に公園で黄色いコートを着ていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-wear-3.png"
     },
     "level2-not-keep-1": {
       "file": "assets/construction/derived/level2-not-keep-1.webp",
-      "alt": "私たちは自分の部屋をきれいに保ちません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは自分の部屋をきれいに保ちません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-keep-1.png"
     },
     "level2-did-not-run-2-past": {
       "file": "assets/construction/derived/level2-did-not-run-2-past.webp",
-      "alt": "彼女は昨日校庭で走りませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は昨日校庭で走りませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-run-2-past-rect.png"
     },
     "level2-did-not-sing-1-past": {
       "file": "assets/construction/derived/level2-did-not-sing-1-past.webp",
-      "alt": "それは昨日家で好きな歌を歌いませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。それは昨日家で好きな歌を歌いませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-sing-1-past.png"
     },
     "level2-did-not-touch-3-past": {
       "file": "assets/construction/derived/level2-did-not-touch-3-past.webp",
-      "alt": "彼らは昨日家で木の葉にさわりませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは昨日家で木の葉にさわりませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-touch-3-past.png"
     },
     "level2-did-not-turn-3-past": {
       "file": "assets/construction/derived/level2-did-not-turn-3-past.webp",
-      "alt": "彼女は昨日家でおもちゃの車輪を回しませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は昨日家でおもちゃの車輪を回しませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-turn-3-past.png",
@@ -7218,49 +7229,49 @@
     },
     "level2-did-not-show-2-past": {
       "file": "assets/construction/derived/level2-did-not-show-2-past.webp",
-      "alt": "彼は昨日家で友だちに地図を見せませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は昨日家で友だちに地図を見せませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-show-2-past.png"
     },
     "level2-did-not-talk-3-past": {
       "file": "assets/construction/derived/level2-did-not-talk-3-past.webp",
-      "alt": "私は昨日家でおじいちゃんと話しませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は昨日家でおじいちゃんと話しませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-talk-3-past.png"
     },
     "level2-did-not-speak-2-past": {
       "file": "assets/construction/derived/level2-did-not-speak-2-past.webp",
-      "alt": "彼は昨日家で日本語を話しませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は昨日家で日本語を話しませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-speak-2-past.png"
     },
     "level2-did-not-choose-3-past": {
       "file": "assets/construction/derived/level2-did-not-choose-3-past.webp",
-      "alt": "彼らは昨日家で動物の本を選びませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは昨日家で動物の本を選びませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-choose-3-past.png"
     },
     "level2-did-not-pay-1-past": {
       "file": "assets/construction/derived/level2-did-not-pay-1-past.webp",
-      "alt": "彼らは昨日駅で切符のお金を払いませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは昨日駅で切符のお金を払いませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-pay-1-past.png"
     },
     "level2-did-not-find-3-past": {
       "file": "assets/construction/derived/level2-did-not-find-3-past.webp",
-      "alt": "彼女は昨日公園で松ぼっくりを見つけませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は昨日公園で松ぼっくりを見つけませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-find-3-past.png"
     },
     "level2-not-ing-go-1-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-go-1-ongoing.webp",
-      "alt": "私は今公園に向かっていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は今公園に向かっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-go-1-ongoing-rect.png",
@@ -7268,7 +7279,7 @@
     },
     "level2-not-ing-jump-2-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-jump-2-ongoing.webp",
-      "alt": "彼らは今公園でロープをとびこえていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは今公園でロープをとびこえていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-jump-2-ongoing-rect.png",
@@ -7276,7 +7287,7 @@
     },
     "level2-not-ing-ride-1-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-ride-1-ongoing.webp",
-      "alt": "私は今公園で自転車に乗っていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は今公園で自転車に乗っていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-ride-1-ongoing-rect.png",
@@ -7284,7 +7295,7 @@
     },
     "level2-not-ing-climb-2-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-climb-2-ongoing.webp",
-      "alt": "彼は今公園で木に登っていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は今公園で木に登っていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-climb-2-ongoing-rect.png",
@@ -7292,7 +7303,7 @@
     },
     "level2-not-ing-sleep-1-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-sleep-1-ongoing.webp",
-      "alt": "私たちは今ベッドでねていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは今ベッドでねていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-sleep-1-ongoing.png",
@@ -7300,7 +7311,7 @@
     },
     "level2-not-ing-color-1-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-color-1-ongoing.webp",
-      "alt": "あなたは今学校で花の絵に色をぬっていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。あなたは今学校で花の絵に色をぬっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-color-1-ongoing.png",
@@ -7308,7 +7319,7 @@
     },
     "level2-not-ing-look-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-look-3-ongoing.webp",
-      "alt": "それは今家で地図を見ていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。それは今家で地図を見ていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-look-3-ongoing.png",
@@ -7316,7 +7327,7 @@
     },
     "level2-not-ing-lift-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-lift-3-ongoing.webp",
-      "alt": "彼らは今おもちゃを取り出すためにふたを持ち上げていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは今おもちゃを取り出すためにふたを持ち上げていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-lift-3-ongoing.png",
@@ -7324,7 +7335,7 @@
     },
     "level2-not-ing-send-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-send-3-ongoing.webp",
-      "alt": "彼は今家でお父さんに写真を送っていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は今家でお父さんに写真を送っていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-send-3-ongoing.png",
@@ -7332,7 +7343,7 @@
     },
     "level2-not-ing-invite-3-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-invite-3-ongoing.webp",
-      "alt": "彼女は今家で誕生日会に私を招いていません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は今家で誕生日会に私を招いていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-invite-3-ongoing.png",
@@ -7340,140 +7351,141 @@
     },
     "level2-be-not-be-noun-1": {
       "file": "assets/construction/derived/level2-be-not-be-noun-1.webp",
-      "alt": "私は生徒ではありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は生徒ではありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "source": "assets/construction/build-be-noun-1.png"
+      "source": "assets/construction/build-be-noun-1.png",
+      "revision": "student-class-1"
     },
     "level2-be-not-be-noun-2-past": {
       "file": "assets/construction/derived/level2-be-not-be-noun-2-past.webp",
-      "alt": "あなたは昨日図書館でお手伝い係ではありませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。あなたは昨日図書館でお手伝い係ではありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-noun-2-past.png"
     },
     "level2-be-not-be-adjective-1": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-1.webp",
-      "alt": "彼女は今日家でうれしくありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は今日家でうれしくありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-1.png"
     },
     "level2-be-not-be-adjective-2-past": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-2-past.webp",
-      "alt": "彼は昨日学校でいそがしくありませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼は昨日学校でいそがしくありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-2-past.png"
     },
     "level2-be-not-be-adjective-3-past": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-3-past.webp",
-      "alt": "私たちは昨日図書館で静かではありませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは昨日図書館で静かではありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-3-past.png"
     },
     "level2-be-not-be-noun-4": {
       "file": "assets/construction/derived/level2-be-not-be-noun-4.webp",
-      "alt": "私はクラスの当番ではありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はクラスの当番ではありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-noun-4.png"
     },
     "level2-be-not-be-adjective-4": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-4.webp",
-      "alt": "彼女は眠くありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は眠くありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-4.png"
     },
     "level2-be-not-be-adjective-4-past": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-4-past.webp",
-      "alt": "彼女は昨日眠くありませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼女は昨日眠くありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-4-past.png"
     },
     "level2-be-not-be-adjective-5": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-5.webp",
-      "alt": "彼らは準備万端ではありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは準備万端ではありません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-5.png"
     },
     "level2-be-not-be-adjective-5-past": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-5-past.webp",
-      "alt": "彼らは昨日準備万端ではありませんでした。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。彼らは昨日準備万端ではありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-be-adjective-5-past.png"
     },
     "level2-have-not-tense-bicycle-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-bicycle-experience.webp",
-      "alt": "私は自転車に乗ったことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでに自転車に乗ったことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-bicycle-experience.png"
     },
     "level2-have-not-tense-pony-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-pony-experience.webp",
-      "alt": "私はポニーに乗ったことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにポニーに乗ったことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-pony-experience.png"
     },
     "level2-have-not-tense-kite-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-kite-experience.webp",
-      "alt": "私はたこをあげたことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにたこをあげたことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-kite-experience.png"
     },
     "level2-have-not-tense-rope-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-rope-experience.webp",
-      "alt": "私はなわとびをしたことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでになわとびをしたことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-rope-experience.png"
     },
     "level2-have-not-tense-violin-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-violin-experience.webp",
-      "alt": "私はバイオリンを弾いたことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにバイオリンを弾いたことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-violin-experience.png"
     },
     "level2-have-not-tense-ball-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-ball-experience.webp",
-      "alt": "私はボールをけったことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにボールをけったことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-ball-experience.png"
     },
     "level2-have-not-tense-piano-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-piano-experience.webp",
-      "alt": "私はピアノを弾いたことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにピアノを弾いたことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-piano-experience.png"
     },
     "level2-have-not-tense-flowers-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-flowers-experience.webp",
-      "alt": "私は花に水をやったことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私は花にまだ水をやっておらず、今も水やりは済んでいません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-flowers-experience.png"
     },
     "level2-have-not-tense-paint-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-paint-experience.webp",
-      "alt": "私は絵を描いたことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでに絵を描いたことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-paint-experience.png"
     },
     "level2-have-not-tense-sushi-experience": {
       "file": "assets/construction/derived/level2-have-not-tense-sushi-experience.webp",
-      "alt": "私はのり巻きを作ったことがありません。",
+      "alt": "話し手が軽く眉を寄せて首を横に振っています。私はこれまでにのり巻きを作ったことが一度もなく、今もその経験をもっていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/tense-sushi-experience.png"
@@ -8156,7 +8168,7 @@
     },
     "level3-q-have-tense-bicycle-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-bicycle-experience.webp",
-      "alt": "あなたは今までに自転車に乗ったことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までに自転車に乗ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8167,7 +8179,7 @@
     },
     "level3-q-have-tense-pony-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-pony-experience.webp",
-      "alt": "あなたは今までにポニーに乗ったことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにポニーに乗ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8178,7 +8190,7 @@
     },
     "level3-q-have-tense-kite-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-kite-experience.webp",
-      "alt": "あなたは今までにたこをあげたことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにたこをあげたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8189,7 +8201,7 @@
     },
     "level3-q-have-tense-rope-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-rope-experience.webp",
-      "alt": "あなたは今までになわとびをしたことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までになわとびをしたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8200,7 +8212,7 @@
     },
     "level3-q-have-tense-violin-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-violin-experience.webp",
-      "alt": "あなたは今までにバイオリンを弾いたことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにバイオリンを弾いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8211,7 +8223,7 @@
     },
     "level3-q-have-tense-ball-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-ball-experience.webp",
-      "alt": "あなたは今までにボールをけったことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにボールをけったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8222,7 +8234,7 @@
     },
     "level3-q-have-tense-piano-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-piano-experience.webp",
-      "alt": "あなたは今までにピアノを弾いたことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにピアノを弾いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8233,7 +8245,7 @@
     },
     "level3-q-have-tense-flowers-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-flowers-experience.webp",
-      "alt": "あなたは今までに花に水をやったことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までに花に水をやったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8244,7 +8256,7 @@
     },
     "level3-q-have-tense-paint-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-paint-experience.webp",
-      "alt": "あなたは今までに絵を描いたことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までに絵を描いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -8255,7 +8267,7 @@
     },
     "level3-q-have-tense-sushi-experience": {
       "file": "assets/construction/derived/level3-q-have-tense-sushi-experience.webp",
-      "alt": "あなたは今までにのり巻きを作ったことがありますか。 話し手のそばに「？」があります。",
+      "alt": "あなたは今までにのり巻きを作ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMark": [
@@ -9296,6 +9308,5024 @@
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-be-adjective-3.png"
+    },
+    "level2-might-cook-2": {
+      "file": "assets/construction/derived/level2-might-cook-2.webp",
+      "alt": "彼は台所でお父さんとスープを作るかもしれません。",
+      "clue": "",
+      "source": "assets/construction/build-cook-2.png"
+    },
+    "level2-should-cook-2": {
+      "file": "assets/construction/derived/level2-should-cook-2.webp",
+      "alt": "彼は台所でお父さんとスープを作ったほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-cook-2.png"
+    },
+    "level2-must-cook-2": {
+      "file": "assets/construction/derived/level2-must-cook-2.webp",
+      "alt": "彼は台所でお父さんとスープを作らなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-cook-2.png"
+    },
+    "level2-might-share-2": {
+      "file": "assets/construction/derived/level2-might-share-2.webp",
+      "alt": "彼は本棚のそばで友だちと色鉛筆を分け合うかもしれません。",
+      "clue": "",
+      "source": "assets/construction/build-share-2.png"
+    },
+    "level2-should-share-2": {
+      "file": "assets/construction/derived/level2-should-share-2.webp",
+      "alt": "彼は本棚のそばで友だちと色鉛筆を分け合ったほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-share-2.png"
+    },
+    "level2-must-share-2": {
+      "file": "assets/construction/derived/level2-must-share-2.webp",
+      "alt": "彼は本棚のそばで友だちと色鉛筆を分け合わなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-share-2.png"
+    },
+    "level2-might-make-2": {
+      "file": "assets/construction/derived/level2-might-make-2.webp",
+      "alt": "彼は家でサンドイッチを作るかもしれません。",
+      "clue": "",
+      "source": "assets/construction/build-make-2.png"
+    },
+    "level2-should-make-2": {
+      "file": "assets/construction/derived/level2-should-make-2.webp",
+      "alt": "彼は家でサンドイッチを作ったほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-make-2.png"
+    },
+    "level2-must-make-2": {
+      "file": "assets/construction/derived/level2-must-make-2.webp",
+      "alt": "彼は家でサンドイッチを作らなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-make-2.png"
+    },
+    "level2-might-check-3": {
+      "file": "assets/construction/derived/level2-might-check-3.webp",
+      "alt": "彼らは家で時間割を確かめるかもしれません。",
+      "clue": "",
+      "source": "assets/construction/build-check-3.png"
+    },
+    "level2-should-check-3": {
+      "file": "assets/construction/derived/level2-should-check-3.webp",
+      "alt": "彼らは家で時間割を確かめたほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-check-3.png"
+    },
+    "level2-must-check-3": {
+      "file": "assets/construction/derived/level2-must-check-3.webp",
+      "alt": "彼らは家で時間割を確かめなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-check-3.png"
+    },
+    "level2-can-mix-1": {
+      "file": "assets/construction/derived/level2-can-mix-1.webp",
+      "alt": "彼は台所で卵を混ぜることができます。",
+      "clue": "",
+      "source": "assets/construction/build-mix-1.png"
+    },
+    "level2-should-mix-1": {
+      "file": "assets/construction/derived/level2-should-mix-1.webp",
+      "alt": "彼は台所で卵を混ぜたほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-mix-1.png"
+    },
+    "level2-must-mix-1": {
+      "file": "assets/construction/derived/level2-must-mix-1.webp",
+      "alt": "彼は台所で卵を混ぜなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-mix-1.png"
+    },
+    "level2-can-write-1": {
+      "file": "assets/construction/derived/level2-can-write-1.webp",
+      "alt": "彼は学校で名前を書くことができます。",
+      "clue": "",
+      "source": "assets/construction/build-write-1.png"
+    },
+    "level2-should-write-1": {
+      "file": "assets/construction/derived/level2-should-write-1.webp",
+      "alt": "彼は学校で名前を書いたほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-write-1.png"
+    },
+    "level2-must-write-1": {
+      "file": "assets/construction/derived/level2-must-write-1.webp",
+      "alt": "彼は学校で名前を書かなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-write-1.png"
+    },
+    "level2-can-change-1": {
+      "file": "assets/construction/derived/level2-can-change-1.webp",
+      "alt": "私は家でシャツを着がえることができます。",
+      "clue": "",
+      "source": "assets/construction/build-change-1.png"
+    },
+    "level2-should-change-1": {
+      "file": "assets/construction/derived/level2-should-change-1.webp",
+      "alt": "私は家でシャツを着がえたほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-change-1.png"
+    },
+    "level2-must-change-1": {
+      "file": "assets/construction/derived/level2-must-change-1.webp",
+      "alt": "私は家でシャツを着がえなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-change-1.png"
+    },
+    "level2-can-buy-2": {
+      "file": "assets/construction/derived/level2-can-buy-2.webp",
+      "alt": "彼はお店でお母さんと消しゴムを買うことができます。",
+      "clue": "",
+      "source": "assets/construction/build-buy-2.png"
+    },
+    "level2-should-buy-2": {
+      "file": "assets/construction/derived/level2-should-buy-2.webp",
+      "alt": "彼はお店でお母さんと消しゴムを買ったほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-buy-2.png"
+    },
+    "level2-must-buy-2": {
+      "file": "assets/construction/derived/level2-must-buy-2.webp",
+      "alt": "彼はお店でお母さんと消しゴムを買わなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-buy-2.png"
+    },
+    "level2-can-bake-3": {
+      "file": "assets/construction/derived/level2-can-bake-3.webp",
+      "alt": "あなたは台所でお母さんとパンを焼くことができます。",
+      "clue": "",
+      "source": "assets/construction/build-bake-3.png"
+    },
+    "level2-should-bake-3": {
+      "file": "assets/construction/derived/level2-should-bake-3.webp",
+      "alt": "あなたは台所でお母さんとパンを焼いたほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-bake-3.png"
+    },
+    "level2-can-fix-1": {
+      "file": "assets/construction/derived/level2-can-fix-1.webp",
+      "alt": "私たちは家でお父さんとおもちゃの車を直すことができます。",
+      "clue": "",
+      "source": "assets/construction/build-fix-1.png"
+    },
+    "level2-should-fix-1": {
+      "file": "assets/construction/derived/level2-should-fix-1.webp",
+      "alt": "私たちは家でお父さんとおもちゃの車を直したほうがいいです。",
+      "clue": "",
+      "source": "assets/construction/build-fix-1.png"
+    },
+    "level2-can-carry-2": {
+      "file": "assets/construction/derived/level2-can-carry-2.webp",
+      "alt": "あなたは家でかごを運ぶことができます。",
+      "clue": "",
+      "source": "assets/construction/build-carry-2.png"
+    },
+    "level2-must-carry-2": {
+      "file": "assets/construction/derived/level2-must-carry-2.webp",
+      "alt": "あなたは家でかごを運ばなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-carry-2.png"
+    },
+    "level2-can-help-2": {
+      "file": "assets/construction/derived/level2-can-help-2.webp",
+      "alt": "あなたは家で友だちを手伝うことができます。",
+      "clue": "",
+      "source": "assets/construction/build-help-2.png"
+    },
+    "level2-must-help-2": {
+      "file": "assets/construction/derived/level2-must-help-2.webp",
+      "alt": "あなたは家で友だちを手伝わなければなりません。",
+      "clue": "",
+      "source": "assets/construction/build-help-2.png"
+    },
+    "level3-42": {
+      "file": "assets/construction/derived/level3-42.webp",
+      "alt": "好きなくだものを思い浮かべる女の子。くだものの例の中に疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-43": {
+      "file": "assets/construction/derived/level3-43.webp",
+      "alt": "女の子が思い浮かべる色見本の中で、好きな色のところが疑問符になっている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-44": {
+      "file": "assets/construction/derived/level3-44.webp",
+      "alt": "校庭の女の子が思い浮かべる複数のスポーツに疑問符が付いている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-45": {
+      "file": "assets/construction/derived/level3-45.webp",
+      "alt": "公園を見渡す女の子と、そこで見える動物をたずねる疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-46": {
+      "file": "assets/construction/derived/level3-46.webp",
+      "alt": "学校で歌う女の子。歌った曲を表すところに疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-47": {
+      "file": "assets/construction/derived/level3-47.webp",
+      "alt": "目を覚ます女の子のそばに目覚まし時計があり、文字盤の時刻が疑問符になっている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-48": {
+      "file": "assets/construction/derived/level3-48.webp",
+      "alt": "動物をいくつかの仲間に分け、そのどの種類が好きかを疑問符で示す。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-49": {
+      "file": "assets/construction/derived/level3-49.webp",
+      "alt": "家で読む男の子の本。表紙の絵で本の種類を示し、その間に疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-50": {
+      "file": "assets/construction/derived/level3-50.webp",
+      "alt": "音楽を聞く子どもたちが思い浮かべる、異なる楽器編成と疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-51": {
+      "file": "assets/construction/derived/level3-51.webp",
+      "alt": "台所でケーキを作る女の子。どんな種類のケーキかを疑問符で示す。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-52": {
+      "file": "assets/construction/derived/level3-52.webp",
+      "alt": "女の子の前にぬいぐるみとおもちゃの列車。どちらがほしいかを示す疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-53": {
+      "file": "assets/construction/derived/level3-53.webp",
+      "alt": "女の子と二つのかばん。どちらが自分のものかを示す疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-54": {
+      "file": "assets/construction/derived/level3-54.webp",
+      "alt": "店に並ぶ異なる帽子の間に、選んだ帽子をたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-55": {
+      "file": "assets/construction/derived/level3-55.webp",
+      "alt": "家のテーブルの異なるカップの間に疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-56": {
+      "file": "assets/construction/derived/level3-56.webp",
+      "alt": "家にいる二人と、二種類のゲームの間の疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-57": {
+      "file": "assets/construction/derived/level3-57.webp",
+      "alt": "授業で色をぬる男の子の前に異なる絵があり、絵の間に疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-58": {
+      "file": "assets/construction/derived/level3-58.webp",
+      "alt": "ピアノのそばに二人の女の子が立ち、どの子がひけるかをたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-59": {
+      "file": "assets/construction/derived/level3-59.webp",
+      "alt": "左の理由を隠した箱から、右の手を洗う女の子へ矢印が伸びる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-60": {
+      "file": "assets/construction/derived/level3-60.webp",
+      "alt": "左の理由を隠した箱から、右のはさみを必要とする女の子へ矢印が伸びる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-61": {
+      "file": "assets/construction/derived/level3-61.webp",
+      "alt": "左の理由を隠した箱から、右の図書館に向かう男の子へ矢印が伸びる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-62": {
+      "file": "assets/construction/derived/level3-62.webp",
+      "alt": "左の理由を隠した箱から、右のコートを着た子どもたちへ矢印が伸びる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-63": {
+      "file": "assets/construction/derived/level3-63.webp",
+      "alt": "左の理由を隠した箱から、右の授業中に眠そうな女の子へ矢印が伸びる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-64": {
+      "file": "assets/construction/derived/level3-64.webp",
+      "alt": "女の子の顔のそばに疑問符があり、今の調子をたずねている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-65": {
+      "file": "assets/construction/derived/level3-65.webp",
+      "alt": "スープを味わう子の顔のそばに、味の感想をたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-66": {
+      "file": "assets/construction/derived/level3-66.webp",
+      "alt": "サッカーの試合を振り返る子のそばに、試合の首尾をたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-67": {
+      "file": "assets/construction/derived/level3-67.webp",
+      "alt": "家と学校の間を結ぶ曲がった矢印に疑問符が重なる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-68": {
+      "file": "assets/construction/derived/level3-68.webp",
+      "alt": "閉じた箱と開いた箱を結ぶ曲がった矢印に疑問符が重なる。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-69": {
+      "file": "assets/construction/derived/level3-69.webp",
+      "alt": "青い服の話し手が、荷物に困る女の子に手伝いを申し出る。方法を示す矢印に疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-70": {
+      "file": "assets/construction/derived/level3-70.webp",
+      "alt": "犬の体の幅を示す左右の矢印に、大きさをたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-71": {
+      "file": "assets/construction/derived/level3-71.webp",
+      "alt": "木の根元からてっぺんまでの矢印に、高さをたずねる疑問符がある。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-72": {
+      "file": "assets/construction/derived/level3-72.webp",
+      "alt": "かばんを載せたはかりの表示が疑問符になっている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-73": {
+      "file": "assets/construction/derived/level3-73.webp",
+      "alt": "誕生日ケーキのろうそくと、女の子の年齢をたずねる疑問符。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-74": {
+      "file": "assets/construction/derived/level3-74.webp",
+      "alt": "複数の本をひとまとまりに囲み、合計の冊数をたずねる疑問符を添えている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-75": {
+      "file": "assets/construction/derived/level3-75.webp",
+      "alt": "ほしいシールをひとまとまりに囲み、合計の枚数をたずねる疑問符を添えている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-76": {
+      "file": "assets/construction/derived/level3-76.webp",
+      "alt": "木にいる鳥をひとまとまりに囲み、合計の羽数をたずねる疑問符を添えている。",
+      "clue": "",
+      "questionMarkInArt": true,
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-77": {
+      "file": "assets/construction/derived/level3-77.webp",
+      "alt": "話し手が芝生にある一つのボールを紹介している。",
+      "clue": "",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-78": {
+      "file": "assets/construction/derived/level3-78.webp",
+      "alt": "話し手がいすの座面にある三冊の本を紹介している。",
+      "clue": "",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "level3-79": {
+      "file": "assets/construction/derived/level3-79.webp",
+      "alt": "話し手が昨日を振り返り、木の下にいた一匹の白い猫を紹介している。",
+      "clue": "",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp"
+    },
+    "intro-swim-i": {
+      "file": "assets/construction/derived/intro-swim-i.webp",
+      "alt": "私は泳ぎます。",
+      "clue": ""
+    },
+    "intro-student": {
+      "file": "assets/construction/build-be-noun-1.png",
+      "alt": "私は生徒です。",
+      "clue": ""
+    },
+    "intro-happy-i": {
+      "file": "assets/construction/derived/intro-happy-i.webp",
+      "alt": "私はうれしいです。",
+      "clue": ""
+    },
+    "intro-swim-you": {
+      "file": "assets/construction/build-swim-1-rect.png",
+      "alt": "あなたは泳ぎます。",
+      "clue": ""
+    },
+    "intro-swim-she": {
+      "file": "assets/construction/build-swim-3-rect.png",
+      "alt": "彼女は泳ぎます。",
+      "clue": ""
+    },
+    "intro-happy-you": {
+      "file": "assets/construction/level3-03-today.png",
+      "alt": "あなたはうれしいです。",
+      "clue": ""
+    },
+    "intro-quiet-we": {
+      "file": "assets/construction/build-be-adjective-3.png",
+      "alt": "私たちは静かです。",
+      "clue": ""
+    },
+    "intro-helper": {
+      "file": "assets/construction/build-be-noun-4.png",
+      "alt": "私はクラスの当番です。",
+      "clue": ""
+    },
+    "intro-wake": {
+      "file": "assets/construction/derived/intro-wake.webp",
+      "alt": "私は起きます。",
+      "clue": ""
+    },
+    "intro-like-i": {
+      "file": "assets/construction/derived/intro-like-i.webp",
+      "alt": "私はいちごが好きです。",
+      "clue": ""
+    },
+    "intro-like-they": {
+      "file": "assets/construction/build-like-1.png",
+      "alt": "彼らはいちごが好きです。",
+      "clue": ""
+    },
+    "intro-school": {
+      "file": "assets/construction/derived/intro-school.webp",
+      "alt": "あなたは学校に行きます。",
+      "clue": ""
+    },
+    "intro-scissors": {
+      "file": "assets/construction/derived/intro-scissors.webp",
+      "alt": "彼女ははさみが要ります。",
+      "clue": ""
+    },
+    "intro-carry": {
+      "file": "assets/construction/build-carry-1.png",
+      "alt": "私は本を運びます。",
+      "clue": ""
+    },
+    "intro-help": {
+      "file": "assets/construction/build-help-3.png",
+      "alt": "彼は彼女を手伝います。",
+      "clue": ""
+    },
+    "intro-show": {
+      "file": "assets/construction/build-show-2.png",
+      "alt": "彼は友だちに地図を見せます。",
+      "clue": ""
+    },
+    "intro-flower": {
+      "file": "assets/construction/level2-09.png",
+      "alt": "私たちは彼女に花をあげます。",
+      "clue": ""
+    },
+    "intro-make-happy": {
+      "file": "assets/construction/build-make-3.png",
+      "alt": "私たちは彼女を喜ばせます。",
+      "clue": ""
+    },
+    "intro-soccer": {
+      "file": "assets/construction/build-play-1.png",
+      "alt": "あなたはサッカーをします。",
+      "clue": ""
+    },
+    "intro-soccer-she": {
+      "file": "assets/construction/derived/intro-soccer-she.webp",
+      "source": "assets/construction/level3-02.png",
+      "alt": "星の髪飾りの女の子が、サッカーをする紫の服の女の子について話している。",
+      "clue": ""
+    },
+    "intro-run": {
+      "file": "assets/construction/build-run-1-rect.png",
+      "revision": "listener-2",
+      "alt": "彼は走ります。",
+      "clue": ""
+    },
+    "intro-walk": {
+      "file": "assets/construction/build-walk-1-rect.png",
+      "revision": "listener-2",
+      "alt": "彼らは歩きます。",
+      "clue": ""
+    },
+    "intro-sit": {
+      "file": "assets/construction/build-sit-2-rect.png",
+      "alt": "私は座ります。",
+      "clue": ""
+    },
+    "intro-stand": {
+      "file": "assets/construction/build-stand-1-rect.png",
+      "revision": "listener-2",
+      "alt": "彼は立ちます。",
+      "clue": ""
+    },
+    "intro-sleep": {
+      "file": "assets/construction/build-sleep-3.png",
+      "alt": "私は眠ります。",
+      "clue": ""
+    },
+    "intro-sleepy": {
+      "file": "assets/construction/build-be-adjective-4.png",
+      "revision": "listener-2",
+      "alt": "彼女は眠いです。",
+      "clue": ""
+    },
+    "intro-rest": {
+      "file": "assets/construction/build-rest-2.png",
+      "alt": "私たちは休みます。",
+      "clue": ""
+    },
+    "intro-tired": {
+      "file": "assets/construction/derived/intro-tired.webp",
+      "source": "assets/construction/level2-27.png",
+      "alt": "ベンチで肩を落として疲れた顔をしている女の子を話し手が紹介する。",
+      "clue": ""
+    },
+    "intro-busy": {
+      "file": "assets/construction/build-be-adjective-2.png",
+      "revision": "listener-2",
+      "alt": "彼はいそがしいです。",
+      "clue": ""
+    },
+    "intro-cold": {
+      "file": "assets/construction/level3-41.png",
+      "alt": "あなたは寒いです。",
+      "clue": ""
+    },
+    "intro-cry": {
+      "file": "assets/construction/derived/intro-cry.webp",
+      "source": "assets/construction/level3-35.png",
+      "alt": "吹き出しの中でも、話し手と同じ星の髪飾りの女の子が涙を流している。",
+      "clue": ""
+    },
+    "intro-ready": {
+      "file": "assets/construction/build-be-adjective-5.png",
+      "revision": "listener-2",
+      "alt": "彼らは準備ができています。",
+      "clue": ""
+    },
+    "intro-library-helper": {
+      "file": "assets/construction/build-be-noun-2.png",
+      "alt": "あなたはお手伝い係です。",
+      "clue": ""
+    },
+    "intro-teammate": {
+      "file": "assets/construction/build-be-noun-3.png",
+      "revision": "listener-2",
+      "alt": "彼はチームの仲間です。",
+      "clue": ""
+    },
+    "intro-tall": {
+      "file": "assets/construction/derived/intro-tall.webp",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp",
+      "alt": "話し手が、草地にそびえる木を指し示している。",
+      "clue": ""
+    },
+    "intro-heavy": {
+      "file": "assets/construction/derived/intro-heavy.webp",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp",
+      "alt": "青い服の男の子が聞き手に話しかけ、吹き出しの中で同じ女の子が重いかばんを持ち上げようと力を入れている。",
+      "clue": ""
+    },
+    "intro-kick": {
+      "file": "assets/construction/tense-ball.png",
+      "alt": "私はボールをけります。",
+      "clue": ""
+    },
+    "intro-watch-soccer": {
+      "file": "assets/construction/build-watch-3.png",
+      "alt": "私たちはサッカーの試合を見ます。",
+      "clue": ""
+    },
+    "intro-join": {
+      "file": "assets/construction/build-join-2.png",
+      "revision": "join-team-pair-1",
+      "alt": "吹き出しの中では、話し手と同じ星の髪飾りの女の子と紫の服の女の子が左に並ぶ。それぞれ青いユニフォームを胸に持ち、右で迎える同じユニフォームの仲間に歩み寄る。",
+      "clue": ""
+    },
+    "intro-jump": {
+      "file": "assets/construction/tense-rope.png",
+      "alt": "私はなわとびをします。",
+      "clue": ""
+    },
+    "intro-ride": {
+      "file": "assets/construction/tense-bicycle.png",
+      "alt": "私は自転車に乗ります。",
+      "clue": ""
+    },
+    "intro-fly": {
+      "file": "assets/construction/tense-kite.png",
+      "alt": "私はたこをあげます。",
+      "clue": ""
+    },
+    "intro-climb": {
+      "file": "assets/construction/build-climb-2-rect.png",
+      "revision": "listener-2",
+      "alt": "彼は木に登ります。",
+      "clue": ""
+    },
+    "intro-dance": {
+      "file": "assets/construction/build-dance-3.png",
+      "revision": "listener-2",
+      "alt": "彼はおどります。",
+      "clue": ""
+    },
+    "intro-practice": {
+      "file": "assets/construction/build-practice-3.png",
+      "alt": "あなたはダンスを練習します。",
+      "clue": ""
+    },
+    "intro-sing": {
+      "file": "assets/construction/build-sing-2.png",
+      "alt": "私たちは誕生日の歌を歌います。",
+      "clue": ""
+    },
+    "intro-piano": {
+      "file": "assets/construction/tense-piano.png",
+      "alt": "私はピアノを弾きます。",
+      "clue": ""
+    },
+    "intro-listen": {
+      "file": "assets/construction/build-listen-1.png",
+      "revision": "listener-2",
+      "alt": "彼らは音楽を聞きます。",
+      "clue": ""
+    },
+    "intro-hear": {
+      "file": "assets/construction/build-hear-3.png",
+      "alt": "私にはピアノの音が聞こえます。",
+      "clue": ""
+    },
+    "intro-cards": {
+      "file": "assets/construction/build-play-3.png",
+      "revision": "cards-left-1",
+      "subjectPointer": [
+        214,
+        44
+      ],
+      "alt": "左の紫の服の女の子が手札からハートのカードを一枚出す。右に並んだ星の髪飾りの女の子と青い服の男の子は手札を持って順番を待っている。",
+      "clue": ""
+    },
+    "intro-start": {
+      "file": "assets/construction/build-start-1.png",
+      "alt": "私たちはゲームを始めます。",
+      "clue": ""
+    },
+    "intro-love": {
+      "file": "assets/construction/build-love-3.png",
+      "revision": "listener-2",
+      "alt": "彼はうさぎが大好きです。",
+      "clue": ""
+    },
+    "intro-want": {
+      "file": "assets/construction/build-want-3.png",
+      "alt": "私は新しいノートがほしいです。",
+      "clue": ""
+    },
+    "intro-have": {
+      "file": "assets/construction/pronoun-independent-1.png",
+      "revision": "bag-pose-1",
+      "alt": "私はかばんを持っています。",
+      "clue": ""
+    },
+    "intro-read": {
+      "file": "assets/construction/build-read-3.png",
+      "alt": "あなたはまんがを読みます。",
+      "clue": ""
+    },
+    "intro-write": {
+      "file": "assets/construction/build-write-1.png",
+      "revision": "listener-2",
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          269,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      },
+      "alt": "彼は自分の名前を書きます。",
+      "clue": ""
+    },
+    "intro-spell": {
+      "file": "assets/construction/build-spell-1.png",
+      "revision": "listener-2",
+      "letterCards": {
+        "text": "CAT",
+        "origin": [
+          283,
+          130
+        ]
+      },
+      "alt": "彼は「ねこ」を表す英単語のつづりを言います。",
+      "clue": ""
+    },
+    "intro-draw": {
+      "file": "assets/construction/build-draw-1.png",
+      "alt": "私たちはうさぎの絵をかきます。",
+      "clue": ""
+    },
+    "intro-paint": {
+      "file": "assets/construction/tense-paint.png",
+      "alt": "私は絵の具で絵をかきます。",
+      "clue": ""
+    },
+    "intro-color": {
+      "file": "assets/construction/build-color-1.png",
+      "alt": "あなたは花の絵に色をぬります。",
+      "clue": ""
+    },
+    "intro-cut": {
+      "file": "assets/construction/build-cut-2.png",
+      "revision": "listener-2",
+      "alt": "彼らは紙を切ります。",
+      "clue": ""
+    },
+    "intro-make-hat": {
+      "file": "assets/construction/build-make-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は紙のぼうしを作ります。",
+      "clue": ""
+    },
+    "intro-build": {
+      "file": "assets/construction/build-build-1.png",
+      "revision": "listener-2",
+      "alt": "彼らは砂のお城を作ります。",
+      "clue": ""
+    },
+    "intro-try": {
+      "file": "assets/construction/build-try-2.png",
+      "alt": "あなたはパズルをやってみます。",
+      "clue": ""
+    },
+    "intro-choose": {
+      "file": "assets/construction/build-choose-1.png",
+      "revision": "listener-2",
+      "alt": "それは青いカードを選びます。",
+      "clue": ""
+    },
+    "intro-use": {
+      "file": "assets/construction/build-use-2.png",
+      "revision": "listener-2",
+      "alt": "彼女は定規を使います。",
+      "clue": ""
+    },
+    "intro-count": {
+      "file": "assets/construction/build-count-2.png",
+      "alt": "私たちはビー玉を数えます。",
+      "clue": ""
+    },
+    "intro-study": {
+      "file": "assets/construction/build-study-2.png",
+      "alt": "あなたは算数を勉強します。",
+      "clue": ""
+    },
+    "intro-learn": {
+      "file": "assets/construction/build-learn-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は新しい歌を習います。",
+      "clue": ""
+    },
+    "intro-answer": {
+      "file": "assets/construction/build-answer-1.png",
+      "alt": "私たちは先生の質問に答えます。",
+      "clue": ""
+    },
+    "intro-wash": {
+      "file": "assets/construction/build-wash-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は手を洗います。",
+      "clue": ""
+    },
+    "intro-eat": {
+      "file": "assets/construction/build-eat-1.png",
+      "revision": "listener-2",
+      "alt": "彼はおにぎりを食べます。",
+      "clue": ""
+    },
+    "intro-drink": {
+      "file": "assets/construction/build-drink-2.png",
+      "alt": "あなたは牛乳を飲みます。",
+      "clue": ""
+    },
+    "intro-cook": {
+      "file": "assets/construction/build-cook-1.png",
+      "revision": "listener-2",
+      "alt": "彼女はカレーを作ります。",
+      "clue": ""
+    },
+    "intro-bake": {
+      "file": "assets/construction/build-bake-2.png",
+      "alt": "私はクッキーを焼きます。",
+      "clue": ""
+    },
+    "intro-taste": {
+      "file": "assets/construction/build-taste-1.png",
+      "revision": "listener-2",
+      "alt": "彼はスープを味見します。",
+      "clue": ""
+    },
+    "intro-peel": {
+      "file": "assets/construction/build-peel-1.png",
+      "alt": "あなたはバナナの皮をむきます。",
+      "clue": ""
+    },
+    "intro-mix": {
+      "file": "assets/construction/build-mix-1.png",
+      "revision": "listener-2",
+      "alt": "彼は卵を混ぜます。",
+      "clue": ""
+    },
+    "intro-share": {
+      "file": "assets/construction/build-share-1.png",
+      "revision": "listener-2",
+      "alt": "私たちはクッキーを分け合います。",
+      "clue": ""
+    },
+    "intro-water": {
+      "file": "assets/construction/tense-flowers.png",
+      "alt": "私は花に水をやります。",
+      "clue": ""
+    },
+    "intro-look": {
+      "file": "assets/construction/build-look-2.png",
+      "revision": "listener-2",
+      "alt": "彼女は小さな虫を見ます。",
+      "clue": ""
+    },
+    "intro-see": {
+      "file": "assets/construction/build-see-2.png",
+      "revision": "listener-2",
+      "alt": "彼は白い猫を見かけます。",
+      "clue": ""
+    },
+    "intro-touch": {
+      "file": "assets/construction/build-touch-3.png",
+      "revision": "listener-2",
+      "alt": "彼らは木の葉にさわります。",
+      "clue": ""
+    },
+    "intro-feel": {
+      "file": "assets/construction/build-feel-1.png",
+      "alt": "私は風を感じます。",
+      "clue": ""
+    },
+    "intro-find": {
+      "file": "assets/construction/build-find-1.png",
+      "alt": "あなたは赤い葉っぱを見つけます。",
+      "clue": ""
+    },
+    "intro-photo": {
+      "file": "assets/construction/build-take-2.png",
+      "revision": "listener-2",
+      "alt": "彼女は猫の写真をとります。",
+      "clue": ""
+    },
+    "intro-open": {
+      "file": "assets/construction/build-open-3.png",
+      "alt": "私たちは窓を開けます。",
+      "clue": ""
+    },
+    "intro-close": {
+      "file": "assets/construction/build-close-1.png",
+      "revision": "class-textbooks",
+      "alt": "彼らは教科書を閉じます。",
+      "clue": ""
+    },
+    "intro-push": {
+      "file": "assets/construction/build-push-1.png",
+      "revision": "listener-2",
+      "alt": "彼は青いボタンを押します。",
+      "clue": ""
+    },
+    "intro-pull": {
+      "file": "assets/construction/build-pull-2.png",
+      "revision": "listener-2",
+      "alt": "彼らは小さなワゴンを引きます。",
+      "clue": ""
+    },
+    "intro-turn": {
+      "file": "assets/construction/build-turn-1.png",
+      "revision": "scene-crop-3",
+      "alt": "あなたはハンドルを回します。",
+      "clue": ""
+    },
+    "intro-stop": {
+      "file": "assets/construction/build-stop-1.png",
+      "revision": "listener-2",
+      "alt": "彼はおもちゃの電車を止めます。",
+      "clue": ""
+    },
+    "intro-move": {
+      "file": "assets/construction/build-move-1.png",
+      "revision": "listener-2",
+      "alt": "彼らは箱を動かします。",
+      "clue": ""
+    },
+    "intro-lift": {
+      "file": "assets/construction/build-lift-1.png",
+      "revision": "scene-crop-3",
+      "alt": "それは小さな箱を持ち上げます。",
+      "clue": ""
+    },
+    "intro-hold": {
+      "file": "assets/construction/build-hold-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は赤い風船を持ちます。",
+      "clue": ""
+    },
+    "intro-fix": {
+      "file": "assets/construction/build-fix-1.png",
+      "alt": "私たちはおもちゃの車を直します。",
+      "clue": ""
+    },
+    "intro-clean": {
+      "file": "assets/construction/build-clean-1.png",
+      "alt": "あなたは自分の部屋をそうじします。",
+      "clue": ""
+    },
+    "intro-wear": {
+      "file": "assets/construction/build-wear-1.png",
+      "revision": "listener-2",
+      "alt": "彼は赤いぼうしをかぶっています。",
+      "clue": ""
+    },
+    "intro-change": {
+      "file": "assets/construction/build-change-1.png",
+      "alt": "私はシャツを着がえます。",
+      "clue": ""
+    },
+    "intro-helmet": {
+      "file": "assets/construction/derived/intro-helmet.webp",
+      "source": "assets/construction/level2-30.png",
+      "alt": "聞き手の女の子が自転車のそばでヘルメットをかぶる。",
+      "clue": ""
+    },
+    "intro-fasten": {
+      "file": "assets/construction/derived/intro-fasten.webp",
+      "source": "assets/construction/level2-23.png",
+      "alt": "聞き手の女の子が車の座席でシートベルトを留める。",
+      "clue": ""
+    },
+    "intro-umbrella": {
+      "file": "assets/construction/derived/intro-umbrella.webp",
+      "source": "assets/construction/level2-25.png",
+      "alt": "聞き手の女の子が、出かけるときに雨を見て傘を手に取る。",
+      "clue": ""
+    },
+    "intro-check": {
+      "file": "assets/construction/build-check-1.png",
+      "revision": "listener-2",
+      "alt": "それは自分のかばんを確かめます。",
+      "clue": ""
+    },
+    "intro-come": {
+      "file": "assets/construction/build-come-1-rect.png",
+      "revision": "listener-2",
+      "alt": "彼女はここに来ます。",
+      "clue": ""
+    },
+    "intro-wait": {
+      "file": "assets/construction/build-wait-1.png",
+      "alt": "あなたはバスを待ちます。",
+      "clue": ""
+    },
+    "intro-follow": {
+      "file": "assets/construction/build-follow-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は先生についていきます。",
+      "clue": ""
+    },
+    "intro-stay": {
+      "file": "assets/construction/build-stay-2.png",
+      "alt": "あなたはテントに泊まります。",
+      "clue": ""
+    },
+    "intro-live": {
+      "file": "assets/construction/build-live-1-home.png",
+      "alt": "彼女は小さな家に住んでいます。",
+      "clue": ""
+    },
+    "intro-buy": {
+      "file": "assets/construction/build-buy-1.png",
+      "revision": "listener-2",
+      "alt": "彼女はノートを買います。",
+      "clue": ""
+    },
+    "intro-pay": {
+      "file": "assets/construction/build-pay-1.png",
+      "revision": "listener-2",
+      "alt": "彼らは切符のお金を払います。",
+      "clue": ""
+    },
+    "intro-save": {
+      "file": "assets/construction/build-save-1.png",
+      "revision": "listener-2",
+      "alt": "彼はおこづかいをためます。",
+      "clue": ""
+    },
+    "intro-get": {
+      "file": "assets/construction/build-get-2.png",
+      "revision": "listener-2",
+      "alt": "彼はシールをもらいます。",
+      "clue": ""
+    },
+    "intro-speak": {
+      "file": "assets/construction/build-speak-1.png",
+      "revision": "spoken-scenes-2",
+      "alt": "あなたは英語を話します。",
+      "clue": ""
+    },
+    "intro-talk": {
+      "file": "assets/construction/build-talk-3.png",
+      "alt": "私はおじいちゃんと話します。",
+      "clue": ""
+    },
+    "intro-call": {
+      "file": "assets/construction/build-call-1.png",
+      "revision": "listener-2",
+      "alt": "彼はおばあちゃんに電話します。",
+      "clue": ""
+    },
+    "intro-meet": {
+      "file": "assets/construction/build-meet-3.png",
+      "revision": "station-reunion-1",
+      "alt": "彼はおばあちゃんに会います。",
+      "clue": ""
+    },
+    "intro-visit": {
+      "file": "assets/construction/build-visit-1.png",
+      "alt": "私たちはおばあちゃんのところに遊びに行きます。",
+      "clue": ""
+    },
+    "intro-thank": {
+      "file": "assets/construction/build-thank-2.png",
+      "alt": "私はお母さんにお礼を言います。",
+      "clue": ""
+    },
+    "intro-pour": {
+      "file": "assets/construction/build-pour-1.png",
+      "alt": "私はコップに水をそそぎます。",
+      "clue": ""
+    },
+    "intro-put": {
+      "file": "assets/construction/build-put-2.png",
+      "alt": "私はコップを机の上に置きます。",
+      "clue": ""
+    },
+    "intro-bring": {
+      "file": "assets/construction/build-bring-1.png",
+      "revision": "listener-2",
+      "alt": "それはお弁当を学校に持ってきます。",
+      "clue": ""
+    },
+    "intro-invite": {
+      "file": "assets/construction/build-invite-1.png",
+      "revision": "spoken-scenes-2",
+      "alt": "あなたは友だちを誕生日会に招きます。",
+      "clue": ""
+    },
+    "intro-send": {
+      "file": "assets/construction/build-send-1.png",
+      "alt": "私はおばあちゃんにカードを送ります。",
+      "clue": ""
+    },
+    "intro-teach": {
+      "file": "assets/construction/build-teach-2.png",
+      "revision": "song-lesson-2",
+      "alt": "あなたは友だちに歌を教えます。",
+      "clue": ""
+    },
+    "intro-tell": {
+      "file": "assets/construction/build-tell-2.png",
+      "revision": "spoken-scenes-2",
+      "alt": "私は友だちに答えを伝えます。",
+      "clue": ""
+    },
+    "intro-ask": {
+      "file": "assets/construction/build-ask-1.png",
+      "revision": "listener-2",
+      "alt": "彼は先生に質問をします。",
+      "clue": ""
+    },
+    "intro-keep": {
+      "file": "assets/construction/build-keep-1.png",
+      "alt": "私たちは自分の部屋をきれいに保ちます。",
+      "clue": ""
+    },
+    "intro-call-name": {
+      "file": "assets/construction/build-call-3.png",
+      "revision": "call-pochi-1",
+      "alt": "彼らは自分たちの犬をポチと呼びます。",
+      "clue": ""
+    },
+    "intro-walk-to": {
+      "file": "assets/construction/build-walk-2-rect.png",
+      "alt": "私は学校まで歩きます。",
+      "clue": ""
+    },
+    "intro-walk-through": {
+      "file": "assets/construction/build-walk-3-rect.png",
+      "alt": "あなたは森の中を歩いていきます。",
+      "clue": ""
+    },
+    "intro-fine": {
+      "file": "assets/construction/derived/intro-fine.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "星の髪飾りの女の子が元気な顔で親指を立てている。",
+      "clue": ""
+    },
+    "intro-big-dog": {
+      "file": "assets/construction/derived/intro-big-dog.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "同じ地面に立つ子どもと犬を全身で並べ、犬の大きさを示す。",
+      "clue": ""
+    },
+    "intro-age": {
+      "file": "assets/construction/derived/intro-age.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "女の子の誕生日ケーキに、5本ずつ2列で計10本のろうそくが立つ。",
+      "clue": ""
+    },
+    "intro-game-fun": {
+      "file": "assets/construction/derived/intro-game-fun.webp",
+      "source": "assets/character-materials/original-scenes/soccer-match-overview.webp",
+      "revision": "match-overview-1",
+      "alt": "二つのゴールが見えるコートで、オレンジと緑のユニフォームを着た両チームが笑顔でボールを追い、観客も手をたたいている。",
+      "clue": ""
+    },
+    "intro-jump-over": {
+      "file": "assets/construction/build-jump-3-rect.png",
+      "alt": "私は線をとびこえます。",
+      "clue": ""
+    },
+    "intro-ride-pony": {
+      "file": "assets/construction/tense-pony.png",
+      "alt": "私はポニーに乗ります。",
+      "clue": ""
+    },
+    "intro-dance-to": {
+      "file": "assets/construction/build-dance-1.png",
+      "alt": "私は音楽に合わせておどります。",
+      "clue": ""
+    },
+    "intro-practice-piano": {
+      "file": "assets/construction/build-practice-1.png",
+      "revision": "listener-2",
+      "alt": "彼らはピアノを練習します。",
+      "clue": ""
+    },
+    "intro-violin": {
+      "file": "assets/construction/tense-violin.png",
+      "alt": "私はバイオリンを弾きます。",
+      "clue": ""
+    },
+    "intro-many-stickers": {
+      "file": "assets/construction/derived/intro-many-stickers.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "紫の服の女の子が、売り場に並んだたくさんのシールをほしそうに指さす。",
+      "clue": ""
+    },
+    "intro-many-books": {
+      "file": "assets/construction/derived/intro-many-books.webp",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp",
+      "alt": "星の髪飾りの女の子が、片腕いっぱいに何冊もの本を抱えている。",
+      "clue": ""
+    },
+    "intro-mine": {
+      "file": "assets/construction/pronoun-independent-1.png",
+      "revision": "bag-pose-1",
+      "subjectPointer": [
+        310,
+        85
+      ],
+      "alt": "星の髪飾りの女の子と同じ星印のかばん。矢印で、このかばんの持ち主に着目する。",
+      "clue": ""
+    },
+    "intro-your-bag": {
+      "file": "assets/construction/pronoun-independent-2.png",
+      "revision": "bag-pose-1",
+      "subjectPointer": [
+        310,
+        85
+      ],
+      "alt": "男の子が星の髪飾りの女の子に話す。姿と星印の対応が分かるよう、かばんを指し示す。",
+      "clue": ""
+    },
+    "intro-draw-myself": {
+      "file": "assets/construction/derived/intro-draw-myself.webp",
+      "source": "assets/construction/pronoun-reflexive-1.png",
+      "alt": "星の髪飾りの女の子が机で鏡を使って自分の顔を描いている。",
+      "clue": ""
+    },
+    "intro-make-sushi": {
+      "file": "assets/construction/tense-sushi.png",
+      "alt": "私はのり巻きを作ります。",
+      "clue": ""
+    },
+    "intro-soup-good": {
+      "file": "assets/construction/derived/intro-soup-good.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "subjectPointer": [
+        275,
+        144
+      ],
+      "alt": "男の子がスープを味わい、うれしそうに目を閉じている。手前の器を矢印で示す。",
+      "clue": ""
+    },
+    "intro-look-at-me": {
+      "file": "assets/construction/derived/intro-look-at-me.webp",
+      "source": "assets/construction/pronoun-object-1.png",
+      "alt": "黄色い服の女の子の目から、枠の外の話し手と同じ星の髪飾りの女の子へ視線が向く。",
+      "clue": ""
+    },
+    "intro-see-birds": {
+      "file": "assets/construction/derived/intro-see-birds.webp",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp",
+      "alt": "星の髪飾りの女の子の視線の先の枝に5羽の鳥がいる。",
+      "clue": ""
+    },
+    "intro-stop-walking": {
+      "file": "assets/construction/derived/intro-stop-walking.webp",
+      "source": "assets/construction/level2-26.png",
+      "alt": "星の髪飾りの女の子が、赤信号の横断歩道の手前で立ち止まっている。",
+      "clue": ""
+    },
+    "intro-carry-my-bag": {
+      "file": "assets/construction/derived/intro-carry-my-bag.webp",
+      "source": "assets/construction/pronoun-possessive-1.png",
+      "alt": "話し手と同じ星の髪飾りの女の子が、自分の星印のかばんを手で運ぶ。",
+      "clue": ""
+    },
+    "intro-hold-ball": {
+      "file": "assets/construction/derived/intro-hold-ball.webp",
+      "source": "assets/construction/pronoun-subject-1.png",
+      "alt": "星の髪飾りの女の子が赤いボールを持つ。枠の外にも同じ話し手がいる。",
+      "clue": ""
+    },
+    "intro-hold-ball-plural": {
+      "file": "assets/construction/derived/intro-hold-ball-plural.webp",
+      "source": "assets/construction/pronoun-subject-8.png",
+      "alt": "男の子の前に二人の聞き手がいる。枠の中ではその二人が一緒に赤いボールを持つ。",
+      "clue": ""
+    },
+    "intro-take-bus": {
+      "file": "assets/construction/derived/intro-take-bus.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "星の髪飾りの女の子が停留所で青いバスに乗り込む。",
+      "clue": ""
+    },
+    "intro-come-to": {
+      "file": "assets/construction/build-come-2-rect.png",
+      "revision": "listener-2",
+      "alt": "彼はこの部屋に来ます。",
+      "clue": ""
+    },
+    "intro-stay-at": {
+      "file": "assets/construction/build-stay-1.png",
+      "alt": "私はおばあちゃんの家に泊まります。",
+      "clue": ""
+    },
+    "intro-live-near": {
+      "file": "assets/construction/build-live-2-seaside-home.png",
+      "alt": "彼は海の近くに住んでいます。",
+      "clue": ""
+    },
+    "intro-soccer-with-friends": {
+      "file": "assets/construction/build-play-1.png",
+      "alt": "あなたは友だちとサッカーをします。",
+      "clue": ""
+    },
+    "intro-cards-with-friends": {
+      "file": "assets/construction/build-play-3.png",
+      "revision": "cards-left-1",
+      "alt": "左の紫の服の女の子がハートのカードをテーブルに出す。一緒に遊んでいる友だち二人は右に並び、手札を持って彼女の番を見ている。",
+      "clue": ""
+    },
+    "intro-sing-with": {
+      "file": "assets/construction/derived/intro-sing-with.webp",
+      "source": "assets/construction/derived/level3-q-can-teach-2.webp",
+      "alt": "星の髪飾りの女の子と紫の服の友だちが、楽譜を見て一緒に歌っている。",
+      "clue": ""
+    },
+    "intro-cook-with": {
+      "file": "assets/construction/build-cook-1.png",
+      "revision": "listener-2",
+      "alt": "彼女はお父さんとカレーを作ります。",
+      "clue": ""
+    },
+    "intro-bake-with": {
+      "file": "assets/construction/build-bake-2.png",
+      "alt": "私はお母さんとクッキーを焼きます。",
+      "clue": ""
+    },
+    "intro-share-with": {
+      "file": "assets/construction/build-share-2.png",
+      "revision": "listener-2",
+      "alt": "彼は友だちと色鉛筆を分け合います。",
+      "clue": ""
+    },
+    "intro-fix-with": {
+      "file": "assets/construction/build-fix-1.png",
+      "alt": "私たちはお父さんとおもちゃの車を直します。",
+      "clue": ""
+    },
+    "intro-buy-with": {
+      "file": "assets/construction/build-buy-1.png",
+      "revision": "listener-2",
+      "alt": "彼女はお母さんとノートを買います。",
+      "clue": ""
+    },
+    "intro-lift-together": {
+      "file": "assets/construction/build-lift-2.png",
+      "revision": "scene-crop-3",
+      "alt": "私たちはいっしょにかばんを持ち上げます。",
+      "clue": ""
+    },
+    "intro-start-alone": {
+      "file": "assets/construction/build-start-3.png",
+      "alt": "私はひとりでパズルを始めます。",
+      "clue": ""
+    },
+    "intro-school-by-bus": {
+      "file": "assets/construction/derived/intro-school-by-bus.webp",
+      "source": "assets/character-materials/original-scenes/bus-approaching-school.webp",
+      "revision": "toward-school-1",
+      "alt": "星の髪飾りの女の子が青いバスに座っている。バスは左手前から右奥の開いた校門へ向かい、その先に校舎の玄関が見える。",
+      "clue": ""
+    },
+    "intro-open-with-key": {
+      "file": "assets/construction/derived/intro-open-with-key.webp",
+      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
+      "alt": "男の子が箱に差し込んだ鍵を回し、ふたを開けている。",
+      "clue": ""
+    },
+    "intro-make-by-folding": {
+      "file": "assets/construction/build-make-1.png",
+      "revision": "listener-2",
+      "alt": "彼女は紙を折ってぼうしを作ります。",
+      "clue": ""
+    },
+    "intro-keep-in": {
+      "file": "assets/construction/build-keep-2.png",
+      "revision": "listener-2",
+      "alt": "彼らは小さな箱に石をしまっておきます。",
+      "clue": ""
+    },
+    "intro-listen-birds": {
+      "file": "assets/construction/build-listen-3.png",
+      "alt": "あなたは鳥がさえずっているのを聞きます。",
+      "clue": ""
+    },
+    "intro-hear-birds": {
+      "file": "assets/construction/build-hear-1.png",
+      "alt": "私たちには鳥がさえずっているのが聞こえます。",
+      "clue": ""
+    },
+    "intro-save-for": {
+      "file": "assets/construction/build-save-1.png",
+      "revision": "listener-2",
+      "alt": "彼は新しい本を買うためにおこづかいをためます。",
+      "clue": ""
+    },
+    "intro-turn-to": {
+      "file": "assets/construction/build-turn-2.png",
+      "revision": "scene-crop-3",
+      "alt": "彼は部屋に入るためにドアのつまみを回します。",
+      "clue": ""
+    },
+    "intro-lift-to": {
+      "file": "assets/construction/build-lift-3.png",
+      "revision": "scene-crop-3",
+      "alt": "彼らはおもちゃを取り出すためにふたを持ち上げます。",
+      "clue": ""
+    },
+    "intro-like-you": {
+      "file": "assets/construction/level3-01-strawberry-hearts.png",
+      "alt": "話し手の男の子の前にいる女の子が、枠の中でいちごをうれしそうに見つめる。",
+      "clue": ""
+    },
+    "intro-help-you": {
+      "file": "assets/construction/derived/intro-help-you.webp",
+      "source": "assets/character-materials/original-scenes/question-scenes.webp",
+      "alt": "青い服の話し手が、何冊も本を抱えた聞き手の女の子に手を差し出す。",
+      "clue": ""
+    },
+    "build-go-1-experience": {
+      "file": "assets/construction/build-go-1-past-rect.png",
+      "reusedFrom": "build-go-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに公園に行ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-go-2-experience": {
+      "file": "assets/construction/build-go-2-past-rect.png",
+      "reusedFrom": "build-go-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに図書館に行ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-go-3-experience": {
+      "file": "assets/construction/build-go-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-go-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はプールに行って、今はまだ戻っていません。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-come-1-experience": {
+      "file": "assets/construction/build-come-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-come-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はここに来て、今はもう着いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-come-2-experience": {
+      "file": "assets/construction/build-come-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-come-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこの部屋に来て、今はもう着いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-come-3-experience": {
+      "file": "assets/construction/build-come-3-past-rect.png",
+      "reusedFrom": "build-come-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは公園に来て、今はもう着いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-walk-1-experience": {
+      "file": "assets/construction/build-walk-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-walk-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに川のそばを歩いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-walk-2-experience": {
+      "file": "assets/construction/build-walk-2-past-rect.png",
+      "reusedFrom": "build-walk-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに学校まで歩いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-walk-3-experience": {
+      "file": "assets/construction/build-walk-3-past-rect.png",
+      "reusedFrom": "build-walk-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに森の中を歩いていったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-run-1-experience": {
+      "file": "assets/construction/build-run-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-run-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で走ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-run-2-experience": {
+      "file": "assets/construction/build-run-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-run-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに校庭で走ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-run-3-experience": {
+      "file": "assets/construction/build-run-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-run-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに浜辺で走ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-jump-1-experience": {
+      "file": "assets/construction/build-jump-1-past-rect.png",
+      "reusedFrom": "build-jump-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに公園で小さな水たまりをとびこえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-jump-2-experience": {
+      "file": "assets/construction/build-jump-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-jump-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに公園でロープをとびこえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-jump-3-experience": {
+      "file": "assets/construction/build-jump-3-past-rect.png",
+      "reusedFrom": "build-jump-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに公園で線をとびこえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-swim-1-experience": {
+      "file": "assets/construction/build-swim-1-past-rect.png",
+      "reusedFrom": "build-swim-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでにプールで泳いだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-swim-2-experience": {
+      "file": "assets/construction/build-swim-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-swim-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに海で泳いだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-swim-3-experience": {
+      "file": "assets/construction/build-swim-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-swim-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに湖で泳いだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fly-1-experience": {
+      "file": "assets/construction/build-fly-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-fly-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で赤いたこを飛ばしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fly-2-experience": {
+      "file": "assets/construction/build-fly-2-past-rect.png",
+      "reusedFrom": "build-fly-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに公園で青いたこを飛ばしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fly-3-experience": {
+      "file": "assets/construction/build-fly-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-fly-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに公園で紙飛行機を飛ばしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ride-1-experience": {
+      "file": "assets/construction/build-ride-1-past-rect.png",
+      "reusedFrom": "build-ride-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに公園で自転車に乗ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ride-2-experience": {
+      "file": "assets/construction/build-ride-2-past-rect.png",
+      "reusedFrom": "build-ride-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに公園で小さな馬に乗ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ride-3-experience": {
+      "file": "assets/construction/build-ride-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-ride-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園でスクーターに乗ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-climb-1-experience": {
+      "file": "assets/construction/build-climb-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-climb-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに公園で小さな丘に登ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-climb-2-experience": {
+      "file": "assets/construction/build-climb-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-climb-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で木に登ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-climb-3-experience": {
+      "file": "assets/construction/build-climb-3-past-rect.png",
+      "reusedFrom": "build-climb-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに公園ではしごに登ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sit-1-experience": {
+      "file": "assets/construction/build-sit-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-sit-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにベンチに座ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sit-2-experience": {
+      "file": "assets/construction/build-sit-2-past-rect.png",
+      "reusedFrom": "build-sit-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでにいすに座ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sit-3-experience": {
+      "file": "assets/construction/build-sit-3-past-rect.png",
+      "reusedFrom": "build-sit-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに芝生に座ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stand-1-experience": {
+      "file": "assets/construction/build-stand-1-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stand-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでにドアのそばに立ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stand-2-experience": {
+      "file": "assets/construction/build-stand-2-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stand-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに木の下に立ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stand-3-experience": {
+      "file": "assets/construction/build-stand-3-past-rect.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stand-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに先生のとなりに立ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sleep-1-experience": {
+      "file": "assets/construction/build-sleep-1-past.png",
+      "reusedFrom": "build-sleep-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにベッドでねたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sleep-2-experience": {
+      "file": "assets/construction/build-sleep-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-sleep-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにテントでねたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sleep-3-experience": {
+      "file": "assets/construction/build-sleep-3-past.png",
+      "reusedFrom": "build-sleep-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでにふとんでねたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wake-1-experience": {
+      "file": "assets/construction/build-wake-1-past.png",
+      "reusedFrom": "build-wake-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは起きて、今はもう目が覚めています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wake-2-experience": {
+      "file": "assets/construction/build-wake-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wake-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は起きて、今はもう目が覚めています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wake-3-experience": {
+      "file": "assets/construction/build-wake-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wake-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は起きて、今はもう目が覚めています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-rest-1-experience": {
+      "file": "assets/construction/build-rest-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-rest-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに木の下で休んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-rest-2-experience": {
+      "file": "assets/construction/build-rest-2-past.png",
+      "reusedFrom": "build-rest-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにソファで休んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-rest-3-experience": {
+      "file": "assets/construction/build-rest-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-rest-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにベンチで休んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stay-1-experience": {
+      "file": "assets/construction/build-stay-1-past.png",
+      "reusedFrom": "build-stay-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでにおばあちゃんの家にとまったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stay-2-experience": {
+      "file": "assets/construction/build-stay-2-past.png",
+      "reusedFrom": "build-stay-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでにテントにとまったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stay-3-experience": {
+      "file": "assets/construction/build-stay-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stay-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでにホテルにとまったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-move-1-experience": {
+      "file": "assets/construction/build-move-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-move-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で箱を動かしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-move-2-experience": {
+      "file": "assets/construction/build-move-2-past.png",
+      "reusedFrom": "build-move-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でいすを動かしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-move-3-experience": {
+      "file": "assets/construction/build-move-3-past.png",
+      "reusedFrom": "build-move-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で小さな机を動かしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stop-1-experience": {
+      "file": "assets/construction/build-stop-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stop-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家でおもちゃの電車を止めて、今も止まったままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stop-2-experience": {
+      "file": "assets/construction/build-stop-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stop-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は家で音楽を止めて、今も止まったままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-stop-3-experience": {
+      "file": "assets/construction/build-stop-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-stop-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それは家でタイマーを止めて、今も止まったままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-start-1-experience": {
+      "file": "assets/construction/build-start-1-past.png",
+      "reusedFrom": "build-start-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに居間でゲームを始めたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-start-2-experience": {
+      "file": "assets/construction/build-start-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-start-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに机で宿題を始めたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-start-3-experience": {
+      "file": "assets/construction/build-start-3-past.png",
+      "reusedFrom": "build-start-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでにひとりでパズルを始めたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wait-1-experience": {
+      "file": "assets/construction/build-wait-1-past.png",
+      "reusedFrom": "build-wait-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでにバス停でバスを待ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wait-2-experience": {
+      "file": "assets/construction/build-wait-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wait-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでにここで彼の友だちを待ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wait-3-experience": {
+      "file": "assets/construction/build-wait-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wait-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでにここでその女性を待ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-eat-1-experience": {
+      "file": "assets/construction/build-eat-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-eat-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家でおにぎりを食べて、今はもう食べ終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-eat-2-experience": {
+      "file": "assets/construction/build-eat-2-past.png",
+      "reusedFrom": "build-eat-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは家でバナナを食べて、今はもう食べ終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-eat-3-experience": {
+      "file": "assets/construction/build-eat-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-eat-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは家でにんじんを食べて、今はもう食べ終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-drink-1-experience": {
+      "file": "assets/construction/build-drink-1-past.png",
+      "reusedFrom": "build-drink-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は窓のそばで水を飲んで、今はもう飲み終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-drink-2-experience": {
+      "file": "assets/construction/build-drink-2-past.png",
+      "reusedFrom": "build-drink-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは牛乳を飲んで、今はもう飲み終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-drink-3-experience": {
+      "file": "assets/construction/build-drink-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-drink-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はテーブルでりんごジュースを飲んで、今はもう飲み終わっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cook-1-experience": {
+      "file": "assets/construction/build-cook-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-cook-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は台所でお父さんとカレーを作って、今は料理ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cook-2-experience": {
+      "file": "assets/construction/build-cook-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-cook-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は台所でお父さんとスープを作って、今は料理ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cook-3-experience": {
+      "file": "assets/construction/build-cook-3-past.png",
+      "reusedFrom": "build-cook-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは台所でお父さんとごはんを作って、今は料理ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-bake-1-experience": {
+      "file": "assets/construction/build-bake-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-bake-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは台所でお母さんとバナナケーキを焼いて、今はもう焼き上がっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-bake-2-experience": {
+      "file": "assets/construction/build-bake-2-past.png",
+      "reusedFrom": "build-bake-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は台所でお母さんとクッキーを焼いて、今はもう焼き上がっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-bake-3-experience": {
+      "file": "assets/construction/build-bake-3-past.png",
+      "reusedFrom": "build-bake-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは台所でお母さんとパンを焼いて、今はもう焼き上がっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-taste-1-experience": {
+      "file": "assets/construction/build-taste-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-taste-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに窓のそばでスープを味見したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-taste-2-experience": {
+      "file": "assets/construction/build-taste-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-taste-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでにテーブルでカレーを味見したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-taste-3-experience": {
+      "file": "assets/construction/build-taste-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-taste-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに台所でソースを味見したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cut-1-experience": {
+      "file": "assets/construction/build-cut-1-past.png",
+      "reusedFrom": "build-cut-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにまな板の上でりんごを切ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cut-2-experience": {
+      "file": "assets/construction/build-cut-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-cut-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにテーブルで紙を切ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-cut-3-experience": {
+      "file": "assets/construction/build-cut-3-past.png",
+      "reusedFrom": "build-cut-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでにまな板の上でパンを切ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-peel-1-experience": {
+      "file": "assets/construction/build-peel-1-past.png",
+      "reusedFrom": "build-peel-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは家でバナナの皮をむいて、今はもう皮がむけています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-peel-2-experience": {
+      "file": "assets/construction/build-peel-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-peel-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家でみかんの皮をむいて、今はもう皮がむけています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-peel-3-experience": {
+      "file": "assets/construction/build-peel-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-peel-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は家でじゃがいもの皮をむいて、今はもう皮がむけています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-mix-1-experience": {
+      "file": "assets/construction/build-mix-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-mix-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに台所で卵を混ぜたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-mix-2-experience": {
+      "file": "assets/construction/build-mix-2-past.png",
+      "reusedFrom": "build-mix-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに窓のそばでサラダを混ぜたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-mix-3-experience": {
+      "file": "assets/construction/build-mix-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-mix-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに本棚のそばで絵の具を混ぜたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pour-1-experience": {
+      "file": "assets/construction/build-pour-1-past.png",
+      "reusedFrom": "build-pour-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はコップに水をそそいで、今はコップに入っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pour-2-experience": {
+      "file": "assets/construction/build-pour-2-past.png",
+      "reusedFrom": "build-pour-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはコップに牛乳をそそいで、今はコップに入っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pour-3-experience": {
+      "file": "assets/construction/build-pour-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-pour-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はコップにジュースをそそいで、今はコップに入っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wash-1-experience": {
+      "file": "assets/construction/build-wash-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wash-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は流し台で手を洗って、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wash-2-experience": {
+      "file": "assets/construction/build-wash-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wash-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は流し台でりんごを洗って、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wash-3-experience": {
+      "file": "assets/construction/build-wash-3-past.png",
+      "reusedFrom": "build-wash-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは流し台でコップを洗って、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-read-1-experience": {
+      "file": "assets/construction/build-read-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-read-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにソファで動物の本を読んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-read-2-experience": {
+      "file": "assets/construction/build-read-2-past.png",
+      "reusedFrom": "build-read-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で短いお話を読んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-read-3-experience": {
+      "file": "assets/construction/build-read-3-past.png",
+      "reusedFrom": "build-read-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家でまんがを読んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-write-1-experience": {
+      "file": "assets/construction/build-write-1-past.png",
+      "revision": "listener-2",
+      "handwriting": {
+        "text": "Ken",
+        "position": [
+          122,
+          163
+        ],
+        "angle": -6,
+        "size": 12
+      },
+      "reusedFrom": "build-write-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は学校で名前を書いて、今も書いたものが残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-write-2-experience": {
+      "file": "assets/construction/build-write-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-write-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は学校で短い手紙を書いて、今も書いたものが残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-write-3-experience": {
+      "file": "assets/construction/build-write-3-past.png",
+      "revision": "listener-2",
+      "handwriting": {
+        "text": "apple",
+        "position": [
+          118,
+          143
+        ],
+        "angle": 4,
+        "size": 10
+      },
+      "reusedFrom": "build-write-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それは学校で英語の単語を書いて、今も書いたものが残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-draw-1-experience": {
+      "file": "assets/construction/build-draw-1-past.png",
+      "reusedFrom": "build-draw-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは学校でうさぎをかいて、今は絵ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-draw-2-experience": {
+      "file": "assets/construction/build-draw-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-draw-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは学校で虹をかいて、今は絵ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-draw-3-experience": {
+      "file": "assets/construction/build-draw-3-past.png",
+      "reusedFrom": "build-draw-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は学校でロボットをかいて、今は絵ができています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-color-1-experience": {
+      "file": "assets/construction/build-color-1-past.png",
+      "reusedFrom": "build-color-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに学校で花の絵に色をぬったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-color-2-experience": {
+      "file": "assets/construction/build-color-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-color-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で星の絵に色をぬったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-color-3-experience": {
+      "file": "assets/construction/build-color-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-color-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに学校で魚の絵に色をぬったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-count-1-experience": {
+      "file": "assets/construction/build-count-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-count-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに庭で星を数えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-count-2-experience": {
+      "file": "assets/construction/build-count-2-past.png",
+      "reusedFrom": "build-count-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに学校でビー玉を数えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-count-3-experience": {
+      "file": "assets/construction/build-count-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-count-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに学校でカードを数えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-study-1-experience": {
+      "file": "assets/construction/build-study-1-past.png",
+      "wordCardOrigin": [
+        57,
+        138
+      ],
+      "reusedFrom": "build-study-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに学校で英語を勉強したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-study-2-experience": {
+      "file": "assets/construction/build-study-2-past.png",
+      "reusedFrom": "build-study-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに学校で算数を勉強したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-study-3-experience": {
+      "file": "assets/construction/build-study-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-study-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で理科を勉強したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-learn-1-experience": {
+      "file": "assets/construction/build-learn-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-learn-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに学校で新しい歌を習ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-learn-2-experience": {
+      "file": "assets/construction/build-learn-2-past.png",
+      "revision": "listener-2",
+      "handwriting": {
+        "text": "squirrel",
+        "position": [
+          191,
+          88
+        ],
+        "angle": 1,
+        "size": 10.5
+      },
+      "reusedFrom": "build-learn-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で新しい単語を覚えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-learn-3-experience": {
+      "file": "assets/construction/build-learn-3-past.png",
+      "reusedFrom": "build-learn-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに学校で新しいダンスを習ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-practice-1-experience": {
+      "file": "assets/construction/build-practice-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-practice-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家でピアノを練習したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-practice-2-experience": {
+      "file": "assets/construction/build-practice-2-past.png",
+      "wordBookOrigin": [
+        57,
+        164
+      ],
+      "reusedFrom": "build-practice-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに机で英語を練習したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-practice-3-experience": {
+      "file": "assets/construction/build-practice-3-past.png",
+      "reusedFrom": "build-practice-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに居間でダンスを練習したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-spell-1-experience": {
+      "file": "assets/construction/build-spell-1-past.png",
+      "revision": "listener-2",
+      "letterCards": {
+        "text": "CAT",
+        "origin": [
+          136,
+          130
+        ]
+      },
+      "reusedFrom": "build-spell-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で「ねこ」を表す英単語のつづりを言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-spell-2-experience": {
+      "file": "assets/construction/build-spell-2-past.png",
+      "revision": "listener-2",
+      "letterCards": {
+        "text": "DOG",
+        "origin": [
+          136,
+          132
+        ],
+        "spacing": 21,
+        "angle": 5
+      },
+      "reusedFrom": "build-spell-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに学校で「いぬ」を表す英単語のつづりを言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-spell-3-experience": {
+      "file": "assets/construction/build-spell-3-past.png",
+      "revision": "listener-2",
+      "letterCards": {
+        "text": "BIRD",
+        "origin": [
+          106,
+          123
+        ],
+        "spacing": 22.7,
+        "angle": 7
+      },
+      "reusedFrom": "build-spell-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに学校で「とり」を表す英単語のつづりを言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-answer-1-experience": {
+      "file": "assets/construction/build-answer-1-past.png",
+      "reusedFrom": "build-answer-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに学校で先生の質問に答えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-answer-2-experience": {
+      "file": "assets/construction/build-answer-2-past.png",
+      "revision": "spoken-scenes-3",
+      "reusedFrom": "build-answer-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに学校でかんたんな質問に答えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-answer-3-experience": {
+      "file": "assets/construction/build-answer-3-past.png",
+      "reusedFrom": "build-answer-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに学校で最後の質問に答えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-play-1-experience": {
+      "file": "assets/construction/build-play-1-past.png",
+      "reusedFrom": "build-play-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに公園で友だちとサッカーをしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-play-2-experience": {
+      "file": "assets/construction/build-play-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-play-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で友だちとかくれんぼをしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-play-3-experience": {
+      "file": "assets/construction/build-play-3-past.png",
+      "revision": "cards-left-1",
+      "subjectPointer": [
+        66,
+        44
+      ],
+      "reusedFrom": "build-play-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で友だちとカードゲームをしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sing-1-experience": {
+      "file": "assets/construction/build-sing-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-sing-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で好きな歌を歌ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sing-2-experience": {
+      "file": "assets/construction/build-sing-2-past.png",
+      "reusedFrom": "build-sing-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で誕生日の歌を歌ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-sing-3-experience": {
+      "file": "assets/construction/build-sing-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-sing-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で楽しい歌を歌ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-dance-1-experience": {
+      "file": "assets/construction/build-dance-1-past.png",
+      "reusedFrom": "build-dance-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で音楽に合わせておどったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-dance-2-experience": {
+      "file": "assets/construction/build-dance-2-past.png",
+      "reusedFrom": "build-dance-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでにステージでおどったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-dance-3-experience": {
+      "file": "assets/construction/build-dance-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-dance-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに部屋でおどったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-watch-1-experience": {
+      "file": "assets/construction/build-watch-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-watch-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに居間でテレビ番組を見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-watch-2-experience": {
+      "file": "assets/construction/build-watch-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-watch-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに居間でアニメを見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-watch-3-experience": {
+      "file": "assets/construction/build-watch-3-past.png",
+      "reusedFrom": "build-watch-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに居間でサッカーの試合を見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-listen-1-experience": {
+      "file": "assets/construction/build-listen-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-listen-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で音楽を聞いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-listen-2-experience": {
+      "file": "assets/construction/build-listen-2-past.png",
+      "reusedFrom": "build-listen-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で雨の音を聞いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-listen-3-experience": {
+      "file": "assets/construction/build-listen-3-past.png",
+      "reusedFrom": "build-listen-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で鳥がさえずっているのを聞いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-look-1-experience": {
+      "file": "assets/construction/build-look-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-look-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに庭で月を見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-look-2-experience": {
+      "file": "assets/construction/build-look-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-look-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で小さな虫を見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-look-3-experience": {
+      "file": "assets/construction/build-look-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-look-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で地図を見たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-touch-1-experience": {
+      "file": "assets/construction/build-touch-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-touch-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家でやわらかい毛布にさわったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-touch-2-experience": {
+      "file": "assets/construction/build-touch-2-past.png",
+      "reusedFrom": "build-touch-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で冷たい水にさわったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-touch-3-experience": {
+      "file": "assets/construction/build-touch-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-touch-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で木の葉にさわったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-open-1-experience": {
+      "file": "assets/construction/build-open-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-open-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は学校でお弁当箱を開けて、今も開いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-open-2-experience": {
+      "file": "assets/construction/build-open-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-open-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家で本を開けて、今も開いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-open-3-experience": {
+      "file": "assets/construction/build-open-3-past.png",
+      "reusedFrom": "build-open-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは家で窓を開けて、今も開いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-close-1-experience": {
+      "file": "assets/construction/build-close-1-past.png",
+      "revision": "class-textbooks",
+      "reusedFrom": "build-close-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは教科書を閉じて、今も閉じたままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-close-2-experience": {
+      "file": "assets/construction/build-close-2-past.png",
+      "reusedFrom": "build-close-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は工作の道具箱を閉じて、今も閉じたままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-close-3-experience": {
+      "file": "assets/construction/build-close-3-past.png",
+      "reusedFrom": "build-close-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは目を閉じて、今も閉じたままです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-push-1-experience": {
+      "file": "assets/construction/build-push-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-push-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で青いボタンを押したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-push-2-experience": {
+      "file": "assets/construction/build-push-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-push-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で小さなカートを押したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-push-3-experience": {
+      "file": "assets/construction/build-push-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-push-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家でおもちゃの車を押したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pull-1-experience": {
+      "file": "assets/construction/build-pull-1-past.png",
+      "reusedFrom": "build-pull-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに校庭で綱を引いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pull-2-experience": {
+      "file": "assets/construction/build-pull-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-pull-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で小さなワゴンを引いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pull-3-experience": {
+      "file": "assets/construction/build-pull-3-past.png",
+      "reusedFrom": "build-pull-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でいすを引いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-turn-1-experience": {
+      "file": "assets/construction/build-turn-1-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-turn-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家でハンドルを回したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-turn-2-experience": {
+      "file": "assets/construction/build-turn-2-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-turn-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに部屋に入るためにドアのつまみを回したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-turn-3-experience": {
+      "file": "assets/construction/build-turn-3-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-turn-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家でおもちゃの車輪を回したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-lift-1-experience": {
+      "file": "assets/construction/build-lift-1-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-lift-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で小さな箱を持ち上げたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-lift-2-experience": {
+      "file": "assets/construction/build-lift-2-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-lift-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにいっしょにかばんを持ち上げたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-lift-3-experience": {
+      "file": "assets/construction/build-lift-3-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-lift-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでにおもちゃを取り出すためにふたを持ち上げたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-carry-1-experience": {
+      "file": "assets/construction/build-carry-1-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-carry-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で本を運んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-carry-2-experience": {
+      "file": "assets/construction/build-carry-2-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-carry-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家でかごを運んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-carry-3-experience": {
+      "file": "assets/construction/build-carry-3-past.png",
+      "revision": "scene-crop-3",
+      "reusedFrom": "build-carry-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で毛布を運んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-hold-1-experience": {
+      "file": "assets/construction/build-hold-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-hold-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに外で赤い風船を持ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-hold-2-experience": {
+      "file": "assets/construction/build-hold-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-hold-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに外でかさを持ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-hold-3-experience": {
+      "file": "assets/construction/build-hold-3-past.png",
+      "reusedFrom": "build-hold-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに外で小さな旗を持ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-put-1-experience": {
+      "file": "assets/construction/build-put-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-put-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは机の上に本を置いて、今もそこにあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-put-2-experience": {
+      "file": "assets/construction/build-put-2-past.png",
+      "reusedFrom": "build-put-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は机の上にコップを置いて、今もそこにあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-put-3-experience": {
+      "file": "assets/construction/build-put-3-past.png",
+      "reusedFrom": "build-put-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは机の上に鉛筆を置いて、今もそこにあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-take-1-experience": {
+      "file": "assets/construction/build-take-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-take-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は通りで赤い車の写真をとって、今もその写真が残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-take-2-experience": {
+      "file": "assets/construction/build-take-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-take-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は通りで猫の写真をとって、今もその写真が残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-take-3-experience": {
+      "file": "assets/construction/build-take-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-take-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それは通りで花の写真をとって、今もその写真が残っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-give-1-experience": {
+      "file": "assets/construction/build-give-1-past.png",
+      "reusedFrom": "build-give-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは家で彼にシールをあげて、今は彼の手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-give-2-experience": {
+      "file": "assets/construction/build-give-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-give-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは家で私にカードをくれて、今は私の手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-give-3-experience": {
+      "file": "assets/construction/build-give-3-past.png",
+      "reusedFrom": "build-give-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は家で彼女に花をあげて、今は彼女の手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-get-1-experience": {
+      "file": "assets/construction/build-get-1-past.png",
+      "reusedFrom": "build-get-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは家で新しい鉛筆をもらって、今はそれを持っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-get-2-experience": {
+      "file": "assets/construction/build-get-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-get-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家でシールをもらって、今はそれを持っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-get-3-experience": {
+      "file": "assets/construction/build-get-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-get-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は家で絵はがきをもらって、今はそれを持っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-bring-1-experience": {
+      "file": "assets/construction/build-bring-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-bring-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに学校にお弁当を持ってきたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-bring-2-experience": {
+      "file": "assets/construction/build-bring-2-past.png",
+      "reusedFrom": "build-bring-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに学校にお気に入りの本を持ってきたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-send-1-experience": {
+      "file": "assets/construction/build-send-1-past.png",
+      "reusedFrom": "build-send-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でおばあちゃんにカードを送ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-send-2-experience": {
+      "file": "assets/construction/build-send-2-past.png",
+      "reusedFrom": "build-send-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で友だちに手紙を送ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-send-3-experience": {
+      "file": "assets/construction/build-send-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-send-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家でお父さんに写真を送ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-show-1-experience": {
+      "file": "assets/construction/build-show-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-show-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家でお母さんに絵を見せたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-show-2-experience": {
+      "file": "assets/construction/build-show-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-show-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で友だちに地図を見せたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-show-3-experience": {
+      "file": "assets/construction/build-show-3-past.png",
+      "reusedFrom": "build-show-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で彼にロボットを見せたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-tell-1-experience": {
+      "file": "assets/construction/build-tell-1-past.png",
+      "revision": "spoken-scenes-3",
+      "reusedFrom": "build-tell-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で私に予定を伝えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-tell-2-experience": {
+      "file": "assets/construction/build-tell-2-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-tell-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で友だちに答えを伝えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-tell-3-experience": {
+      "file": "assets/construction/build-tell-3-past.png",
+      "reusedFrom": "build-tell-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家でお父さんに時刻を伝えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ask-1-experience": {
+      "file": "assets/construction/build-ask-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-ask-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で先生に質問をしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ask-2-experience": {
+      "file": "assets/construction/build-ask-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-ask-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家でお父さんに質問をしたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-ask-3-experience": {
+      "file": "assets/construction/build-ask-3-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-ask-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに新しいクラスメートに名前をたずねたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-talk-1-experience": {
+      "file": "assets/construction/build-talk-1-past.png",
+      "reusedFrom": "build-talk-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で友だちと話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-talk-2-experience": {
+      "file": "assets/construction/build-talk-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-talk-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家でお母さんと話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-talk-3-experience": {
+      "file": "assets/construction/build-talk-3-past.png",
+      "reusedFrom": "build-talk-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でおじいちゃんと話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-speak-1-experience": {
+      "file": "assets/construction/build-speak-1-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-speak-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で英語を話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-speak-2-experience": {
+      "file": "assets/construction/build-speak-2-past.png",
+      "revision": "spoken-japanese-1",
+      "reusedFrom": "build-speak-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で日本語を話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-speak-3-experience": {
+      "file": "assets/construction/build-speak-3-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-speak-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で英語を話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-call-1-experience": {
+      "file": "assets/construction/build-call-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-call-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでにおばあちゃんに電話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-call-2-experience": {
+      "file": "assets/construction/build-call-2-past.png",
+      "reusedFrom": "build-call-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにおじいちゃんに電話したことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-help-1-experience": {
+      "file": "assets/construction/build-help-1-past.png",
+      "reusedFrom": "build-help-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でお父さんを手伝ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-help-2-experience": {
+      "file": "assets/construction/build-help-2-past.png",
+      "revision": "help-pencil-case-1",
+      "reusedFrom": "build-help-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で友だちを手伝ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-help-3-experience": {
+      "file": "assets/construction/build-help-3-past.png",
+      "revision": "help-hold-door-1",
+      "reusedFrom": "build-help-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに彼女を手伝ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-share-1-experience": {
+      "file": "assets/construction/build-share-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-share-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに居間でクッキーを分け合ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-share-2-experience": {
+      "file": "assets/construction/build-share-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-share-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに本棚のそばで友だちと色鉛筆を分け合ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-share-3-experience": {
+      "file": "assets/construction/build-share-3-past.png",
+      "reusedFrom": "build-share-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに友だちとシールを分け合ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-thank-1-experience": {
+      "file": "assets/construction/build-thank-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-thank-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに学校で先生にお礼を言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-thank-2-experience": {
+      "file": "assets/construction/build-thank-2-past.png",
+      "reusedFrom": "build-thank-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でお母さんにお礼を言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-thank-3-experience": {
+      "file": "assets/construction/build-thank-3-past.png",
+      "reusedFrom": "build-thank-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに学校で友だちにお礼を言ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-meet-1-experience": {
+      "file": "assets/construction/build-meet-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-meet-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに駅で友だちに会ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-meet-2-experience": {
+      "file": "assets/construction/build-meet-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-meet-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに駅で私に会ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-meet-3-experience": {
+      "file": "assets/construction/build-meet-3-past.png",
+      "revision": "station-reunion-1",
+      "reusedFrom": "build-meet-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに駅でおばあちゃんに会ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-visit-1-experience": {
+      "file": "assets/construction/build-visit-1-past.png",
+      "reusedFrom": "build-visit-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでにおばあちゃんのところに遊びに行ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-visit-2-experience": {
+      "file": "assets/construction/build-visit-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-visit-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに彼のところに遊びに行ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-visit-3-experience": {
+      "file": "assets/construction/build-visit-3-past.png",
+      "reusedFrom": "build-visit-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに友だちのところに遊びに行ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-invite-1-experience": {
+      "file": "assets/construction/build-invite-1-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-invite-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で誕生日会に友だちを招いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-invite-2-experience": {
+      "file": "assets/construction/build-invite-2-past.png",
+      "revision": "spoken-scenes-2",
+      "reusedFrom": "build-invite-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で誕生日会に友だちを招いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-invite-3-experience": {
+      "file": "assets/construction/build-invite-3-past.png",
+      "revision": "spoken-scenes-3",
+      "reusedFrom": "build-invite-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で誕生日会に私を招いたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-join-1-experience": {
+      "file": "assets/construction/build-join-1-past.png",
+      "revision": "join-game-team-1",
+      "reusedFrom": "build-join-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は学校でゲームに加わって、今はいっしょに遊んでいます。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-join-2-experience": {
+      "file": "assets/construction/build-join-2-past.png",
+      "revision": "join-team-pair-1",
+      "reusedFrom": "build-join-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは学校でチームに加わって、今はその一員です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-join-3-experience": {
+      "file": "assets/construction/build-join-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-join-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは学校でダンスクラブに加わって、今はその一員です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-teach-1-experience": {
+      "file": "assets/construction/build-teach-1-past.png",
+      "reusedFrom": "build-teach-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家で彼に新しいゲームを教えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-teach-2-experience": {
+      "file": "assets/construction/build-teach-2-past.png",
+      "revision": "song-lesson-2",
+      "reusedFrom": "build-teach-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で友だちに歌を教えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-teach-3-experience": {
+      "file": "assets/construction/build-teach-3-past.png",
+      "revision": "dance-lesson-1",
+      "reusedFrom": "build-teach-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で彼女にダンスを教えたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-follow-1-experience": {
+      "file": "assets/construction/build-follow-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-follow-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに公園で先生についていったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-follow-2-experience": {
+      "file": "assets/construction/build-follow-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-follow-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で男の人についていったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-follow-3-experience": {
+      "file": "assets/construction/build-follow-3-past.png",
+      "reusedFrom": "build-follow-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに公園で友だちについていったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-choose-1-experience": {
+      "file": "assets/construction/build-choose-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-choose-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で青いカードを選んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-choose-2-experience": {
+      "file": "assets/construction/build-choose-2-past.png",
+      "reusedFrom": "build-choose-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で小さなりんごを選んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-choose-3-experience": {
+      "file": "assets/construction/build-choose-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-choose-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で動物の本を選んだことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-try-1-experience": {
+      "file": "assets/construction/build-try-1-past.png",
+      "reusedFrom": "build-try-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに学校で新しいゲームをやってみたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-try-2-experience": {
+      "file": "assets/construction/build-try-2-past.png",
+      "reusedFrom": "build-try-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに学校でパズルをやってみたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-try-3-experience": {
+      "file": "assets/construction/build-try-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-try-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに学校で新しいスポーツをやってみたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-make-1-experience": {
+      "file": "assets/construction/build-make-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-make-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は家で紙のぼうしを作って、今はもうできあがっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-make-2-experience": {
+      "file": "assets/construction/build-make-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-make-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家でサンドイッチを作って、今はもうできあがっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-make-3-experience": {
+      "file": "assets/construction/build-make-3-past.png",
+      "revision": "puppet-show-1",
+      "reusedFrom": "build-make-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは家で彼女をうれしい気持ちにして、今も彼女はうれしそうです。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-build-1-experience": {
+      "file": "assets/construction/build-build-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-build-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは浜辺で砂のお城を作って、今はもうできあがっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-build-2-experience": {
+      "file": "assets/construction/build-build-2-past.png",
+      "reusedFrom": "build-build-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は家で小さな家を作って、今はもうできあがっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-build-3-experience": {
+      "file": "assets/construction/build-build-3-past.png",
+      "reusedFrom": "build-build-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは家で高いタワーを作って、今はもうできあがっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-use-1-experience": {
+      "file": "assets/construction/build-use-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-use-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で赤いペンを使ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-use-2-experience": {
+      "file": "assets/construction/build-use-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-use-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はこれまでに家で定規を使ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-use-3-experience": {
+      "file": "assets/construction/build-use-3-past.png",
+      "revision": "bento-spoon-1",
+      "reusedFrom": "build-use-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で小さなスプーンを使ったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fix-1-experience": {
+      "file": "assets/construction/build-fix-1-past.png",
+      "reusedFrom": "build-fix-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちは家でお父さんとおもちゃの車を直して、今はもう直っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fix-2-experience": {
+      "file": "assets/construction/build-fix-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-fix-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは家でお父さんと小さなロボットを直して、今はもう直っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-fix-3-experience": {
+      "file": "assets/construction/build-fix-3-past.png",
+      "reusedFrom": "build-fix-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は家でお父さんとこわれた箱を直して、今はもう直っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-clean-1-experience": {
+      "file": "assets/construction/build-clean-1-past.png",
+      "reusedFrom": "build-clean-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは家で自分の部屋をそうじして、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-clean-2-experience": {
+      "file": "assets/construction/build-clean-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-clean-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は家で机をそうじして、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-clean-3-experience": {
+      "file": "assets/construction/build-clean-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-clean-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は学校で黒板をそうじして、今はきれいになっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wear-1-experience": {
+      "file": "assets/construction/build-wear-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wear-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに公園で赤いぼうしをかぶったことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wear-2-experience": {
+      "file": "assets/construction/build-wear-2-past.png",
+      "reusedFrom": "build-wear-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに公園で青いシャツを着たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-wear-3-experience": {
+      "file": "assets/construction/build-wear-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-wear-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに公園で黄色いコートを着たことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-change-1-experience": {
+      "file": "assets/construction/build-change-1-past.png",
+      "reusedFrom": "build-change-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに家でシャツを着がえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-change-2-experience": {
+      "file": "assets/construction/build-change-2-past.png",
+      "reusedFrom": "build-change-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはこれまでに家で靴下をはきかえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-change-3-experience": {
+      "file": "assets/construction/build-change-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-change-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はこれまでに家で上着を着がえたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-buy-1-experience": {
+      "file": "assets/construction/build-buy-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-buy-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はお店でお母さんとノートを買って、今はそれが手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-buy-2-experience": {
+      "file": "assets/construction/build-buy-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-buy-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はお店でお母さんと消しゴムを買って、今はそれが手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-buy-3-experience": {
+      "file": "assets/construction/build-buy-3-past.png",
+      "reusedFrom": "build-buy-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはお店でお母さんと小さなパンを買って、今はそれが手元にあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pay-1-experience": {
+      "file": "assets/construction/build-pay-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-pay-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らは駅で切符のお金を払って、今はもう支払いが済んでいます。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pay-2-experience": {
+      "file": "assets/construction/build-pay-2-past.png",
+      "reusedFrom": "build-pay-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はお店でおやつのお金を払って、今はもう支払いが済んでいます。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-pay-3-experience": {
+      "file": "assets/construction/build-pay-3-past.png",
+      "reusedFrom": "build-pay-3-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたはお店でノートのお金を払って、今はもう支払いが済んでいます。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-save-1-experience": {
+      "file": "assets/construction/build-save-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-save-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は新しい本のためにおこづかいをためて、今もそのお金を取ってあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-save-2-experience": {
+      "file": "assets/construction/build-save-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-save-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は自転車のためにおこづかいをためて、今もそのお金を取ってあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-save-3-experience": {
+      "file": "assets/construction/build-save-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-save-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はゲームのためにおこづかいをためて、今もそのお金を取ってあります。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-keep-2-experience": {
+      "file": "assets/construction/build-keep-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-keep-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに小さな箱に石をしまっておいたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-keep-3-experience": {
+      "file": "assets/construction/build-keep-3-past.png",
+      "reusedFrom": "build-keep-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私はこれまでに小さな箱に宝物をしまっておいたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-find-1-experience": {
+      "file": "assets/construction/build-find-1-past.png",
+      "reusedFrom": "build-find-1-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは公園で赤い葉っぱを見つけて、今はそれがどこにあるか分かっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-find-2-experience": {
+      "file": "assets/construction/build-find-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-find-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は公園で小さな石を見つけて、今はそれがどこにあるか分かっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-find-3-experience": {
+      "file": "assets/construction/build-find-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-find-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女は公園で松ぼっくりを見つけて、今はそれがどこにあるか分かっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-check-1-experience": {
+      "file": "assets/construction/build-check-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-check-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "それはこれまでに家で自分のかばんを確かめたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-check-2-experience": {
+      "file": "assets/construction/build-check-2-past.png",
+      "reusedFrom": "build-check-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはこれまでに家で答えを確かめたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-check-3-experience": {
+      "file": "assets/construction/build-check-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-check-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼らはこれまでに家で時間割を確かめたことがあり、今もその経験をもっています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-noun-1-experience": {
+      "file": "assets/construction/build-be-noun-1-past.png",
+      "revision": "student-class-1",
+      "reusedFrom": "build-be-noun-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私は4月から今までずっと生徒として学校に通っています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-noun-2-experience": {
+      "file": "assets/construction/build-be-noun-2-past.png",
+      "reusedFrom": "build-be-noun-2-past",
+      "perfectTrail": [
+        55,
+        78.5,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "あなたは4月から今までずっと図書館でお手伝い係をしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-noun-3-experience": {
+      "file": "assets/construction/build-be-noun-3-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-be-noun-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼は4月から今までずっと学校では同じチームの仲間です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-adjective-1-experience": {
+      "file": "assets/construction/build-be-adjective-1-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-be-adjective-1-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼女はけさから今までずっと家でうれしい気持ちで過ごしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-adjective-2-experience": {
+      "file": "assets/construction/build-be-adjective-2-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-be-adjective-2-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "彼はけさから今までずっと学校でいそがしくしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-adjective-3-experience": {
+      "file": "assets/construction/build-be-adjective-3-past.png",
+      "reusedFrom": "build-be-adjective-3-past",
+      "perfectTrail": [
+        55,
+        80,
+        2.8,
+        63.4
+      ],
+      "clue": "",
+      "alt": "私たちはけさから今までずっと図書館で静かにしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-noun-4-experience": {
+      "file": "assets/construction/build-be-noun-4-past.png",
+      "reusedFrom": "build-be-noun-4-past",
+      "perfectTrail": [
+        67.5,
+        84.5,
+        2,
+        46
+      ],
+      "clue": "",
+      "alt": "私は4月から今までずっとクラスの当番をしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-adjective-4-experience": {
+      "file": "assets/construction/build-be-adjective-4-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-be-adjective-4-past",
+      "perfectTrail": [
+        67,
+        81.5,
+        2,
+        52
+      ],
+      "clue": "",
+      "alt": "彼女はけさから今までずっと眠くて、今も眠気が続いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+    },
+    "build-be-adjective-5-experience": {
+      "file": "assets/construction/build-be-adjective-5-past.png",
+      "revision": "listener-2",
+      "reusedFrom": "build-be-adjective-5-past",
+      "perfectTrail": [
+        62.5,
+        70,
+        2,
+        52
+      ],
+      "clue": "",
+      "alt": "彼らはけさから今までずっと準備ができていて、今も準備万端です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
     }
   },
   "details": {

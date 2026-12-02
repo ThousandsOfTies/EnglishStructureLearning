@@ -55,7 +55,7 @@ ROUTINE_TIMES = {
         'help-2 share-2 share-3 teach-1 teach-2 teach-3 wait-2 wait-3 '
         'listen-1 draw-2 sing-3 swim-1 study-1 study-2 talk-1 jump-2 fly-3 play-2 show-1 clean-3 meet-2 come-2 dance-3 climb-3'
     ),
-    ('お昼ごはんのときに', 'at lunchtime'): 'eat-2 eat-3 drink-3 share-1 talk-2 open-1 taste-2 pour-3 sit-1 use-3 choose-2',
+    ('お昼ごはんのときに', 'at lunchtime'): 'eat-2 eat-3 drink-3 share-1 talk-2 open-1 taste-2 pour-3 sit-1 choose-2',
     ('夕食のあとに', 'after dinner'): 'watch-1 watch-2 read-1 read-2 wash-3 ask-2 thank-2 talk-3 rest-2 show-3 send-3 check-2 open-2 choose-3',
     ('授業中に', 'in class'): 'write-1 write-2 draw-1 color-2 spell-1 spell-2 answer-1 answer-2 learn-1 learn-2 write-3 draw-3 spell-3 study-3 count-2 ask-1 answer-3 color-1 cut-2 color-3 count-3',
     ('夏に', 'in summer'): 'swim-2 swim-3 run-3 sit-3 rest-1 fly-2',
@@ -63,7 +63,7 @@ ROUTINE_TIMES = {
     ('夜に', 'at night'): 'count-1 look-1 carry-3',
     ('夕食の前に', 'before dinner'): 'cook-2 taste-1 taste-3 peel-3 mix-2 help-1',
     ('朝食のときに', 'at breakfast'): 'cut-1 cut-3 peel-1 peel-2 pour-1 wash-2',
-    ('登校前に', 'before school'): 'wait-1 check-1 check-3 change-2 change-3 make-2',
+    ('登校前に', 'before school'): 'wait-1 check-1 check-3 change-2 change-3 make-2 use-3',
     ('週に一度', 'once a week'): (
         'come-3 dance-2 learn-3 meet-1 bring-2 send-1 send-2 get-3 '
         'fix-2 buy-1 save-1 save-2 save-3 try-3'
@@ -160,8 +160,9 @@ def viewpoint(subject):
         'We': '吹き出しの中のグループに、外の話し手と同じ人物を含める。',
         'They': '吹き出しの中には、外の話し手とは別のグループを描く。',
     }
-    result = {'speaker': '吹き出しの外にいる話し手', 'subjectReference': subject, 'viewpoint': explanation[subject]}
-    if subject == 'You':
+    result = {'speaker': '吹き出しの外にいる話し手', 'subjectReference': subject,
+              'viewpoint': explanation.get(subject, '主語の名詞句が指すものを吹き出しの中心に描く。')}
+    if has_second_person(subject):
         result['listener'] = '星の髪飾りを付けた主役の女の子'
     return result
 
@@ -171,11 +172,13 @@ def annotate_scene(q):
     mode = q['meaning']
     past_time = q['slots']['time']['ja'] if mode == 'past' else ''
     q['scene'].update({
-        'speakerTime': '今', 'eventTime': {'routine': '繰り返す日々', 'ongoing': '今', 'past': past_time, 'state': '今の状態'}[mode],
+        'speakerTime': '今', 'eventTime': {'routine': '繰り返す日々', 'ongoing': '今', 'past': past_time,
+                                        'experience': '過去から今まで', 'state': '今の状態'}[mode],
         'timeCue': {
             'routine': '複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。',
             'ongoing': '吹き出しの外も中も「今」。動作の途中を描く。',
             'past': f'外の話し手は「今日・今」、中の出来事は「{past_time}」。時点の違いを目印で示す。',
+            'experience': '左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。',
             'state': '今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。',
         }[mode],
     })
@@ -341,7 +344,7 @@ def refine(rows, groups):
             refined.append(changed)
     groups = deepcopy(groups)
     for group in groups:
-        group['meaningOrder'] = ['routine', 'ongoing', 'past', 'state']
+        group['meaningOrder'] = ['routine', 'ongoing', 'past', 'experience', 'state']
     pronouns, pronoun_groups = pronoun_examples()
     return refined + pronouns, groups + pronoun_groups
 
@@ -376,8 +379,9 @@ def pronoun_examples():
                ('それを', 'it'), ('私たちを', 'us'), ('彼らを', 'them'), ('あなたたちを', 'you')]
     object_refs = refs[:4] + ['ボール'] + refs[5:]
     for i, (obj, reference) in enumerate(zip(objects, object_refs), 1):
-        add('object', i, ('ミナは', 'Mina'), ('見ています', 'is looking at'), obj,
-            f'話し手はミナとは別の人物。ミナが見る相手は{reference}。', obj[1])
+        subject = ('黄色い服の子は', 'The girl in yellow') if obj[1] == 'her' else ('彼女は', 'She')
+        add('object', i, subject, ('見ています', 'is looking at'), obj,
+            f'見る人は話し手とは別の人物。見る相手は{reference}。', obj[1])
 
     possessives = POSSESSIVES + ['your']
     for i, (subject, owner, reference) in enumerate(zip(subjects, possessives, refs), 1):

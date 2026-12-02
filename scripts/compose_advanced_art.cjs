@@ -14,6 +14,50 @@ const curriculum = read('data/construction-examples.json');
 const manifest = read('data/construction-illustrations.json').images;
 const layouts = read('scripts/advanced_art_layouts.json');
 const byId = new Map(curriculum.examples.map(q => [q.id, q]));
+// The individually painted panels occupy 512px cells in reading order.
+const questionScenes = new Map(Array.from({ length: 38 }, (_, index) =>
+  ['level3-' + (42 + index), [index % 5 * 512, Math.floor(index / 5) * 512, 512, 512]]));
+const complementSheet = 'assets/character-materials/original-scenes/foundation-complements.webp';
+function complementCell(column, row) {
+  return [complementSheet, [column * 418 + 2, row * 418 + 2, 414, 414]];
+}
+const pronounPanel = id => [manifest[id].file, [239, 24, 378, 378]];
+// Reuse the action panel while changing the narrator or removing the question diagram.
+const foundationPanels = {
+  'intro-swim-i': [manifest['build-swim-1'].file, [391, 24, 378, 378]],
+  'intro-wake': [manifest['build-wake-1'].file, [391, 24, 378, 378]],
+  'intro-happy-i': [manifest['level3-03'].file, [662, 42, 636, 630]],
+  'intro-like-i': [manifest['level3-01'].file, [662, 42, 636, 630]],
+  'intro-scissors': [manifest['level3-60'].source, questionScenes.get('level3-60')],
+  'intro-school': ['assets/character-materials/original-scenes/intro-school.webp', [0, 0, 512, 512]],
+  'intro-soccer-she': [manifest['level3-02'].file, [391, 24, 378, 378]],
+  'intro-tired': ['assets/construction/level2-27.png', [656, 36, 650, 650]],
+  'intro-helmet': [manifest['level2-30'].file, [626, 35, 681, 663]],
+  'intro-fasten': [manifest['level2-23'].file, [658, 36, 646, 656]],
+  'intro-umbrella': [manifest['level2-25'].file, [625, 33, 683, 656]],
+  'intro-cry': ['assets/construction/level3-35.png', [1113, 155, 371, 362]],
+  'intro-tall': [manifest['level3-71'].source, [2048, 2560, 354, 512]],
+  'intro-heavy': [manifest['level3-72'].source, [0, 3072, 512, 317]],
+  'intro-fine': complementCell(0, 0),
+  'intro-soup-good': complementCell(1, 0),
+  'intro-game-fun': ['assets/character-materials/original-scenes/soccer-match-overview.webp', [0, 0, 768, 768]],
+  'intro-big-dog': complementCell(0, 1),
+  'intro-age': complementCell(1, 1),
+  'intro-take-bus': complementCell(2, 1),
+  'intro-school-by-bus': ['assets/character-materials/original-scenes/bus-approaching-school.webp', [0, 0, 768, 768]],
+  'intro-open-with-key': complementCell(1, 2),
+  'intro-many-stickers': complementCell(2, 2),
+  'intro-many-books': [manifest['level3-74'].source, [1024, 3123, 397, 397]],
+  'intro-see-birds': [manifest['level3-76'].source, [2048, 3105, 449, 449]],
+  'intro-stop-walking': [manifest['level2-26'].file, [660, 36, 640, 640]],
+  'intro-sing-with': [manifest['level3-q-can-sing-with-a-friend'].file, [391, 24, 378, 378]],
+  'intro-hold-ball': pronounPanel('pronoun-subject-1'),
+  'intro-hold-ball-plural': pronounPanel('pronoun-subject-8'),
+  'intro-carry-my-bag': pronounPanel('pronoun-possessive-1'),
+  'intro-look-at-me': pronounPanel('pronoun-object-1'),
+  'intro-draw-myself': pronounPanel('pronoun-reflexive-1'),
+  'intro-help-you': [manifest['level3-69'].source, questionScenes.get('level3-69')],
+};
 // Retain the individually drawn panels and their question marks.
 const ongoingPanels = {
   'level3-35': ['assets/construction/level3-35.png', [584, 132, 920, 409]],
@@ -29,14 +73,25 @@ const reviewedPanels = {
   'level3-what-did-count-3-past': ['assets/construction/level3-what-do-count-3-counting.webp', [661, 38, 641, 642]],
 };
 const doorExample = 'level3-32';
+const originalNegatives = {
+  'level2-05': 'level2-05.png',
+  'level2-06': 'level2-06.png',
+  'level2-10': 'level2-10-visual.png',
+};
+// Keep these hand-drawn scenes and use the same narrator as the other might lessons.
+const mightPanels = {
+  'level2-22': [657, 36, 649, 649],
+  'level2-27': [656, 36, 650, 650],
+  'level2-31': [655, 36, 651, 650],
+};
 const doorArtwork = 'assets/construction/level3-32-door-knob.png';
 const ongoingOnly = process.argv.includes('--ongoing');
 const selectedIds = new Set(process.argv.slice(2).filter(arg => arg !== '--ongoing'));
 const pending = curriculum.examples.filter(q => {
-  if (selectedIds.size) return selectedIds.has(q.id) && (q.derivedFrom || ongoingPanels[q.id] || q.id === doorExample);
+  if (selectedIds.size) return selectedIds.has(q.id) && (q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
   return ongoingOnly
     ? ongoingPanels[q.id] || byId.get(q.derivedFrom)?.meaning === 'ongoing'
-    : q.derivedFrom && !manifest[q.id];
+    : (q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
 });
 
 async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, portraits) {
@@ -100,23 +155,14 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     textMark(x, y - 10, 44, '#fffbec');
   }
   function frequencies(kind, x, y) {
-    const selected = { always: '11111111', usually: '11101111', often: '11010110', sometimes: '01001001' }[kind];
+    const selected = { always: '1111111111', usually: '1110111111', often: '1110111011', sometimes: '0100100010' }[kind];
     if (!selected) return;
+    const columns = selected.length / 2;
     for (const [i, value] of [...selected].entries()) {
-      const bx = x + i % 4 * 34, by = y + Math.floor(i / 4) * 32;
+      const bx = x + i % columns * 34, by = y + Math.floor(i / columns) * 32;
       rounded(bx, by, 26, 25, 4, value === '1' ? '#e1eed9' : '#f6ebd8', value === '1' ? '#60846c' : '#b3a188');
       if (value === '1') line([[bx + 5, by + 13], [bx + 10, by + 17], [bx + 20, by + 7]], '#30654a', 3);
     }
-  }
-  function barred(x, y) {
-    ctx.fillStyle = '#fff9ec';
-    ctx.strokeStyle = '#a74133';
-    ctx.lineWidth = 5;
-    ctx.beginPath();
-    ctx.arc(x, y, 33, 0, Math.PI * 2);
-    ctx.fill();
-    ctx.stroke();
-    line([[x - 20, y - 20], [x + 20, y + 20]], '#a74133', 6);
   }
   async function portrait(name, center, top, maxHeight, face, anchor = .5) {
     const source = await asset(portraits[name][0]);
@@ -141,6 +187,7 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
       crop = [42, 29, 371, 343];
     } else {
       const custom = {
+        'build-live-2': [657, 36, 649, 649],
         'build-be-noun-4': [412, 47, 1088, 680],
         'build-be-adjective-4': [402, 45, 1095, 628],
         'build-be-adjective-4-past': [35, 43, 955, 590],
@@ -180,20 +227,22 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
   const token = q.question?.token;
   const modal = q.blocks.find(([role]) => role === '助動詞')?.[1].toLowerCase();
   const frequency = q.blocks.find(([role]) => role === '頻度')?.[1];
-  const negated = q.blocks.some(([role]) => role === '否定');
+  const negative = q.blocks.find(([role]) => role === '否定' || role === '助動詞＋否定');
   const addressed = /\b(?:you|your)\b/i.test(q.en);
   const mode = base.meaning;
   const past = mode === 'past' || mode === 'experience';
   const ongoing = mode === 'ongoing';
-  const speakerName = addressed ? (modal && portraits['boy-' + modal] ? 'boy-' + modal : ongoing ? 'boy-up' : 'boy')
+  const speakerName = negative ? (addressed ? 'boy-' : 'girl-') + (negative[0] === '助動詞＋否定' ? negative[1].replace(' ', '-') : 'not')
+    : addressed ? (modal && portraits['boy-' + modal] ? 'boy-' + modal : ongoing ? 'boy-up' : 'boy')
     : modal && portraits['girl-' + modal] ? 'girl-' + modal : ongoing ? 'girl-up' : 'girl';
   const x = past ? 58 : ongoing ? 235 : 388;
   const y = 20, size = 386, bottom = y + size;
-  const speaker = past ? 652 : ongoing ? x + size / 2 : 224;
+  const pairedOngoing = ongoing && addressed && file.endsWith('/question-scenes.webp');
+  const speaker = past ? 652 : pairedOngoing ? 224 : ongoing ? x + size / 2 : 224;
   const listener = speaker + (past ? -146 : ongoing ? 170 : 146);
   const face = past ? 'left' : 'right';
   const tip = past ? speaker - 9 : ongoing ? speaker : speaker + 8;
-  const heel = ongoing ? speaker : past ? x + size - 42 : x + 50;
+  const heel = pairedOngoing ? x + 50 : ongoing ? speaker : past ? x + size - 42 : x + 50;
   const outline = [[x, y], [x + size, y], [x + size, bottom], [heel + (ongoing ? 24 : 35), bottom],
                    [tip, ongoing ? 433 : 469], [heel - 26, bottom], [x, bottom]];
   ctx.fillStyle = paper;
@@ -209,10 +258,14 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
       ctx.strokeRect(bx, y, 8, size);
     }
   } else if (mode === 'experience') {
-    ['#b75b31', '#c97750', '#d89372', '#e8b19b'].forEach((color, i) => {
+    const colors = ['#b75b31', '#c97750', '#d89372', '#e8b19b'];
+    const firstMark = x + size + 14;
+    const faceCenter = speaker + 5;
+    colors.forEach((color, i) => {
       const margin = i * 31;
       ctx.fillStyle = color;
-      ctx.fillRect(x + size + 11 + 19 * i, y + margin, 6, size - margin * 2);
+      const center = firstMark + (faceCenter - firstMark) * i / (colors.length - 1);
+      ctx.fillRect(Math.round(center) - 3, y + margin, 6, size - margin * 2);
     });
   }
   const scene = await getScene();
@@ -220,8 +273,46 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
   let artWidth = needsSide ? 270 : size - 8;
   let artHeight = artWidth * scene.height / scene.width;
   const ax = x + 4, ay = y + (size - artHeight) / 2;
-  if (panelCrop) {
-    ctx.drawImage(scene, ax, ay, artWidth, artHeight);
+  if (panelCrop && token !== 'why') {
+    if (q.level === 1 && artHeight > size - 8) {
+      const fittedWidth = (size - 8) * scene.width / scene.height;
+      ctx.drawImage(scene, x + (size - fittedWidth) / 2, y + 4, fittedWidth, size - 8);
+    } else {
+      ctx.drawImage(scene, ax, ay, artWidth, artHeight);
+    }
+    if (q.id === 'intro-age') {
+      // Two rows of five make the birthday girl's age countable at thumbnail size.
+      for (let i = 0; i < 10; i++) {
+        const row = Math.floor(i / 5);
+        const cx = ax + artWidth * (.19 + (i % 5) * .14 + row * .045);
+        const foot = ay + artHeight * (.66 + row * .125);
+        rounded(cx - 4, foot - 28, 8, 28, 2, row ? '#90c7cf' : '#edb3a3', '#805848');
+        ctx.fillStyle = '#ffbd3e';
+        ctx.beginPath();
+        ctx.ellipse(cx, foot - 35, 3.5, 6.5, 0, 0, 2 * Math.PI);
+        ctx.fill();
+      }
+    }
+    if (['level3-67', 'level3-68', 'level3-69'].includes(q.id)) {
+      const cx = x + size / 2, cy = y + size * .66;
+      ctx.beginPath();
+      ctx.moveTo(cx - 66, cy + 20);
+      ctx.bezierCurveTo(cx - 12, cy + 20, cx + 25, cy - 45, cx - 3, cy - 43);
+      ctx.bezierCurveTo(cx - 41, cy - 44, cx - 32, cy + 30, cx + 62, cy + 4);
+      for (const [color, width] of [['#fff8ea', 10], ['#386378', 5]]) {
+        ctx.strokeStyle = color;
+        ctx.lineWidth = width;
+        ctx.stroke();
+      }
+      poly([[cx + 72, cy], [cx + 54, cy - 2], [cx + 60, cy + 13]], '#386378', '#fff8ea', 2);
+      ctx.font = 'bold 46px Arial';
+      ctx.textAlign = 'center';
+      ctx.textBaseline = 'middle';
+      ctx.strokeStyle = '#fffaf0';
+      ctx.lineWidth = 7;
+      ctx.strokeText('?', cx, cy - 7);
+      textMark(cx, cy - 10, 46, '#314b66');
+    }
   } else if (token === 'why') {
     rounded(x + 10, 148, 88, 117, 0, '#fff3d9', '#8e583b');
     textMark(x + 54, 211, 83, '#89462e');
@@ -286,11 +377,11 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     }
   }
   const cueX = mode === 'experience' ? 591 : past ? 503 : ongoing ? x + size + 39 : 316;
-  if (negated) barred(cueX, 238);
   if (frequency) frequencies(frequency, past || ongoing ? cueX : cueX - 102, 148);
   poly(outline, null, ink);
   await portrait(speakerName, speaker, ongoing ? 435 : 442, ongoing ? 188 : 177, face, ongoing ? .5 : .44);
   if (addressed) await portrait('listener', listener, 456, 158, past || ongoing ? 'right' : 'left');
+  if (q.id === 'intro-hold-ball-plural') await portrait('second-listener', listener + 121, 457, 156, 'right');
   const image = { questionMarkInArt: !!token && !['whether', 'when'].includes(token) };
   if (token === 'whether') image.questionMark = [Math.round((speaker - (ongoing ? 66 : 0)) / W * 100), ongoing ? 69 : 64];
   return { url: canvas.toDataURL('image/webp', .88), image };
@@ -307,6 +398,23 @@ async function main() {
     if (!referenceScenes.has(key)) referenceScenes.set(key, base);
   }
   const layoutsByQuestion = pending.map(q => {
+    if (foundationPanels[q.id]) {
+      const [file, panelCrop] = foundationPanels[q.id];
+      return { q, base: q, file, panelCrop };
+    }
+    if (questionScenes.has(q.id)) {
+      const past = q.blocks.some(([, word]) => /^(did|was|were)$/i.test(word));
+      const ongoing = q.blocks.some(([role]) => role === 'be') &&
+        q.blocks.some(([role, word]) => role === '述語' && word.endsWith('ing'));
+      return { q, base: { meaning: past ? 'past' : ongoing ? 'ongoing' : 'routine' },
+        file: 'assets/character-materials/original-scenes/question-scenes.webp', panelCrop: questionScenes.get(q.id) };
+    }
+    if (originalNegatives[q.id]) {
+      return { q, base: { meaning: 'routine' }, file: 'assets/construction/' + originalNegatives[q.id], panelCrop: [391, 23, 383, 381] };
+    }
+    if (mightPanels[q.id]) {
+      return { q, base: { meaning: 'routine' }, file: 'assets/construction/' + q.id + '.png', panelCrop: mightPanels[q.id] };
+    }
     if (ongoingPanels[q.id]) {
       const [file, panelCrop] = ongoingPanels[q.id];
       return { q, base: { meaning: 'ongoing' }, file, panelCrop };
@@ -331,9 +439,14 @@ async function main() {
   const pose = material + 'modal-speakers/';
   const girlSheet = pose + 'girl-modal-poses.png';
   const portraits = {
+    'girl-not': [pose + 'girl-not.webp'],
+    'boy-not': [pose + 'boy-not.webp'],
+    'girl-cannot': [pose + 'girl-cannot.webp'],
+    'girl-must-not': [pose + 'girl-must-not.webp'],
     girl: [material + 'set-01/02-girl-presenting-right.png'],
     'girl-up': [material + 'set-01/10-girl-looking-up.png'],
     listener: [material + 'set-01/05-girl-listening.png'],
+    'second-listener': [material + 'set-01/08-purple-girl-listening.png'],
     boy: [material + 'set-01/04-boy-speaking.png'],
     'boy-up': [material + 'original-scenes/boyposes.png', [0, 0, 887, 887]],
     'boy-should': [pose + 'boy-should.png'],

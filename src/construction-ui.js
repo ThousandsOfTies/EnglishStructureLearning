@@ -20,6 +20,7 @@
       q.wordBookOrigin = illustration.wordBookOrigin;
       q.detailSide = illustration.detailSide ?? 'right';
       q.pictureFrequency = illustration.frequencyPattern;
+      q.perfectTrail = illustration.perfectTrail;
     }
   }
   const KEY = 'construction-workshop-original-v1', VOICE_KEY = 'sentence-workshop-voice-v1';
@@ -28,50 +29,84 @@
   const $ = id => document.getElementById(id);
   const esc = value => String(value).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const labels = { S: '主語', support: '助述部', predicate: '述語', P1: '対象１', P2: '対象２', place: '場所', time: '時',
-    'question-marker': '疑問主部', there: '主部（仮）' };
+    'question-marker': '疑問主部１', 疑問主部２: '疑問主部２', there: '主部（仮）' };
   const levelGuides = {
     1: {
+      summary: '「だれが」「どうする・どんな人・どんなようす」を組み立てます。',
+      introduction: '泳ぐ人と、泳いでいる人について話す人を見てみよう。',
+      examples: [{ id: 'intro-swim-i', heading: 'する', picture: 'scene' },
+        { id: 'intro-student', heading: 'である', picture: 'scene' }],
+      note: '最後は「ほら」と、見つけたものを紹介してみよう。',
+    },
+    2: {
       summary: '英語の文には、大きく分けて、働きかけを表す文と、状態を表す文があります。',
       introduction: '「私は木の葉にさわります」なら、主語のカードは「私」、対象のカードは「木の葉」です。英語が with Mom なら、with の意味も入れて「お母さんと」にします。',
       examples: [{
         id: 'tense-bicycle',
         heading: '働きかけを表す文',
         explanation: '「何をするか」を伝える文です。述語には「乗る（ride）」のような一般動詞を使います。',
-        practice: 'ふだんは「する」＋「乗る」で “I ride a bike.” 過去は「した」＋「乗る」で “I rode a bike.” 英語では ride が rode に変わります。',
+        practice: 'ふだんは「する」＋「乗る」で “I ride a bike.” 今まさに乗っていれば “I am riding a bike.” です。',
+      }, {
+        id: 'tense-bicycle-past',
+        heading: '過去形　そのときにしたこと',
+        picture: 'scene',
+        explanation: '「した」＋「乗る」で “I rode a bike.” 左の絵は、自転車に乗ったときの場面です。',
+      }, {
+        id: 'tense-bicycle-experience',
+        heading: '現在完了　したことが今につながる',
+        picture: 'scene',
+        explanation: '「もっている」＋「乗った」で “I have ridden a bike.” 自転車に乗った経験を、今ももっています。4本の線が、左の出来事から今の話し手へ続きます。',
       }, {
         id: 'build-be-noun-1',
         heading: '状態を表す文',
         explanation: '「何者か」や「どんなようすか」を伝えるときに、am・is・are などの be 動詞を使います。',
         practice: '今は「である」＋「生徒」で “I am a student.” 去年なら「であった」＋「生徒」で “I was a student last year.” 英語では am が was に変わります。',
       }],
-      note: '「今、食べている」のような文でも、助述部は「である」です。述語には「食べている」を入れます。時制の絵くらべの「乗ったことがある」では、助述部が「ことがある」（have）、述語が「乗った」（ridden）です。まずは、この２つの形を練習していきましょう。',
+      note: '現在完了の助述部は「もっている」です。英語では I や We に have、He や She に has が続き、その後ろに過去分詞を置きます。「花に水をやって、今はもう水やりが済んでいる」という結果も、この形で伝えられます。',
     },
-    2: {
+    3: {
       summary: '話し手の気持ちや判断、打ち消し、回数を助述部に加えます。',
       introduction: '「自転車に乗る」に「できる」を加えると、「自転車に乗れる」になります。このアプリでは、その「程度」を吹き出しの先にいる話し手の表情やしぐさで表します。話し手の顔と手をよく見て、助述部に入れることばをえらびましょう。',
       examples: [{
-        id: 'level2-01',
-        heading: '自信のある笑顔 → 〜できる（can）',
-        picture: 'speaker',
-        explanation: '女の子がにっこり笑って親指を立てています。「大丈夫、私にできるよ」という気持ちです。',
-      }, {
         id: 'level2-11',
         heading: '少し迷った顔 → 〜するかもしれない（might）',
         explanation: '女の子がほおに手を当て、少し迷った顔をしています。「自転車に乗るかもしれないけど、まだ分からない」という気持ちです。',
         picture: 'scene',
       }, {
-        id: 'level2-03',
-        heading: '真剣な顔 → 〜しなければならない（must）',
+        id: 'level2-01',
+        heading: '自信のある笑顔 → 〜できる（can）',
         picture: 'speaker',
-        explanation: '女の子が真剣な顔で人さし指を立てています。「図書館では静かにしようね」と、守るべき決まりを伝えています。',
+        explanation: '女の子がにっこり笑って親指を立てています。「大丈夫、私にできるよ」という気持ちです。',
       }, {
         id: 'level2-04',
         heading: 'やさしい笑顔 → 〜したほうがいい（should）',
         picture: 'speaker',
         explanation: '男の子がやさしく笑って、相手に手のひらを差し出しています。「手を洗っておくといいよ」とすすめています。',
       }, {
-        heading: '打ち消し → 〜しなかった（did not）',
-        explanation: 'レベル１で声に出さなかった「した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。「〜していない」の is not や「〜したことがない」の have not も、同じ助述部の欄に入ります。',
+        id: 'level2-03',
+        heading: '真剣な顔 → 〜しなければならない（must）',
+        picture: 'speaker',
+        explanation: '女の子が真剣な顔で人さし指を立てています。「図書館では静かにしようね」と、守るべき決まりを伝えています。',
+      }, {
+        id: 'level2-10',
+        heading: '親指を立てて首を横に振る → 〜できない（cannot / can’t）',
+        picture: 'scene',
+        explanation: '親指は can、軽く眉を寄せて首を横に振るのは not の合図です。この文では always もあるので、「いつもうれしくいられるわけではない」という意味になります。',
+      }, {
+        heading: '人さし指を立てて首を横に振る → 〜してはいけない（must not）',
+        portrait: 'assets/character-materials/modal-speakers/girl-must-not.webp',
+        explanation: '人さし指は守るべき決まりを表します。そこに首振りを加えると「してはいけない」という決まりになります。',
+        en: 'We must not run in the library.',
+        ja: '私たちは図書館で走ってはいけません。',
+        parts: [
+          { role: 'S', en: 'We', text: '私たち' },
+          { role: '助動詞＋否定', en: 'must not', text: '〜してはいけない' },
+          { role: '述語', en: 'run', text: '走る' },
+          { role: '場所', en: 'in the library', text: '図書館で' },
+        ],
+      }, {
+        heading: '首を横に振る → 打ち消し（not）',
+        explanation: 'レベル２で声に出さなかった「した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。「〜していない」の is not や「〜したことがない」の have not も、同じ助述部の欄に入ります。',
         en: 'He did not eat a rice ball.',
         ja: '彼はおにぎりを食べませんでした。',
         parts: [
@@ -83,12 +118,12 @@
       }],
       note: '「よく読む」などの文では、助述部１に「する」、その下の助述部修飾に「よく」を入れます。この「する」は英文では声に出しません。助述部が２つあるときは、助述部１、修飾、助述部２の順にえらびます。must be のような文では、助述部２の be は「である」です。',
     },
-    3: {
-      summary: '疑問文と、There で始まる「いる・ある」の文を作ります。',
-      introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物などをたずねます。疑問主部の欄で聞き方を選び、左からことばを入れます。疑問文では助述部１が主語の前へ出ます。元の席は「空席」として残ります。使わない欄は空けておきましょう。',
+    4: {
+      summary: '知っている文を使って、相手にたずねます。',
+      introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物、ようすなどをたずねます。疑問主部１で聞き方を選び、一緒に前へ出ることば（どんな＋くだもの、どの＋本、どう＋大きい など）があるときだけ疑問主部２に入れます。疑問文では助述部１が主語の前へ出て、元の席は「空席」として残ります。使わない欄は空けておきましょう。',
       examples: [{
         heading: '「何を？」と聞く文の作り方',
-        explanation: '「何を？」を表す what を先頭へ。そのすぐあと、２番目が最初の助述部（助述部１）の位置です。この文では can が入ります。do・does（「する」）や did（「した」）もここに入ります。',
+        explanation: '「何を？」を表す what を疑問主部１へ。1語だけで聞く文では疑問主部２は使わず、次の助述部（この文では can）へ進みます。do・does（「する」）や did（「した」）もここに入ります。',
         startingOrder: 'I can buy [what]',
         en: 'What can I buy?',
         ja: '私は何を買えますか？',
@@ -97,6 +132,19 @@
           { role: 'support', en: 'can', text: '〜できる' },
           { role: 'S', en: 'I', text: '私' },
           { role: '述語', en: 'buy', text: '買う' },
+        ],
+      }, {
+        heading: 'ことばを連れて先頭へ出るとき（疑問主部１・２）',
+        explanation: '「どんなくだもの？」「どの本？」「どれくらい大きい？」のように、what・which・how が後ろのことばを連れて先頭へ出るときは、疑問主部１と疑問主部２に並べて置きます。',
+        startingOrder: 'You like [what fruits]',
+        en: 'What fruits do you like?',
+        ja: 'あなたはどんなくだものが好きですか？',
+        parts: [
+          { role: '疑問主部＝P1', en: 'What', text: 'なに（何）' },
+          { role: '疑問主部２', en: 'fruits', text: 'くだもの' },
+          { role: '疑問の支え', en: 'do', text: 'する' },
+          { role: 'S', en: 'you', text: 'あなた' },
+          { role: '述語', en: 'like', text: '好き' },
         ],
       }, {
         heading: '「はい・いいえ」で答えられる文',
@@ -127,11 +175,7 @@
         id: 'level3-04',
         heading: '誰が、どんなふうにたずねている？',
         picture: 'scene',
-        explanation: '話し手の男の子が親指を立てています。レベル２と同じ「できる」の合図です。そばに「？」があるので、「かどうか」のあとに Can を置きます。',
-      }, {
-        id: 'level3-18',
-        heading: '見つけたものを知らせる文',
-        explanation: '「ほら、猫がいるよ」と伝える文です。主部（仮）の「ほら」に There、助述部の「いる」に is が入ります。There は疑問主部と同じように、先頭で主語の場所に入ります。',
+        explanation: '話し手の男の子が親指を立てています。レベル３と同じ「できる」の合図です。そばに「？」があるので、「かどうか」のあとに Can を置きます。',
       }],
       questionWords: [
         ['what', 'なに（何）', 'What can I buy?', '私は何を買えますか？'],
@@ -139,8 +183,8 @@
         ['when', 'いつ（何時）', 'When do you clean your room?', 'あなたはいつ自分の部屋をそうじしますか？'],
         ['where', 'どこ（何処）', 'Where do you play soccer?', 'あなたはどこでサッカーをしますか？'],
         ['why', 'なぜ（何故）', 'Why are you happy?', 'あなたはなぜうれしいのですか？'],
-        ['which', 'どの本', 'Which book do you want?', 'あなたはどの本がほしいですか？'],
-        ['how', 'どうやって', 'How do you make a paper hat?', 'あなたは紙のぼうしをどうやって作りますか？'],
+        ['which', 'どれ・どの', 'Which book do you want?', 'あなたはどの本がほしいですか？'],
+        ['how', 'どう', 'How do you make a paper hat?', 'あなたは紙のぼうしをどうやって作りますか？'],
       ],
       note: '「だれが」と聞くときは Who が主語です。Who gives … では、練習で黙助述部の「する」を入れます。英文では Who の次に gives が来ます。Who can ride a bike? の can は声に出します。Who が主語の文では助述部が前へ出ないので、空席はできません。',
     },
@@ -148,13 +192,22 @@
   const compactChoices = window.matchMedia('(max-width: 720px)');
   function roleLabel(role) {
     const [prefix, target] = role.split('＝');
-    return target ? `${prefix}（${labels[target] || target}）` : labels[role] || role;
+    const head = prefix === '疑問主部' ? '疑問主部１' : prefix;
+    return target ? `${head}（${labels[target] || target}）` : labels[role] || role;
   }
   function labelParts(parts, q) {
     const frame = q.frame ?? examplesById.get(q.derivedFrom)?.frame;
     const support = parts.filter(part => part.role !== '頻度' && Construction.isSupportRole(part.role));
     const numberedSupport = support.length > 1 || parts.some(part => part.role === '頻度');
     return parts.map(part => {
+      if (part.role === 'S' && q.group === 'pronouns-object') {
+        return { ...part, label: q.slots.S.en === 'The girl in yellow' ? '見る人（服の色）' : '見る人' };
+      }
+      if (frame === 'object-description' && q.group === 'make') {
+        if (part.role === 'P1') return { ...part, label: '気持ちが変わる人' };
+        if (part.role === 'P2') return { ...part, label: 'その人の気持ち' };
+      }
+      if (part.role === 'P2' && frame === 'object-method') return { ...part, label: 'どんな方法で' };
       if (part.role === 'P2' && (part.en?.startsWith('with ') || part.en === 'by myself')) {
         return { ...part, label: 'だれと・ひとりで' };
       }
@@ -198,8 +251,9 @@
   let saved = null, savedVoice = '', speechSpeed = 'normal', storageOK = true;
   try { saved = JSON.parse(localStorage.getItem(KEY)); savedVoice = JSON.parse(localStorage.getItem(VOICE_KEY))?.voiceURI || ''; }
   catch (error) { if (error.name !== 'SyntaxError') storageOK = false; }
+  saved = Construction.migrateProgress(DATA, saved);
   const restored = Construction.restore(DATA, saved);
-  const hasSavedLevels = saved?.version === 1 && Array.isArray(saved.levels);
+  const hasSavedLevels = saved?.version === 2 && Array.isArray(saved.levels);
   const sceneThemes = [{ id: 'all', label: 'すべての場面' }, ...DATA.themes];
   const examplesById = new Map(DATA.examples.map(q => [q.id, q]));
   const completed = new Set(restored.completed);
@@ -208,11 +262,11 @@
     levels: hasSavedLevels ? DATA.levels.map(level => level.id).filter(id => saved.levels.includes(id)) : [1],
     group: 'all', search: '',
     mode: hasSavedLevels ? restored.mode : 'select',
-    courseView: saved?.version === 1 && saved.courseView === 'all' ? 'all' : 'mini',
-    sceneTheme: saved?.version === 1 && sceneThemes.some(theme => theme.id === saved.sceneTheme)
-      ? saved.sceneTheme : examplesById.get(restored.current).theme,
-    autoSpeak: saved?.version === 1 && saved.autoSpeak === true,
-    hideJapanese: saved?.version === 1 && saved.hideJapanese === true,
+    courseView: saved?.version === 2 && saved.courseView === 'all' ? 'all' : 'mini',
+    sceneTheme: saved?.version === 2 && sceneThemes.some(theme => theme.id === saved.sceneTheme)
+      ? saved.sceneTheme : 'all',
+    autoSpeak: saved?.version === 2 && saved.autoSpeak === true,
+    hideJapanese: saved?.version === 2 && saved.hideJapanese === true,
   };
   const attempts = new Map();
   const selections = new Map();
@@ -223,7 +277,7 @@
   let feedbackAudio, feedbackSoundEnd = 0;
   function openTensePictures() {
     const first = DATA.examples.find(q => q.group === 'tense-pictures');
-    Object.assign(state, { levels: [1], group: first.group, mode: 'select', courseView: 'all', sceneTheme: 'all' });
+    Object.assign(state, { levels: [first.level], group: first.group, mode: 'select', courseView: 'all', sceneTheme: 'all' });
     applyFilters(first.id);
   }
   try {
@@ -249,7 +303,7 @@
   }
   function targetAllowed(target) { return Boolean(review) || target === '' || enabledTargets().includes(target); }
   function save() {
-    try { localStorage.setItem(KEY, JSON.stringify({ ...state, completed: [...completed], version: 1 })); }
+    try { localStorage.setItem(KEY, JSON.stringify({ ...state, completed: [...completed], version: 2 })); }
     catch { storageOK = false; }
     $('storageStatus').textContent = storageOK ? '' : ' このブラウザーでは保存できません。開いている間は練習できます。';
   }
@@ -482,6 +536,15 @@
       const [symbol, label] = symbols[time];
       return `<span class="day-calendar" role="img" aria-label="${label}のカレンダー"><b class="calendar-symbol">${symbol}</b></span>`;
     }
+    if (time === 'since April' || time === 'since this morning') {
+      const april = time === 'since April';
+      const start = april ? '<text x="16" y="33" text-anchor="middle" font-size="16" font-weight="bold" fill="#613728">4月</text>'
+        : '<path d="M5 33a11 11 0 0 1 22 0" fill="#ffc644"/><path d="M2 34h28m-14-17v-5m-9 9-4-3m22 3 4-3" stroke="#c47c1c" stroke-width="2.5"/>';
+      return `<span class="day-calendar routine-calendar" role="img" aria-label="${april ? '4月' : 'けさ'}から今まで続く矢印"><b class="routine-cue" aria-hidden="true"><svg viewBox="0 0 64 64">
+        ${start}<image href="assets/calendar/earth.png" x="35" y="15" width="27" height="27"/>
+        <path d="M8 44v4h41m-6-5 6 5-6 5" fill="none" stroke="#aa552a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg></b></span>`;
+    }
     const routineCues = {
       'when you made a wish': ['🌠', '夜空を流れる星'],
       'when you make a wish': ['🌠', '夜空を流れる星'],
@@ -559,12 +622,22 @@
     return `<span class="picture-detail" data-side="${esc(side)}" data-kind="${esc(detail.kind || 'art')}" role="img" aria-label="${esc(detail.alt)}">
       <small>${esc(detail.label)}</small><span class="detail-visual">${visual}</span></span>`;
   }
+  function perfectTrail([first, face, top, bottom]) {
+    const colors = ['#b75b31', '#c97750', '#d89372', '#e8b19b'];
+    const marks = colors.map((color, i) => {
+      const x = first + (face - first) * i / (colors.length - 1);
+      const inset = (bottom - top) * .08 * i;
+      return `<rect x="${x - .35}" y="${top + inset}" width=".7" height="${bottom - top - 2 * inset}" fill="${color}"/>`;
+    });
+    return `<svg class="scene-perfect-trail" viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="過去の出来事から今の話し手に届く4本の線">${marks.join('')}</svg>`;
+  }
   function sceneArtwork(img, q) {
     const wordOrigin = q.wordCardOrigin ?? q.wordBookOrigin;
-    if (!q.imageQuestionMark && !q.imageSpeakerPose && !q.pictureDetail && !q.pictureFrequency && !q.handwriting && !wordOrigin && !q.letterCards && !q.subjectPointer) return img;
+    if (!q.imageQuestionMark && !q.imageSpeakerPose && !q.pictureDetail && !q.pictureFrequency && !q.handwriting && !wordOrigin && !q.letterCards && !q.subjectPointer && !q.perfectTrail) return img;
     const [x, y] = q.imageQuestionMark ?? [];
     return `<div class="marked-illustration">
       ${img}
+      ${q.perfectTrail ? perfectTrail(q.perfectTrail) : ''}
       ${q.subjectPointer ? `<svg class="scene-handwriting" viewBox="0 0 400 300" aria-hidden="true"><path transform="translate(${q.subjectPointer.join(' ')})" d="M-3-18h6v9h5L0 0l-8-9h5Z" fill="#175d83" stroke="white" stroke-width="1.6" stroke-linejoin="round"/></svg>` : ''}
       ${q.letterCards ? `<svg class="scene-handwriting" viewBox="0 0 400 300" role="img" aria-label="机の上の文字カード：${esc(q.letterCards.text)}">
         <g transform="translate(${q.letterCards.origin.join(' ')}) rotate(${q.letterCards.angle ?? 5}) skewX(-15)" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="10" fill="#362f26">
@@ -577,7 +650,7 @@
       ${q.handwriting ? `<svg class="scene-handwriting" viewBox="0 0 400 300" role="img" aria-label="${esc(q.handwriting.text)}"><g transform="translate(${q.handwriting.position.join(' ')}) rotate(${q.handwriting.angle})">${q.handwriting.paperWidth ? `<rect x="-${q.handwriting.paperWidth}" y="-${q.handwriting.size}" width="${q.handwriting.paperWidth + 1}" height="${q.handwriting.size + 2}" rx="1" fill="#fff9ef"/>` : ''}<text text-anchor="end" font-family="Segoe Print, cursive" font-size="${q.handwriting.size}" font-weight="600" fill="#473a35">${esc(q.handwriting.text)}</text></g></svg>` : ''}
       ${q.imageQuestionMark ? `<span class="scene-question-mark" style="--question-x:${esc(x)}%;--question-y:${esc(y)}%" aria-hidden="true">?</span>` : ''}
       ${q.imageSpeakerPose ? `<span class="scene-speaker" data-pose="${esc(q.imageSpeakerPose)}" data-placement="${esc(q.imageSpeakerPlacement ?? '')}" aria-hidden="true"></span>` : ''}
-      ${q.pictureFrequency ? `<span class="picture-frequency" role="img" aria-label="8回中${[...q.pictureFrequency].filter(x => x === '1').length}回">${[...q.pictureFrequency].map(x=>`<i>${x === '1' ? '✓' : ''}</i>`).join('')}</span>` : ''}
+      ${q.pictureFrequency ? `<span class="picture-frequency" style="--frequency-columns:${q.pictureFrequency.length / 2}" role="img" aria-label="${q.pictureFrequency.length}回中${[...q.pictureFrequency].filter(x => x === '1').length}回">${[...q.pictureFrequency].map(x=>`<i>${x === '1' ? '✓' : ''}</i>`).join('')}</span>` : ''}
       ${pictureDetail(q.pictureDetail, q.detailSide)}
     </div>`;
   }
@@ -612,7 +685,7 @@
     $('pool').hidden = pictureMode;
     const targets = Construction.targetsFor(active).map((id, index) => ({
       id, index, role: Construction.targetRole(active, id),
-      en: active.level === 1 ? active.slots[id].en : active.blocks[id]?.[1],
+      en: active.practiceFormat === 'slots' ? active.slots[id].en : active.blocks[id]?.[1],
     }));
     const parts = practiceParts(targets, q, !review);
     const enabled = new Set(review ? targets.map(target => target.id) : enabledTargets());
@@ -628,9 +701,9 @@
     else renderSlotFeedback(q);
   }
   function renderCardPool(q, cards, placements) {
-    const parameters = ['object-location', 'object-companion', 'object-purpose'].includes(q.frame) ? ['P2', 'P1'] : ['P1', 'P2'];
+    const parameters = ['object-location', 'object-companion', 'object-purpose', 'object-method'].includes(q.frame) ? ['P2', 'P1'] : ['P1', 'P2'];
     const japaneseOrder = ['S', 'time', 'place', ...parameters, 'predicate', 'support'];
-    const order = q.level === 1 ? japaneseOrder.map(role => cards.findIndex(card => card.role === role)).filter(i => i >= 0) : Construction.shuffledIndices(q);
+    const order = q.practiceFormat === 'slots' ? japaneseOrder.map(role => cards.findIndex(card => card.role === role)).filter(i => i >= 0) : Construction.shuffledIndices(q);
     const remaining = order.filter(i => !placements[i]);
     const emptyPool = review ? 'すべてのカードを置きました。' : '使わない欄は空欄のまま。';
     $('pool').innerHTML = `<div class="pool-cards">${remaining.map(i => poolCardHTML(cards[i], i)).join('') || `<span class="muted">${emptyPool}</span>`}</div>`;
@@ -640,7 +713,7 @@
     const values = picks();
     $('slots').innerHTML = renderPartGroups(targets, ({ id, role, label, seat }) => {
       if (seat) return seatSlot;
-      const prompt = role.startsWith('疑問主部＝') ? '疑問主部' : label;
+      const prompt = role === 'question-marker' || role.startsWith('疑問主部＝') ? '疑問主部１' : label;
       return `
       <select class="slot list-choice${values[id] ? '' : ' placeholder'}" id="choice-${esc(id)}"
         data-choice="${esc(id)}" data-role="${esc(role)}" data-label="${esc(prompt)}" aria-label="${esc(prompt)}を選ぶ" ${enabled.has(id) ? '' : 'disabled'}>
@@ -653,7 +726,7 @@
     $('slots').innerHTML = renderPartGroups(targets, ({ id: target, role, label, index, seat }) => {
       if (seat) return seatSlot;
       const i = placements.indexOf(target);
-      const slotName = review ? String(index + 1) : active.level === 2 && role !== 'support' ? `${index + 1}. ${label}` : label;
+      const slotName = review ? String(index + 1) : active.practiceFormat === 'modifiers' && role !== 'support' ? `${index + 1}. ${label}` : label;
       const card = cards[i];
       const contents = card?.text;
       const accessibleLabel = contents ? `${slotName}：${contents}` : `${slotName}に置く`;
@@ -688,12 +761,17 @@
       return;
     }
     const parts = labelParts(Construction.cardsFor(q).map((card, index) => ({ ...card, index })), q);
+    const foundation = examplesById.get(q.foundationId);
     const next = nextAfterAnswer();
     $('result').innerHTML = `
       <div class="result${state.hideJapanese ? ' hide-japanese' : ''}">
         <p class="full-english" lang="en">${esc(q.en)}</p>
-        ${q.base && q.level !== 3 ? `<p class="muted"><span class="result-explanation">もとの文 </span><span lang="en">${esc(q.base)}</span></p>` : ''}
+        ${q.base && q.practiceFormat !== 'ordered' ? `<p class="muted"><span class="result-explanation">もとの文 </span><span lang="en">${esc(q.base)}</span></p>` : ''}
         ${q.note ? `<p class="result-explanation">${esc(q.note)}</p>` : ''}
+        ${foundation ? `<details class="foundation-example">
+          <summary>同じ形のレベル1例文</summary>
+          <p lang="en">${esc(foundation.en)}</p><p class="result-explanation">${esc(foundation.ja)}</p>
+        </details>` : ''}
         <div class="actions speech-controls" role="group" aria-label="英文の読み上げ">
           <select id="voice" aria-label="読み上げる声"></select>
           <div class="speech-buttons">
@@ -815,6 +893,7 @@
       return `<figure class="guide-example">
         <figcaption>
           ${example.heading ? `<h3>${esc(example.heading)}</h3>` : ''}
+          ${example.portrait ? `<div class="guide-illustration"><img src="${esc(example.portrait)}" alt="人さし指を立て、首を横に振る話し手"></div>` : ''}
           ${example.picture && q.image ? `
             <div class="guide-illustration${pictureClass}">
               ${example.picture === 'scene' ? illustratedScene(q) : sceneArtwork(`<img src="${esc(q.image)}" alt="${esc(q.imageAlt)}" width="860" height="644">`, q)}

@@ -228,17 +228,18 @@ def derive(rows, modal_meanings, existing):
     level2, level3 = [], []
 
     # Level 2: tense x support.
+    def build_modal(q, word):
+        dictionary, negative_form, plain_past = verb_forms(polite(q))
+        ending = {'can': dictionary + 'ことができます', 'might': dictionary + 'かもしれません',
+                  'must': negative_form[:-1] + 'ければなりません', 'should': plain_past + 'ほうがいいです'}[word]
+        blocks = [subject_block(q), ['助動詞', word, MODALS[word]], ['述語', lemma(q), dictionary], *complements(q, 'time')]
+        return make(2, word, q, blocks, japanese(q, ending, time=''), f'{word}：{MODALS[word][1:]}', 'degree')
+
     for word, speakers in (('can', {'I', 'We', 'He', 'She', 'They'}), ('might', {'I', 'We', 'He', 'She', 'They'}),
                            ('must', {'You', 'We'}), ('should', {'You'})):
-        def build_modal(q, _, word=word):
-            dictionary, negative_form, plain_past = verb_forms(polite(q))
-            ending = {'can': dictionary + 'ことができます', 'might': dictionary + 'かもしれません',
-                      'must': negative_form[:-1] + 'ければなりません', 'should': plain_past + 'ほうがいいです'}[word]
-            blocks = [subject_block(q), ['助動詞', word, MODALS[word]], ['述語', lemma(q), dictionary], *complements(q, 'time')]
-            return make(2, word, q, blocks, japanese(q, ending, time=''), f'{word}：{MODALS[word][1:]}', 'degree')
         pool = [q for q in routine if subject(q) in speakers and plain_time(q) and not te_iru(q)
                 and q['group'] not in AVOID[word]]
-        level2 += fill(word, pool, build_modal)
+        level2 += fill(word, pool, lambda q, _: build_modal(q, word))
 
     def build_might_ongoing(q, _):
         predicate = q['slots']['predicate']
@@ -277,15 +278,16 @@ def derive(rows, modal_meanings, existing):
         return make(2, 'be-not', q, blocks, japanese(q, negative(polite(q))), focus, 'not-state')
     level2 += fill('be-not', be_now + be_past, build_be_not, balance=lambda q: q['meaning'] == 'state', unique='id')
 
-    def experience_japanese(q, subject, ending, lead=''):
-        # A full Japanese sentence may name an activity that spans two cards.
-        action = q['ja'].removeprefix(q['slots']['S']['ja']).removesuffix('ことがある。')
-        return subject + lead + action + ending + '。'
+    def past_activity(q):
+        past_scene = by_id[q['contrastFamily'] + '-past']
+        return past_scene['ja'].removeprefix(past_scene['slots']['S']['ja']).removesuffix('。')
 
     def build_have_not(q, _):
         predicate = q['slots']['predicate']
-        blocks = [['S', 'I', '私は'], ['否定', 'have not', '〜ことがない'], ['述語', predicate['en'], predicate['ja']], *complements(q)]
-        return make(2, 'have-not', q, blocks, experience_japanese(q, '私は', 'ことがありません'),
+        blocks = [['S', 'I', '私は'], ['否定', 'have not', 'もっていない'], ['述語', predicate['en'], predicate['ja']], *complements(q)]
+        ja = ('私は花にまだ水をやっておらず、今も水やりは済んでいません。' if q['contrastFamily'] == 'tense-flowers'
+              else f'私はこれまでに{past_activity(q)}ことが一度もなく、今もその経験をもっていません。')
+        return make(2, 'have-not', q, blocks, ja,
                     'have not：したことがない', 'not-experience')
     level2 += fill('have-not', experience, build_have_not, unique='id')
 
@@ -339,9 +341,9 @@ def derive(rows, modal_meanings, existing):
 
     def build_have_question(q, _):
         predicate = q['slots']['predicate']
-        blocks = [['support', 'Have', 'ことがある'], ['S', 'you', 'あなたは'], ['頻度', 'ever', '今までに'],
+        blocks = [['support', 'Have', 'もっている'], ['S', 'you', 'あなたは'], ['頻度', 'ever', '今までに'],
                   ['述語', predicate['en'], predicate['ja']], *complements(q)]
-        ja = experience_japanese(q, 'あなたは', 'ことがありますか', lead='今までに')
+        ja = f'あなたは今までに{past_activity(q)}ことがありますか。つまり、今、その経験をもっていますか。'
         return make(3, 'q-have', q, blocks, ja, 'かどうか＋Have', 'whether', ('whether', 'truth'),
                     q['en'].replace('I have', 'You have', 1))
     level3 += fill('q-have', experience, build_have_question, unique='id')
@@ -427,5 +429,25 @@ def derive(rows, modal_meanings, existing):
         example = build_two_supports(*row)
         assert example, row
         level3.append(example)
+
+    # Keep the original selection stable, then complete these classroom comparisons.
+    for scene, extra_words in (
+        ('cook-2', ('might', 'should', 'must')),
+        ('share-2', ('might', 'should', 'must')),
+        ('make-2', ('might', 'should', 'must')),
+        ('check-3', ('might', 'should', 'must')),
+        ('write-1', ('can', 'should', 'must')),
+        ('change-1', ('can', 'should', 'must')),
+        ('buy-2', ('can', 'should', 'must')),
+        ('mix-1', ('can', 'should', 'must')),
+        ('help-2', ('can', 'must')),
+        ('carry-2', ('can', 'must')),
+        ('bake-3', ('can', 'should')),
+        ('fix-1', ('can', 'should')),
+    ):
+        for word in extra_words:
+            example = build_modal(by_id['build-' + scene], word)
+            assert example, (scene, word)
+            level2.append(example)
 
     return level2, level3

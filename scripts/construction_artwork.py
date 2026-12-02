@@ -54,6 +54,37 @@ def write(path, value):
             temporary.unlink()
 
 
+def register_perfect_comparisons(examples, manifest):
+    """Reuse the matching past panel and its details, adding only the four time marks."""
+    images = manifest['images']
+    # Percentages of the image: first mark, speaker's face, top and bottom.
+    # These three original paintings have a larger narrator than the standard panels.
+    painted_layouts = {
+        'build-be-noun-4-past.png': [67.5, 84.5, 2, 46],
+        'build-be-adjective-4-past.png': [67, 81.5, 2, 52],
+        'build-be-adjective-5-past.png': [62.5, 70, 2, 52],
+    }
+    changed = False
+    for q in examples:
+        if q['level'] != 2 or q.get('meaning') != 'experience' or q['group'] == 'tense-pictures':
+            continue
+        previous = images.get(q['id'])
+        if previous and 'perfectTrail' not in previous:
+            continue  # An independently illustrated perfect takes precedence.
+        source_id = q['contrastFamily'] + '-past'
+        source = images[source_id]
+        face_x = 78.5 if has_second_person(q['en']) else 80
+        layout = painted_layouts.get(Path(source['file']).name, [55, face_x, 2.8, 63.4])
+        art = {key: value for key, value in source.items() if key not in {'alt', 'review', 'clue'}}
+        art.update(reusedFrom=source_id, perfectTrail=layout, clue='',
+                   alt=q['ja'] + '左の場面から今の話し手に向かって、4本の線が短く淡くなる。')
+        if previous != art:
+            images[q['id']] = art
+            changed = True
+    if changed:
+        write(MANIFEST, manifest)
+
+
 def prompt_for(q):
     scene = q.get('scene', {})
     subject = q.get('slots', {}).get('S', {}).get('en') or next((text for role, text, *_ in q.get('blocks', []) if role == 'S'), '')
@@ -84,8 +115,9 @@ def prompt_for(q):
                   'Immediately outside the LEFT edge place exactly four equally tall, equally dark vertical narrow bars. '
                   'No timeline or arrows. ')
     elif meaning == 'experience':
-        layout = ('Experience: outside speaker on RIGHT looks LEFT at an earlier event. Four narrow bars outside '
-                  'the RIGHT edge of the balloon become shorter and paler toward the speaker. No timeline or arrows. ')
+        layout = ('Present perfect: the earlier event or state on the LEFT connects to the speaker on the RIGHT now. '
+                  'Four narrow bars outside the RIGHT edge of the balloon become shorter and paler; '
+                  'align the last one with the center of the speaker’s face. The app adds any calendar separately. ')
     else:
         layout = ('Small outside present-day speaker on LEFT; one large balloon on RIGHT illustrates the action concept or state. '
                   'Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. '
@@ -108,7 +140,7 @@ def prompt_for(q):
     if q.get('pronounFocus'):
         content['pronoun_focus_DO_NOT_WRITE'] = q['pronounFocus']
         content['viewpoint_DO_NOT_WRITE'] = scene.get('viewpoint', '')
-    if q.get('level', 1) > 1:
+    if 'slots' not in q:
         content['focus_DO_NOT_WRITE'] = q.get('focus', '')
         layout += 'Illustrate the communicative situation; do not turn the English sentence or grammar into visual text. '
     return STYLE + layout + narrator + viewpoint + ' Event details: ' + json.dumps(content, ensure_ascii=False) + (
@@ -130,7 +162,7 @@ def prepare():
         clue = f'時間のヒント：{time_ja}。' if time_ja and not calendar_time else ''
         if q.get('group') == 'come':
             clue += '話し手のいる場所へ近づいてきます。'
-        if q['level'] > 1:
+        if 'slots' not in q:
             clue = q.get('pictureHint', '')
         registered = manifest['images'].get(q['id'])
         jobs.append({'id': q['id'], 'level': q['level'], 'group': q.get('group', 'level' + str(q['level'])),
