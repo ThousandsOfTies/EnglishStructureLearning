@@ -10,7 +10,7 @@ const get = id => basic.find(q => q.id === 'build-' + id);
 test('the original 100 groups retain their active core scenes', () => {
   const core = basic.filter(q => q.contrastFamily === q.id && q.group !== 'tense-pictures' && q.variant <= 3);
   assert.equal(core.length, 299);
-  const coreGroups = draft.groups.filter(q => !q.key.startsWith('pronouns-') && q.key !== 'tense-pictures');
+  const coreGroups = draft.groups.filter(q => !q.key.startsWith('pronouns-') && !['tense-pictures', 'be-location'].includes(q.key));
   assert.equal(coreGroups.length, 100);
   for (const group of coreGroups) assert.equal(core.filter(q => q.group === group.key).length, group.key === 'bring' ? 2 : 3);
 });
@@ -125,9 +125,9 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 test('each selectable level has its requested number of examples', () => {
   const foundation = require('../data/foundation-lessons.json');
   assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
-    [foundation.length + 4, 1198, 176, 253]);
+    [foundation.length + 4, 1202, 180, 257]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
-  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1355 + foundation.length + 276);
+  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1355 + foundation.length + 276 + 12);
 });
 
 test('the foundation covers the core verbs, roles and states used in later lessons', () => {
@@ -284,7 +284,7 @@ test('contrast families preserve the scene participants and include real irregul
 });
 
 test('every Level 2 tense comparison follows the simple past with the same scene in the present perfect', () => {
-  const pasts = basic.filter(q => q.meaning === 'past');
+  const pasts = basic.filter(q => q.meaning === 'past' && q.contrastFamily);
   assert.equal(pasts.length, 286);
   assert.equal(basic.filter(q => q.meaning === 'experience').length, pasts.length);
   for (const past of pasts) {

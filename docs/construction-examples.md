@@ -8,6 +8,10 @@
 - You are happy. — あなたはうれしいです。
 - We are quiet. — 私たちは静かです。
 - I am a class helper. — 私はクラスの当番です。
+- I am here. — 私はここにいます。
+- She is at home. — 彼女は家にいます。
+- A cat is there. — 猫はそこにいます。
+- The ball is on the chair. — ボールはいすの上にあります。
 - I wake up. — 私は起きます。
 - I like strawberries. — 私はいちごが好きです。
 - You like strawberries. — あなたはいちごが好きです。
@@ -164,6 +168,9 @@
 - It brings its lunch to school. — それはお弁当を学校に持ってきます。
 - You invite your friend to your birthday party. — あなたは友だちを誕生日会に招きます。
 - We give her a flower. — 私たちは彼女に花をあげます。
+- She gives us a flower. — 彼女は私たちに花をあげます。
+- We give him a flower. — 私たちは彼に花をあげます。
+- He gives us a flower. — 彼は私たちに花をあげます。
 - He shows his friend a map. — 彼は友だちに地図を見せます。
 - I send Grandma a card. — 私はおばあちゃんにカードを送ります。
 - You teach your friend a song. — あなたは友だちに歌を教えます。
@@ -186,7 +193,7 @@
 
 基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。
 
-内訳：基本312文＋今の動き274文＋過去286文＋現在完了286文＋代名詞39文。過去の There 文も収録します。
+内訳：基本312文＋今の動き274文＋過去290文＋現在完了286文＋代名詞39文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。
 
 同じ場面の「いつも」「今」「過去」を比べ、過去形のすぐ後で「過去から今につながる」現在完了を練習します。再帰代名詞8文は発展扱いです。
 
@@ -206,7 +213,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 
 「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。
 
-追加例文：[レベル3・176文](level2-examples.md) / [レベル4・253文](level3-examples.md)
+追加例文：[レベル3・180文](level2-examples.md) / [レベル4・257文](level3-examples.md)
 
 ## 10の動作：時制の絵くらべ
 
@@ -3279,5 +3286,19 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
   場面：絵をかくのは話し手とは別の二人。描かれている相手も同じ本人（または同じグループ）。鏡と描きかけの絵で対応を示す。
 - You are drawing yourselves now. — あなたたちは今自分たちを絵にかいています。
   場面：絵をかくのは聞き手二人。描かれている相手も同じ本人（または同じグループ）。鏡と描きかけの絵で対応を示す。
+
+## be＋場所：どこにいる・ある
+
+| 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 過去 | I | was | here | — | — | — | yesterday |
+| 過去 | She | was | at home | — | — | — | yesterday |
+| 過去 | A cat | was | there | — | — | — | yesterday |
+| 過去 | The ball | was | on the chair | — | — | — | yesterday |
+
+- I was here yesterday. — 私は昨日ここにいました。
+- She was at home yesterday. — 彼女は昨日家にいました。
+- A cat was there yesterday. — 猫は昨日そこにいました。
+- The ball was on the chair yesterday. — ボールは昨日いすの上にありました。
 
 - There was a white cat under a tree yesterday. — 昨日、木の下に白い猫が一匹いました。

@@ -660,244 +660,284 @@
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "tense-bicycle": {
-      "file": "assets/construction/tense-bicycle.png",
+      "file": "assets/construction/standard/tense-bicycle.webp",
       "alt": "左下の女の子が右の場面を紹介する。中は自転車に乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/01-bicycle.png"
+      "source": "assets/tense/examples-10/01-bicycle.png",
+      "originalFile": "assets/construction/tense-bicycle.png"
     },
     "tense-bicycle-past": {
-      "file": "assets/construction/tense-bicycle-past.png",
+      "file": "assets/construction/standard/tense-bicycle-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中は自転車に乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/01-bicycle.png"
+      "source": "assets/tense/examples-10/01-bicycle.png",
+      "originalFile": "assets/construction/tense-bicycle-past.png"
     },
     "tense-bicycle-ongoing": {
-      "file": "assets/construction/tense-bicycle-ongoing.png",
+      "file": "assets/construction/standard/tense-bicycle-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中は自転車に乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/01-bicycle.png"
+      "source": "assets/tense/examples-10/01-bicycle.png",
+      "originalFile": "assets/construction/tense-bicycle-ongoing.png"
     },
     "tense-bicycle-experience": {
-      "file": "assets/construction/tense-bicycle-experience.png",
+      "file": "assets/construction/standard/tense-bicycle-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中は自転車に乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/01-bicycle.png"
+      "source": "assets/tense/examples-10/01-bicycle.png",
+      "originalFile": "assets/construction/tense-bicycle-experience.png"
     },
     "tense-pony": {
-      "file": "assets/construction/tense-pony.png",
+      "file": "assets/construction/standard/tense-pony.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はポニーに乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/02-pony.png"
+      "source": "assets/tense/examples-10/02-pony.png",
+      "originalFile": "assets/construction/tense-pony.png"
     },
     "tense-pony-past": {
-      "file": "assets/construction/tense-pony-past.png",
+      "file": "assets/construction/standard/tense-pony-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はポニーに乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/02-pony.png"
+      "source": "assets/tense/examples-10/02-pony.png",
+      "originalFile": "assets/construction/tense-pony-past.png"
     },
     "tense-pony-ongoing": {
-      "file": "assets/construction/tense-pony-ongoing.png",
+      "file": "assets/construction/standard/tense-pony-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はポニーに乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/02-pony.png"
+      "source": "assets/tense/examples-10/02-pony.png",
+      "originalFile": "assets/construction/tense-pony-ongoing.png"
     },
     "tense-pony-experience": {
-      "file": "assets/construction/tense-pony-experience.png",
+      "file": "assets/construction/standard/tense-pony-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はポニーに乗る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/02-pony.png"
+      "source": "assets/tense/examples-10/02-pony.png",
+      "originalFile": "assets/construction/tense-pony-experience.png"
     },
     "tense-kite": {
-      "file": "assets/construction/tense-kite.png",
+      "file": "assets/construction/standard/tense-kite.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はたこをあげる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/03-kite.png"
+      "source": "assets/tense/examples-10/03-kite.png",
+      "originalFile": "assets/construction/tense-kite.png"
     },
     "tense-kite-past": {
-      "file": "assets/construction/tense-kite-past.png",
+      "file": "assets/construction/standard/tense-kite-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はたこをあげる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/03-kite.png"
+      "source": "assets/tense/examples-10/03-kite.png",
+      "originalFile": "assets/construction/tense-kite-past.png"
     },
     "tense-kite-ongoing": {
-      "file": "assets/construction/tense-kite-ongoing.png",
+      "file": "assets/construction/standard/tense-kite-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はたこをあげる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/03-kite.png"
+      "source": "assets/tense/examples-10/03-kite.png",
+      "originalFile": "assets/construction/tense-kite-ongoing.png"
     },
     "tense-kite-experience": {
-      "file": "assets/construction/tense-kite-experience.png",
+      "file": "assets/construction/standard/tense-kite-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はたこをあげる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/03-kite.png"
+      "source": "assets/tense/examples-10/03-kite.png",
+      "originalFile": "assets/construction/tense-kite-experience.png"
     },
     "tense-rope": {
-      "file": "assets/construction/tense-rope.png",
+      "file": "assets/construction/standard/tense-rope.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はなわとびをする場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/04-rope.png"
+      "source": "assets/tense/examples-10/04-rope.png",
+      "originalFile": "assets/construction/tense-rope.png"
     },
     "tense-rope-past": {
-      "file": "assets/construction/tense-rope-past.png",
+      "file": "assets/construction/standard/tense-rope-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はなわとびをする場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/04-rope.png"
+      "source": "assets/tense/examples-10/04-rope.png",
+      "originalFile": "assets/construction/tense-rope-past.png"
     },
     "tense-rope-ongoing": {
-      "file": "assets/construction/tense-rope-ongoing.png",
+      "file": "assets/construction/standard/tense-rope-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はなわとびをする場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/04-rope.png"
+      "source": "assets/tense/examples-10/04-rope.png",
+      "originalFile": "assets/construction/tense-rope-ongoing.png"
     },
     "tense-rope-experience": {
-      "file": "assets/construction/tense-rope-experience.png",
+      "file": "assets/construction/standard/tense-rope-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はなわとびをする場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/04-rope.png"
+      "source": "assets/tense/examples-10/04-rope.png",
+      "originalFile": "assets/construction/tense-rope-experience.png"
     },
     "tense-violin": {
-      "file": "assets/construction/tense-violin.png",
+      "file": "assets/construction/standard/tense-violin.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はバイオリンを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/05-violin.png"
+      "source": "assets/tense/examples-10/05-violin.png",
+      "originalFile": "assets/construction/tense-violin.png"
     },
     "tense-violin-past": {
-      "file": "assets/construction/tense-violin-past.png",
+      "file": "assets/construction/standard/tense-violin-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はバイオリンを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/05-violin.png"
+      "source": "assets/tense/examples-10/05-violin.png",
+      "originalFile": "assets/construction/tense-violin-past.png"
     },
     "tense-violin-ongoing": {
-      "file": "assets/construction/tense-violin-ongoing.png",
+      "file": "assets/construction/standard/tense-violin-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はバイオリンを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/05-violin.png"
+      "source": "assets/tense/examples-10/05-violin.png",
+      "originalFile": "assets/construction/tense-violin-ongoing.png"
     },
     "tense-violin-experience": {
-      "file": "assets/construction/tense-violin-experience.png",
+      "file": "assets/construction/standard/tense-violin-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はバイオリンを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/05-violin.png"
+      "source": "assets/tense/examples-10/05-violin.png",
+      "originalFile": "assets/construction/tense-violin-experience.png"
     },
     "tense-ball": {
-      "file": "assets/construction/tense-ball.png",
+      "file": "assets/construction/standard/tense-ball.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はボールをける場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/06-ball.png"
+      "source": "assets/tense/examples-10/06-ball.png",
+      "originalFile": "assets/construction/tense-ball.png"
     },
     "tense-ball-past": {
-      "file": "assets/construction/tense-ball-past.png",
+      "file": "assets/construction/standard/tense-ball-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はボールをける場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/06-ball.png"
+      "source": "assets/tense/examples-10/06-ball.png",
+      "originalFile": "assets/construction/tense-ball-past.png"
     },
     "tense-ball-ongoing": {
-      "file": "assets/construction/tense-ball-ongoing.png",
+      "file": "assets/construction/standard/tense-ball-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はボールをける場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/06-ball.png"
+      "source": "assets/tense/examples-10/06-ball.png",
+      "originalFile": "assets/construction/tense-ball-ongoing.png"
     },
     "tense-ball-experience": {
-      "file": "assets/construction/tense-ball-experience.png",
+      "file": "assets/construction/standard/tense-ball-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はボールをける場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/06-ball.png"
+      "source": "assets/tense/examples-10/06-ball.png",
+      "originalFile": "assets/construction/tense-ball-experience.png"
     },
     "tense-piano": {
-      "file": "assets/construction/tense-piano.png",
+      "file": "assets/construction/standard/tense-piano.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はピアノを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/07-piano.png"
+      "source": "assets/tense/examples-10/07-piano.png",
+      "originalFile": "assets/construction/tense-piano.png"
     },
     "tense-piano-past": {
-      "file": "assets/construction/tense-piano-past.png",
+      "file": "assets/construction/standard/tense-piano-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はピアノを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/07-piano.png"
+      "source": "assets/tense/examples-10/07-piano.png",
+      "originalFile": "assets/construction/tense-piano-past.png"
     },
     "tense-piano-ongoing": {
-      "file": "assets/construction/tense-piano-ongoing.png",
+      "file": "assets/construction/standard/tense-piano-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はピアノを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/07-piano.png"
+      "source": "assets/tense/examples-10/07-piano.png",
+      "originalFile": "assets/construction/tense-piano-ongoing.png"
     },
     "tense-piano-experience": {
-      "file": "assets/construction/tense-piano-experience.png",
+      "file": "assets/construction/standard/tense-piano-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はピアノを弾く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/07-piano.png"
+      "source": "assets/tense/examples-10/07-piano.png",
+      "originalFile": "assets/construction/tense-piano-experience.png"
     },
     "tense-flowers": {
-      "file": "assets/construction/tense-flowers.png",
+      "file": "assets/construction/standard/tense-flowers.webp",
       "alt": "左下の女の子が右の場面を紹介する。中は花に水をやる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/08-flowers.png"
+      "source": "assets/tense/examples-10/08-flowers.png",
+      "originalFile": "assets/construction/tense-flowers.png"
     },
     "tense-flowers-past": {
-      "file": "assets/construction/tense-flowers-past.png",
+      "file": "assets/construction/standard/tense-flowers-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中は花に水をやる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/08-flowers.png"
+      "source": "assets/tense/examples-10/08-flowers.png",
+      "originalFile": "assets/construction/tense-flowers-past.png"
     },
     "tense-flowers-ongoing": {
-      "file": "assets/construction/tense-flowers-ongoing.png",
+      "file": "assets/construction/standard/tense-flowers-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中は花に水をやる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/08-flowers.png"
+      "source": "assets/tense/examples-10/08-flowers.png",
+      "originalFile": "assets/construction/tense-flowers-ongoing.png"
     },
     "tense-flowers-experience": {
-      "file": "assets/construction/tense-flowers-experience.png",
+      "file": "assets/construction/standard/tense-flowers-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中は花に水をやる場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/08-flowers.png"
+      "source": "assets/tense/examples-10/08-flowers.png",
+      "originalFile": "assets/construction/tense-flowers-experience.png"
     },
     "tense-paint": {
-      "file": "assets/construction/tense-paint.png",
+      "file": "assets/construction/standard/tense-paint.webp",
       "alt": "左下の女の子が右の場面を紹介する。中は絵を描く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/09-paint.png"
+      "source": "assets/tense/examples-10/09-paint.png",
+      "originalFile": "assets/construction/tense-paint.png"
     },
     "tense-paint-past": {
-      "file": "assets/construction/tense-paint-past.png",
+      "file": "assets/construction/standard/tense-paint-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中は絵を描く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/09-paint.png"
+      "source": "assets/tense/examples-10/09-paint.png",
+      "originalFile": "assets/construction/tense-paint-past.png"
     },
     "tense-paint-ongoing": {
-      "file": "assets/construction/tense-paint-ongoing.png",
+      "file": "assets/construction/standard/tense-paint-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中は絵を描く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/09-paint.png"
+      "source": "assets/tense/examples-10/09-paint.png",
+      "originalFile": "assets/construction/tense-paint-ongoing.png"
     },
     "tense-paint-experience": {
-      "file": "assets/construction/tense-paint-experience.png",
+      "file": "assets/construction/standard/tense-paint-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中は絵を描く場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/09-paint.png"
+      "source": "assets/tense/examples-10/09-paint.png",
+      "originalFile": "assets/construction/tense-paint-experience.png"
     },
     "tense-sushi": {
-      "file": "assets/construction/tense-sushi.png",
+      "file": "assets/construction/standard/tense-sushi.webp",
       "alt": "左下の女の子が右の場面を紹介する。中はのり巻きを作る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/10-sushi.png"
+      "source": "assets/tense/examples-10/10-sushi.png",
+      "originalFile": "assets/construction/tense-sushi.png"
     },
     "tense-sushi-past": {
-      "file": "assets/construction/tense-sushi-past.png",
+      "file": "assets/construction/standard/tense-sushi-past.webp",
       "alt": "右下の女の子が左の場面を振り返る。中はのり巻きを作る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/10-sushi.png"
+      "source": "assets/tense/examples-10/10-sushi.png",
+      "originalFile": "assets/construction/tense-sushi-past.png"
     },
     "tense-sushi-ongoing": {
-      "file": "assets/construction/tense-sushi-ongoing.png",
+      "file": "assets/construction/standard/tense-sushi-ongoing.webp",
       "alt": "吹き出しの真下で女の子が上を見ている。枠の左に同じ長さの4本線。中はのり巻きを作る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/10-sushi.png"
+      "source": "assets/tense/examples-10/10-sushi.png",
+      "originalFile": "assets/construction/tense-sushi-ongoing.png"
     },
     "tense-sushi-experience": {
-      "file": "assets/construction/tense-sushi-experience.png",
+      "file": "assets/construction/standard/tense-sushi-experience.webp",
       "alt": "右下の女の子が左を見る。枠の右の4本線が女の子に向かって短く薄くなる。中はのり巻きを作る場面。",
       "clue": "",
-      "source": "assets/tense/examples-10/10-sushi.png"
+      "source": "assets/tense/examples-10/10-sushi.png",
+      "originalFile": "assets/construction/tense-sushi-experience.png"
     },
     "build-sleep-1": {
       "file": "assets/construction/build-sleep-1.png",
@@ -1134,22 +1174,25 @@
       "revision": "listener-2"
     },
     "build-live-1": {
-      "file": "assets/construction/build-live-1-home.png",
+      "file": "assets/construction/standard/build-live-1-home.webp",
       "alt": "小さな家の中で彼女がくつろいでいる。ベッドのそばには家族写真と彼女のかばんがある。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
+      "originalFile": "assets/construction/build-live-1-home.png"
     },
     "build-live-2": {
-      "file": "assets/construction/build-live-2-seaside-home.png",
+      "file": "assets/construction/standard/build-live-2-seaside-home.webp",
       "alt": "家族写真とランドセルのある自分の部屋で、男の子がベッドに座っている。窓のすぐ外に砂浜と海が見える。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
+      "originalFile": "assets/construction/build-live-2-seaside-home.png"
     },
     "build-live-3": {
-      "file": "assets/construction/build-live-3-park-home.png",
+      "file": "assets/construction/standard/build-live-3-park-home.webp",
       "alt": "星の髪飾りの話し手と紫の服の女の子が、二人の写真とランドセルのある居間にいる。窓のすぐ外に公園のブランコとすべり台が見える。",
       "clue": "",
-      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
+      "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
+      "originalFile": "assets/construction/build-live-3-park-home.png"
     },
     "build-move-1": {
       "file": "assets/construction/build-move-1.png",
@@ -6014,14 +6057,15 @@
       "source": "assets/construction/level2-10-visual.png"
     },
     "level3-01": {
-      "file": "assets/construction/level3-01-strawberry-hearts.png",
+      "file": "assets/construction/standard/level3-01-strawberry-hearts.webp",
       "questionMark": [
         24,
         58
       ],
       "alt": "男の子が女の子にたずねています。吹き出しの中では、女の子がハートの目でいちごを見つめ、うれしそうに笑っています。",
       "clue": "",
-      "review": "いちごを見つめるハートの目と笑顔で「好き」を表し、話し手のそばに疑問符を表示する。"
+      "review": "いちごを見つめるハートの目と笑顔で「好き」を表し、話し手のそばに疑問符を表示する。",
+      "originalFile": "assets/construction/level3-01-strawberry-hearts.png"
     },
     "level3-02": {
       "file": "assets/construction/level3-02.png",
@@ -6034,65 +6078,85 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "level3-03": {
-      "file": "assets/construction/level3-03-today.png",
+      "file": "assets/construction/standard/level3-03-today.webp",
       "questionMark": [
         24,
         58
       ],
       "alt": "男の子が、星の髪飾りを付けた女の子にたずねています。吹き出しの中で、同じ女の子がにっこり笑っています。",
       "clue": "",
-      "review": "笑顔の女の子、地球儀の中央を矢印で指すカレンダー、話し手のそばの疑問符で場面を表す。"
+      "review": "笑顔の女の子、地球儀の中央を矢印で指すカレンダー、話し手のそばの疑問符で場面を表す。",
+      "originalFile": "assets/construction/level3-03-today.png"
     },
     "level3-04": {
-      "file": "assets/construction/level3-04-can-thumb.png",
+      "file": "assets/construction/standard/level3-04-can-thumb.webp",
       "questionMark": [
         24,
         58
       ],
       "alt": "親指を立てた男の子が女の子に話しかけ、吹き出しの中で同じ女の子が青い自転車に乗っています。",
       "clue": "",
-      "review": "話し手の親指で「できる」を示し、話し手のそばに疑問符を表示する。"
+      "review": "話し手の親指で「できる」を示し、話し手のそばに疑問符を表示する。",
+      "originalFile": "assets/construction/level3-04-can-thumb.png"
     },
     "level3-05": {
-      "file": "assets/construction/level3-05-book-question.png",
+      "file": "assets/construction/standard/level3-05-book-question.webp",
       "questionMarkInArt": true,
       "alt": "男の子が女の子にたずねています。吹き出しでは女の子が家のソファで、輪郭と「？」だけの開いた本を持っています。",
       "clue": "",
-      "review": "読んでいるものが分からないよう、本の輪郭を残して中身に疑問符を置いた。"
+      "review": "読んでいるものが分からないよう、本の輪郭を残して中身に疑問符を置いた。",
+      "originalFile": "assets/construction/level3-05-book-question.png"
     },
     "level3-06": {
-      "file": "assets/construction/level3-06-giver-question.png",
+      "file": "assets/construction/standard/level3-06-giver-question.webp",
       "alt": "教室で女の子が手を差し出しています。「？」の顔をした人影がシールを渡しています。",
       "clue": "",
       "review": "学校でシールを渡す人物だけを、顔に疑問符がある人影にした。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-06-giver-question.png",
+      "originalPanel": [
+        511,
+        35,
+        729,
+        576
+      ]
     },
     "level3-07": {
-      "file": "assets/construction/level3-07-soccer-place-question.png",
+      "file": "assets/construction/standard/level3-07-soccer-place-question.webp",
       "alt": "校門のそばにサッカーボールを持つ女の子がいます。となりの地図には「？」のピンがあります。",
       "clue": "",
       "review": "放課後の手がかりとサッカーボールを残し、サッカーをする場所を疑問符入りの地図ピンで示した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-07-soccer-place-question.png"
     },
     "level3-08": {
-      "file": "assets/construction/level3-08-cleaning-time-question.png",
+      "file": "assets/construction/standard/level3-08-cleaning-time-question.webp",
       "alt": "女の子が部屋をそうじしています。そばのカレンダーには日付の代わりに「？」が描かれています。",
       "clue": "",
-      "review": "そうじする様子を残し、いつかをカレンダーの疑問符で示した。"
+      "review": "そうじする様子を残し、いつかをカレンダーの疑問符で示した。",
+      "originalFile": "assets/construction/level3-08-cleaning-time-question.png",
+      "originalPanel": [
+        304,
+        42,
+        671,
+        607
+      ]
     },
     "level3-09": {
-      "file": "assets/construction/level3-09-phone-person-question.png",
+      "file": "assets/construction/standard/level3-09-phone-person-question.webp",
       "alt": "電話をかける女の子と、電話を受ける「？」の顔の人影が並んでいます。太陽のカレンダーもあります。",
       "clue": "",
       "review": "日曜日と電話をかける動作を残し、電話相手の顔を疑問符にした。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-09-phone-person-question.png"
     },
     "level3-10": {
-      "file": "assets/construction/level3-10-home-gift-question.png",
+      "file": "assets/construction/standard/level3-10-home-gift-question.webp",
       "alt": "家で赤い服の女の子が紫の服の女の子に何かを渡しています。二人の手の間に「？」があります。",
       "clue": "",
       "review": "家と二人の女の子を描き、渡す物の形や中身を疑問符で隠した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-10-home-gift-question.png"
     },
     "pronoun-subject-1": {
       "file": "assets/construction/pronoun-subject-1.png",
@@ -6372,77 +6436,154 @@
       "frequencyPattern": "0100100010"
     },
     "build-be-noun-4": {
-      "file": "assets/construction/build-be-noun-4.png",
+      "file": "assets/construction/standard/build-be-noun-4.webp",
       "alt": "星の髪飾りの女の子がクラスの当番として、教室でノートを配ろうとしています。",
       "clue": "",
-      "review": "同じ星の髪飾りの女の子が吹き出しの外と中にいて、当番の名札を付けてノートを持っている。長方形の吹き出しが右、ナレーターが左に配置されている。文字なし。"
+      "review": "同じ星の髪飾りの女の子が吹き出しの外と中にいて、当番の名札を付けてノートを持っている。長方形の吹き出しが右、ナレーターが左に配置されている。文字なし。",
+      "originalFile": "assets/construction/build-be-noun-4.png",
+      "originalPanel": [
+        429,
+        29,
+        1079,
+        629
+      ]
     },
     "build-be-noun-4-past": {
-      "file": "assets/construction/build-be-noun-4-past.png",
+      "file": "assets/construction/standard/build-be-noun-4-past.webp",
       "alt": "昨日の場面です。星の髪飾りの女の子がクラスの当番として、教室でノートを配ろうとしています。",
       "clue": "",
-      "review": "同じ星の髪飾りの女の子が吹き出しの外と中にいて、当番の名札を付けてノートを持っている。長方形の吹き出しが左、ナレーターが右に配置され、右上にカレンダー用の余白がある。文字なし。"
+      "review": "同じ星の髪飾りの女の子が吹き出しの外と中にいて、当番の名札を付けてノートを持っている。長方形の吹き出しが左、ナレーターが右に配置され、右上にカレンダー用の余白がある。文字なし。",
+      "originalFile": "assets/construction/build-be-noun-4-past.png",
+      "originalPanel": [
+        36,
+        21,
+        964,
+        636
+      ]
     },
     "build-be-adjective-4": {
-      "file": "assets/construction/build-be-adjective-4.png",
+      "file": "assets/construction/standard/build-be-adjective-4.webp",
       "alt": "星の髪飾りの女の子が、教室の机で眠そうにしている紫の服の女の子の様子を伝えています。",
       "clue": "",
       "review": "吹き出しの外は主役の女の子一人。角のある吹き出しと中の場面を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "originalFile": "assets/construction/build-be-adjective-4.png",
+      "originalPanel": [
+        422,
+        36,
+        1093,
+        593
+      ]
     },
     "build-be-adjective-4-past": {
-      "file": "assets/construction/build-be-adjective-4-past.png",
+      "file": "assets/construction/standard/build-be-adjective-4-past.webp",
       "alt": "星の髪飾りの女の子が、昨日、教室の机で眠そうにしていた紫の服の女の子を振り返っています。",
       "clue": "",
       "review": "吹き出しの外は主役の女の子一人。角のある吹き出しと中の場面を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "originalFile": "assets/construction/build-be-adjective-4-past.png",
+      "originalPanel": [
+        29,
+        29,
+        979,
+        543
+      ]
     },
     "build-be-adjective-5": {
-      "file": "assets/construction/build-be-adjective-5.png",
+      "file": "assets/construction/standard/build-be-adjective-5.webp",
       "alt": "星の髪飾りの女の子が、リュックを背負って準備のできた紫の服の女の子と緑の服の男の子の様子を伝えています。",
       "clue": "",
       "review": "吹き出しの外は主役の女の子一人。角のある吹き出しと中の場面を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "originalFile": "assets/construction/build-be-adjective-5.png",
+      "originalPanel": [
+        414,
+        36,
+        1093,
+        550
+      ]
     },
     "build-be-adjective-5-past": {
-      "file": "assets/construction/build-be-adjective-5-past.png",
+      "file": "assets/construction/standard/build-be-adjective-5-past.webp",
       "alt": "星の髪飾りの女の子が、昨日、リュックを背負って準備のできていた二人を振り返っています。",
       "clue": "",
       "review": "吹き出しの外は主役の女の子一人。角のある吹き出しと中の場面を確認。",
-      "revision": "listener-2"
+      "revision": "listener-2",
+      "originalFile": "assets/construction/build-be-adjective-5-past.png",
+      "originalPanel": [
+        36,
+        36,
+        807,
+        550
+      ]
     },
     "level3-15": {
-      "file": "assets/construction/level3-15-cause.png",
+      "file": "assets/construction/standard/level3-15-cause.webp",
       "questionMarkInArt": true,
       "alt": "男の子が女の子に質問しています。吹き出しの中で、左の疑問符の箱から右の喜ぶ女の子の絵へ、矢印が伸びています。",
       "clue": "",
-      "review": "角のある吹き出しの中に、原因を隠した疑問符の箱、直線の矢印、喜ぶ女の子を配置。"
+      "review": "角のある吹き出しの中に、原因を隠した疑問符の箱、直線の矢印、喜ぶ女の子を配置。",
+      "originalFile": "assets/construction/level3-15-cause.png",
+      "originalPanel": [
+        579,
+        21,
+        929,
+        672
+      ]
     },
     "level3-16": {
-      "file": "assets/construction/level3-16-book-choice-question.png",
+      "file": "assets/construction/standard/level3-16-book-choice-question.webp",
       "alt": "女の子の前に青い本と緑の本が並び、そのどちらを選ぶか示す「？」があります。",
       "clue": "",
       "review": "二冊を見せ、どちらかを選ぶ箇所に疑問符を置いた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-16-book-choice-question.png",
+      "originalPanel": [
+        600,
+        36,
+        900,
+        664
+      ]
     },
     "level3-17": {
-      "file": "assets/construction/level3-17-process-outline.png",
+      "file": "assets/construction/standard/level3-17-process-outline.webp",
       "questionMarkInArt": true,
       "alt": "男の子が女の子に質問しています。吹き出しの中で、女の子が紙のぼうしを作っています。左に紙、右にぼうしがあり、間をつなぐぐるぐるの矢印の真ん中に白い縁取りの「？」が重なっています。",
       "clue": "",
-      "review": "作り手の女の子を上に置き、作り方を隠す白縁の疑問符を絡まった矢印の中央の線に直接重ねた。"
+      "review": "作り手の女の子を上に置き、作り方を隠す白縁の疑問符を絡まった矢印の中央の線に直接重ねた。",
+      "originalFile": "assets/construction/level3-17-process-outline.png",
+      "originalPanel": [
+        614,
+        36,
+        886,
+        686
+      ]
     },
     "level3-18": {
-      "file": "assets/construction/level3-18.png",
+      "file": "assets/construction/standard/level3-18.webp",
       "alt": "星の髪飾りの女の子が、吹き出しの中の草の上に座っている茶色の猫一匹を紹介しています。",
       "clue": "女の子が見つけた動物を伝えよう。",
-      "review": "吹き出しの外は話し手の女の子一人。角の形、話し手に向く突起、動物の数、文字なしを確認。"
+      "review": "吹き出しの外は話し手の女の子一人。角の形、話し手に向く突起、動物の数、文字なしを確認。",
+      "originalFile": "assets/construction/level3-18.png",
+      "originalPanel": [
+        386,
+        64,
+        1107,
+        693
+      ]
     },
     "level3-19": {
-      "file": "assets/construction/level3-19.png",
+      "file": "assets/construction/standard/level3-19.webp",
       "alt": "星の髪飾りの女の子が、吹き出しの中の木の枝にとまっている黄色と青の二羽の鳥を紹介しています。",
       "clue": "木にとまっている鳥の数と、いる場所を伝えよう。",
-      "review": "吹き出しの外は話し手の女の子一人。角の形、話し手に向く突起、動物の数、文字なしを確認。"
+      "review": "吹き出しの外は話し手の女の子一人。角の形、話し手に向く突起、動物の数、文字なしを確認。",
+      "originalFile": "assets/construction/level3-19.png",
+      "originalPanel": [
+        357,
+        21,
+        1129,
+        679
+      ]
     },
     "level2-11": {
       "file": "assets/construction/level2-01.png",
@@ -6452,20 +6593,22 @@
       "speakerPose": "might"
     },
     "level2-12": {
-      "file": "assets/construction/level2-02.png",
+      "file": "assets/construction/standard/level2-02.webp",
       "alt": "私たちは家で紙のぼうしを作るかもしれません。",
       "clue": "家で何を作るか、まだ決まっていません。",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
       "speakerPose": "might",
-      "speakerPlacement": "near-left"
+      "speakerPlacement": "near-left",
+      "originalFile": "assets/construction/level2-02.png"
     },
     "level2-13": {
-      "file": "assets/construction/level2-02.png",
+      "file": "assets/construction/standard/level2-02.webp",
       "alt": "私たちは家で紙のぼうしを作れます。",
       "clue": "",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
       "speakerPose": "can",
-      "speakerPlacement": "near-left"
+      "speakerPlacement": "near-left",
+      "originalFile": "assets/construction/level2-02.png"
     },
     "level2-14": {
       "file": "assets/construction/level2-03.png",
@@ -6475,18 +6618,20 @@
       "speakerPose": "should"
     },
     "level2-15": {
-      "file": "assets/construction/level2-02.png",
+      "file": "assets/construction/standard/level2-02.webp",
       "alt": "私たちは家で紙のぼうしを作らなければなりません。",
       "clue": "明日、学校の工作でこのぼうしを使います。",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
       "speakerPose": "must",
-      "speakerPlacement": "near-left"
+      "speakerPlacement": "near-left",
+      "originalFile": "assets/construction/level2-02.png"
     },
     "level2-17": {
-      "file": "assets/construction/level2-17-might-drink-milk.webp",
+      "file": "assets/construction/standard/level2-17-might-drink-milk.webp",
       "alt": "紫の服の女の子が朝食の席で牛乳を飲む様子を思い浮かべ、話し手が考え込んでいます。",
       "clue": "",
-      "review": "朝食のパンと牛乳を飲む口元、可能性を考える話し手の姿を確認。"
+      "review": "朝食のパンと牛乳を飲む口元、可能性を考える話し手の姿を確認。",
+      "originalFile": "assets/construction/level2-17-might-drink-milk.webp"
     },
     "level2-18": {
       "file": "assets/construction/level2-07.png",
@@ -6503,16 +6648,18 @@
       "speakerPose": "must"
     },
     "level2-20": {
-      "file": "assets/construction/level2-20.png",
+      "file": "assets/construction/standard/level2-20.webp",
       "alt": "親指を立てた女の子が話しています。吹き出しの中では、同じ女の子が色えんぴつで猫を描いています。",
       "clue": "",
-      "review": "話し手の親指と笑顔で can を示し、えんぴつの先を猫の絵に重ねた。"
+      "review": "話し手の親指と笑顔で can を示し、えんぴつの先を猫の絵に重ねた。",
+      "originalFile": "assets/construction/level2-20.png"
     },
     "level2-21": {
-      "file": "assets/construction/level2-21.png",
+      "file": "assets/construction/standard/level2-21.webp",
       "alt": "男の子が女の子に、笑顔で手のひらを向けて話しています。吹き出しの中では、日差しの下で女の子がぼうしをかぶっています。",
       "clue": "",
-      "review": "話し手の開いた手で should を示し、日差しでぼうしを勧める理由を描いた。"
+      "review": "話し手の開いた手で should を示し、日差しでぼうしを勧める理由を描いた。",
+      "originalFile": "assets/construction/level2-21.png"
     },
     "level2-22": {
       "file": "assets/construction/derived/level2-22.webp",
@@ -6522,10 +6669,11 @@
       "source": "assets/construction/level2-22.png"
     },
     "level2-23": {
-      "file": "assets/construction/level2-23.png",
+      "file": "assets/construction/standard/level2-23.webp",
       "alt": "真剣な顔の男の子が人さし指を立てています。吹き出しの中では、車に座った女の子がシートベルトを留めています。",
       "clue": "",
-      "review": "人さし指と真剣な表情で must を示し、シートベルトの留め具に動作の目印を描いた。"
+      "review": "人さし指と真剣な表情で must を示し、シートベルトの留め具に動作の目印を描いた。",
+      "originalFile": "assets/construction/level2-23.png"
     },
     "level3-20": {
       "file": "assets/construction/level3-05.png",
@@ -6548,113 +6696,152 @@
       "review": "既存の場面を使い、重ねる疑問符と今回たずねる内容のヒントを確認。"
     },
     "level3-22": {
-      "file": "assets/construction/level3-22-cleaning-past.png",
+      "file": "assets/construction/standard/level3-22-cleaning-past.webp",
       "questionMark": [
         79,
         58
       ],
       "alt": "右側の男の子が女の子にたずねています。左側の吹き出しの中では、同じ女の子が自分の部屋の棚をそうじしています。",
       "clue": "きのう部屋をそうじしたかどうか、たずねよう。",
-      "review": "昨日の出来事を左の吹き出しに置き、突起を右側の話し手に向けた。疑問符は右側の話し手のそばに表示する。"
+      "review": "昨日の出来事を左の吹き出しに置き、突起を右側の話し手に向けた。疑問符は右側の話し手のそばに表示する。",
+      "originalFile": "assets/construction/level3-22-cleaning-past.png"
     },
     "level3-23": {
-      "file": "assets/construction/level3-23-can-relaxed-wrist.png",
+      "file": "assets/construction/standard/level3-23-can-relaxed-wrist.webp",
       "alt": "親指を立てた男の子が女の子に話しかけ、吹き出しの中で同じ女の子が紙のぼうしを持っています。",
       "clue": "",
       "review": "紙のぼうしを見せ、話し手の親指で「できる」を示し、話し手のそばに疑問符を表示する。",
       "questionMark": [
-        11,
-        41
+        26,
+        64
+      ],
+      "originalFile": "assets/construction/level3-23-can-relaxed-wrist.png",
+      "originalPanel": [
+        622,
+        29,
+        886,
+        693
       ]
     },
     "level3-24": {
-      "file": "assets/construction/level3-24-paper-relaxed-wrist.png",
+      "file": "assets/construction/standard/level3-24-paper-relaxed-wrist.webp",
       "alt": "親指を立てた男の子がたずねています。吹き出しの中で、女の子が持つ紙から「？」だけの枠へ矢印が伸びています。",
       "clue": "",
       "review": "話し手の親指で「できる」を示し、吹き出しの中の完成品に疑問符を置いた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-24-paper-relaxed-wrist.png",
+      "originalPanel": [
+        614,
+        43,
+        893,
+        679
+      ]
     },
     "level3-25": {
-      "file": "assets/construction/level3-25-reading-place-question.png",
+      "file": "assets/construction/standard/level3-25-reading-place-question.webp",
       "alt": "女の子が本を読んでいます。背景の代わりに、となりに「？」の地図ピンがあります。",
       "clue": "",
       "review": "本と読む動作を見せ、場所を疑問符入りの地図ピンで示した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-25-reading-place-question.png"
     },
     "level3-26": {
-      "file": "assets/construction/level3-26-after-school-play.png",
+      "file": "assets/construction/standard/level3-26-after-school-play.webp",
       "alt": "放課後、校庭で赤い服の女の子が友だちと遊んでいます。二人の間に「？」があります。",
       "clue": "",
       "review": "校庭で二人が遊ぶ動きを描き、何をして遊んでいるかをたずねる疑問符を二人の間に置いた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-26-after-school-play.png"
     },
     "level3-27": {
-      "file": "assets/construction/level3-27-rider-can-question.png",
+      "file": "assets/construction/standard/level3-27-rider-can-question.webp",
       "questionMarkInArt": true,
       "alt": "親指を立てた男の子が女の子にたずねています。吹き出しの中では、顔が「？」の人影が公園で自転車をこいでいます。",
       "clue": "",
-      "review": "話し手の親指で「できる」を示し、乗っている人物を疑問符入りの人影にした。"
+      "review": "話し手の親指で「できる」を示し、乗っている人物を疑問符入りの人影にした。",
+      "originalFile": "assets/construction/level3-27-rider-can-question.png"
     },
     "level3-28": {
-      "file": "assets/construction/level3-28-phone-time-question.png",
+      "file": "assets/construction/standard/level3-28-phone-time-question.webp",
       "alt": "電話をかける女の子の横に「？」の入ったカレンダーがあります。",
       "clue": "",
-      "review": "電話をかける動作を残し、日時を疑問符のカレンダーで隠した。"
+      "review": "電話をかける動作を残し、日時を疑問符のカレンダーで隠した。",
+      "originalFile": "assets/construction/level3-28-phone-time-question.png"
     },
     "level3-29": {
-      "file": "assets/construction/level3-29-handing-object-question.png",
+      "file": "assets/construction/standard/level3-29-handing-object-question.webp",
       "alt": "赤い服の女の子が紫の服の女の子に「？」で隠した物を渡しています。",
       "clue": "",
       "review": "渡す相手と渡す動作を見せ、何を渡すかを疑問符で示した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-29-handing-object-question.png"
     },
     "level3-30": {
-      "file": "assets/construction/level3-30.png",
+      "file": "assets/construction/standard/level3-30.webp",
       "alt": "朝日が差す部屋で女の子がフォークを口元へ運んでいます。皿の中身が「？」で隠れています。",
       "clue": "",
       "review": "朝食の場面と食べる動作を見せ、食べものだけを疑問符で隠した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-30.png"
     },
     "level3-31": {
-      "file": "assets/construction/level3-31.png",
+      "file": "assets/construction/standard/level3-31.webp",
       "alt": "女の子が腕を水面に出して泳いでいます。そばに「？」の地図ピンがあります。",
       "clue": "",
       "review": "泳ぐ動作を見せ、場所の手がかりを疑問符付きの地図ピンに置き換えた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-31.png"
     },
     "level3-32": {
-      "file": "assets/construction/level3-32-opening.webp",
+      "file": "assets/construction/standard/level3-32-opening.webp",
       "alt": "顔に「？」がある人影がドアノブを握っています。戸先が枠から離れる方向を曲線の矢印で示しています。",
       "clue": "",
       "review": "半開きのドアに開く方向を示す矢印を加えた。",
       "questionMarkInArt": true,
       "source": "assets/construction/level3-32-door-knob.png",
-      "revision": "action-3"
+      "revision": "action-3",
+      "originalFile": "assets/construction/level3-32-opening.webp",
+      "originalPanel": [
+        627,
+        36,
+        883,
+        698
+      ]
     },
     "level3-33": {
-      "file": "assets/construction/level3-33.png",
+      "file": "assets/construction/standard/level3-33.webp",
       "alt": "女の子が黄色と青のかさを見比べています。二本のかさの間に「？」があります。",
       "clue": "",
       "review": "どちらも見える大きさで二本のかさを並べ、選ぶ対象を疑問符で示した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-33.png",
+      "originalPanel": [
+        600,
+        36,
+        893,
+        672
+      ]
     },
     "level2-24": {
-      "file": "assets/construction/level2-24.png",
+      "file": "assets/construction/standard/level2-24.webp",
       "alt": "話し手の女の子が親指を立てています。吹き出しの中では、同じ女の子がなわとびをしています。",
       "clue": "",
-      "review": "話し手のサムアップで can を示した。"
+      "review": "話し手のサムアップで can を示した。",
+      "originalFile": "assets/construction/level2-24.png"
     },
     "level2-25": {
-      "file": "assets/construction/level2-25.png",
+      "file": "assets/construction/standard/level2-25.webp",
       "alt": "男の子が女の子に手のひらを向けて話しています。雨の見える玄関で、女の子が傘を手に取っています。",
       "clue": "",
-      "review": "話し手の勧めるしぐさと、雨の中へ傘を持っていく場面を描いた。"
+      "review": "話し手の勧めるしぐさと、雨の中へ傘を持っていく場面を描いた。",
+      "originalFile": "assets/construction/level2-25.png"
     },
     "level2-26": {
-      "file": "assets/construction/level2-26.png",
+      "file": "assets/construction/standard/level2-26.webp",
       "alt": "男の子がまじめな顔で人さし指を立てています。女の子が赤信号の横断歩道の手前に立ち止まっています。",
       "clue": "",
-      "review": "赤信号と止まった足で行動を示し、話し手のしぐさで must を表した。"
+      "review": "赤信号と止まった足で行動を示し、話し手のしぐさで must を表した。",
+      "originalFile": "assets/construction/level2-26.png"
     },
     "level2-27": {
       "file": "assets/construction/derived/level2-27.webp",
@@ -6664,10 +6851,11 @@
       "source": "assets/construction/level2-27.png"
     },
     "level3-34": {
-      "file": "assets/construction/level3-34.png",
+      "file": "assets/construction/standard/level3-34.webp",
       "alt": "女の子がじょうろで花に水をやっています。そのそばに「？」の付いたカレンダーがあります。",
       "clue": "",
-      "review": "水をやる動作を見せ、時をたずねる疑問符をカレンダーに置いた。"
+      "review": "水をやる動作を見せ、時をたずねる疑問符をカレンダーに置いた。",
+      "originalFile": "assets/construction/level3-34.png"
     },
     "level3-35": {
       "file": "assets/construction/level3-35-centered.webp",
@@ -6678,11 +6866,18 @@
       "revision": "centered-1"
     },
     "level3-36": {
-      "file": "assets/construction/level3-36.png",
+      "file": "assets/construction/standard/level3-36.webp",
       "alt": "紙と紙ひこうきの間を、中央に「？」が重なる曲がりくねった矢印が結んでいます。その上で女の子が工作をしています。",
       "clue": "",
       "review": "材料と完成品を見せ、作り方をたずねる疑問符を工程の線に重ねた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-36.png",
+      "originalPanel": [
+        622,
+        43,
+        886,
+        679
+      ]
     },
     "level3-37": {
       "file": "assets/construction/level3-37-centered.webp",
@@ -6696,22 +6891,25 @@
       "revision": "centered-1"
     },
     "level2-28": {
-      "file": "assets/construction/level2-28.png",
+      "file": "assets/construction/standard/level2-28.webp",
       "alt": "話し手の女の子が親指を立てています。吹き出しの中では、同じ女の子がピアノをひいています。",
       "clue": "",
-      "review": "サムアップで can、鍵盤に置いた手でピアノをひく動作を示した。"
+      "review": "サムアップで can、鍵盤に置いた手でピアノをひく動作を示した。",
+      "originalFile": "assets/construction/level2-28.png"
     },
     "level2-29": {
-      "file": "assets/construction/level2-29.png",
+      "file": "assets/construction/standard/level2-29.webp",
       "alt": "男の子が女の子に手のひらを向けて話しています。吹き出しの中の女の子は、雪の見える玄関でコートに腕を通しています。",
       "clue": "",
-      "review": "話し手の勧めるしぐさと、雪の日にコートを着る動作を描いた。"
+      "review": "話し手の勧めるしぐさと、雪の日にコートを着る動作を描いた。",
+      "originalFile": "assets/construction/level2-29.png"
     },
     "level2-30": {
-      "file": "assets/construction/level2-30.png",
+      "file": "assets/construction/standard/level2-30.webp",
       "alt": "男の子がまじめな顔で人さし指を立てています。女の子が自転車のそばでヘルメットをかぶろうとしています。",
       "clue": "",
-      "review": "話し手の人さし指で must を示し、ヘルメットをかぶる動作を描いた。"
+      "review": "話し手の人さし指で must を示し、ヘルメットをかぶる動作を描いた。",
+      "originalFile": "assets/construction/level2-30.png"
     },
     "level2-31": {
       "file": "assets/construction/derived/level2-31.webp",
@@ -6729,27 +6927,42 @@
       "revision": "centered-1"
     },
     "level3-39": {
-      "file": "assets/construction/level3-39.png",
+      "file": "assets/construction/standard/level3-39.webp",
       "alt": "女の子が黄色と青のバスを見比べています。二台のバスの間に「？」があります。",
       "clue": "",
       "review": "どちらのバスに乗るかを、二つの選択肢と疑問符で示した。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-39.png",
+      "originalPanel": [
+        614,
+        36,
+        879,
+        664
+      ]
     },
     "level3-40": {
-      "file": "assets/construction/level3-40-kite-map.png",
+      "file": "assets/construction/standard/level3-40-kite-map.webp",
       "alt": "女の子が空にたこをあげています。そばに広げた地図があり、「？」の付いた青いピンが地図の上を指しています。",
       "clue": "",
       "review": "たこと糸を見せ、具体的な地名のない地図の上に疑問符付きのピンを置いた。",
-      "questionMarkInArt": true
+      "questionMarkInArt": true,
+      "originalFile": "assets/construction/level3-40-kite-map.png"
     },
     "level3-41": {
-      "file": "assets/construction/level3-41.png",
+      "file": "assets/construction/standard/level3-41.webp",
       "alt": "男の子が女の子に話しかけています。吹き出しの中では、同じ女の子が白い息をはき、腕を抱えてふるえています。",
       "clue": "",
       "review": "寒さを白い息と身ぶりで描き、話し手のそばに「かどうか」の疑問符を表示する。",
       "questionMark": [
-        10,
-        40
+        26,
+        64
+      ],
+      "originalFile": "assets/construction/level3-41.png",
+      "originalPanel": [
+        622,
+        43,
+        886,
+        693
       ]
     },
     "level2-can-swim-3": {
@@ -7638,7 +7851,7 @@
       "source": "assets/construction/build-feel-2.png"
     },
     "level3-q-do-eat-lunch-at-school": {
-      "file": "assets/construction/level3-q-do-eat-lunch-at-school.webp",
+      "file": "assets/construction/standard/level3-q-do-eat-lunch-at-school.webp",
       "alt": "紫の服の女の子が教室の机でお弁当を食べています。話し手のそばに「？」があります。",
       "clue": "",
       "review": "毎日する動作として自然な食事に変更。箸でおかずを口に運ぶ動作を描き、開いた弁当箱のふたは机に置いた。",
@@ -7646,7 +7859,8 @@
         25,
         64
       ],
-      "source": "assets/construction/derived/level3-q-do-open-1.webp"
+      "source": "assets/construction/derived/level3-q-do-open-1.webp",
+      "originalFile": "assets/construction/level3-q-do-eat-lunch-at-school.webp"
     },
     "level3-q-do-pull-2": {
       "file": "assets/construction/derived/level3-q-do-pull-2.webp",
@@ -8348,20 +8562,22 @@
       "source": "assets/construction/build-taste-2.png"
     },
     "level3-what-do-read-3": {
-      "file": "assets/construction/level3-what-do-read-3-open-book.webp",
+      "file": "assets/construction/standard/level3-what-do-read-3-open-book.webp",
       "alt": "女の子が両手で持った見開きの本を読んでいます。白いページの中央に「？」があります。",
       "clue": "",
       "review": "読んでいる動作が分かるよう、本を持つ両手と見開きを描き、白いページに疑問符を載せた。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-read-3.png"
+      "source": "assets/construction/build-read-3.png",
+      "originalFile": "assets/construction/level3-what-do-read-3-open-book.webp"
     },
     "level3-what-do-count-3": {
-      "file": "assets/construction/level3-what-do-count-3-counting.webp",
+      "file": "assets/construction/standard/level3-what-do-count-3-counting.webp",
       "alt": "学校の机で女の子が並んだ物を指さし、男の子が三本の指を立てています。物の下に1、2、3があり、真ん中の物に「？」が付いています。",
       "clue": "",
       "review": "指さしと三本の指、1・2・3の順で数える動作を示し、数えている物の種類を「？」で伏せる。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-count-3.png"
+      "source": "assets/construction/build-count-3.png",
+      "originalFile": "assets/construction/level3-what-do-count-3-counting.webp"
     },
     "level3-what-do-study-3": {
       "file": "assets/construction/derived/level3-what-do-study-3.webp",
@@ -9790,9 +10006,10 @@
       "clue": ""
     },
     "intro-happy-you": {
-      "file": "assets/construction/level3-03-today.png",
+      "file": "assets/construction/standard/level3-03-today.webp",
       "alt": "あなたはうれしいです。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/level3-03-today.png"
     },
     "intro-quiet-we": {
       "file": "assets/construction/build-be-adjective-3.png",
@@ -9800,9 +10017,10 @@
       "clue": ""
     },
     "intro-helper": {
-      "file": "assets/construction/build-be-noun-4.png",
+      "file": "assets/construction/standard/build-be-noun-4.webp",
       "alt": "私はクラスの当番です。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/build-be-noun-4.png"
     },
     "intro-wake": {
       "file": "assets/construction/derived/intro-wake.webp",
@@ -9894,10 +10112,11 @@
       "clue": ""
     },
     "intro-sleepy": {
-      "file": "assets/construction/build-be-adjective-4.png",
+      "file": "assets/construction/standard/build-be-adjective-4.webp",
       "revision": "listener-2",
       "alt": "彼女は眠いです。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/build-be-adjective-4.png"
     },
     "intro-rest": {
       "file": "assets/construction/build-rest-2.png",
@@ -9917,9 +10136,10 @@
       "clue": ""
     },
     "intro-cold": {
-      "file": "assets/construction/level3-41.png",
+      "file": "assets/construction/standard/level3-41.webp",
       "alt": "あなたは寒いです。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/level3-41.png"
     },
     "intro-cry": {
       "file": "assets/construction/derived/intro-cry.webp",
@@ -9928,10 +10148,11 @@
       "clue": ""
     },
     "intro-ready": {
-      "file": "assets/construction/build-be-adjective-5.png",
+      "file": "assets/construction/standard/build-be-adjective-5.webp",
       "revision": "listener-2",
       "alt": "彼らは準備ができています。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/build-be-adjective-5.png"
     },
     "intro-library-helper": {
       "file": "assets/construction/build-be-noun-2.png",
@@ -9957,9 +10178,10 @@
       "clue": ""
     },
     "intro-kick": {
-      "file": "assets/construction/tense-ball.png",
+      "file": "assets/construction/standard/tense-ball.webp",
       "alt": "私はボールをけります。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-ball.png"
     },
     "intro-watch-soccer": {
       "file": "assets/construction/build-watch-3.png",
@@ -9973,19 +10195,22 @@
       "clue": ""
     },
     "intro-jump": {
-      "file": "assets/construction/tense-rope.png",
+      "file": "assets/construction/standard/tense-rope.webp",
       "alt": "私はなわとびをします。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-rope.png"
     },
     "intro-ride": {
-      "file": "assets/construction/tense-bicycle.png",
+      "file": "assets/construction/standard/tense-bicycle.webp",
       "alt": "私は自転車に乗ります。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-bicycle.png"
     },
     "intro-fly": {
-      "file": "assets/construction/tense-kite.png",
+      "file": "assets/construction/standard/tense-kite.webp",
       "alt": "私はたこをあげます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-kite.png"
     },
     "intro-climb": {
       "file": "assets/construction/build-climb-2-rect.png",
@@ -10010,9 +10235,10 @@
       "clue": ""
     },
     "intro-piano": {
-      "file": "assets/construction/tense-piano.png",
+      "file": "assets/construction/standard/tense-piano.webp",
       "alt": "私はピアノを弾きます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-piano.png"
     },
     "intro-listen": {
       "file": "assets/construction/build-listen-1.png",
@@ -10096,9 +10322,10 @@
       "clue": ""
     },
     "intro-paint": {
-      "file": "assets/construction/tense-paint.png",
+      "file": "assets/construction/standard/tense-paint.webp",
       "alt": "私は絵の具で絵をかきます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-paint.png"
     },
     "intro-color": {
       "file": "assets/construction/build-color-1.png",
@@ -10213,9 +10440,10 @@
       "clue": ""
     },
     "intro-water": {
-      "file": "assets/construction/tense-flowers.png",
+      "file": "assets/construction/standard/tense-flowers.webp",
       "alt": "私は花に水をやります。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-flowers.png"
     },
     "intro-look": {
       "file": "assets/construction/build-look-2.png",
@@ -10372,9 +10600,10 @@
       "clue": ""
     },
     "intro-live": {
-      "file": "assets/construction/build-live-1-home.png",
+      "file": "assets/construction/standard/build-live-1-home.webp",
       "alt": "彼女は小さな家に住んでいます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/build-live-1-home.png"
     },
     "intro-buy": {
       "file": "assets/construction/build-buy-1.png",
@@ -10530,9 +10759,10 @@
       "clue": ""
     },
     "intro-ride-pony": {
-      "file": "assets/construction/tense-pony.png",
+      "file": "assets/construction/standard/tense-pony.webp",
       "alt": "私はポニーに乗ります。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-pony.png"
     },
     "intro-dance-to": {
       "file": "assets/construction/build-dance-1.png",
@@ -10546,9 +10776,10 @@
       "clue": ""
     },
     "intro-violin": {
-      "file": "assets/construction/tense-violin.png",
+      "file": "assets/construction/standard/tense-violin.webp",
       "alt": "私はバイオリンを弾きます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-violin.png"
     },
     "intro-many-stickers": {
       "file": "assets/construction/derived/intro-many-stickers.webp",
@@ -10589,9 +10820,10 @@
       "clue": ""
     },
     "intro-make-sushi": {
-      "file": "assets/construction/tense-sushi.png",
+      "file": "assets/construction/standard/tense-sushi.webp",
       "alt": "私はのり巻きを作ります。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/tense-sushi.png"
     },
     "intro-soup-good": {
       "file": "assets/construction/derived/intro-soup-good.webp",
@@ -10657,9 +10889,10 @@
       "clue": ""
     },
     "intro-live-near": {
-      "file": "assets/construction/build-live-2-seaside-home.png",
+      "file": "assets/construction/standard/build-live-2-seaside-home.webp",
       "alt": "彼は海の近くに住んでいます。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/build-live-2-seaside-home.png"
     },
     "intro-soccer-with-friends": {
       "file": "assets/construction/build-play-1.png",
@@ -10771,9 +11004,10 @@
       "clue": ""
     },
     "intro-like-you": {
-      "file": "assets/construction/level3-01-strawberry-hearts.png",
+      "file": "assets/construction/standard/level3-01-strawberry-hearts.webp",
       "alt": "話し手の男の子の前にいる女の子が、枠の中でいちごをうれしそうに見つめる。",
-      "clue": ""
+      "clue": "",
+      "originalFile": "assets/construction/level3-01-strawberry-hearts.png"
     },
     "intro-help-you": {
       "file": "assets/construction/derived/intro-help-you.webp",
@@ -14290,42 +14524,175 @@
       "alt": "私たちはけさから今までずっと図書館で静かにしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
     },
     "build-be-noun-4-experience": {
-      "file": "assets/construction/build-be-noun-4-past.png",
+      "file": "assets/construction/standard/build-be-noun-4-past.webp",
       "reusedFrom": "build-be-noun-4-past",
       "perfectTrail": [
-        67.5,
-        84.5,
-        2,
-        46
+        53.3,
+        76.4,
+        3.1,
+        63.0
       ],
       "clue": "",
-      "alt": "私は4月から今までずっとクラスの当番をしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+      "alt": "私は4月から今までずっとクラスの当番をしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
+      "originalFile": "assets/construction/build-be-noun-4-past.png"
     },
     "build-be-adjective-4-experience": {
-      "file": "assets/construction/build-be-adjective-4-past.png",
+      "file": "assets/construction/standard/build-be-adjective-4-past.webp",
       "revision": "listener-2",
       "reusedFrom": "build-be-adjective-4-past",
       "perfectTrail": [
-        67,
-        81.5,
-        2,
-        52
+        53.3,
+        76.4,
+        3.1,
+        63.0
       ],
       "clue": "",
-      "alt": "彼女はけさから今までずっと眠くて、今も眠気が続いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+      "alt": "彼女はけさから今までずっと眠くて、今も眠気が続いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
+      "originalFile": "assets/construction/build-be-adjective-4-past.png"
     },
     "build-be-adjective-5-experience": {
-      "file": "assets/construction/build-be-adjective-5-past.png",
+      "file": "assets/construction/standard/build-be-adjective-5-past.webp",
       "revision": "listener-2",
       "reusedFrom": "build-be-adjective-5-past",
       "perfectTrail": [
-        62.5,
-        70,
-        2,
-        52
+        53.3,
+        76.4,
+        3.1,
+        63.0
       ],
       "clue": "",
-      "alt": "彼らはけさから今までずっと準備ができていて、今も準備万端です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。"
+      "alt": "彼らはけさから今までずっと準備ができていて、今も準備万端です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
+      "originalFile": "assets/construction/build-be-adjective-5-past.png"
+    },
+    "intro-here": {
+      "file": "assets/construction/standard/intro-here.webp",
+      "clue": "",
+      "alt": "私はここにいます。星の髪飾りの女の子が自分の立っている場所を指す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-home": {
+      "file": "assets/construction/standard/intro-home.webp",
+      "clue": "",
+      "alt": "彼女は家にいます。家の玄関の内側に紫の服の女の子がいる。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-cat-there": {
+      "file": "assets/construction/standard/intro-cat-there.webp",
+      "clue": "",
+      "alt": "猫はそこにいます。子どもが向こうの塀の猫を指さす。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-ball-chair": {
+      "file": "assets/construction/standard/intro-ball-chair.webp",
+      "clue": "",
+      "alt": "ボールはいすの上にあります。木のいすの座面に赤いボールがひとつある。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-flower-she-us": {
+      "file": "assets/construction/standard/intro-flower-she-us.webp",
+      "clue": "",
+      "alt": "彼女は私たちに花をあげます。左の紫の女の子が、右の星の女の子と青い男の子に一輪の花を差し出す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-flower-we-him": {
+      "file": "assets/construction/standard/intro-flower-we-him.webp",
+      "clue": "",
+      "alt": "私たちは彼に花をあげます。左の星の女の子と紫の女の子が、右の青い男の子に一輪の花を差し出す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "intro-flower-he-us": {
+      "file": "assets/construction/standard/intro-flower-he-us.webp",
+      "clue": "",
+      "alt": "彼は私たちに花をあげます。左の青い男の子が、右の星の女の子と紫の女の子に一輪の花を差し出す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-here-past": {
+      "file": "assets/construction/standard/location-here-past.webp",
+      "clue": "",
+      "alt": "私は昨日ここにいました。星の髪飾りの女の子が自分の立っている場所を指す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-home-past": {
+      "file": "assets/construction/standard/location-home-past.webp",
+      "clue": "",
+      "alt": "彼女は昨日家にいました。家の玄関の内側に紫の服の女の子がいる。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-cat-there-past": {
+      "file": "assets/construction/standard/location-cat-there-past.webp",
+      "clue": "",
+      "alt": "猫は昨日そこにいました。子どもが向こうの塀の猫を指さす。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-ball-chair-past": {
+      "file": "assets/construction/standard/location-ball-chair-past.webp",
+      "clue": "",
+      "alt": "ボールは昨日いすの上にありました。木のいすの座面に赤いボールがひとつある。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-here-negative": {
+      "file": "assets/construction/standard/location-here-negative.webp",
+      "clue": "",
+      "alt": "私はここにいません。星の髪飾りの女の子が自分の立っている場所を指す。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-home-negative": {
+      "file": "assets/construction/standard/location-home-negative.webp",
+      "clue": "",
+      "alt": "彼女は家にいません。家の玄関の内側に紫の服の女の子がいる。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-cat-there-negative": {
+      "file": "assets/construction/standard/location-cat-there-negative.webp",
+      "clue": "",
+      "alt": "猫はそこにいません。子どもが向こうの塀の猫を指さす。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-ball-chair-negative": {
+      "file": "assets/construction/standard/location-ball-chair-negative.webp",
+      "clue": "",
+      "alt": "ボールはいすの上にありません。木のいすの座面に赤いボールがひとつある。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-here-question": {
+      "file": "assets/construction/standard/location-here-question.webp",
+      "clue": "",
+      "alt": "あなたはここにいますか。星の髪飾りの女の子が自分の立っている場所を指す。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-home-question": {
+      "file": "assets/construction/standard/location-home-question.webp",
+      "clue": "",
+      "alt": "彼女は家にいますか。家の玄関の内側に紫の服の女の子がいる。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-cat-there-question": {
+      "file": "assets/construction/standard/location-cat-there-question.webp",
+      "clue": "",
+      "alt": "猫はそこにいますか。子どもが向こうの塀の猫を指さす。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "location-ball-chair-question": {
+      "file": "assets/construction/standard/location-ball-chair-question.webp",
+      "clue": "",
+      "alt": "ボールはいすの上にありますか。木のいすの座面に赤いボールがひとつある。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
     }
   },
   "details": {

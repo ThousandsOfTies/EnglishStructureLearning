@@ -504,7 +504,6 @@ const Construction = (() => {
       if (Object.hasOwn(questionChoices, token) && (category === 'question-marker' || category.startsWith('疑問主部＝'))) {
         return Object.values({ ...questionChoices, [token]: correct });
       }
-      if (q.level === 1 && q.unit === 'there' && category === 'be') return ['いる', 'ある'];
       if (category === 'support' || category === '疑問の支え' || category === 'be') {
         return [...new Set([...basicSupportChoices, correct])];
       }
@@ -630,13 +629,16 @@ const Construction = (() => {
     return sets;
   }
   function practiceCourse(data, filters) {
-    const visible = visibleExamples(data, filters);
+    const visible = visibleExamples(data, filters).filter(q =>
+      (filters.mode !== 'reply' || q.question) &&
+      (filters.mistakesOnly || filters.extraLevel2 !== false || q.level !== 2 || (q.variant ?? 1) === 1) &&
+      (!filters.mistakesOnly || filters.mistakes.includes(q.id)));
     const byTheme = new Map([['all', visible]]);
     for (const theme of data.themes) byTheme.set(theme.id, []);
     for (const q of visible) byTheme.get(q.theme).push(q);
     const matching = byTheme.get(filters.sceneTheme);
     const mini = filters.courseView === 'mini';
-    return { mini, byTheme, matching, sets: practiceSets(matching), eligible: mini ? matching : visible };
+    return { mini, byTheme, matching, sets: practiceSets(matching), eligible: matching };
   }
   function coursePosition(course, current) {
     const setIndex = Math.max(0, course.sets.findIndex(set => set.some(q => q.id === current.id)));
@@ -666,7 +668,7 @@ const Construction = (() => {
     initial.completed = [...new Set(Array.isArray(saved.completed) ? saved.completed.filter(id => ids.has(id)) : [])];
     if (Array.isArray(saved.seenGuides)) initial.seenGuides = data.levels.map(level => level.id).filter(id => saved.seenGuides.includes(id));
     if (data.levels.some(level => level.id === saved.level)) initial.level = saved.level;
-    if (saved.mode === 'select') initial.mode = 'select';
+    if (['select', 'listen', 'reply'].includes(saved.mode)) initial.mode = saved.mode;
     if (saved.group === 'all' || data.groups.some(g => g.key === saved.group)) initial.group = saved.group;
     if (typeof saved.search === 'string') initial.search = saved.search.slice(0, 200);
     if (ids.has(saved.current)) initial.current = saved.current;
@@ -686,7 +688,98 @@ const Construction = (() => {
     const direct = visible.findIndex(item => item.id === q.id);
     return direct >= 0 ? direct : visible.findIndex(item => item.id === q.contrastFamily);
   }
-  // Stable shuffling makes a retry familiar without presenting the answer in order.
+  function modeDestination(examples, current, mode) {
+    if (mode !== 'reply' || current.question) return { current: current.id, mode };
+    const questions = examples.filter(q => q.question);
+    const question = questions.find(q => q.derivedFrom === current.id || q.base === current.en) ||
+      questions.find(q => q.foundationId === (current.foundationId || current.id)) || questions[0];
+    return { current: question.id, mode, levels: [4], group: 'all', sceneTheme: 'all', search: '', mistakesOnly: false };
+  }
+  function choiceSeed(id) {
+    return [...id].reduce((n, c) => (Math.imul(n, 31) + c.charCodeAt(0)) >>> 0, 17);
+  }
+  function fourChoices(q, answer, others) {
+    const options = others.slice(0, 3);
+    options.splice(choiceSeed(q.id) % 4, 0, answer);
+    return options;
+  }
+  function listeningChoices(q, examples, visualKey) {
+    const groups = [[], [], [], [], []];
+    const family = q.listeningFamily || q.contrastFamily || q.id, origin = q.derivedFrom || q.id;
+    const offset = choiceSeed(q.id) % examples.length;
+    for (let i = 0; i < examples.length; i++) {
+      const item = examples[(offset + i) % examples.length];
+      const rank = (item.listeningFamily || item.contrastFamily || item.id) === family ? 0 :
+        (item.derivedFrom || item.id) === origin ? 1 : q.group && item.group === q.group ? 2 :
+        (q.unit && item.unit === q.unit) || item.theme === q.theme ? 3 : 4;
+      groups[rank].push(item);
+    }
+    const keys = new Set([visualKey(q)]), spoken = new Set([q.en.toLowerCase()]), others = [];
+    for (const group of groups) {
+      for (const item of group) {
+        const words = item.en.toLowerCase(), key = visualKey(item);
+        if (keys.has(key) || spoken.has(words)) continue;
+        others.push(item); keys.add(key); spoken.add(words);
+        if (others.length === 3) return fourChoices(q, q, others);
+      }
+    }
+    throw new Error('Missing distinct listening pictures for ' + q.id);
+  }
+  const replyDistractorPool = [
+    ['time', 'wake', 'I wake up at seven.'],
+    ['place', 'play', 'We play soccer in the park.'],
+    ['person', 'go', 'He goes to school every morning.'],
+    ['object', 'drink', 'She drinks milk at breakfast.'],
+    ['method', 'go', 'I go to school by bus.'],
+    ['reason', 'wash', 'Because my hands are dirty.'],
+    ['time', 'clean', 'He cleans his desk on Saturdays.'],
+    ['place', 'sleep', 'They sleep in a tent.'],
+    ['person', 'ride', 'My sister rides a bike.'],
+    ['object', 'eat', 'They eat curry at home.'],
+    ['method', 'open', 'He opened the box with a key.'],
+    ['reason', 'wear', 'Because it is cold outside.'],
+  ];
+  function echoReply(reply) {
+    return reply
+      .replace(/\bI am\b/g, 'you are')
+      .replace(/\bI was\b/g, 'you were')
+      .replace(/\bI\b/g, 'you')
+      .replace(/\bmy\b/g, 'your')
+      .replace(/\bme\b/g, 'you')
+      .replace(/^you\b/, 'You');
+  }
+  function replyChoices(q) {
+    const subject = q.blocks.find(([role]) => role === 'S')?.[1];
+    const seed = choiceSeed(q.id);
+    if (q.question.token === 'whether') {
+      const aux = q.en.split(' ')[0].toLowerCase();
+      const short = q.reply.split(' ').at(-1);
+      const person = q.reply.slice(5).split(' ')[0];
+      const alternate = person === 'he' ? 'she' : 'he';
+      const echo = subject === 'you' ? 'Yes, you ' + aux + '.' :
+        'Yes, ' + alternate + ' ' + ({do:'does', are:'is', were:'was', have:'has'}[aux] || aux) + '.';
+      const otherAux = short === 'did.' ? 'can.' : 'did.';
+      const statement = replyDistractorPool[seed % replyDistractorPool.length][2];
+      return fourChoices(q, q.reply, [echo, 'Yes, ' + person + ' ' + otherAux, statement]);
+    }
+    const kind = q.question.token === 'who' || q.question.target === 'S' ? 'person' :
+      ({time:'time', place:'place', reason:'reason', method:'method'})[q.question.target] || 'object';
+    const lowerWords = new Set((q.en + ' ' + q.reply).toLowerCase().match(/[a-z]+/g) || []);
+    const candidates = replyDistractorPool
+      .filter(([k, verb, text]) => k !== kind && !lowerWords.has(verb) && text !== q.reply)
+      .map(([, , text]) => text);
+    const offset = seed % candidates.length;
+    const wrong = [...candidates.slice(offset), ...candidates.slice(0, offset)];
+    if (subject === 'you' && q.reply.startsWith('I ')) {
+      wrong.unshift(echoReply(q.reply));
+    }
+    return fourChoices(q, q.reply, wrong);
+  }
+  function cardPoolIndices(q, cards = cardsFor(q)) {
+    if (q.review) return shuffledIndices(q);
+    return q.japaneseOrder.split(' ').map(role => cards.findIndex(card => card.role === role));
+  }
+  // English-only review still starts out of answer order.
   function shuffledIndices(q) {
     const indices = cardsFor(q).map((_, i) => i);
     let seed = [...q.id].reduce((n, c) => (n * 31 + c.charCodeAt(0)) >>> 0, 17);
@@ -698,6 +791,6 @@ const Construction = (() => {
     if (indices.length > 1 && indices.every((value, i) => value === i)) indices.push(indices.shift());
     return indices;
   }
-  return { roles, cardsFor, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, migrateProgress, restore, shuffledIndices, navigationIndex };
+  return { roles, modeDestination, listeningChoices, replyChoices, cardsFor, cardPoolIndices, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, migrateProgress, restore, shuffledIndices, navigationIndex };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = Construction;

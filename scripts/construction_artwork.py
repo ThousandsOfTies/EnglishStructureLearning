@@ -58,11 +58,10 @@ def register_perfect_comparisons(examples, manifest):
     """Reuse the matching past panel and its details, adding only the four time marks."""
     images = manifest['images']
     # Percentages of the image: first mark, speaker's face, top and bottom.
-    # These three original paintings have a larger narrator than the standard panels.
+    # These normalized panels use the modern past layout in compose_advanced_art.cjs.
     painted_layouts = {
-        'build-be-noun-4-past.png': [67.5, 84.5, 2, 46],
-        'build-be-adjective-4-past.png': [67, 81.5, 2, 52],
-        'build-be-adjective-5-past.png': [62.5, 70, 2, 52],
+        name + '-past.webp': [53.3, 76.4, 3.1, 63.0]
+        for name in ('build-be-noun-4', 'build-be-adjective-4', 'build-be-adjective-5')
     }
     changed = False
     for q in examples:
@@ -75,7 +74,7 @@ def register_perfect_comparisons(examples, manifest):
         source = images[source_id]
         face_x = 78.5 if has_second_person(q['en']) else 80
         layout = painted_layouts.get(Path(source['file']).name, [55, face_x, 2.8, 63.4])
-        art = {key: value for key, value in source.items() if key not in {'alt', 'review', 'clue'}}
+        art = {key: value for key, value in source.items() if key not in {'alt', 'review', 'clue', 'originalPanel'}}
         art.update(reusedFrom=source_id, perfectTrail=layout, clue='',
                    alt=q['ja'] + '左の場面から今の話し手に向かって、4本の線が短く淡くなる。')
         if previous != art:

@@ -190,7 +190,7 @@ def derive(rows, modal_meanings, existing):
         return (not any(POSSESSIVE.search(q['slots'][role]['en']) for role in ('P1', 'P2', 'place'))
                 and q['group'] not in AVOID['who'])
 
-    def make(level, cell, q, blocks, ja, focus, unit, question=None, base=None):
+    def make(level, cell, q, blocks, ja, focus, unit, question=None, base=None, *, japanese_pattern=None):
         en = ' '.join(text for _, text, _ in blocks if text) + ('?' if question else '.')
         labels = [label for _, _, label in blocks]
         # A predicate card such as する must not look like the support card.
@@ -202,6 +202,8 @@ def derive(rows, modal_meanings, existing):
                    'blocks': blocks, 'unit': unit, 'derivedFrom': q['id']}
         if question:
             example['question'] = {'token': question[0], 'spoken': question[0] != 'whether', 'target': question[1]}
+        if japanese_pattern:
+            example['japanesePattern'] = japanese_pattern
         return example
 
     def fill(cell, pool, build, balance=None, unique='group'):
@@ -392,14 +394,16 @@ def derive(rows, modal_meanings, existing):
 
     def who(cell, q, support, predicate):
         blocks = [[QUESTION_ROLES['S'], 'Who', QUESTION_WORDS['who']], support, predicate, *complements(q)]
+        pattern = None
         if q['group'] in {'like', 'love', 'want', 'need'}:
             # 「だれが水が要りますか」 has two が phrases. Ask with のは instead.
             state = predicate[2] + ('な' if q['group'] in {'like', 'love'} else '')
             ja = japanese(q, state + 'のはだれです', question=True, S='')
+            pattern = '時 場所 P1 述語 助述部 S'
         else:
             ja = japanese(q, polite(q), question=True, S='だれが')
         return make(3, cell, q, blocks, ja,
-                    f"who＋{support[1] or support[2]}", 'who', ('who', 'S'))
+                    f"who＋{support[1] or support[2]}", 'who', ('who', 'S'), japanese_pattern=pattern)
     level3 += fill('who-do', [q for q in routine + states if asks_subject(q)], lambda q, _: who(
         'who-do', q, ['support', '', 'する'], ['述語', third_form(q), card(polite(q))]))
     level3 += fill('who-did', [q for q in past if asks_subject(q)], lambda q, _: who(
@@ -424,7 +428,9 @@ def derive(rows, modal_meanings, existing):
         blocks += [['be', 'be', 'である'], ['述語', predicate['en'], predicate['ja']], *complements(q, *dropped)]
         focus = '＋'.join(x for x in ('かどうか' if token == 'whether' else token, modal, frequency, 'be') if x)
         cell = '-'.join(x for x in ('two', token, word, frequency) if x)
-        return make(3, cell, q, blocks, ja, focus, token, (token, target))
+        # The Japanese prompts in TWO_SUPPORTS say 家でいつも.
+        return make(3, cell, q, blocks, ja, focus, token, (token, target),
+                    japanese_pattern='S 場所 頻度 述語 助述部 助動詞' if frequency else None)
     for row in TWO_SUPPORTS:
         example = build_two_supports(*row)
         assert example, row

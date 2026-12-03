@@ -9,10 +9,12 @@ from collections import defaultdict
 from pathlib import Path
 
 from compile_original import SUBJECTS, pair, third_person
-from refine_curriculum import SLOTS as SOURCE_SLOTS, annotate_scene, has_second_person, japanese_sentence, past, refine, third
+from refine_curriculum import (SLOTS as SOURCE_SLOTS, annotate_scene, has_second_person, japanese_parameters,
+                               japanese_sentence, past, refine, third)
 from refine_curriculum import pair as slot
 from advanced_variants import PER_CELL, card, derive
 from present_perfect import present_perfect
+from construction_replies import reply
 
 ROOT = Path(__file__).resolve().parents[1]
 SLOTS = ('S', 'support', *SOURCE_SLOTS[1:])
@@ -34,7 +36,7 @@ UNITS = {
     'which': 'どれ・どの',
     'why': 'なぜ（何故）',
     'how': 'どう',
-    'there': 'ほら、〜がいる（There）',
+    'there': 'ほら、いる・あるのは（There）',
 }
 
 
@@ -322,6 +324,38 @@ def japanese_card_label(role, english, japanese):
     return japanese
 
 
+def japanese_card_order(q, frame):
+    """Place the original card roles along the written Japanese prompt, including silent cards."""
+    if q['practiceFormat'] == 'slots':
+        roles = [r for r in SLOTS if q['slots'][r]['ja']]
+    else:
+        roles = [r for r, _, _ in q['blocks']]
+    # A raised question phrase returns to its Japanese position as a whole:
+    # e.g. the two cards for "Which book" both occupy the object position.
+    positions = {
+        'time': '時', 'place': '場所', 'reason': '理由', 'method': '方法',
+        'predicate': '述語', '述語の残り': '述語', 'いるもの': 'P1',
+        'be': '助述部', 'support': '助述部', '疑問の支え': '助述部', '否定': '助述部',
+        '助動詞＋否定': '助動詞',
+    }
+    phrases = q.get('japanesePattern')
+    pattern = phrases.split() if phrases else [
+        'S', '理由', '頻度', '時', '場所', '方法', *japanese_parameters(frame), '述語', '助述部', '助動詞',
+    ]
+    pattern = ['there', *pattern, 'question-marker']
+
+    def position(role):
+        if role.startswith('疑問主部'):
+            role = q['question']['target']
+        phrase = positions.get(role, role)
+        if phrase not in pattern:
+            raise ValueError(f"{q['id']}: {role} is missing from the Japanese card order {pattern}")
+        return pattern.index(phrase)
+
+    assert len(set(roles)) == len(roles) and len(set(pattern)) == len(pattern), q['id']
+    return ' '.join(sorted(roles, key=position))
+
+
 def build_level2_choices(advanced):
     meanings = advanced['level2ModalMeanings']
     choices = {}
@@ -375,6 +409,8 @@ def foundation_lessons(rows):
         blocks = [[k, slots[k]['en']] for k in SLOTS if slots[k]['en']]
         q.update(id='intro-' + spec['key'], level=1, practiceFormat='slots', slots=slots,
                  blocks=blocks, ja=spec['ja'], en=' '.join(word for _, word in blocks) + '.')
+        if 'japanesePattern' in spec:
+            q['japanesePattern'] = spec['japanesePattern']
         annotate_scene(q)
         if has_second_person(q['en']):
             q['scene']['speaker'] = '青い服の男の子'
@@ -387,6 +423,45 @@ def foundation_lessons(rows):
         q['scene']['timeCue'] = '時の手がかりは使わない。'
         lessons.append(q)
     return lessons
+
+
+def location_forms(foundation):
+    """Reuse each illustrated location as a complement in all four courses."""
+    pasts, negatives, questions = [], [], []
+    for base in foundation:
+        if base['group'] != 'be-location':
+            continue
+        slots = base['slots']
+        s, be, predicate = (slots[key] for key in ('S', 'support', 'predicate'))
+        place = predicate['en']
+        prefix = base['id'].replace('intro-', 'location-')
+        common = dict(theme=base['theme'], listeningFamily=prefix, focus='場所を補語にする be の文')
+        base['listeningFamily'] = prefix
+        past_slots = {**slots, 'support': slot('であった', 'was'), 'time': slot('昨日', 'yesterday')}
+        past = dict(common, id=prefix + '-past', level=2, group='be-location', meaning='past',
+                    frame=base['frame'], practiceFormat='slots', slots=past_slots,
+                    blocks=[[r, past_slots[r]['en']] for r in SLOTS if past_slots[r]['en']],
+                    en=f"{s['en']} was {place} yesterday.",
+                    ja=base['ja'].replace('は', 'は昨日', 1).replace('います。', 'いました。').replace('あります。', 'ありました。'))
+        annotate_scene(past)
+        pasts.append(past)
+        negatives.append(dict(common, id=prefix + '-negative', level=3, unit='not-state', practiceFormat='modifiers',
+                              base=base['en'], en=f"{s['en']} {be['en']} not {place}.",
+                              ja=base['ja'].replace('います。', 'いません。').replace('あります。', 'ありません。'),
+                              blocks=[['S', s['en'], s['ja']], ['否定', be['en'] + ' not', '〜ではない'],
+                                      ['述語の残り', place, predicate['ja']]]))
+        subject = {'I': 'you', 'A cat': 'the cat'}.get(s['en'], s['en'].lower())
+        question_be = 'Are' if subject == 'you' else 'Is'
+        question_ja = base['ja'].replace('私は', 'あなたは').replace('。', 'か。')
+        blocks = [['question-marker', '', 'かどうか'], ['be', question_be, 'である'],
+                  ['S', subject, 'あなた' if subject == 'you' else s['ja']], ['述語', place, predicate['ja']]]
+        reply_subject = {'you': 'I am', 'she': 'she is'}.get(subject, 'it is')
+        questions.append(dict(common, id=prefix + '-question', level=4, unit='whether', practiceFormat='ordered',
+                              base=f"{subject.capitalize()} {question_be.lower()} {place}.",
+                              en=f'{question_be} {subject} {place}?', ja=question_ja,
+                              question=dict(token='whether', spoken=False, target='truth'),
+                              blocks=blocks, reply='Yes, ' + reply_subject + '.'))
+    return pasts, negatives, questions
 
 
 def link_foundations(examples):
@@ -665,13 +740,27 @@ def build_examples():
             there.append(q)
         else:
             q['level'] = 4
+            q['reply'] = reply(q)
             questions.append(q)
+    location_past, location_negative, location_questions = location_forms(intro)
+    groups.append(dict(key='be-location', label='be＋場所', ja='どこにいる・ある'))
+    for q in intro:
+        if q['id'] in ('intro-flower', 'intro-flower-she-us', 'intro-flower-we-him', 'intro-flower-he-us'):
+            q['listeningFamily'] = 'give-flower'
+    rows += location_past
+    advanced['level2'] += location_negative
+    questions += location_questions
+    for lessons in (advanced['level2'], questions):
+        lessons.sort(key=lambda q: tuple(UNITS).index(q['unit']))
     all_examples = (intro + [q for q in there if q['level'] == 1] + rows +
                     [q for q in there if q['level'] == 2] + advanced['level2'] + questions)
     assert len(all_examples) == len({q['id'] for q in all_examples})
-    link_foundations(all_examples)
     for q in all_examples:
         assert q['theme'] in theme_ids, q['id']
+        source = scenes_by_id[q['derivedFrom']] if 'derivedFrom' in q else q
+        q['japaneseOrder'] = japanese_card_order(q, source.get('frame'))
+        q.pop('japanesePattern', None)
+    link_foundations(all_examples)
 
     result = {
         'edition': 'original-six-slots-v2',
@@ -717,7 +806,7 @@ def build_examples():
     lines.extend(f"- {q['en']} — {q['ja']}" for q in all_examples if q['level'] == 1)
     lines += ['', '# レベル2：時と場面を加える', '',
              '基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。', '',
-             f"内訳：基本{result['counts']['core']}文＋今の動き{result['counts']['ongoing']}文＋過去{result['counts']['past']}文＋現在完了{result['counts']['presentPerfect']}文＋代名詞39文。過去の There 文も収録します。", '',
+             f"内訳：基本{result['counts']['core']}文＋今の動き{result['counts']['ongoing']}文＋過去{result['counts']['past']}文＋現在完了{result['counts']['presentPerfect']}文＋代名詞39文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。", '',
              '同じ場面の「いつも」「今」「過去」を比べ、過去形のすぐ後で「過去から今につながる」現在完了を練習します。再帰代名詞8文は発展扱いです。', '',
              'S → 助述部 → 述語 → P1 → P2 → 場所 → 時。使わない欄は「—」。これは英文を作るための教材上の区切りです。', '',
              '一般動詞の文は、助述部で現在の「する」か過去の「した」を選びます。どちらも日本語の述語は「食べる」のような辞書形で、英文では eat / ate と変わります。現在進行形の述語は「食べている」、現在完了の経験は「乗った」の形です。状態や進行形の be は「である」、過去の状態は「であった」を助述部で選びます。', '',

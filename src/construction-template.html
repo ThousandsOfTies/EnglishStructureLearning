@@ -12,15 +12,13 @@ __CONSTRUCTION_CSS__
 <div class="drawer-content">
 <div class="drawer-heading"><h2 id="drawerTitle">例文をえらぶ</h2><button id="closeMenu" class="drawer-close" type="button" aria-label="例文メニューを閉じる" autofocus>×</button></div>
 <fieldset id="levels" class="levels"><legend>レベル</legend><div id="levelChoices" class="level-choices"></div></fieldset>
-<fieldset class="course-filters" aria-label="ミニセットの設定">
+<fieldset class="course-filters" aria-label="場面とミニセットの設定">
 <label for="courseTheme">場面のテーマ</label><select id="courseTheme"></select>
 <progress id="themeProgress" aria-label="選んだ場面の達成度"></progress>
-<label class="check-option"><input type="checkbox" id="miniView" aria-controls="courseTheme courseSet lessons" checked> ミニセット</label>
-<select id="courseSet" aria-label="練習するミニセット"></select>
+<div class="mini-set-row"><input type="checkbox" id="miniView" aria-label="ミニセット" aria-controls="courseSet lessons" checked><select id="courseSet" aria-label="練習するミニセット"></select></div>
 </fieldset>
-<label class="check-option"><input type="checkbox" id="autoSpeak"> 正解したら英文を読み上げる</label>
-<p id="artworkProgress" class="muted"></p>
-<p class="muted wide" id="filterCount" aria-live="polite"></p><nav class="lessons wide" id="lessons" aria-label="例文一覧"></nav>
+<label class="check-option"><input type="checkbox" id="mistakesOnly"> まちがえた問題</label>
+<nav class="lessons wide" id="lessons" aria-label="例文一覧"></nav>
 </div>
 </dialog>
 <dialog id="levelGuide" class="level-guide" aria-labelledby="guideTitle" aria-describedby="guideSummary">
@@ -40,17 +38,18 @@ __CONSTRUCTION_CSS__
 <div class="wrap"><div class="practice-pane" id="practicePane"><main class="sheet" id="main">
 <div class="practice-toolbar">
 <button id="openMenu" class="menu-button" type="button" aria-label="例文メニューを開く" aria-controls="lessonDrawer" aria-haspopup="dialog" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button>
-<div class="mode-switcher" id="modeSwitcher" role="group" aria-label="練習のしかた"><button id="cardsMode" aria-pressed="true">カードを並べる</button><button id="selectMode" aria-pressed="false">絵を見てえらぶ</button><span id="reviewMode" class="review-indicator" hidden>英語カードで復習中</span></div>
-<div class="example-position"><progress id="examplePosition" aria-label="表示中の例文の位置" max="1" value="0"></progress><span id="examplePositionText" aria-hidden="true"></span></div>
+<div class="mode-switcher" id="modeSwitcher" role="group" aria-label="練習のしかた"><button id="cardsMode" aria-pressed="true">カードを並べる</button><button id="selectMode" aria-pressed="false">絵を見てえらぶ</button><button id="listenMode" aria-pressed="false">音を聞いてえらぶ</button><button id="replyMode" aria-pressed="false">質問にこたえる</button><span id="reviewMode" class="review-indicator" hidden>英語カードで復習中</span></div>
 <button id="reset">初めに戻す</button>
 <button id="openGuide" class="menu-button" type="button" aria-label="このレベルの説明を開く" aria-controls="levelGuide" aria-haspopup="dialog" aria-expanded="false">？</button>
 </div>
+<div class="example-position" id="positionRow"><progress id="examplePosition" aria-label="残りの問題数" max="1" value="0"></progress><span id="examplePositionText" aria-hidden="true"></span></div>
 <p id="emptyPractice" class="muted" hidden>左上のメニューから、練習する例文をえらんでね。</p>
 <div id="exercise">
 <div class="scene-navigation" id="sceneNavigation" role="group" aria-label="場面を切り替える">
 <button id="previous" class="scene-arrow" type="button" aria-label="前の場面"></button>
 <div class="prompt"><p class="japanese" id="japanese"></p></div>
 <div id="pictureScene" class="picture-scene" hidden></div>
+<section id="choiceActivity" hidden></section>
 <button id="next" class="scene-arrow" type="button" aria-label="次の場面"></button>
 </div>
 <div id="pool" class="pool" data-drop="" role="group" aria-label="まだ置いていないカード・ここに戻せます"></div>

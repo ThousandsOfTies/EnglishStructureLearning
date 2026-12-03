@@ -1,4 +1,8 @@
 {
+  "intro-here": ["location-here-past", "location-here-negative", "location-here-question"],
+  "intro-home": ["location-home-past", "location-home-negative", "location-home-question"],
+  "intro-cat-there": ["location-cat-there-past", "location-cat-there-negative", "location-cat-there-question"],
+  "intro-ball-chair": ["location-ball-chair-past", "location-ball-chair-negative", "location-ball-chair-question"],
   "intro-swim-i": ["build-swim-2"],
   "intro-student": ["build-be-noun-1"],
   "intro-happy-i": ["build-be-adjective-1", "level2-10"],

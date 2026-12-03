@@ -130,10 +130,16 @@ def ja_ongoing(text):
     raise ValueError(f'No ongoing form: {text}')
 
 
+def japanese_parameters(frame):
+    if frame in {'object-location', 'object-companion', 'object-purpose', 'object-method'}:
+        return ('P2', 'P1')
+    return ('P1', 'P2')
+
+
 def japanese_sentence(values, frame, *, lead='', question=False, **replacements):
-    parameters = ('P2', 'P1') if frame in {'object-location', 'object-companion', 'object-purpose'} else ('P1', 'P2')
     subject = replacements.get('S', values['S']['ja'])
-    parts = (replacements.get(role, values[role]['ja']) for role in ('time', 'place', *parameters, 'predicate'))
+    parts = (replacements.get(role, values[role]['ja'])
+             for role in ('time', 'place', *japanese_parameters(frame), 'predicate'))
     return ''.join((subject, lead, *parts, 'か' if question else '', '。'))
 
 

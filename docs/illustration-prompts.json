@@ -18289,6 +18289,120 @@
       "file": "assets/construction/derived/intro-help-you.webp",
       "referenceImage": "assets/character-materials/original-scenes/question-scenes.webp",
       "prompt": "青い服の話し手が、何冊も本を抱えた聞き手の女の子に手を差し出す。"
+    },
+    {
+      "exampleId": "intro-here",
+      "file": "assets/construction/standard/intro-here.webp",
+      "prompt": "星の髪飾りの女の子が自分の立っている場所を指す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-home",
+      "file": "assets/construction/standard/intro-home.webp",
+      "prompt": "家の玄関の内側に紫の服の女の子がいる。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-cat-there",
+      "file": "assets/construction/standard/intro-cat-there.webp",
+      "prompt": "子どもが向こうの塀の猫を指さす。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-ball-chair",
+      "file": "assets/construction/standard/intro-ball-chair.webp",
+      "prompt": "木のいすの座面に赤いボールがひとつある。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-flower-she-us",
+      "file": "assets/construction/standard/intro-flower-she-us.webp",
+      "prompt": "左の紫の女の子が、右の星の女の子と青い男の子に一輪の花を差し出す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-flower-we-him",
+      "file": "assets/construction/standard/intro-flower-we-him.webp",
+      "prompt": "左の星の女の子と紫の女の子が、右の青い男の子に一輪の花を差し出す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "intro-flower-he-us",
+      "file": "assets/construction/standard/intro-flower-he-us.webp",
+      "prompt": "左の青い男の子が、右の星の女の子と紫の女の子に一輪の花を差し出す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-here-past",
+      "file": "assets/construction/standard/location-here-past.webp",
+      "prompt": "星の髪飾りの女の子が自分の立っている場所を指す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-home-past",
+      "file": "assets/construction/standard/location-home-past.webp",
+      "prompt": "家の玄関の内側に紫の服の女の子がいる。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-cat-there-past",
+      "file": "assets/construction/standard/location-cat-there-past.webp",
+      "prompt": "子どもが向こうの塀の猫を指さす。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-ball-chair-past",
+      "file": "assets/construction/standard/location-ball-chair-past.webp",
+      "prompt": "木のいすの座面に赤いボールがひとつある。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-here-negative",
+      "file": "assets/construction/standard/location-here-negative.webp",
+      "prompt": "星の髪飾りの女の子が自分の立っている場所を指す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-home-negative",
+      "file": "assets/construction/standard/location-home-negative.webp",
+      "prompt": "家の玄関の内側に紫の服の女の子がいる。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-cat-there-negative",
+      "file": "assets/construction/standard/location-cat-there-negative.webp",
+      "prompt": "子どもが向こうの塀の猫を指さす。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-ball-chair-negative",
+      "file": "assets/construction/standard/location-ball-chair-negative.webp",
+      "prompt": "木のいすの座面に赤いボールがひとつある。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-here-question",
+      "file": "assets/construction/standard/location-here-question.webp",
+      "prompt": "星の髪飾りの女の子が自分の立っている場所を指す。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-home-question",
+      "file": "assets/construction/standard/location-home-question.webp",
+      "prompt": "家の玄関の内側に紫の服の女の子がいる。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-cat-there-question",
+      "file": "assets/construction/standard/location-cat-there-question.webp",
+      "prompt": "子どもが向こうの塀の猫を指さす。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "location-ball-chair-question",
+      "file": "assets/construction/standard/location-ball-chair-question.webp",
+      "prompt": "木のいすの座面に赤いボールがひとつある。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
     }
   ],
   "sceneAtlases": {

@@ -23,18 +23,24 @@ function complementCell(column, row) {
 }
 const pronounPanel = id => [manifest[id].file, [239, 24, 378, 378]];
 // Reuse the action panel while changing the narrator or removing the question diagram.
+const locationPanels = ['here', 'home', 'cat-there', 'ball-chair', 'flower-she-us', 'flower-we-him', 'flower-he-us'];
+function newSceneIndex(q) {
+  const key = q.id.startsWith('intro-') ? q.id.slice(6) :
+    q.id.replace(/^location-/, '').replace(/-(past|negative|question)$/, '');
+  return locationPanels.indexOf(key);
+}
 const foundationPanels = {
   'intro-swim-i': [manifest['build-swim-1'].file, [391, 24, 378, 378]],
   'intro-wake': [manifest['build-wake-1'].file, [391, 24, 378, 378]],
-  'intro-happy-i': [manifest['level3-03'].file, [662, 42, 636, 630]],
-  'intro-like-i': [manifest['level3-01'].file, [662, 42, 636, 630]],
+  'intro-happy-i': [manifest['level3-03'].originalFile, [662, 42, 636, 630]],
+  'intro-like-i': [manifest['level3-01'].originalFile, [662, 42, 636, 630]],
   'intro-scissors': [manifest['level3-60'].source, questionScenes.get('level3-60')],
   'intro-school': ['assets/character-materials/original-scenes/intro-school.webp', [0, 0, 512, 512]],
   'intro-soccer-she': [manifest['level3-02'].file, [391, 24, 378, 378]],
   'intro-tired': ['assets/construction/level2-27.png', [656, 36, 650, 650]],
-  'intro-helmet': [manifest['level2-30'].file, [626, 35, 681, 663]],
-  'intro-fasten': [manifest['level2-23'].file, [658, 36, 646, 656]],
-  'intro-umbrella': [manifest['level2-25'].file, [625, 33, 683, 656]],
+  'intro-helmet': [manifest['level2-30'].originalFile, [626, 35, 681, 663]],
+  'intro-fasten': [manifest['level2-23'].originalFile, [658, 36, 646, 656]],
+  'intro-umbrella': [manifest['level2-25'].originalFile, [625, 33, 683, 656]],
   'intro-cry': ['assets/construction/level3-35.png', [1113, 155, 371, 362]],
   'intro-tall': [manifest['level3-71'].source, [2048, 2560, 354, 512]],
   'intro-heavy': [manifest['level3-72'].source, [0, 3072, 512, 317]],
@@ -49,7 +55,7 @@ const foundationPanels = {
   'intro-many-stickers': complementCell(2, 2),
   'intro-many-books': [manifest['level3-74'].source, [1024, 3123, 397, 397]],
   'intro-see-birds': [manifest['level3-76'].source, [2048, 3105, 449, 449]],
-  'intro-stop-walking': [manifest['level2-26'].file, [660, 36, 640, 640]],
+  'intro-stop-walking': [manifest['level2-26'].originalFile, [660, 36, 640, 640]],
   'intro-sing-with': [manifest['level3-q-can-sing-with-a-friend'].file, [391, 24, 378, 378]],
   'intro-hold-ball': pronounPanel('pronoun-subject-1'),
   'intro-hold-ball-plural': pronounPanel('pronoun-subject-8'),
@@ -87,15 +93,22 @@ const mightPanels = {
 const doorArtwork = 'assets/construction/level3-32-door-knob.png';
 const ongoingOnly = process.argv.includes('--ongoing');
 const selectedIds = new Set(process.argv.slice(2).filter(arg => arg !== '--ongoing'));
+function standardPanel(q) {
+  const art = manifest[q.id];
+  if (q.group === 'tense-pictures') {
+    return [manifest[q.contrastFamily + '-past'].originalFile, [42, 29, 371, 343]];
+  }
+  if (art?.originalPanel && !art.reusedFrom) return [art.originalFile, art.originalPanel];
+}
 const pending = curriculum.examples.filter(q => {
-  if (selectedIds.size) return selectedIds.has(q.id) && (q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
+  if (selectedIds.size) return selectedIds.has(q.id) && (standardPanel(q) || newSceneIndex(q) >= 0 || q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
   return ongoingOnly
     ? ongoingPanels[q.id] || byId.get(q.derivedFrom)?.meaning === 'ongoing'
-    : (q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
+    : (newSceneIndex(q) >= 0 || q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
 });
 
-async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, portraits) {
-  const W = 860, H = 644, paper = '#fcf9f2', inset = '#fff3df', ink = '#a83c2b';
+async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, standardFrame }, portraits) {
+  const W = 860, H = 644, paper = standardFrame ? '#fff9ee' : '#fcf9f2', inset = '#fff3df', ink = '#a83c2b';
   const canvas = document.createElement('canvas');
   canvas.width = W;
   canvas.height = H;
@@ -205,7 +218,7 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
     return scene;
   }
 
-  if (q.id === 'level3-32') {
+  if (q.id === 'level3-32' && !standardFrame) {
     const source = await asset(file);
     canvas.width = source.naturalWidth;
     canvas.height = source.naturalHeight;
@@ -273,8 +286,8 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop }, por
   let artWidth = needsSide ? 270 : size - 8;
   let artHeight = artWidth * scene.height / scene.width;
   const ax = x + 4, ay = y + (size - artHeight) / 2;
-  if (panelCrop && token !== 'why') {
-    if (q.level === 1 && artHeight > size - 8) {
+  if (panelCrop && (standardFrame || token !== 'why')) {
+    if ((standardFrame || q.level === 1) && artHeight > size - 8) {
       const fittedWidth = (size - 8) * scene.width / scene.height;
       ctx.drawImage(scene, x + (size - fittedWidth) / 2, y + 4, fittedWidth, size - 8);
     } else {
@@ -398,6 +411,16 @@ async function main() {
     if (!referenceScenes.has(key)) referenceScenes.set(key, base);
   }
   const layoutsByQuestion = pending.map(q => {
+    const standard = standardPanel(q);
+    if (standard) {
+      const [file, panelCrop] = standard;
+      return { q, base: q, file, panelCrop, standardFrame: true };
+    }
+    const cell = newSceneIndex(q);
+    if (cell >= 0) {
+      return { q, base: q, standardFrame: true, file: 'assets/character-materials/original-scenes/location-and-giving.webp',
+        panelCrop: [cell % 4 * 512, Math.floor(cell / 4) * 512, 512, 512] };
+    }
     if (foundationPanels[q.id]) {
       const [file, panelCrop] = foundationPanels[q.id];
       return { q, base: q, file, panelCrop };
@@ -431,7 +454,8 @@ async function main() {
     if (['who', 'what', 'where'].includes(token) && !layout) throw Error('Missing visual focus for ' + q.id);
     // Every tense of a masked scene refers to the same image the coordinates were drawn against.
     const sourceBase = referenceScenes.get(token + ':' + base.contrastFamily) ?? base;
-    const file = manifest[sourceBase.id]?.file;
+    const sourceArt = manifest[sourceBase.id];
+    const file = sourceArt?.originalFile || sourceArt?.file;
     if (!file) throw Error('Missing source art for ' + q.id);
     return { q, base, sourceBase, file, layout };
   });

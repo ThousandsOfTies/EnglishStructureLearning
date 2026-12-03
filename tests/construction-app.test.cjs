@@ -12,15 +12,45 @@ test('all curriculum exercises can be completed by moving cards into their inten
   for (const q of data.examples) {
     const cards = app.cardsFor(q);
     assert.equal(new Set(cards.map(card => card.text)).size, cards.length, q.id);
+    const pool = app.cardPoolIndices(q);
+    assert.deepEqual([...pool].sort((a, b) => a - b), cards.map((_, i) => i), q.id);
     assert.equal(app.isCorrect(q, []), false, q.id);
     let placements = [];
-    for (const i of app.shuffledIndices(q)) {
+    for (const i of pool) {
       assert.ok(cards[i].text, q.id);
       placements = app.place(q, placements, i, app.expectedTarget(q, i));
     }
     assert.ok(app.isCorrect(q, placements), q.id);
     const spoken = cards.map(card => card.en).filter(Boolean);
     assert.equal(spoken.join(' ') + (q.question ? '?' : '.'), q.en, q.id);
+  }
+});
+
+test('Japanese cards follow the wording of each prompt across the four levels', () => {
+  for (const [id, expected] of [
+    ['intro-like-i', '私 いちご 好き する'],
+    ['intro-school-by-bus', 'あなた バスで 学校 行く する'],
+    ['intro-put', '私 コップ 机の上に 置く する'],
+    ['build-put-2', '私 机の上に コップ 置く する'],
+    ['build-play-1', 'あなた 放課後に 公園で 友だちと サッカー 遊ぶ する'],
+    ['tense-flowers-experience', '私 花 水やりした もっている'],
+    ['level2-can-cook-2', '彼 台所で お父さんと スープ 作る 〜できる（可能だと言える）'],
+    ['level2-09', '私たち 家で ときどき 彼女 花 あげる する'],
+    ['level2-10', '私 いつも うれしい である 〜できない（可能だとは言えない）'],
+    ['level3-01', 'あなた いちご 好き する かどうか'],
+    ['level3-05', 'あなた 家で なに（何） 読む する'],
+    ['level3-06', '学校で だれ（誰） あなた シール くれる する'],
+    ['level3-who-do-like-2', 'パズル 好き する だれ（誰）'],
+    ['level3-42', 'あなた なに（何） くだもの 好き する'],
+    ['level3-58', 'どれ・どの 女の子 ピアノ ひく 〜できる（可能だと言える）'],
+    ['level3-61', '彼 昨日 なぜ（何故） 図書館 行く した'],
+    ['level3-66', '昨日 サッカーの試合 どう であった'],
+    ['level3-17', 'あなた 紙のぼうし どう 作る する'],
+    ['level3-68', '彼 どう 箱 開ける した'],
+    ['level3-79', 'ほら、いる・あるのは 昨日 木の下に 一匹の白い猫 であった'],
+  ]) {
+    const q = get(id), cards = app.cardsFor(q);
+    assert.deepEqual(app.cardPoolIndices(q).map(i => cards[i].text), expected.split(' '), q.ja);
   }
 });
 
@@ -470,9 +500,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
         assert.equal(app.choicesCorrect(q, { ...answer, [target]: distractor }), false, q.id);
       } else {
         const [role] = q.blocks[index];
-        if (q.level === 1 && q.unit === 'there' && role === 'be') {
-          assert.deepEqual(options, ['ある', 'いる']);
-        } else if (role === 'support' || role === '疑問の支え' || role === 'be') {
+        if (role === 'support' || role === '疑問の支え' || role === 'be') {
           const basic = ['する', 'した', 'である', 'であった'];
           assert.deepEqual(options, [...new Set([...basic, answer[target]])], q.id);
         } else {
@@ -703,17 +731,21 @@ test('level three picture choices keep likes distinct from wanting something', (
   }
 });
 
-test('level three statements put There first and be before the thing introduced', () => {
+test('existential statements introduce people or things after There and be', () => {
   const exercises = [
-    ['level3-18', ['There', 'is', 'a cat']],
-    ['level3-19', ['There', 'are', 'two birds', 'in the tree']],
+    ['level3-18', 'である', ['There', 'is', 'a cat']],
+    ['level3-19', 'である', ['There', 'are', 'two birds', 'in the tree']],
+    ['level3-77', 'である', ['There', 'is', 'a ball', 'on the grass']],
+    ['level3-78', 'である', ['There', 'are', 'three books', 'on the chair']],
+    ['level3-79', 'であった', ['There', 'was', 'a white cat', 'under a tree', 'yesterday']],
   ];
-  for (const [id, parts] of exercises) {
+  for (const [id, be, parts] of exercises) {
     const q = get(id);
     const cards = app.cardsFor(q);
     assert.equal(q.question, undefined, id);
     assert.deepEqual(cards.map(card => card.en), parts, id);
-    assert.deepEqual(cards.slice(0, 2).map(card => card.text), ['ほら', 'いる'], id);
+    assert.deepEqual(cards.slice(0, 2).map(card => card.text), ['ほら、いる・あるのは', be], id);
+    assert.ok(app.choicesFor(data, q, '0').includes(cards[0].text), id);
     const picks = Object.fromEntries(cards.map((card, index) => [String(index), card.text]));
     assert.ok(app.choicesCorrect(q, picks), id);
     assert.deepEqual(app.wrongCardTargets(q, ['2', '1', '0', ...Object.keys(picks).slice(3)]), ['0', '2'], id);
@@ -800,7 +832,10 @@ test('the position bar and lesson list follow the same filters across set bounda
   assert.deepEqual(app.coursePosition(mini, current), { lessons: mini.sets[1], setIndex: 1, index: 0 });
 
   const all = app.practiceCourse(data, { ...filters, courseView: 'all' });
-  assert.deepEqual(app.coursePosition(all, current), { lessons: visible, setIndex: 1, index: visible.indexOf(current) });
+  const themed = app.sceneExamples(visible, filters.sceneTheme);
+  assert.deepEqual(app.coursePosition(all, current), { lessons: themed, setIndex: 1, index: themed.indexOf(current) });
+  const unthemed = app.practiceCourse(data, { ...filters, sceneTheme: 'all', courseView: 'all' });
+  assert.deepEqual(app.coursePosition(unthemed, current), { lessons: visible, setIndex: unthemed.sets.findIndex(set => set.includes(current)), index: visible.indexOf(current) });
   const empty = app.practiceCourse(data, { ...filters, levels: [] });
   assert.deepEqual(app.coursePosition(empty, current), { lessons: [], setIndex: 0, index: -1 });
 });
@@ -810,6 +845,9 @@ test('English review uses only spoken blocks and grades their sentence order', (
     const review = app.englishReview(q);
     const cards = app.cardsFor(review);
     assert.notEqual(q.id, review.id);
+    const pool = app.cardPoolIndices(review);
+    assert.deepEqual([...pool].sort((a, b) => a - b), cards.map((_, i) => i), q.id);
+    assert.notDeepEqual(pool, cards.map((_, i) => i), q.id);
     assert.ok(cards.every(card => card.en && card.en === card.text), q.id);
     assert.equal(cards.map(card => card.en).join(' ') + (q.question ? '?' : '.'), q.en, q.id);
     const correct = app.targetsFor(review);
@@ -906,7 +944,7 @@ test('the local-file page embeds the current curriculum and app source', () => {
       width = bytes.readUInt32BE(16);
       height = bytes.readUInt32BE(20);
     }
-    assert.ok(width >= 512 && height >= 512, id);
+    assert.deepEqual([width, height], [860, 644], id);
   }
 });
 
@@ -936,7 +974,7 @@ test('foundation begins with action and both complements, then changes viewpoint
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);
-  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 253);
+  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 257);
 });
 
 test('foundation pictures distinguish one or two listeners, a companion, a means, and a quantity', () => {
@@ -998,4 +1036,77 @@ test('beginners can distinguish soccer, watching a match, and playing the piano 
     assert.equal(options.length, 4, id);
     for (const word of ambiguous) assert.ok(!options.includes(word), id + ' ' + word);
   }
+});
+
+test('standard and extended Level 2 courses and missed exercises share stable IDs', () => {
+  const filters = {levels:[2], group:'all', search:'', sceneTheme:'all', courseView:'all', extraLevel2:false};
+  const course = options => app.practiceCourse(data, {...filters, ...options}).eligible;
+  assert.equal(course({}).length, 384);
+  assert.equal(course({extraLevel2:true}).length, 1202);
+  const extra = course({extraLevel2:true}).find(q=>q.variant===2);
+  assert.deepEqual(course({mistakesOnly:true, mistakes:[extra.id]}), [extra]);
+  assert.deepEqual(course({mistakesOnly:true, mistakes:[]}), []);
+});
+
+test('every listening prompt has four distinct pictures and spoken choices', () => {
+  const {images} = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/construction-illustrations.json')));
+  const keys = new Map(data.examples.map(q => {
+    const {file, questionMark, speakerPose, speakerPlacement, detail, subjectPointer, perfectTrail, frequencyPattern} = images[q.id];
+    return [q.id, JSON.stringify([file, questionMark, speakerPose, speakerPlacement, detail, subjectPointer, perfectTrail,
+      frequencyPattern, q.question?.token === 'when' ? 'when' : q.slots?.time.en ?? q.blocks.find(b => b[0] === '時')?.[1]])];
+  }));
+  const key = q => keys.get(q.id);
+  for (const q of data.examples) {
+    const choices = app.listeningChoices(q, data.examples, key);
+    assert.equal(new Set(choices.map(key)).size, 4, q.id);
+    assert.equal(new Set(choices.map(item => item.en.toLowerCase())).size, 4, q.id);
+    assert.ok(choices.includes(q));
+  }
+});
+
+test('reply mode offers one answer for each direct question, including perspective and tense', () => {
+  for (const q of data.examples.filter(q => q.question)) {
+    const options = app.replyChoices(q);
+    assert.equal(new Set(options).size, 4, q.id);
+    assert.ok(q.reply && options.includes(q.reply), q.id);
+    assert.equal(q.reply.startsWith('Yes,'), q.question.token === 'whether', q.id);
+    assert.ok(options.every(option => option.split(' ').length >= 3), q.id);
+  }
+  assert.ok(app.replyChoices(get('level3-15')).includes('You are happy because you got a present.'));
+  assert.equal(get('level3-03').reply, 'Yes, I am.');
+  assert.equal(get('level3-22').reply, 'Yes, I did.');
+  assert.equal(get('level3-60').reply, 'Because she wants to cut paper.');
+  assert.equal(get('level3-28').reply, 'I call Grandma on Sundays.');
+  const ui = fs.readFileSync(path.join(__dirname, '../src/construction-ui.js'), 'utf8');
+  assert.doesNotMatch(ui, /const prompt = listen \? '' : `<p lang="en" class="full-english">/);
+  for (const mode of ['listen','reply']) assert.equal(app.restore(data,{version:2, mode}).mode,mode);
+});
+
+test('the four toolbar modes keep the current exercise or open its related direct question', () => {
+  const start = get('intro-home');
+  for (const mode of ['cards', 'select', 'listen']) {
+    assert.deepEqual(app.modeDestination(data.examples, start, mode), {current:start.id, mode});
+  }
+  const moved = app.modeDestination(data.examples, start, 'reply');
+  assert.equal(moved.current, 'location-home-question');
+  assert.deepEqual(moved.levels, [4]);
+  assert.equal(moved.search, '');
+  assert.deepEqual(app.modeDestination(data.examples, get(moved.current), 'reply'), {current:moved.current, mode:'reply'});
+});
+
+test('location complements stay in the predicate, and the four flower exchanges can be heard together', () => {
+  for (const key of ['here','home','cat-there','ball-chair']) {
+    const base = get('intro-' + key), past = get('location-' + key + '-past');
+    assert.equal(base.slots.support.ja, 'である');
+    assert.equal(past.slots.support.ja, 'であった');
+    assert.deepEqual(base.slots.predicate, past.slots.predicate);
+    assert.equal(base.slots.place.en + past.slots.place.en, '');
+    const negative = get('location-' + key + '-negative'), question = get('location-' + key + '-question');
+    for (const q of [past, negative, question]) assert.equal(q.foundationId, base.id);
+    assert.equal(negative.blocks.at(-1)[1], base.slots.predicate.en);
+    assert.equal(question.blocks.at(-1)[1], base.slots.predicate.en);
+  }
+  const family = data.examples.filter(q => q.listeningFamily === 'give-flower');
+  assert.equal(family.length, 4);
+  for (const q of family) assert.deepEqual(new Set(app.listeningChoices(q, data.examples, item => item.id)), new Set(family));
 });

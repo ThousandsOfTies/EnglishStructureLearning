@@ -1,4 +1,4 @@
-# レベル3：助動詞・否定・頻度・176文
+# レベル3：助動詞・否定・頻度・180文
 
 日本語のカードを、できあがる英文の順に並べます。
 
@@ -1931,9 +1931,61 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜ではなかった | 準備万端 | 昨日 |
 | They | were not | ready | yesterday |
 
+### 148　場所を補語にする be の文
+
+私はここにいません。
+
+**I am not here.**
+
+元の文：I am here.
+
+| S | 否定 | 述語の残り |
+| --- | --- | --- |
+| 私 | 〜ではない | ここに |
+| I | am not | here |
+
+### 149　場所を補語にする be の文
+
+彼女は家にいません。
+
+**She is not at home.**
+
+元の文：She is at home.
+
+| S | 否定 | 述語の残り |
+| --- | --- | --- |
+| 彼女 | 〜ではない | 家に |
+| She | is not | at home |
+
+### 150　場所を補語にする be の文
+
+猫はそこにいません。
+
+**A cat is not there.**
+
+元の文：A cat is there.
+
+| S | 否定 | 述語の残り |
+| --- | --- | --- |
+| 猫 | 〜ではない | そこに |
+| A cat | is not | there |
+
+### 151　場所を補語にする be の文
+
+ボールはいすの上にありません。
+
+**The ball is not on the chair.**
+
+元の文：The ball is on the chair.
+
+| S | 否定 | 述語の残り |
+| --- | --- | --- |
+| ボール | 〜ではない | いすの上に |
+| The ball | is not | on the chair |
+
 ## 〜したことがない
 
-### 148　have not：したことがない
+### 152　have not：したことがない
 
 私はこれまでに自転車に乗ったことが一度もなく、今もその経験をもっていません。
 
@@ -1946,7 +1998,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 乗った | 自転車 |
 | I | have not | ridden | a bike |
 
-### 149　have not：したことがない
+### 153　have not：したことがない
 
 私はこれまでにポニーに乗ったことが一度もなく、今もその経験をもっていません。
 
@@ -1959,7 +2011,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 乗った | ポニー |
 | I | have not | ridden | a pony |
 
-### 150　have not：したことがない
+### 154　have not：したことがない
 
 私はこれまでにたこをあげたことが一度もなく、今もその経験をもっていません。
 
@@ -1972,7 +2024,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | あげた | たこ |
 | I | have not | flown | a kite |
 
-### 151　have not：したことがない
+### 155　have not：したことがない
 
 私はこれまでになわとびをしたことが一度もなく、今もその経験をもっていません。
 
@@ -1985,7 +2037,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 跳んだ | ロープ |
 | I | have not | jumped | rope |
 
-### 152　have not：したことがない
+### 156　have not：したことがない
 
 私はこれまでにバイオリンを弾いたことが一度もなく、今もその経験をもっていません。
 
@@ -1998,7 +2050,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 弾いた | バイオリン |
 | I | have not | played | the violin |
 
-### 153　have not：したことがない
+### 157　have not：したことがない
 
 私はこれまでにボールをけったことが一度もなく、今もその経験をもっていません。
 
@@ -2011,7 +2063,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | けった | ボール |
 | I | have not | kicked | a ball |
 
-### 154　have not：したことがない
+### 158　have not：したことがない
 
 私はこれまでにピアノを弾いたことが一度もなく、今もその経験をもっていません。
 
@@ -2024,7 +2076,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 弾いた | ピアノ |
 | I | have not | played | the piano |
 
-### 155　have not：したことがない
+### 159　have not：したことがない
 
 私は花にまだ水をやっておらず、今も水やりは済んでいません。
 
@@ -2037,7 +2089,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 水やりした | 花 |
 | I | have not | watered | the flowers |
 
-### 156　have not：したことがない
+### 160　have not：したことがない
 
 私はこれまでに絵を描いたことが一度もなく、今もその経験をもっていません。
 
@@ -2050,7 +2102,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 描いた | 絵 |
 | I | have not | painted | a picture |
 
-### 157　have not：したことがない
+### 161　have not：したことがない
 
 私はこれまでにのり巻きを作ったことが一度もなく、今もその経験をもっていません。
 
@@ -2065,7 +2117,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## いつも・よく・ときどき・たいてい
 
-### 158　often：よくする
+### 162　often：よくする
 
 私は放課後、家でよく動物の本を読みます。
 
@@ -2078,7 +2130,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | する | よく | 読む | 動物の本 | 家で | 放課後に |
 | I | （発音なし） | often | read | an animal book | at home | after school |
 
-### 159　always：いつもする
+### 163　always：いつもする
 
 彼女は朝、いつも自分のかばんを確かめます。
 
@@ -2091,7 +2143,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | する | いつも | 確かめる | 自分のかばん | 朝に |
 | She | （発音なし） | always | checks | her bag | in the morning |
 
-### 160　sometimes＋P1・P2：ときどきする
+### 164　sometimes＋P1・P2：ときどきする
 
 私たちは家で、ときどき彼女に花をあげます。
 
@@ -2104,7 +2156,7 @@ doesが付くと、drinksはdrinkになります。
 | 私たち | する | ときどき | あげる | 彼女 | 花 | 家で |
 | We | （発音なし） | sometimes | give | her | a flower | at home |
 
-### 161　can＋not＋always＋be：いつもできるとは限らない
+### 165　can＋not＋always＋be：いつもできるとは限らない
 
 私はいつもうれしい気持ちでいられるわけではありません。
 
@@ -2119,7 +2171,7 @@ doesが付くと、drinksはdrinkになります。
 
 can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜とは限らない」で、never「一度も〜ない」とは違います。
 
-### 162　often：よくする
+### 166　often：よくする
 
 私はよく日曜日に公園に行きます。
 
@@ -2132,7 +2184,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私 | する | よく | 行く | 公園 | 日曜日に |
 | I | （発音なし） | often | go to | the park | on Sundays |
 
-### 163　often：よくする
+### 167　often：よくする
 
 私たちはよく公園に来ます。
 
@@ -2145,7 +2197,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | よく | 来る | 公園 |
 | We | （発音なし） | often | come to | the park |
 
-### 164　sometimes：ときどきする
+### 168　sometimes：ときどきする
 
 彼はときどき週末に公園で赤いたこを飛ばします。
 
@@ -2158,7 +2210,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | 飛ばす | 赤いたこ | 公園で | 週末に |
 | He | （発音なし） | sometimes | flies | a red kite | in the park | on weekends |
 
-### 165　often：よくする
+### 169　often：よくする
 
 彼らはよくベンチで休みます。
 
@@ -2171,7 +2223,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | よく | 休む | ベンチで |
 | They | （発音なし） | often | rest | on a bench |
 
-### 166　usually：たいていする
+### 170　usually：たいていする
 
 彼らはたいてい授業中にテーブルで紙を切ります。
 
@@ -2184,7 +2236,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | たいてい | 切る | 紙 | テーブルで | 授業中に |
 | They | （発音なし） | usually | cut | paper | at the table | in class |
 
-### 167　sometimes：ときどきする
+### 171　sometimes：ときどきする
 
 彼はときどきお昼ごはんのときにコップにジュースをそそぎます。
 
@@ -2197,7 +2249,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | そそぐ | ジュース | コップに | お昼ごはんのときに |
 | He | （発音なし） | sometimes | pours | juice | into a cup | at lunchtime |
 
-### 168　always：いつもする
+### 172　always：いつもする
 
 それはいつも授業中に学校で英語の単語を書きます。
 
@@ -2210,7 +2262,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | それ | する | いつも | 書く | 英語の単語 | 学校で | 授業中に |
 | It | （発音なし） | always | writes | an English word | at school | in class |
 
-### 169　usually：たいていする
+### 173　usually：たいていする
 
 私たちはたいてい授業中に学校でうさぎをかきます。
 
@@ -2223,7 +2275,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | たいてい | かく | うさぎ | 学校で | 授業中に |
 | We | （発音なし） | usually | draw | a rabbit | at school | in class |
 
-### 170　always：いつもする
+### 174　always：いつもする
 
 彼はいつも放課後に部屋でおどります。
 
@@ -2236,7 +2288,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | いつも | おどる | 部屋で | 放課後に |
 | He | （発音なし） | always | dances | in his room | after school |
 
-### 171　always：いつもする
+### 175　always：いつもする
 
 彼女はいつも放課後に学校で黒板をそうじします。
 
@@ -2249,7 +2301,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | する | いつも | そうじする | 黒板 | 学校で | 放課後に |
 | She | （発音なし） | always | cleans | the board | at school | after school |
 
-### 172　be＋always：いつも〜である
+### 176　be＋always：いつも〜である
 
 彼女はいつも家でうれしいです。
 
@@ -2262,7 +2314,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | いつも | うれしい | 家で |
 | She | is | always | happy | at home |
 
-### 173　be＋often：よく〜である
+### 177　be＋often：よく〜である
 
 彼はよく学校でいそがしいです。
 
@@ -2275,7 +2327,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | である | よく | いそがしい | 学校で |
 | He | is | often | busy | at school |
 
-### 174　be＋always：いつも〜である
+### 178　be＋always：いつも〜である
 
 私たちはいつも図書館で静かです。
 
@@ -2288,7 +2340,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | である | いつも | 静か | 図書館で |
 | We | are | always | quiet | in the library |
 
-### 175　be＋sometimes：ときどき〜である
+### 179　be＋sometimes：ときどき〜である
 
 彼女はときどき眠いです。
 
@@ -2301,7 +2353,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | ときどき | 眠い |
 | She | is | sometimes | sleepy |
 
-### 176　be＋usually：たいてい〜である
+### 180　be＋usually：たいてい〜である
 
 彼らはたいてい準備万端です。
 
