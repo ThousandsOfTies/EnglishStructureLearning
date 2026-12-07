@@ -7,7 +7,7 @@
   {"key":"happy-you","model":"build-be-adjective-1","subject":"You","support":"are","ja":"あなたはうれしいです。"},
   {"key":"quiet-we","model":"build-be-adjective-3","ja":"私たちは静かです。"},
   {"key":"helper","model":"build-be-noun-4","ja":"私はクラスの当番です。"},
-  {"model":"build-be-noun-1","group":"be-location","key":"here","subject":"I","support":"am","predicate":"here","predicateJa":"ここに","ja":"私はここにいます。"},
+  {"model":"build-be-noun-1","group":"be-location","key":"here","subject":"I","support":"am","predicate":"here","predicateJa":"ここにいる","ja":"私はここにいます。"},
   {"model":"build-be-noun-1","group":"be-location","key":"home","subject":"She","support":"is","predicate":"at home","predicateJa":"家に","ja":"彼女は家にいます。"},
   {"model":"build-be-noun-1","group":"be-location","key":"cat-there","subject":["A cat","猫"],"support":"is","predicate":"there","predicateJa":"そこに","ja":"猫はそこにいます。"},
   {"model":"build-be-noun-1","group":"be-location","key":"ball-chair","subject":["The ball","ボール"],"support":"is","predicate":"on the chair","predicateJa":"いすの上に","ja":"ボールはいすの上にあります。"},

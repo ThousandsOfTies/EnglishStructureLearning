@@ -27,7 +27,8 @@ jobs:
       - name: Collect the app and its illustrations
         run: |
           mkdir -p _site/assets/tense
-          cp index.html _site/
+          cp index.html app.webmanifest sw.js _site/
+          cp -r assets/app-icons _site/assets/
           jq -r '(.images[], .details[]) | .file // empty' data/construction-illustrations.json |
             sort -u | xargs -d '\n' cp --parents -t _site --
           cp -r assets/tense/examples-10 _site/assets/tense/

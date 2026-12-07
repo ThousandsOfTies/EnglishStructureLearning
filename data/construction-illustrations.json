@@ -14568,19 +14568,22 @@
       "file": "assets/construction/standard/intro-here.webp",
       "clue": "",
       "alt": "私はここにいます。星の髪飾りの女の子が自分の立っている場所を指す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "intro-home": {
       "file": "assets/construction/standard/intro-home.webp",
       "clue": "",
       "alt": "彼女は家にいます。家の玄関の内側に紫の服の女の子がいる。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "intro-cat-there": {
       "file": "assets/construction/standard/intro-cat-there.webp",
       "clue": "",
       "alt": "猫はそこにいます。子どもが向こうの塀の猫を指さす。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "intro-ball-chair": {
       "file": "assets/construction/standard/intro-ball-chair.webp",
@@ -14592,37 +14595,43 @@
       "file": "assets/construction/standard/intro-flower-she-us.webp",
       "clue": "",
       "alt": "彼女は私たちに花をあげます。左の紫の女の子が、右の星の女の子と青い男の子に一輪の花を差し出す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "intro-flower-we-him": {
       "file": "assets/construction/standard/intro-flower-we-him.webp",
       "clue": "",
       "alt": "私たちは彼に花をあげます。左の星の女の子と紫の女の子が、右の青い男の子に一輪の花を差し出す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "intro-flower-he-us": {
       "file": "assets/construction/standard/intro-flower-he-us.webp",
       "clue": "",
       "alt": "彼は私たちに花をあげます。左の青い男の子が、右の星の女の子と紫の女の子に一輪の花を差し出す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-here-past": {
       "file": "assets/construction/standard/location-here-past.webp",
       "clue": "",
       "alt": "私は昨日ここにいました。星の髪飾りの女の子が自分の立っている場所を指す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-home-past": {
       "file": "assets/construction/standard/location-home-past.webp",
       "clue": "",
       "alt": "彼女は昨日家にいました。家の玄関の内側に紫の服の女の子がいる。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-cat-there-past": {
       "file": "assets/construction/standard/location-cat-there-past.webp",
       "clue": "",
       "alt": "猫は昨日そこにいました。子どもが向こうの塀の猫を指さす。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-ball-chair-past": {
       "file": "assets/construction/standard/location-ball-chair-past.webp",
@@ -14634,19 +14643,22 @@
       "file": "assets/construction/standard/location-here-negative.webp",
       "clue": "",
       "alt": "私はここにいません。星の髪飾りの女の子が自分の立っている場所を指す。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-home-negative": {
       "file": "assets/construction/standard/location-home-negative.webp",
       "clue": "",
       "alt": "彼女は家にいません。家の玄関の内側に紫の服の女の子がいる。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-cat-there-negative": {
       "file": "assets/construction/standard/location-cat-there-negative.webp",
       "clue": "",
       "alt": "猫はそこにいません。子どもが向こうの塀の猫を指さす。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-ball-chair-negative": {
       "file": "assets/construction/standard/location-ball-chair-negative.webp",
@@ -14662,7 +14674,8 @@
         26,
         64
       ],
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-home-question": {
       "file": "assets/construction/standard/location-home-question.webp",
@@ -14672,7 +14685,8 @@
         26,
         64
       ],
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-cat-there-question": {
       "file": "assets/construction/standard/location-cat-there-question.webp",
@@ -14682,7 +14696,8 @@
         26,
         64
       ],
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "source": "assets/character-materials/original-scenes/location-and-giving.webp",
+      "revision": "hands-2"
     },
     "location-ball-chair-question": {
       "file": "assets/construction/standard/location-ball-chair-question.webp",

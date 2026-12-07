@@ -8,6 +8,23 @@ const data = JSON.parse(fs.readFileSync(path.join(__dirname, '../data/constructi
 const get = id => data.examples.find(q => q.id === id);
 const basicSubjects = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
 
+test('reading voices omit localized iPad effects from the picker and playback', () => {
+  const voice = (name, voiceURI = name) => ({ name, voiceURI, lang: 'en-US' });
+  const effects = ['Albert', 'Bad News', 'Bahh', 'ベル', 'Boing', 'Bubbles', 'Cellos',
+    '震え', 'Good News', '道化', 'オルガン', 'スーパースター'].map(name => voice(name));
+  effects.push({ ...voice('別の表示名', 'com.apple.speech.synthesis.voice.Bells'), default: true });
+  const ordinary = ['Samantha', 'Fred', 'Junior', 'Kathy', 'Ralph'].map(name => voice(name));
+  const available = [...effects, ordinary[1], ordinary[0], ...ordinary.slice(2)];
+  const result = app.readingVoices(available, effects[0].voiceURI);
+  assert.deepEqual(new Set(result.voices), new Set(ordinary));
+  assert.equal(result.preferred, ordinary[0]);
+  assert.equal(app.readingVoices(available, 'Kathy').preferred, ordinary[3]);
+  assert.equal(app.readingVoices(effects, '').onlyNovelty, true);
+  assert.equal(app.readingVoices([], '').onlyNovelty, false);
+  const edge = { ...voice('Microsoft Ana Online (Natural)'), default: true };
+  assert.equal(app.readingVoices([edge, ...available], '').preferred, edge);
+});
+
 test('all curriculum exercises can be completed by moving cards into their intended targets', () => {
   for (const q of data.examples) {
     const cards = app.cardsFor(q);

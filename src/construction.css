@@ -55,15 +55,27 @@ footer{margin-top:22px;font-size:12px;color:var(--muted)}
 .scene-pending{padding:24px;border:1px dashed #b9c9d2;border-radius:15px;background:#f7f9fa;text-align:center}
 /* Keep practice and the lesson list independently scrollable. */
 .practice-pane{height:100%;min-width:0;overflow:auto;overscroll-behavior-y:contain;scrollbar-gutter:stable;padding-bottom:12px}
+@media (display-mode:standalone){
+  .wrap{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+  .sheet{border-radius:0}
+}
 .levels{margin:0;padding:0;border:0;min-width:0}
 .levels legend{padding:0;font-size:13px;font-weight:bold}
+.levels legend label{cursor:pointer}
 .level-choices{display:grid;gap:6px;margin-top:4px}
-.level-choices label{display:grid;grid-template-columns:16px minmax(0,1fr);justify-content:center;align-items:center;gap:10px;min-height:44px;margin:0;padding:5px 9px;cursor:pointer;border:1px solid #b9c9d2;border-radius:9px;background:#fff;line-height:1.35}
-.level-choices label:has(:checked){background:#e7f0f8;border-color:var(--blue)}
-.level-choices input{width:14px;height:14px;min-height:0;margin:0;padding:0;accent-color:var(--blue)}
-.lessons{display:flex;flex-direction:column;flex:1;gap:6px;min-height:56px;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-gutter:stable;padding:3px 5px 5px 3px}
+.levels legend label,.level-choices label,.mini-set-row{display:grid;grid-template-columns:16px minmax(0,1fr);align-items:center;gap:8px}
+.levels input,.mini-set-row input{width:16px;height:16px;min-height:0;margin:0;padding:0;accent-color:var(--blue);cursor:pointer}
+.level-choices label{cursor:pointer;line-height:1.35}
+.level-choices label>span{min-height:44px;padding:5px 9px;border:1px solid #b9c9d2;border-radius:9px;background:#fff}
+.level-choices input:checked+span{background:#e7f0f8;border-color:var(--blue)}
+.lesson-list-frame{position:relative;flex:1;min-height:56px;--lesson-thumb:#8596a0}
+.lesson-list-frame:has(.list-fits)::after{content:"";position:absolute;inset:0 0 0 auto;width:6px;border-radius:6px;background:var(--lesson-thumb);pointer-events:none}
+@media(forced-colors:active){.lesson-list-frame:has(.list-fits)::after{background:GrayText}}
+.lessons{position:absolute;inset:0;display:flex;flex-direction:column;gap:6px;overflow-y:auto;overflow-x:hidden;overscroll-behavior-y:contain;scrollbar-gutter:stable;scrollbar-width:thin;scrollbar-color:var(--lesson-thumb) var(--paper);padding:3px 8px 5px 3px}
 .lessons button{flex-shrink:0;width:100%;padding:9px 11px;text-align:left;font-size:13px;overflow-wrap:anywhere}
 .slots{display:flex;flex-wrap:nowrap;width:100%;min-width:0;gap:clamp(3px,1vw,12px);padding:5px 0;align-items:stretch}
+/* The group receives focus for page navigation before Tab enters the first choice. */
+#slots:focus{outline:none}
 .slots>.slot{flex:1 1 0;min-width:0;padding:clamp(3px,1vw,12px);overflow-wrap:anywhere}
 
 .pool-cards{display:flex;flex-wrap:wrap;gap:6px;align-items:center;min-height:44px}
@@ -134,10 +146,9 @@ footer{margin-top:22px;font-size:12px;color:var(--muted)}
 .practice-toolbar #openGuide{grid-column:4}
 .practice-toolbar .mode-switcher button{height:var(--mode-height)}
 .example-position{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:var(--muted);font-size:12px;font-variant-numeric:tabular-nums;line-height:1;white-space:nowrap}
-.example-position progress{appearance:none;flex:1;min-width:0;height:6px;border:0;border-radius:999px;overflow:hidden;background:#e8eef2}
-.example-position progress::-webkit-progress-bar{background:#e8eef2}
-.example-position progress::-webkit-progress-value{background:#7fb2d3;border-radius:999px;transition:width .2s ease}
-.example-position progress::-moz-progress-bar{background:#7fb2d3;border-radius:999px}
+.example-position input{flex:1;min-width:0;min-height:24px;margin:0;padding:0;border:0;background:transparent;accent-color:var(--blue);cursor:pointer}
+.example-position input:disabled{cursor:default}
+.example-position span{min-width:8em;text-align:right}
 @media(min-width:541px) and (max-width:680px){
   .practice-toolbar{--mode-height:max(44px,2.875rem);column-gap:4px}
   .practice-toolbar .mode-switcher{gap:4px}
@@ -162,7 +173,7 @@ footer{margin-top:22px;font-size:12px;color:var(--muted)}
 to{transform:translateX(0)}}
 @media(prefers-reduced-motion:reduce){.lesson-drawer[open]{animation:none}}
 .drawer-content{display:flex;flex-direction:column;height:100%;overflow:auto;padding:12px 14px}
-.drawer-content>:not(.lessons){flex:none}
+.drawer-content>:not(.lesson-list-frame){flex:none}
 .drawer-heading{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
 .drawer-heading h2{margin:0;font-size:18px}
 .drawer-close{width:44px;padding:0;font-size:24px;line-height:1}
@@ -246,9 +257,6 @@ to{transform:translateX(0)}}
 }
 .course-filters{display:grid;gap:4px;margin:10px 0 0;padding:0;border:0;min-width:0}
 .course-filters label{font-size:13px;font-weight:600}
-.course-filters progress{display:block;width:100%;height:8px;margin:0 0 5px;accent-color:#34735e}
-.mini-set-row{display:grid;grid-template-columns:auto minmax(0,1fr);align-items:center;gap:8px}
-.mini-set-row input{width:16px;height:16px;min-height:0;margin:0;padding:0;accent-color:var(--blue);cursor:pointer}
 .course-filters select{height:44px;text-overflow:ellipsis}
 .course-filters select:disabled{background:#eceeef;color:#687581;opacity:1}
 .result-actions button,.review-indicator{padding:6px 10px;font-size:14px}

@@ -3,6 +3,11 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>ことばのならべかた｜自分で英文をつくろう</title>
+<meta name="theme-color" content="#f6f4ee">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="ことばのならべかた">
+<link rel="manifest" href="./app.webmanifest">
+<link rel="apple-touch-icon" href="./assets/app-icons/apple-touch-icon.png">
 <style>
 __CONSTRUCTION_CSS__
 </style>
@@ -11,14 +16,14 @@ __CONSTRUCTION_CSS__
 <dialog id="lessonDrawer" class="lesson-drawer" aria-labelledby="drawerTitle">
 <div class="drawer-content">
 <div class="drawer-heading"><h2 id="drawerTitle">例文をえらぶ</h2><button id="closeMenu" class="drawer-close" type="button" aria-label="例文メニューを閉じる" autofocus>×</button></div>
-<fieldset id="levels" class="levels"><legend>レベル</legend><div id="levelChoices" class="level-choices"></div></fieldset>
+<fieldset id="levels" class="levels"><legend><label><input id="allLevels" type="checkbox" aria-label="すべてのレベル" aria-controls="levelChoices">レベル</label></legend><div id="levelChoices" class="level-choices"></div></fieldset>
 <fieldset class="course-filters" aria-label="場面とミニセットの設定">
 <label for="courseTheme">場面のテーマ</label><select id="courseTheme"></select>
-<progress id="themeProgress" aria-label="選んだ場面の達成度"></progress>
 <div class="mini-set-row"><input type="checkbox" id="miniView" aria-label="ミニセット" aria-controls="courseSet lessons" checked><select id="courseSet" aria-label="練習するミニセット"></select></div>
 </fieldset>
 <label class="check-option"><input type="checkbox" id="mistakesOnly"> まちがえた問題</label>
-<nav class="lessons wide" id="lessons" aria-label="例文一覧"></nav>
+<button id="installApp" type="button" hidden>アプリをインストール</button>
+<div class="lesson-list-frame"><nav class="lessons wide" id="lessons" aria-label="例文一覧"></nav></div>
 </div>
 </dialog>
 <dialog id="levelGuide" class="level-guide" aria-labelledby="guideTitle" aria-describedby="guideSummary">
@@ -42,7 +47,7 @@ __CONSTRUCTION_CSS__
 <button id="reset">初めに戻す</button>
 <button id="openGuide" class="menu-button" type="button" aria-label="このレベルの説明を開く" aria-controls="levelGuide" aria-haspopup="dialog" aria-expanded="false">？</button>
 </div>
-<div class="example-position" id="positionRow"><progress id="examplePosition" aria-label="残りの問題数" max="1" value="0"></progress><span id="examplePositionText" aria-hidden="true"></span></div>
+<div class="example-position" id="positionRow"><input type="range" id="examplePosition" aria-label="問題を移動" min="1" max="1" value="1" disabled><span id="examplePositionText" aria-hidden="true"></span></div>
 <p id="emptyPractice" class="muted" hidden>左上のメニューから、練習する例文をえらんでね。</p>
 <div id="exercise">
 <div class="scene-navigation" id="sceneNavigation" role="group" aria-label="場面を切り替える">
@@ -54,7 +59,7 @@ __CONSTRUCTION_CSS__
 </div>
 <div id="pool" class="pool" data-drop="" role="group" aria-label="まだ置いていないカード・ここに戻せます"></div>
 <div class="slot-stack">
-<div id="slots" class="slots" role="group" aria-label="英文を組み立てる欄"></div>
+<div id="slots" class="slots" role="group" aria-label="英文を組み立てる欄" tabindex="-1"></div>
 </div>
 <button id="check" class="check-answer" type="button"><span aria-hidden="true">✅</span> チェックする</button>
 <div id="feedback" role="status" aria-live="polite"></div><div id="result"></div>
@@ -62,4 +67,35 @@ __CONSTRUCTION_CSS__
 </main><footer>オリジナル教材・試作版。進み具合はこのブラウザーに保存されます。<span id="storageStatus"></span></footer></div></div>
 <script id="curriculum" type="application/json">__CONSTRUCTION_DATA__</script><script id="illustrations" type="application/json">__ILLUSTRATION_DATA__</script><script>
 __CONSTRUCTION_SCRIPT__
+if ('serviceWorker' in navigator && window.isSecureContext && /^https?:$/.test(location.protocol)) {
+  if (!navigator.serviceWorker.controller) {
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      // The first screen's illustrations may have loaded before the worker took control.
+      const pictures = new Set([...document.images].map(image => image.currentSrc || image.src));
+      for (const url of pictures) {
+        if (url.startsWith(new URL('assets/', document.baseURI).href)) fetch(url).catch(() => {});
+      }
+    }, {once: true});
+  }
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(error => console.warn('Service worker:', error));
+  });
+  const installButton = document.getElementById('installApp');
+  let installPrompt;
+  window.addEventListener('beforeinstallprompt', event => {
+    event.preventDefault();
+    installPrompt = event;
+    installButton.hidden = matchMedia('(display-mode: standalone)').matches;
+  });
+  installButton.addEventListener('click', async () => {
+    const event = installPrompt;
+    installPrompt = null;
+    installButton.hidden = true;
+    if (event) await event.prompt();
+  });
+  window.addEventListener('appinstalled', () => {
+    installPrompt = null;
+    installButton.hidden = true;
+  });
+}
 </script></body></html>

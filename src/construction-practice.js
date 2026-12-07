@@ -8,6 +8,24 @@ const Construction = (() => {
   const predicateSupportRoles = ['support', '助動詞', '助動詞＋否定', '否定', 'be', '疑問の支え'];
   const predicateRoles = new Set([...predicateSupportRoles, 'predicate', '述語', '述語の残り']);
   function isSupportRole(role) { return role === '頻度' || predicateSupportRoles.includes(role); }
+  // Web Speech exposes localized names and identifiers, but no novelty-voice flag.
+  const noveltyVoices = new Set([
+    'albert', 'badnews', 'bahh', 'bells', 'boing', 'bubbles', 'cellos', 'deranged',
+    'goodnews', 'hysterical', 'jester', 'organ', 'pipeorgan', 'superstar', 'trinoids',
+    'whisper', 'wobble', 'zarvox', 'siren', 'ベル', '震え', '道化', 'オルガン', 'スーパースター', 'サイレン',
+  ]);
+  function readingVoices(available, savedURI) {
+    const english = available.filter(v => /^en[-_]us$/i.test(v.lang));
+    const voices = english.filter(({ name, voiceURI }) => {
+      if (/^(Microsoft|Google)\s/i.test(name)) return true;
+      const keys = [name.replace(/^Apple\s+/i, '').replace(/\s*\([^)]*\)/g, ''),
+        voiceURI.split(/[.:/]/).pop().replace(/-(compact|enhanced|premium)$/i, '')];
+      return !keys.some(key => noveltyVoices.has(key.toLowerCase().replace(/[\s_-]/g, '')));
+    });
+    const preferred = voices.find(v => v.voiceURI === savedURI) || voices.find(v => v.default)
+      || voices.find(v => /^(Apple\s+)?Samantha\b/i.test(v.name)) || voices[0];
+    return { voices, preferred, onlyNovelty: english.length > 0 && voices.length === 0 };
+  }
   // A question moves the first support in front of the subject. Its seat stays right
   // after the subject, and いつも or a second support stay with that seat.
   function seatAfter(roles) {
@@ -791,6 +809,6 @@ const Construction = (() => {
     if (indices.length > 1 && indices.every((value, i) => value === i)) indices.push(indices.shift());
     return indices;
   }
-  return { roles, modeDestination, listeningChoices, replyChoices, cardsFor, cardPoolIndices, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, migrateProgress, restore, shuffledIndices, navigationIndex };
+  return { roles, readingVoices, modeDestination, listeningChoices, replyChoices, cardsFor, cardPoolIndices, targetsFor, targetRole, isSupportRole, seatAfter, expectedTarget, wrongCardTargets, isCorrect, choicesFor, choiceLabel, choicesCorrect, choiceMatches, enabledTargets, place, visibleExamples, sceneExamples, practiceSets, practiceCourse, coursePosition, englishReview, migrateProgress, restore, shuffledIndices, navigationIndex };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = Construction;

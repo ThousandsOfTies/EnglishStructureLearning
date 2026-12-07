@@ -257,11 +257,13 @@
   const sceneThemes = [{ id: 'all', label: 'すべての場面' }, ...DATA.themes];
   const examplesById = new Map(DATA.examples.map(q => [q.id, q]));
   const completed = new Set(restored.completed);
+  const extraLevel2 = saved?.extraLevel2 ?? (examplesById.get(restored.current)?.level === 2 && examplesById.get(restored.current)?.variant > 1);
   const state = {
     current: restored.current, seenGuides: restored.seenGuides,
     levels: hasSavedLevels ? DATA.levels.map(level => level.id).filter(id => saved.levels.includes(id)) : [1],
     group: 'all', search: '',
-    extraLevel2: saved?.extraLevel2 ?? (examplesById.get(restored.current)?.level === 2 && examplesById.get(restored.current)?.variant > 1),
+    extraLevel2,
+    standardLevel2: saved?.standardLevel2 ?? !extraLevel2,
     mistakesOnly: saved?.mistakesOnly === true,
     mistakes: Array.isArray(saved?.mistakes) ? [...new Set(saved.mistakes.filter(id => examplesById.has(id)))] : [],
     mode: hasSavedLevels ? restored.mode : 'select',
@@ -280,7 +282,7 @@
   let feedbackAudio, feedbackSoundEnd = 0;
   function openTensePictures() {
     const first = DATA.examples.find(q => q.group === 'tense-pictures');
-    Object.assign(state, { levels: [first.level], group: first.group, mode: 'select', extraLevel2: true, mistakesOnly: false, courseView: 'all', sceneTheme: 'all' });
+    Object.assign(state, { levels: [first.level], group: first.group, mode: 'select', standardLevel2: false, extraLevel2: true, mistakesOnly: false, courseView: 'all', sceneTheme: 'all' });
     applyFilters(first.id);
   }
   try {
@@ -325,9 +327,12 @@
     if (status) status.textContent = text;
   }
   let highlightTimers = [];
-  function clearHighlight() {
+  function cancelHighlightTimers() {
     highlightTimers.forEach(clearTimeout);
     highlightTimers = [];
+  }
+  function clearHighlight() {
+    cancelHighlightTimers();
     document.querySelector('.answer-part.speaking')?.classList.remove('speaking');
   }
   function stopSpeech() {
@@ -403,13 +408,22 @@
     stopSpeech(); state.current = id; review = null; selected = null; answerResult = null;
     save(); render();
     $('practicePane').scrollTop = 0;
+    if (usingLists() && !document.querySelector('dialog[open]')) {
+      $('slots').focus({ preventScroll: true });
+    }
   }
   function synchronizeFilters() {
-    for (const checkbox of $('levelChoices').querySelectorAll('input')) {
-      if (checkbox.value === '2') checkbox.checked = state.levels.includes(2) && !state.extraLevel2;
+    const choices = $('levelChoices').querySelectorAll('input');
+    let checkedCount = 0;
+    for (const checkbox of choices) {
+      if (checkbox.value === '2') checkbox.checked = state.levels.includes(2) && state.standardLevel2;
       else if (checkbox.value === '2-extra') checkbox.checked = state.levels.includes(2) && Boolean(state.extraLevel2);
       else checkbox.checked = state.levels.includes(Number(checkbox.value));
+      if (checkbox.checked) checkedCount++;
     }
+    const allLevels = $('allLevels');
+    allLevels.checked = checkedCount === choices.length;
+    allLevels.indeterminate = checkedCount > 0 && checkedCount < choices.length;
   }
   function navigation() {
     return Construction.coursePosition(course, getQ());
@@ -431,25 +445,31 @@
     $('courseTheme').value = state.sceneTheme;
     const hasMatches = matching.length > 0;
     $('courseSet').disabled = !mini || !hasMatches;
-    const total = completionCount(matching);
-    $('themeProgress').max = Math.max(1, matching.length);
-    $('themeProgress').value = total;
-    $('themeProgress').textContent = `${total} / ${matching.length}問`;
-    $('themeProgress').setAttribute('aria-valuetext', `${matching.length}問中${total}問クリア`);
     const setName = i => 'ミニセット' + (i + 1).toLocaleString('ja-JP-u-nu-fullwide');
     const options = sets.map((set, i) => new Option(`${setName(i)}（${completionCount(set)}/${set.length}問）`, i));
     $('courseSet').replaceChildren(...(hasMatches ? options : [new Option('該当するミニセットなし')]));
     if (hasMatches) $('courseSet').value = setIndex;
-    const position = index + 1;
-    const remaining = Math.max(0, lessons.length - position);
     const bar = $('examplePosition');
     bar.max = Math.max(1, lessons.length);
-    bar.value = position;
+    bar.value = Math.max(1, index + 1);
+    bar.disabled = lessons.length < 2;
+    showPosition(index + 1, lessons.length);
+  }
+  function showPosition(position, total) {
+    const bar = $('examplePosition');
+    const remaining = total - position;
     $('examplePositionText').textContent = position ? `残り ${remaining} 問` : '';
-    const description = position ? `${lessons.length}問中${position}問目（残り${remaining}問）` : '表示する例文はありません';
+    const description = position ? `${total}問中${position}問目（残り${remaining}問）` : '表示する例文はありません';
     bar.setAttribute('aria-valuetext', description);
     bar.title = description;
   }
+  $('examplePosition').addEventListener('input', ({ target }) => {
+    showPosition(target.valueAsNumber, Number(target.max));
+  });
+  $('examplePosition').addEventListener('change', ({ target }) => {
+    const lesson = navigation().lessons[target.valueAsNumber - 1];
+    if (lesson && lesson.id !== state.current) choose(lesson.id);
+  });
   function nextAfterAnswer() {
     if (state.mistakesOnly && answerResult) {
       const next = Construction.practiceCourse(DATA, state).eligible.find(item => item.id !== state.current);
@@ -465,6 +485,10 @@
     if (nextSet) return { id: (firstUnfinished(nextSet) || nextSet[0]).id, label: '次のセットへ →' };
     return { label: '次の場面へ →' };
   }
+  function updateLessonScrollbar() {
+    const list = $('lessons');
+    list.classList.toggle('list-fits', list.clientHeight > 0 && list.scrollHeight <= list.clientHeight);
+  }
   function renderNav({ lessons, index }) {
     const emptyMessage = state.levels.length ? 'この組み合わせの問題はありません。ほかの場面かレベルをえらんでね。' : 'レベルをえらぶと、例文が表示されます。';
     $('lessons').innerHTML = lessons.length ? lessons.map((q, i) => {
@@ -473,6 +497,7 @@
       const reviewMark = q.needsReview ? ' <span class="muted">［要見直し］</span>' : '';
       return `${heading}<button data-lesson="${esc(q.id)}" aria-current="${state.current === q.id}">${completed.has(q.id) ? '✓ ' : ''}${esc(q.ja)}${reviewMark}</button>`;
     }).join('') : `<p class="muted">${emptyMessage}</p>`;
+    updateLessonScrollbar();
     $('previous').disabled = index <= 0; $('next').disabled = index < 0 || index >= lessons.length - 1;
   }
   function poolCardHTML(card, i) {
@@ -891,17 +916,9 @@
     save();
     render();
   }
-  function changeFilters(event) {
-    if (event?.target?.checked) {
-      if (event.target.value === '2') {
-        const extra = $('levelChoices').querySelector('input[value="2-extra"]');
-        if (extra) extra.checked = false;
-      } else if (event.target.value === '2-extra') {
-        const standard = $('levelChoices').querySelector('input[value="2"]');
-        if (standard) standard.checked = false;
-      }
-    }
+  function changeFilters() {
     const checked = [...$('levelChoices').querySelectorAll('input:checked')].map(input => input.value);
+    state.standardLevel2 = checked.includes('2');
     state.extraLevel2 = checked.includes('2-extra');
     state.levels = [...new Set(checked.map(value => value === '2-extra' ? 2 : Number(value)))];
     state.group = 'all';
@@ -921,7 +938,14 @@
         <span class="level-choice-summary" id="levelSummary-${esc(level.key)}">${esc(level.summary)}</span>
       </span>
     </label>`).join('');
-  $('levels').addEventListener('change', changeFilters);
+  $('levels').addEventListener('change', event => {
+    if (event.target === $('allLevels')) {
+      for (const checkbox of $('levelChoices').querySelectorAll('input')) {
+        checkbox.checked = event.target.checked;
+      }
+    }
+    changeFilters();
+  });
   $('mistakesOnly').addEventListener('change', event => {
     state.mistakesOnly = event.target.checked;
     applyFilters();
@@ -939,6 +963,7 @@
     if (set) choose((firstUnfinished(set) || set[0]).id);
   });
   const lessonDrawer = $('lessonDrawer');
+  new ResizeObserver(updateLessonScrollbar).observe($('lessons'));
   const levelGuide = $('levelGuide');
   let guideLevel = null, guideForFirstVisit = false;
   function maybeOpenLevelGuide() {
@@ -1013,7 +1038,9 @@
   levelGuide.addEventListener('close', () => {
     if (levelGuide.open) return;
     $('openGuide').setAttribute('aria-expanded', 'false');
-    const target = guideForFirstVisit ? $('slots').querySelector('.slot:enabled') : $('openGuide');
+    const target = guideForFirstVisit
+      ? (usingLists() ? $('slots') : $('slots').querySelector('.slot:enabled'))
+      : $('openGuide');
     target?.focus({ preventScroll: true });
   });
   let menuOpenedByPointer = false;
@@ -1210,7 +1237,7 @@
       case 'resultNext':
         if (state.mistakesOnly) applyFilters(button.dataset.nextLesson);
         else choose(button.dataset.nextLesson);
-        if (!levelGuide.open) $('slots').querySelector('.slot:enabled')?.focus({ preventScroll: true });
+        if (!usingLists() && !levelGuide.open) $('slots').querySelector('.slot:enabled')?.focus({ preventScroll: true });
         break;
       case 'speakNormal': case 'speakSlow': {
         speechSpeed = button.dataset.speed;
@@ -1221,10 +1248,7 @@
     }
   });
   function englishVoices() {
-    return hasSpeech ? speechSynthesis.getVoices().filter(voice => /^en[-_]us$/i.test(voice.lang)) : [];
-  }
-  function preferredVoice(voices) {
-    return voices.find(voice => voice.voiceURI === savedVoice) || voices.find(voice => voice.default) || voices[0];
+    return Construction.readingVoices(hasSpeech ? speechSynthesis.getVoices() : [], savedVoice);
   }
   function voiceName(name) {
     return name.split(/\s+[-–—]\s+/)[0]
@@ -1237,14 +1261,13 @@
   function populateVoices() {
     const picker = $('voice');
     if (!picker) return;
-    const voices = englishVoices();
-    const preferred = preferredVoice(voices);
+    const { voices, preferred, onlyNovelty } = englishVoices();
     const options = new Map();
     for (const voice of voices) {
       const label = voiceName(voice.name);
       if (!options.has(label) || voice === preferred) options.set(label, voice.voiceURI);
     }
-    picker.replaceChildren(...(options.size ? [...options].map(([label, uri]) => new Option(label, uri)) : [new Option('自動', '')]));
+    picker.replaceChildren(...(options.size ? [...options].map(([label, uri]) => new Option(label, uri)) : [new Option(onlyNovelty ? '通常の米国英語音声なし' : '自動', '')]));
     picker.disabled = !preferred;
     if (preferred) picker.value = preferred.voiceURI;
   }
@@ -1266,7 +1289,13 @@
   });
   function speak(text, exerciseRate) {
     if ((!answerResult && !fourMode()) || !hasSpeech || !text) return;
-    stopSpeech(); const run = speechRun, voice = preferredVoice(englishVoices());
+    stopSpeech();
+    const run = speechRun;
+    const { preferred: voice, onlyNovelty } = englishVoices();
+    if (onlyNovelty) {
+      setSpeechStatus('端末で米国英語の通常の読み上げ音声を追加してください。');
+      return;
+    }
     const utterance = new SpeechSynthesisUtterance(text); // Never derive speech from the internal question marker.
     if (voice) utterance.voice = voice;
     utterance.lang = 'en-US'; utterance.rate = speechRates[exerciseRate || speechSpeed];
@@ -1278,25 +1307,43 @@
       offset += part.querySelector('[lang="en"]').textContent.length + 1;
       return start;
     });
+    let highlighted = -1;
     const mark = i => {
-      if (run === speechRun) parts.forEach((part, j) => part.classList.toggle('speaking', i === j));
+      if (run !== speechRun || i <= highlighted || !parts[i]) return;
+      parts[highlighted]?.classList.remove('speaking');
+      parts[i].classList.add('speaking');
+      highlighted = i;
     };
     let measured = false;
     utterance.onstart = () => {
       if (run !== speechRun) return;
       report('読み上げ中…');
-      if (!measured) highlightTimers = starts.map((start, i) => setTimeout(() => mark(i), start * 66 / utterance.rate));
+      mark(0);
+      if (!measured && !highlightTimers.length) {
+        // Allow time for the voice to deliver its first word boundaries.
+        highlightTimers = starts.slice(1).map((start, i) => setTimeout(() => {
+          if (!measured) mark(i + 1);
+        }, 300 + start * 66 / utterance.rate));
+      }
     };
     utterance.onboundary = event => {
-      if (run !== speechRun || event.name !== 'word') return;
-      measured = true;
-      clearHighlight();
+      if (run !== speechRun || event.name !== 'word' || !Number.isInteger(event.charIndex) ||
+          event.charIndex < 0 || event.charIndex >= text.length) return;
+      if (!measured && event.charIndex > 0) {
+        measured = true;
+        cancelHighlightTimers();
+      }
       mark(starts.findLastIndex(start => start <= event.charIndex));
     };
-    const finish = message => { if (run === speechRun) { clearHighlight(); report(message); } };
+    const finish = message => {
+      if (run !== speechRun) return;
+      clearHighlight();
+      report(message);
+      speechRun++;
+    };
     utterance.onend = () => finish('');
     utterance.onerror = event => finish(['canceled', 'interrupted'].includes(event.error) ? '' : '音声エラー');
-    try { speechSynthesis.speak(utterance); } catch { report('音声エラー'); }
+    try { speechSynthesis.speak(utterance); } catch { finish('音声エラー'); }
   }
   if (hasSpeech) speechSynthesis.addEventListener('voiceschanged', populateVoices);
   if (location.hash === '#tense-pictures') openTensePictures();
