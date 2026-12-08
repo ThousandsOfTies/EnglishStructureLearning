@@ -73,7 +73,14 @@ const ongoingPanels = {
 };
 // The approved What illustrations already mark the unknown object without hiding the action.
 const readingPanel = ['assets/construction/level3-what-do-read-3-open-book.webp', [661, 38, 641, 642]];
+const groundQuestionSheet = 'assets/character-materials/original-scenes/where-ground-questions.webp';
 const reviewedPanels = {
+  'level3-07': [groundQuestionSheet, [2, 2, 508, 508]],
+  'level3-25': [groundQuestionSheet, [514, 2, 508, 508]],
+  'level3-40': [groundQuestionSheet, [1026, 2, 508, 508]],
+  'level3-where-ing-ride-3-ongoing': [groundQuestionSheet, [2, 514, 508, 508]],
+  'level3-where-ing-carry-3-ongoing': [groundQuestionSheet, [514, 514, 508, 508]],
+  'level3-where-do-move-1': [groundQuestionSheet, [1026, 514, 508, 508]],
   'level3-what-ing-read-3-ongoing': readingPanel,
   'level3-what-can-read-3': readingPanel,
   'level3-what-did-count-3-past': ['assets/construction/level3-what-do-count-3-counting.webp', [661, 38, 641, 642]],
@@ -101,10 +108,10 @@ function standardPanel(q) {
   if (art?.originalPanel && !art.reusedFrom) return [art.originalFile, art.originalPanel];
 }
 const pending = curriculum.examples.filter(q => {
-  if (selectedIds.size) return selectedIds.has(q.id) && (standardPanel(q) || newSceneIndex(q) >= 0 || q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
+  if (selectedIds.size) return selectedIds.has(q.id) && (standardPanel(q) || newSceneIndex(q) >= 0 || q.derivedFrom || reviewedPanels[q.id] || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
   return ongoingOnly
     ? ongoingPanels[q.id] || byId.get(q.derivedFrom)?.meaning === 'ongoing'
-    : (newSceneIndex(q) >= 0 || q.derivedFrom || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
+    : (newSceneIndex(q) >= 0 || q.derivedFrom || reviewedPanels[q.id] || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
 });
 
 async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, standardFrame }, portraits) {
@@ -282,7 +289,7 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
     });
   }
   const scene = await getScene();
-  const needsSide = token === 'where';
+  const needsSide = token === 'where' && !panelCrop;
   let artWidth = needsSide ? 270 : size - 8;
   let artHeight = artWidth * scene.height / scene.width;
   const ax = x + 4, ay = y + (size - artHeight) / 2;
@@ -446,7 +453,7 @@ async function main() {
     if (q.id === doorExample) return { q, file: doorArtwork };
     if (reviewedPanels[q.id]) {
       const [file, panelCrop] = reviewedPanels[q.id];
-      return { q, base, file, panelCrop };
+      return { q, base: base ?? q, file, panelCrop };
     }
     const token = q.question?.token;
     const key = base.contrastFamily.replace(/^build-/, '');

@@ -125,9 +125,9 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 test('each selectable level has its requested number of examples', () => {
   const foundation = require('../data/foundation-lessons.json');
   assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
-    [foundation.length + 4, 1202, 180, 257]);
+    [foundation.length + 4, 1202, 180, 293]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
-  assert.equal(new Set(draft.examples.map(q => q.id)).size, 1355 + foundation.length + 276 + 12);
+  assert.equal(new Set(draft.examples.map(q => q.id)).size, draft.examples.length);
 });
 
 test('the foundation covers the core verbs, roles and states used in later lessons', () => {
@@ -187,8 +187,14 @@ test('derived practice fills every tense and support combination from the Level 
   // Questions with two supports are picked one by one instead of ten per combination.
   const twoSupports = derived.filter(q => q.id.startsWith('level3-two-'));
   assert.equal(twoSupports.length, 10);
+  const review = derived.filter(q => q.id.startsWith('level3-review-'));
+  assert.equal(review.length, 36);
+  for (const unit of ['whether', 'what', 'who', 'where', 'when', 'why']) {
+    assert.equal(review.filter(q => q.level === 4 && q.unit === unit).length, 6, unit);
+  }
+  assert.equal(new Set(draft.examples.filter(q => q.level === 4).map(q => q.en.toLowerCase())).size, 293);
   const cells = {};
-  for (const q of derived.filter(q => !twoSupports.includes(q))) {
+  for (const q of derived.filter(q => !twoSupports.includes(q) && !review.includes(q))) {
     const cell = q.id.slice(0, q.id.length - q.derivedFrom.replace(/^build-/, '').length - 1);
     (cells[cell] ??= []).push(q);
   }

@@ -6122,12 +6122,14 @@
       ]
     },
     "level3-07": {
-      "file": "assets/construction/standard/level3-07-soccer-place-question.webp",
-      "alt": "校門のそばにサッカーボールを持つ女の子がいます。となりの地図には「？」のピンがあります。",
+      "file": "assets/construction/standard/level3-07-ground-question.webp",
+      "alt": "通学かばんを置いた女の子がサッカーボールをけっています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "放課後の手がかりとサッカーボールを残し、サッカーをする場所を疑問符入りの地図ピンで示した。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "originalFile": "assets/construction/level3-07-soccer-place-question.png"
+      "originalFile": "assets/construction/level3-07-soccer-place-question.png",
+      "revision": "ground-question-5",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp"
     },
     "level3-08": {
       "file": "assets/construction/standard/level3-08-cleaning-time-question.webp",
@@ -6738,12 +6740,14 @@
       ]
     },
     "level3-25": {
-      "file": "assets/construction/standard/level3-25-reading-place-question.webp",
-      "alt": "女の子が本を読んでいます。背景の代わりに、となりに「？」の地図ピンがあります。",
+      "file": "assets/construction/standard/level3-25-ground-question.webp",
+      "alt": "女の子が足を組んで座り、開いた本を読んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "本と読む動作を見せ、場所を疑問符入りの地図ピンで示した。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "originalFile": "assets/construction/level3-25-reading-place-question.png"
+      "originalFile": "assets/construction/level3-25-reading-place-question.png",
+      "revision": "ground-question-5",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp"
     },
     "level3-26": {
       "file": "assets/construction/standard/level3-26-after-school-play.webp",
@@ -6941,12 +6945,14 @@
       ]
     },
     "level3-40": {
-      "file": "assets/construction/standard/level3-40-kite-map.webp",
-      "alt": "女の子が空にたこをあげています。そばに広げた地図があり、「？」の付いた青いピンが地図の上を指しています。",
+      "file": "assets/construction/standard/level3-40-ground-question.webp",
+      "alt": "女の子が糸巻きを持ち、空にたこをあげています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "たこと糸を見せ、具体的な地名のない地図の上に疑問符付きのピンを置いた。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "originalFile": "assets/construction/level3-40-kite-map.png"
+      "originalFile": "assets/construction/level3-40-kite-map.png",
+      "revision": "ground-question-5",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp"
     },
     "level3-41": {
       "file": "assets/construction/standard/level3-41.webp",
@@ -9152,12 +9158,13 @@
       "source": "assets/construction/build-rest-3.png"
     },
     "level3-where-do-move-1": {
-      "file": "assets/construction/derived/level3-where-do-move-1.webp",
-      "alt": "彼らはどこで箱を動かしますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-move-1-ground-question.webp",
+      "alt": "二人の子どもが一つの箱を両側から持って運んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-move-1.png"
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "revision": "ground-question-5"
     },
     "level3-where-do-peel-3": {
       "file": "assets/construction/derived/level3-where-do-peel-3.webp",
@@ -9299,13 +9306,13 @@
       "source": "assets/construction/build-fix-2-past.png"
     },
     "level3-where-ing-ride-3-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-ride-3-ongoing.webp",
-      "alt": "彼は今どこでスクーターに乗っていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-ride-3-ongoing-ground-question.webp",
+      "alt": "男の子が片足で地面をけってキックスケーターに乗っています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-ride-3-ongoing-rect.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "revision": "ground-question-5"
     },
     "level3-where-ing-climb-2-ongoing": {
       "file": "assets/construction/derived/level3-where-ing-climb-2-ongoing.webp",
@@ -9344,13 +9351,13 @@
       "revision": "scene-crop-3"
     },
     "level3-where-ing-carry-3-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-carry-3-ongoing.webp",
-      "alt": "彼は今どこで毛布を運んでいますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-carry-3-ongoing-ground-question.webp",
+      "alt": "男の子がたたんだ毛布を両腕で抱えて運んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-carry-3-ongoing.png",
-      "revision": "scene-crop-3"
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "revision": "ground-question-5"
     },
     "level3-where-ing-give-2-ongoing": {
       "file": "assets/construction/derived/level3-where-ing-give-2-ongoing.webp",
@@ -14708,6 +14715,306 @@
         64
       ],
       "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    "level3-review-whether-cook-2": {
+      "file": "assets/construction/derived/level3-review-whether-cook-2.webp",
+      "alt": "彼は夕食の前に台所でお父さんとスープを作りますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/construction/build-cook-2.png"
+    },
+    "level3-review-whether-read-1-ongoing": {
+      "file": "assets/construction/derived/level3-review-whether-read-1-ongoing.webp",
+      "alt": "彼らは今、ソファで動物の本を読んでいますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        42,
+        69
+      ],
+      "source": "assets/construction/build-read-1-ongoing.png"
+    },
+    "level3-review-whether-give-1-past": {
+      "file": "assets/construction/derived/level3-review-whether-give-1-past.webp",
+      "alt": "私たちは昨日、家で彼にシールをあげましたか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-give-1-past.png"
+    },
+    "level3-review-whether-wear-2-ongoing": {
+      "file": "assets/construction/derived/level3-review-whether-wear-2-ongoing.webp",
+      "alt": "私たちは今、公園で青いシャツを着ていますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        42,
+        69
+      ],
+      "source": "assets/construction/build-wear-2-ongoing.png"
+    },
+    "level3-review-whether-wash-3": {
+      "file": "assets/construction/derived/level3-review-whether-wash-3.webp",
+      "alt": "私たちは夕食のあとに流し台でコップを洗いますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        26,
+        64
+      ],
+      "source": "assets/construction/build-wash-3.png"
+    },
+    "level3-review-whether-clean-2-past": {
+      "file": "assets/construction/derived/level3-review-whether-clean-2-past.webp",
+      "alt": "彼は昨日、家で机をそうじしましたか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-clean-2-past.png"
+    },
+    "level3-review-what-eat-1": {
+      "file": "assets/construction/derived/level3-review-what-eat-1.webp",
+      "alt": "彼は毎朝、家で何を食べますか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-eat-1.png"
+    },
+    "level3-review-what-fly-1-past": {
+      "file": "assets/construction/derived/level3-review-what-fly-1-past.webp",
+      "alt": "彼は昨日、公園で何を飛ばしましたか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-fly-1-past-rect.png"
+    },
+    "level3-review-what-sing-3-ongoing": {
+      "file": "assets/construction/derived/level3-review-what-sing-3-ongoing.webp",
+      "alt": "彼らは今、家で何を歌っていますか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-sing-3-ongoing.png"
+    },
+    "level3-review-what-hold-1": {
+      "file": "assets/construction/derived/level3-review-what-hold-1.webp",
+      "alt": "彼女は外で何を持ちますか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-hold-1.png"
+    },
+    "level3-review-what-wash-2-past": {
+      "file": "assets/construction/derived/level3-review-what-wash-2-past.webp",
+      "alt": "彼は昨日、流し台で何を洗いましたか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-wash-2-past.png"
+    },
+    "level3-review-what-draw-2-ongoing": {
+      "file": "assets/construction/derived/level3-review-what-draw-2-ongoing.webp",
+      "alt": "彼らは今、学校で何をかいていますか。 何かをたずねる白い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-draw-2-ongoing.png"
+    },
+    "level3-review-who-stand-2-past": {
+      "file": "assets/construction/derived/level3-review-who-stand-2-past.webp",
+      "alt": "だれが昨日、木の下に立ちましたか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-stand-2-past-rect.png"
+    },
+    "level3-review-who-fly-1": {
+      "file": "assets/construction/derived/level3-review-who-fly-1.webp",
+      "alt": "だれが週末に公園で赤いたこを飛ばしますか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-fly-1-rect.png"
+    },
+    "level3-review-who-call-1-ongoing": {
+      "file": "assets/construction/derived/level3-review-who-call-1-ongoing.webp",
+      "alt": "だれが今、おばあちゃんに電話していますか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-call-1-ongoing.png"
+    },
+    "level3-review-who-draw-1-ongoing": {
+      "file": "assets/construction/derived/level3-review-who-draw-1-ongoing.webp",
+      "alt": "だれが今、学校でうさぎをかいていますか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-draw-1-ongoing.png"
+    },
+    "level3-review-who-help-1": {
+      "file": "assets/construction/derived/level3-review-who-help-1.webp",
+      "alt": "だれが夕食の前に家でお父さんを手伝いますか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-help-1.png"
+    },
+    "level3-review-who-peel-1-past": {
+      "file": "assets/construction/derived/level3-review-who-peel-1-past.webp",
+      "alt": "だれが昨日、家でバナナの皮をむきましたか。 人物をたずねる青い「？」があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-peel-1-past.png"
+    },
+    "level3-review-where-cook-1": {
+      "file": "assets/construction/derived/level3-review-where-cook-1.webp",
+      "alt": "彼女は週末にどこでお父さんとカレーを作りますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-cook-1.png"
+    },
+    "level3-review-where-color-3-past": {
+      "file": "assets/construction/derived/level3-review-where-color-3-past.webp",
+      "alt": "彼女は昨日、どこで魚の絵に色をぬりましたか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-color-3-past.png"
+    },
+    "level3-review-where-listen-1-ongoing": {
+      "file": "assets/construction/derived/level3-review-where-listen-1-ongoing.webp",
+      "alt": "彼らは今、どこで音楽を聞いていますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-listen-1-ongoing.png"
+    },
+    "level3-review-where-climb-2": {
+      "file": "assets/construction/derived/level3-review-where-climb-2.webp",
+      "alt": "彼は週末にどこで木に登りますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-climb-2-rect.png"
+    },
+    "level3-review-where-choose-3-ongoing": {
+      "file": "assets/construction/derived/level3-review-where-choose-3-ongoing.webp",
+      "alt": "彼らは今、どこで動物の本を選んでいますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-choose-3-ongoing.png"
+    },
+    "level3-review-where-meet-3": {
+      "file": "assets/construction/derived/level3-review-where-meet-3.webp",
+      "alt": "彼は週末にどこでおばあちゃんに会いますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-meet-3.png"
+    },
+    "level3-review-when-wash-1": {
+      "file": "assets/construction/derived/level3-review-when-wash-1.webp",
+      "alt": "彼女はいつ流し台で手を洗いますか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-wash-1.png"
+    },
+    "level3-review-when-cook-2": {
+      "file": "assets/construction/derived/level3-review-when-cook-2.webp",
+      "alt": "彼はいつ台所でお父さんとスープを作りますか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-cook-2.png"
+    },
+    "level3-review-when-read-1": {
+      "file": "assets/construction/derived/level3-review-when-read-1.webp",
+      "alt": "彼らはいつソファで動物の本を読みますか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-read-1.png"
+    },
+    "level3-review-when-clean-3": {
+      "file": "assets/construction/derived/level3-review-when-clean-3.webp",
+      "alt": "彼女はいつ学校で黒板をそうじしますか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-clean-3.png"
+    },
+    "level3-review-when-wash-3-past": {
+      "file": "assets/construction/derived/level3-review-when-wash-3-past.webp",
+      "alt": "私たちはいつ流し台でコップを洗いましたか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-wash-3-past.png"
+    },
+    "level3-review-when-wear-2-past": {
+      "file": "assets/construction/derived/level3-review-when-wear-2-past.webp",
+      "alt": "私たちはいつ公園で青いシャツを着ていましたか。 時間をたずねる「？」のカレンダーがあります。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "source": "assets/construction/build-wear-2-past.png"
+    },
+    "level3-review-why-wash-2-ongoing": {
+      "file": "assets/construction/derived/level3-review-why-wash-2-ongoing.webp",
+      "alt": "彼はなぜ今、流し台でりんごを洗っていますか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-wash-2-ongoing.png"
+    },
+    "level3-review-why-call-1-past": {
+      "file": "assets/construction/derived/level3-review-why-call-1-past.webp",
+      "alt": "彼はなぜ昨日、おばあちゃんに電話しましたか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-call-1-past.png"
+    },
+    "level3-review-why-clean-1-ongoing": {
+      "file": "assets/construction/derived/level3-review-why-clean-1-ongoing.webp",
+      "alt": "あなたはなぜ今、家で自分の部屋をそうじしていますか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-clean-1-ongoing.png"
+    },
+    "level3-review-why-give-2-past": {
+      "file": "assets/construction/derived/level3-review-why-give-2-past.webp",
+      "alt": "彼らはなぜ昨日、家で私にカードをくれましたか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-give-2-past.png"
+    },
+    "level3-review-why-study-3": {
+      "file": "assets/construction/derived/level3-review-why-study-3.webp",
+      "alt": "彼はなぜ授業中に学校で理科を勉強しますか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-study-3.png"
+    },
+    "level3-review-why-cook-3-ongoing": {
+      "file": "assets/construction/derived/level3-review-why-cook-3-ongoing.webp",
+      "alt": "私たちはなぜ今、台所でお父さんとごはんを作っていますか。 左の「？」から右の出来事へ矢印が伸びています。",
+      "clue": "",
+      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "questionMarkInArt": true,
+      "source": "assets/construction/build-cook-3-ongoing.png"
     }
   },
   "details": {

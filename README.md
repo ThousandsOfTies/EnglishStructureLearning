@@ -10,7 +10,7 @@ main へのプッシュごとに GitHub Actions が教材を再生成し、テ�
 
 画面を広く使うには、公開版をホーム画面に追加します。Android・パソコンでは対応ブラウザーのインストール操作、iPhone・iPadではSafariの共有メニューにある「ホーム画面に追加」を使います。追加したアイコンから開くと、アドレスバーのない専用ウィンドウで練習できます。初回はオンラインで開いてください。以後は教材本体と最近表示した絵をオフラインでも利用できます。
 
-現在の [`index.html`](index.html) は、身近なオリジナル例文1,827文を使う新教材版です。ブラウザーで直接開けます。データと操作部分は埋め込み済みで、サーバーは不要です。
+現在の [`index.html`](index.html) は、身近なオリジナル例文1,863文を使う新教材版です。ブラウザーで直接開けます。データと操作部分は埋め込み済みで、サーバーは不要です。
 
 初めて開くと、レベル1の絵付き188文を使う「絵を見てえらぶ」で始まります。絵を見て主語・述語などを選びます。「カードを並べる」に切り替えて練習することもできます。絵や文章の両側にある矢印で、前後の場面へ移動できます。
 
@@ -39,7 +39,7 @@ main へのプッシュごとに GitHub Actions が教材を再生成し、テ�
 
 [時制の絵くらべ](https://thousandsofties.github.io/EnglishStructureLearning/#tense-pictures)では10の動作を現在形・現在進行形・過去形・現在完了の4形で練習できます。
 
-レベル1では「泳ぐ」「生徒である」「うれしい」から始め、You play soccer. と She plays soccer. で主語を比べます。後半では「だれと」「何のために」、動作の相手や結果も扱います。レベル1は188文、レベル2は1,202文、レベル3は180文、レベル4は257文です。レベル2〜4で正解したあと、「同じ形のレベル1例文」を開くと、練習した文の基本形を確認できます。
+レベル1では「泳ぐ」「生徒である」「うれしい」から始め、You play soccer. と She plays soccer. で主語を比べます。後半では「だれと」「何のために」、動作の相手や結果も扱います。レベル1は188文、レベル2は1,202文、レベル3は180文、レベル4は293文です。レベル2〜4で正解したあと、「同じ形のレベル1例文」を開くと、練習した文の基本形を確認できます。
 
 [レベル2の文章点検と実機・お子さんでの確認メモ](docs/curriculum-check.md)
 
@@ -54,7 +54,7 @@ node --test tests/construction.test.cjs tests/construction-app.test.cjs tests/pr
 
 画面の構造は `src/construction-template.html`、レイアウトは `src/construction.css`、表示と操作は `src/construction-ui.js` で編集します。出題・選択肢・採点のルールは `src/construction-practice.js` にあります。入門の原稿は `data/foundation-lessons.json`、時制の原稿は `data/original-curriculum.txt`、助動詞・疑問文の原稿は `data/advanced-examples.json`、生成データは `data/construction-examples.json` にあります。
 
-全1,827文にイラストが付いています。時制の教材から派生した例文は、元の場面を使い、話し手のしぐさや否定・頻度、「？」の目印を加えた個別の画像を用意しました。テーマ別の登録状況は [作画状況](docs/construction-artwork-status.md)、再開手順は [作業引き継ぎ](docs/work-continuation.md) を参照してください。画像は `assets/construction/`、対応表は `data/construction-illustrations.json`、生成に使ったプロンプトは `docs/illustration-prompts.json` に保存しています。`.review-tmp/` は確認画像の一時置き場です。
+全1,863文にイラストが付いています。時制の教材から派生した例文は、元の場面を使い、話し手のしぐさや否定・頻度、「？」の目印を加えた個別の画像を用意しました。テーマ別の登録状況は [作画状況](docs/construction-artwork-status.md)、再開手順は [作業引き継ぎ](docs/work-continuation.md) を参照してください。画像は `assets/construction/`、対応表は `data/construction-illustrations.json`、生成に使ったプロンプトは `docs/illustration-prompts.json` に保存しています。`.review-tmp/` は確認画像の一時置き場です。
 
 **注意：`scripts/build.py` は旧640文版で `index.html` を上書きします。新教材の生成に使わないでください。** 旧テンプレート・データ・582画像は残しています。`scripts/compile_original.py` も途中の旧4欄案です。
 

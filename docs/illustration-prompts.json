@@ -18403,6 +18403,54 @@
       "file": "assets/construction/standard/location-ball-chair-question.webp",
       "prompt": "木のいすの座面に赤いボールがひとつある。 クリーム地に四角い吹き出しを置き、話し手・聞き手と時制を例文に合わせて合成。",
       "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+    },
+    {
+      "exampleId": "level3-07",
+      "file": "assets/construction/standard/level3-07-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 1,
+      "prompt": "通学かばんを置いた女の子がサッカーボールをけっています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-25",
+      "file": "assets/construction/standard/level3-25-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 2,
+      "prompt": "女の子が足を組んで座り、開いた本を読んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-40",
+      "file": "assets/construction/standard/level3-40-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 3,
+      "prompt": "女の子が糸巻きを持ち、空にたこをあげています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-where-ing-ride-3-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-ride-3-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 4,
+      "prompt": "男の子が片足で地面をけってキックスケーターに乗っています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-where-ing-carry-3-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-carry-3-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 5,
+      "prompt": "男の子がたたんだ毛布を両腕で抱えて運んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-where-do-move-1",
+      "file": "assets/construction/derived/level3-where-do-move-1-ground-question.webp",
+      "sceneAtlas": "where-ground-questions",
+      "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "cell": 6,
+      "prompt": "二人の子どもが一つの箱を両側から持って運んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
     }
   ],
   "sceneAtlases": {
@@ -18587,6 +18635,16 @@
     "foundation-complements": {
       "file": "assets/character-materials/original-scenes/foundation-complements.webp",
       "prompt": "Warm watercolor square 3-by-3 atlas with no captions or punctuation. Row 1: a healthy star-clip girl giving a thumbs-up; a child savoring delicious soup; a joyful soccer match. Row 2: a very large Great Dane next to a child on the same ground; the girl and a birthday cake with a clear top for ten countable candles; the girl boarding a blue bus. Row 3: the girl reaches school by bus; a boy opening a wooden chest with a key; a purple-haired girl longing for stickers."
+    },
+    "where-ground-questions": {
+      "file": "assets/character-materials/original-scenes/where-ground-questions.webp",
+      "prompt": "Six square watercolor panels in three columns by two rows. Show soccer after school, reading, flying a kite, riding a kick scooter, carrying a folded blanket, and two children moving a box. Paint one wide, foreshortened, dusty gray-green question mark in a light wash across the neutral ground in each scene. Center the complete ground marking around the weight-bearing contact of the subject, or the midpoint of the scooter wheels or of the two carriers. The shallow arc sits behind the contact and the separate dot shows in front. Match the cast to the original speaker and listener portraits: their facial proportions, eyes with narrow ivory sclera, hair silhouettes, clothing and restrained watercolor shading.",
+      "references": [
+        "assets/character-materials/set-01/05-girl-listening.png",
+        "assets/character-materials/set-01/04-boy-speaking.png",
+        "assets/character-materials/set-01/08-purple-girl-listening.png",
+        "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
     }
   },
   "icons": {

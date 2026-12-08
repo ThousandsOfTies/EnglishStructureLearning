@@ -33,6 +33,8 @@ def reply(q):
         return f'Yes, {subject} {auxiliary}.'
     if q['id'] in ANSWERS:
         return ANSWERS[q['id']]
+    if 'reply' in q:
+        return q['reply']
     base = q['base']
     # Subjects and object pronouns switch at different positions.
     base = re.sub(r'\bYou are\b', 'I am', base)

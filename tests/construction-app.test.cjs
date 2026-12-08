@@ -991,7 +991,7 @@ test('foundation begins with action and both complements, then changes viewpoint
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);
-  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 257);
+  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 293);
 });
 
 test('foundation pictures distinguish one or two listeners, a companion, a means, and a quantity', () => {

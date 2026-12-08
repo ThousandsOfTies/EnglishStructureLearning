@@ -775,8 +775,8 @@
     "level1": 188,
     "level2": 1202,
     "level3": 180,
-    "level4": 257,
-    "total": 1827,
+    "level4": 293,
+    "total": 1863,
     "core": 312,
     "pronounPractice": 39,
     "ongoing": 274,
@@ -113505,6 +113505,358 @@
       "foundationId": "intro-cold"
     },
     {
+      "id": "level3-review-whether-cook-2",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "かどうか＋Does",
+      "ja": "彼は夕食の前に台所でお父さんとスープを作りますか。",
+      "en": "Does he cook soup with Dad in the kitchen before dinner?",
+      "base": "He cooks soup with Dad in the kitchen before dinner.",
+      "derivedFrom": "build-cook-2",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "疑問の支え",
+          "Does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "cook",
+          "作る"
+        ],
+        [
+          "P1",
+          "soup",
+          "スープ"
+        ],
+        [
+          "P2",
+          "with Dad",
+          "お父さんと"
+        ],
+        [
+          "場所",
+          "in the kitchen",
+          "台所で"
+        ],
+        [
+          "時",
+          "before dinner",
+          "夕食の前に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, he does.",
+      "japaneseOrder": "S 時 場所 P2 P1 述語 疑問の支え question-marker",
+      "foundationId": "intro-cook-with"
+    },
+    {
+      "id": "level3-review-whether-read-1-ongoing",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "かどうか＋Are",
+      "ja": "彼らは今、ソファで動物の本を読んでいますか。",
+      "en": "Are they reading an animal book on the sofa now?",
+      "base": "They are reading an animal book on the sofa now.",
+      "derivedFrom": "build-read-1-ongoing",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "be",
+          "Are",
+          "である"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "reading",
+          "読んでいる"
+        ],
+        [
+          "P1",
+          "an animal book",
+          "動物の本"
+        ],
+        [
+          "場所",
+          "on the sofa",
+          "ソファで"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, they are.",
+      "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
+      "foundationId": "intro-read"
+    },
+    {
+      "id": "level3-review-whether-give-1-past",
+      "theme": "theme-give",
+      "level": 4,
+      "focus": "かどうか＋Did",
+      "ja": "私たちは昨日、家で彼にシールをあげましたか。",
+      "en": "Did we give him a sticker at home yesterday?",
+      "base": "We gave him a sticker at home yesterday.",
+      "derivedFrom": "build-give-1-past",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "疑問の支え",
+          "Did",
+          "した"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "give",
+          "あげる"
+        ],
+        [
+          "P1",
+          "him",
+          "彼"
+        ],
+        [
+          "P2",
+          "a sticker",
+          "シール"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, we did.",
+      "japaneseOrder": "S 時 場所 P1 P2 述語 疑問の支え question-marker",
+      "foundationId": "intro-flower"
+    },
+    {
+      "id": "level3-review-whether-wear-2-ongoing",
+      "theme": "theme-clean",
+      "level": 4,
+      "focus": "かどうか＋Are",
+      "ja": "私たちは今、公園で青いシャツを着ていますか。",
+      "en": "Are we wearing blue shirts in the park now?",
+      "base": "We are wearing blue shirts in the park now.",
+      "derivedFrom": "build-wear-2-ongoing",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "be",
+          "Are",
+          "である"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "wearing",
+          "着ている"
+        ],
+        [
+          "P1",
+          "blue shirts",
+          "青いシャツ"
+        ],
+        [
+          "場所",
+          "in the park",
+          "公園で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, we are.",
+      "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
+      "foundationId": "intro-wear"
+    },
+    {
+      "id": "level3-review-whether-wash-3",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "かどうか＋Do",
+      "ja": "私たちは夕食のあとに流し台でコップを洗いますか。",
+      "en": "Do we wash a cup at the sink after dinner?",
+      "base": "We wash a cup at the sink after dinner.",
+      "derivedFrom": "build-wash-3",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "疑問の支え",
+          "Do",
+          "する"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "wash",
+          "洗う"
+        ],
+        [
+          "P1",
+          "a cup",
+          "コップ"
+        ],
+        [
+          "場所",
+          "at the sink",
+          "流し台で"
+        ],
+        [
+          "時",
+          "after dinner",
+          "夕食のあとに"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, we do.",
+      "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
+      "foundationId": "intro-wash"
+    },
+    {
+      "id": "level3-review-whether-clean-2-past",
+      "theme": "theme-clean",
+      "level": 4,
+      "focus": "かどうか＋Did",
+      "ja": "彼は昨日、家で机をそうじしましたか。",
+      "en": "Did he clean his desk at home yesterday?",
+      "base": "He cleaned his desk at home yesterday.",
+      "derivedFrom": "build-clean-2-past",
+      "unit": "whether",
+      "question": {
+        "token": "whether",
+        "spoken": false,
+        "target": "truth"
+      },
+      "blocks": [
+        [
+          "question-marker",
+          "",
+          "かどうか"
+        ],
+        [
+          "疑問の支え",
+          "Did",
+          "した"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "clean",
+          "そうじする"
+        ],
+        [
+          "P1",
+          "his desk",
+          "机"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "Yes, he did.",
+      "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
+      "foundationId": "intro-clean"
+    },
+    {
       "id": "level3-q-do-run-3",
       "theme": "theme-go",
       "level": 4,
@@ -117941,6 +118293,313 @@
       "foundationId": "intro-bake"
     },
     {
+      "id": "level3-review-what-eat-1",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "what＋does",
+      "ja": "彼は毎朝、家で何を食べますか。",
+      "en": "What does he eat at home every morning?",
+      "base": "He eats a rice ball at home every morning.",
+      "derivedFrom": "build-eat-1",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "eat",
+          "食べる"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "every morning",
+          "毎朝"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He eats a rice ball at home every morning.",
+      "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
+      "foundationId": "intro-eat"
+    },
+    {
+      "id": "level3-review-what-fly-1-past",
+      "theme": "theme-go",
+      "level": 4,
+      "focus": "what＋did",
+      "ja": "彼は昨日、公園で何を飛ばしましたか。",
+      "en": "What did he fly in the park yesterday?",
+      "base": "He flew a red kite in the park yesterday.",
+      "derivedFrom": "build-fly-1-past",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "fly",
+          "飛ばす"
+        ],
+        [
+          "場所",
+          "in the park",
+          "公園で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He flew a red kite in the park yesterday.",
+      "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
+      "foundationId": "intro-fly"
+    },
+    {
+      "id": "level3-review-what-sing-3-ongoing",
+      "theme": "theme-play",
+      "level": 4,
+      "focus": "what＋are",
+      "ja": "彼らは今、家で何を歌っていますか。",
+      "en": "What are they singing at home now?",
+      "base": "They are singing a happy song at home now.",
+      "derivedFrom": "build-sing-3-ongoing",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "singing",
+          "歌っている"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "They are singing a happy song at home now.",
+      "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
+      "foundationId": "intro-sing"
+    },
+    {
+      "id": "level3-review-what-hold-1",
+      "theme": "theme-open",
+      "level": 4,
+      "focus": "what＋does",
+      "ja": "彼女は外で何を持ちますか。",
+      "en": "What does she hold outside?",
+      "base": "She holds a red balloon outside.",
+      "derivedFrom": "build-hold-1",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "she",
+          "彼女"
+        ],
+        [
+          "述語",
+          "hold",
+          "持つ"
+        ],
+        [
+          "場所",
+          "outside",
+          "外"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She holds a red balloon outside.",
+      "japaneseOrder": "S 場所 疑問主部＝P1 述語 疑問の支え",
+      "foundationId": "intro-hold"
+    },
+    {
+      "id": "level3-review-what-wash-2-past",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "what＋did",
+      "ja": "彼は昨日、流し台で何を洗いましたか。",
+      "en": "What did he wash at the sink yesterday?",
+      "base": "He washed an apple at the sink yesterday.",
+      "derivedFrom": "build-wash-2-past",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "wash",
+          "洗う"
+        ],
+        [
+          "場所",
+          "at the sink",
+          "流し台で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He washed an apple at the sink yesterday.",
+      "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
+      "foundationId": "intro-wash"
+    },
+    {
+      "id": "level3-review-what-draw-2-ongoing",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "what＋are",
+      "ja": "彼らは今、学校で何をかいていますか。",
+      "en": "What are they drawing at school now?",
+      "base": "They are drawing a rainbow at school now.",
+      "derivedFrom": "build-draw-2-ongoing",
+      "unit": "what",
+      "question": {
+        "token": "what",
+        "spoken": true,
+        "target": "P1"
+      },
+      "blocks": [
+        [
+          "疑問主部＝P1",
+          "What",
+          "なに（何）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "drawing",
+          "かいている"
+        ],
+        [
+          "場所",
+          "at school",
+          "学校で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "They are drawing a rainbow at school now.",
+      "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
+      "foundationId": "intro-draw"
+    },
+    {
       "id": "level3-what-do-fly-1",
       "theme": "theme-go",
       "level": 4,
@@ -120052,6 +120711,308 @@
       "foundationId": "intro-open"
     },
     {
+      "id": "level3-review-who-stand-2-past",
+      "theme": "theme-stand",
+      "level": 4,
+      "focus": "who＋した",
+      "ja": "だれが昨日、木の下に立ちましたか。",
+      "en": "Who stood under a tree yesterday?",
+      "base": "She stood under a tree yesterday.",
+      "derivedFrom": "build-stand-2-past",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "support",
+          "",
+          "した"
+        ],
+        [
+          "述語",
+          "stood",
+          "立つ"
+        ],
+        [
+          "場所",
+          "under a tree",
+          "木の下に"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She stood under a tree yesterday.",
+      "japaneseOrder": "疑問主部＝S 時 場所 述語 support",
+      "foundationId": "intro-stand"
+    },
+    {
+      "id": "level3-review-who-fly-1",
+      "theme": "theme-go",
+      "level": 4,
+      "focus": "who＋する",
+      "ja": "だれが週末に公園で赤いたこを飛ばしますか。",
+      "en": "Who flies a red kite in the park on weekends?",
+      "base": "He flies a red kite in the park on weekends.",
+      "derivedFrom": "build-fly-1",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "support",
+          "",
+          "する"
+        ],
+        [
+          "述語",
+          "flies",
+          "飛ばす"
+        ],
+        [
+          "P1",
+          "a red kite",
+          "赤いたこ"
+        ],
+        [
+          "場所",
+          "in the park",
+          "公園で"
+        ],
+        [
+          "時",
+          "on weekends",
+          "週末に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He flies a red kite in the park on weekends.",
+      "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
+      "foundationId": "intro-fly"
+    },
+    {
+      "id": "level3-review-who-call-1-ongoing",
+      "theme": "theme-give",
+      "level": 4,
+      "focus": "who＋is",
+      "ja": "だれが今、おばあちゃんに電話していますか。",
+      "en": "Who is calling Grandma now?",
+      "base": "He is calling Grandma now.",
+      "derivedFrom": "build-call-1-ongoing",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "be",
+          "is",
+          "である"
+        ],
+        [
+          "述語",
+          "calling",
+          "電話している"
+        ],
+        [
+          "P1",
+          "Grandma",
+          "おばあちゃん"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He is calling Grandma now.",
+      "japaneseOrder": "疑問主部＝S 時 P1 述語 be",
+      "foundationId": "intro-call"
+    },
+    {
+      "id": "level3-review-who-draw-1-ongoing",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "who＋is",
+      "ja": "だれが今、学校でうさぎをかいていますか。",
+      "en": "Who is drawing a rabbit at school now?",
+      "base": "We are drawing a rabbit at school now.",
+      "derivedFrom": "build-draw-1-ongoing",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "be",
+          "is",
+          "である"
+        ],
+        [
+          "述語",
+          "drawing",
+          "かいている"
+        ],
+        [
+          "P1",
+          "a rabbit",
+          "うさぎ"
+        ],
+        [
+          "場所",
+          "at school",
+          "学校で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "We are drawing a rabbit at school now.",
+      "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
+      "foundationId": "intro-draw"
+    },
+    {
+      "id": "level3-review-who-help-1",
+      "theme": "theme-help",
+      "level": 4,
+      "focus": "who＋する",
+      "ja": "だれが夕食の前に家でお父さんを手伝いますか。",
+      "en": "Who helps Dad at home before dinner?",
+      "base": "I help Dad at home before dinner.",
+      "derivedFrom": "build-help-1",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "support",
+          "",
+          "する"
+        ],
+        [
+          "述語",
+          "helps",
+          "手伝う"
+        ],
+        [
+          "P1",
+          "Dad",
+          "お父さん"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "before dinner",
+          "夕食の前に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "I help Dad at home before dinner.",
+      "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
+      "foundationId": "intro-help"
+    },
+    {
+      "id": "level3-review-who-peel-1-past",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "who＋した",
+      "ja": "だれが昨日、家でバナナの皮をむきましたか。",
+      "en": "Who peeled a banana at home yesterday?",
+      "base": "You peeled a banana at home yesterday.",
+      "derivedFrom": "build-peel-1-past",
+      "unit": "who",
+      "question": {
+        "token": "who",
+        "spoken": true,
+        "target": "S"
+      },
+      "blocks": [
+        [
+          "疑問主部＝S",
+          "Who",
+          "だれ（誰）"
+        ],
+        [
+          "support",
+          "",
+          "した"
+        ],
+        [
+          "述語",
+          "peeled",
+          "むく"
+        ],
+        [
+          "P1",
+          "a banana",
+          "バナナの皮"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "I peeled a banana at home yesterday.",
+      "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
+      "foundationId": "intro-peel"
+    },
+    {
       "id": "level3-who-do-sit-1",
       "theme": "theme-go",
       "level": 4,
@@ -121760,6 +122721,323 @@
       "reply": "I fly a kite in the park.",
       "japaneseOrder": "S 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-fly"
+    },
+    {
+      "id": "level3-review-where-cook-1",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "where＋does",
+      "ja": "彼女は週末にどこでお父さんとカレーを作りますか。",
+      "en": "Where does she cook curry with Dad on weekends?",
+      "base": "She cooks curry with Dad in the kitchen on weekends.",
+      "derivedFrom": "build-cook-1",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "she",
+          "彼女"
+        ],
+        [
+          "述語",
+          "cook",
+          "作る"
+        ],
+        [
+          "P1",
+          "curry",
+          "カレー"
+        ],
+        [
+          "P2",
+          "with Dad",
+          "お父さんと"
+        ],
+        [
+          "時",
+          "on weekends",
+          "週末に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She cooks curry with Dad in the kitchen on weekends.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P2 P1 述語 疑問の支え",
+      "foundationId": "intro-cook-with"
+    },
+    {
+      "id": "level3-review-where-color-3-past",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "where＋did",
+      "ja": "彼女は昨日、どこで魚の絵に色をぬりましたか。",
+      "en": "Where did she color a fish yesterday?",
+      "base": "She colored a fish at school yesterday.",
+      "derivedFrom": "build-color-3-past",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "she",
+          "彼女"
+        ],
+        [
+          "述語",
+          "color",
+          "色をぬる"
+        ],
+        [
+          "P1",
+          "a fish",
+          "魚の絵"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She colored a fish at school yesterday.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
+      "foundationId": "intro-color"
+    },
+    {
+      "id": "level3-review-where-listen-1-ongoing",
+      "theme": "theme-play",
+      "level": 4,
+      "focus": "where＋are",
+      "ja": "彼らは今、どこで音楽を聞いていますか。",
+      "en": "Where are they listening to music now?",
+      "base": "They are listening to music at home now.",
+      "derivedFrom": "build-listen-1-ongoing",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "listening to",
+          "聞いている"
+        ],
+        [
+          "P1",
+          "music",
+          "音楽"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "They are listening to music at home now.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
+      "foundationId": "intro-listen"
+    },
+    {
+      "id": "level3-review-where-climb-2",
+      "theme": "theme-go",
+      "level": 4,
+      "focus": "where＋does",
+      "ja": "彼は週末にどこで木に登りますか。",
+      "en": "Where does he climb a tree on weekends?",
+      "base": "He climbs a tree in the park on weekends.",
+      "derivedFrom": "build-climb-2",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "climb",
+          "登る"
+        ],
+        [
+          "P1",
+          "a tree",
+          "木"
+        ],
+        [
+          "時",
+          "on weekends",
+          "週末に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He climbs a tree in the park on weekends.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
+      "foundationId": "intro-climb"
+    },
+    {
+      "id": "level3-review-where-choose-3-ongoing",
+      "theme": "theme-like",
+      "level": 4,
+      "focus": "where＋are",
+      "ja": "彼らは今、どこで動物の本を選んでいますか。",
+      "en": "Where are they choosing an animal book now?",
+      "base": "They are choosing an animal book at home now.",
+      "derivedFrom": "build-choose-3-ongoing",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "choosing",
+          "選んでいる"
+        ],
+        [
+          "P1",
+          "an animal book",
+          "動物の本"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "They are choosing an animal book at home now.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
+      "foundationId": "intro-choose"
+    },
+    {
+      "id": "level3-review-where-meet-3",
+      "theme": "theme-help",
+      "level": 4,
+      "focus": "where＋does",
+      "ja": "彼は週末にどこでおばあちゃんに会いますか。",
+      "en": "Where does he meet Grandma on weekends?",
+      "base": "He meets Grandma at the station on weekends.",
+      "derivedFrom": "build-meet-3",
+      "unit": "where",
+      "question": {
+        "token": "where",
+        "spoken": true,
+        "target": "place"
+      },
+      "blocks": [
+        [
+          "疑問主部＝場所",
+          "Where",
+          "どこ（何処）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "meet",
+          "会う"
+        ],
+        [
+          "P1",
+          "Grandma",
+          "おばあちゃん"
+        ],
+        [
+          "時",
+          "on weekends",
+          "週末に"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He meets Grandma at the station on weekends.",
+      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
+      "foundationId": "intro-meet"
     },
     {
       "id": "level3-where-do-climb-1",
@@ -123511,6 +124789,323 @@
       "foundationId": "intro-water"
     },
     {
+      "id": "level3-review-when-wash-1",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "when＋does",
+      "ja": "彼女はいつ流し台で手を洗いますか。",
+      "en": "When does she wash her hands at the sink?",
+      "base": "She washes her hands at the sink every morning.",
+      "derivedFrom": "build-wash-1",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "she",
+          "彼女"
+        ],
+        [
+          "述語",
+          "wash",
+          "洗う"
+        ],
+        [
+          "P1",
+          "her hands",
+          "手"
+        ],
+        [
+          "場所",
+          "at the sink",
+          "流し台で"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She washes her hands at the sink every morning.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-wash"
+    },
+    {
+      "id": "level3-review-when-cook-2",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "when＋does",
+      "ja": "彼はいつ台所でお父さんとスープを作りますか。",
+      "en": "When does he cook soup with Dad in the kitchen?",
+      "base": "He cooks soup with Dad in the kitchen before dinner.",
+      "derivedFrom": "build-cook-2",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "cook",
+          "作る"
+        ],
+        [
+          "P1",
+          "soup",
+          "スープ"
+        ],
+        [
+          "P2",
+          "with Dad",
+          "お父さんと"
+        ],
+        [
+          "場所",
+          "in the kitchen",
+          "台所で"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "He cooks soup with Dad in the kitchen before dinner.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P2 P1 述語 疑問の支え",
+      "foundationId": "intro-cook-with"
+    },
+    {
+      "id": "level3-review-when-read-1",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "when＋do",
+      "ja": "彼らはいつソファで動物の本を読みますか。",
+      "en": "When do they read an animal book on the sofa?",
+      "base": "They read an animal book on the sofa after dinner.",
+      "derivedFrom": "build-read-1",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "do",
+          "する"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "read",
+          "読む"
+        ],
+        [
+          "P1",
+          "an animal book",
+          "動物の本"
+        ],
+        [
+          "場所",
+          "on the sofa",
+          "ソファで"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "They read an animal book on the sofa after dinner.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-read"
+    },
+    {
+      "id": "level3-review-when-clean-3",
+      "theme": "theme-clean",
+      "level": 4,
+      "focus": "when＋does",
+      "ja": "彼女はいつ学校で黒板をそうじしますか。",
+      "en": "When does she clean the board at school?",
+      "base": "She cleans the board at school after school.",
+      "derivedFrom": "build-clean-3",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "she",
+          "彼女"
+        ],
+        [
+          "述語",
+          "clean",
+          "そうじする"
+        ],
+        [
+          "P1",
+          "the board",
+          "黒板"
+        ],
+        [
+          "場所",
+          "at school",
+          "学校で"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "She cleans the board at school after school.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-clean"
+    },
+    {
+      "id": "level3-review-when-wash-3-past",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "when＋did",
+      "ja": "私たちはいつ流し台でコップを洗いましたか。",
+      "en": "When did we wash a cup at the sink?",
+      "base": "We washed a cup at the sink yesterday.",
+      "derivedFrom": "build-wash-3-past",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "wash",
+          "洗う"
+        ],
+        [
+          "P1",
+          "a cup",
+          "コップ"
+        ],
+        [
+          "場所",
+          "at the sink",
+          "流し台で"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "We washed a cup at the sink yesterday.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-wash"
+    },
+    {
+      "id": "level3-review-when-wear-2-past",
+      "theme": "theme-clean",
+      "level": 4,
+      "focus": "when＋did",
+      "ja": "私たちはいつ公園で青いシャツを着ていましたか。",
+      "en": "When did we wear blue shirts in the park?",
+      "base": "We wore blue shirts in the park yesterday.",
+      "derivedFrom": "build-wear-2-past",
+      "unit": "when",
+      "question": {
+        "token": "when",
+        "spoken": true,
+        "target": "time"
+      },
+      "blocks": [
+        [
+          "疑問主部＝時",
+          "When",
+          "いつ（何時）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "wear",
+          "着る"
+        ],
+        [
+          "P1",
+          "blue shirts",
+          "青いシャツ"
+        ],
+        [
+          "場所",
+          "in the park",
+          "公園で"
+        ]
+      ],
+      "practiceFormat": "ordered",
+      "reply": "We wore blue shirts in the park yesterday.",
+      "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-wear"
+    },
+    {
       "id": "level3-when-do-go-3",
       "theme": "theme-go",
       "level": 4,
@@ -125153,6 +126748,353 @@
       "reply": "Because she went to bed late.",
       "japaneseOrder": "S 時 疑問主部＝理由 述語 be",
       "foundationId": "intro-sleepy"
+    },
+    {
+      "id": "level3-review-why-wash-2-ongoing",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "why＋is",
+      "ja": "彼はなぜ今、流し台でりんごを洗っていますか。",
+      "en": "Why is he washing an apple at the sink now?",
+      "base": "He is washing an apple at the sink now.",
+      "derivedFrom": "build-wash-2-ongoing",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "be",
+          "is",
+          "である"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "washing",
+          "洗っている"
+        ],
+        [
+          "P1",
+          "an apple",
+          "りんご"
+        ],
+        [
+          "場所",
+          "at the sink",
+          "流し台で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "reply": "Because he wants to eat it.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 be",
+      "foundationId": "intro-wash"
+    },
+    {
+      "id": "level3-review-why-call-1-past",
+      "theme": "theme-give",
+      "level": 4,
+      "focus": "why＋did",
+      "ja": "彼はなぜ昨日、おばあちゃんに電話しましたか。",
+      "en": "Why did he call Grandma yesterday?",
+      "base": "He called Grandma yesterday.",
+      "derivedFrom": "build-call-1-past",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "call",
+          "電話する"
+        ],
+        [
+          "P1",
+          "Grandma",
+          "おばあちゃん"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "reply": "Because it was her birthday.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 P1 述語 疑問の支え",
+      "foundationId": "intro-call"
+    },
+    {
+      "id": "level3-review-why-clean-1-ongoing",
+      "theme": "theme-clean",
+      "level": 4,
+      "focus": "why＋are",
+      "ja": "あなたはなぜ今、家で自分の部屋をそうじしていますか。",
+      "en": "Why are you cleaning your room at home now?",
+      "base": "You are cleaning your room at home now.",
+      "derivedFrom": "build-clean-1-ongoing",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "you",
+          "あなた"
+        ],
+        [
+          "述語",
+          "cleaning",
+          "そうじしている"
+        ],
+        [
+          "P1",
+          "your room",
+          "自分の部屋"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "reply": "Because my room is messy.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 be",
+      "foundationId": "intro-clean"
+    },
+    {
+      "id": "level3-review-why-give-2-past",
+      "theme": "theme-give",
+      "level": 4,
+      "focus": "why＋did",
+      "ja": "彼らはなぜ昨日、家で私にカードをくれましたか。",
+      "en": "Why did they give me a card at home yesterday?",
+      "base": "They gave me a card at home yesterday.",
+      "derivedFrom": "build-give-2-past",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "疑問の支え",
+          "did",
+          "した"
+        ],
+        [
+          "S",
+          "they",
+          "彼ら"
+        ],
+        [
+          "述語",
+          "give",
+          "くれる"
+        ],
+        [
+          "P1",
+          "me",
+          "私"
+        ],
+        [
+          "P2",
+          "a card",
+          "カード"
+        ],
+        [
+          "場所",
+          "at home",
+          "家で"
+        ],
+        [
+          "時",
+          "yesterday",
+          "昨日"
+        ]
+      ],
+      "reply": "Because it was your birthday.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 P2 述語 疑問の支え",
+      "foundationId": "intro-flower"
+    },
+    {
+      "id": "level3-review-why-study-3",
+      "theme": "theme-read",
+      "level": 4,
+      "focus": "why＋does",
+      "ja": "彼はなぜ授業中に学校で理科を勉強しますか。",
+      "en": "Why does he study science at school in class?",
+      "base": "He studies science at school in class.",
+      "derivedFrom": "build-study-3",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "疑問の支え",
+          "does",
+          "する"
+        ],
+        [
+          "S",
+          "he",
+          "彼"
+        ],
+        [
+          "述語",
+          "study",
+          "勉強する"
+        ],
+        [
+          "P1",
+          "science",
+          "理科"
+        ],
+        [
+          "場所",
+          "at school",
+          "学校で"
+        ],
+        [
+          "時",
+          "in class",
+          "授業中に"
+        ]
+      ],
+      "reply": "Because he wants to learn about plants.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 疑問の支え",
+      "foundationId": "intro-study"
+    },
+    {
+      "id": "level3-review-why-cook-3-ongoing",
+      "theme": "theme-eat",
+      "level": 4,
+      "focus": "why＋are",
+      "ja": "私たちはなぜ今、台所でお父さんとごはんを作っていますか。",
+      "en": "Why are we cooking rice with Dad in the kitchen now?",
+      "base": "We are cooking rice with Dad in the kitchen now.",
+      "derivedFrom": "build-cook-3-ongoing",
+      "unit": "why",
+      "question": {
+        "token": "why",
+        "spoken": true,
+        "target": "reason"
+      },
+      "blocks": [
+        [
+          "疑問主部＝理由",
+          "Why",
+          "なぜ（何故）"
+        ],
+        [
+          "be",
+          "are",
+          "である"
+        ],
+        [
+          "S",
+          "we",
+          "私たち"
+        ],
+        [
+          "述語",
+          "cooking",
+          "作っている"
+        ],
+        [
+          "P1",
+          "rice",
+          "ごはん"
+        ],
+        [
+          "P2",
+          "with Dad",
+          "お父さんと"
+        ],
+        [
+          "場所",
+          "in the kitchen",
+          "台所で"
+        ],
+        [
+          "時",
+          "now",
+          "今"
+        ]
+      ],
+      "reply": "Because it is almost time for dinner.",
+      "practiceFormat": "ordered",
+      "japaneseOrder": "S 疑問主部＝理由 時 場所 P2 P1 述語 be",
+      "foundationId": "intro-cook-with"
     },
     {
       "id": "level3-two-why-must-be-adjective-3",
