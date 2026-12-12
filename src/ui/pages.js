@@ -19,9 +19,16 @@ function createPageNavigation({ $, session, choose, preparePicture }) {
     const scene = $('pictureScene'), element = pictures.get(q.id).element;
     if (scene.firstElementChild !== element) scene.replaceChildren(element);
   }
-  function updatePageButtons({ lessons, index }) {
+  function neighbour({ lessons, index, setIndex }, step) {
+    if (index < 0) return;
+    const inSet = lessons[index + step];
+    const { mini, sets } = session.getCourse();
+    if (inSet || !mini) return inSet;
+    return sets[setIndex + step]?.at(step > 0 ? 0 : -1);
+  }
+  function updatePageButtons(position) {
     for (const button of document.querySelectorAll('[data-page-step]')) {
-      button.disabled = index < 0 || !lessons[index + Number(button.dataset.pageStep)];
+      button.disabled = !neighbour(position, Number(button.dataset.pageStep));
     }
   }
   async function turnPage(q) {
@@ -45,9 +52,8 @@ function createPageNavigation({ $, session, choose, preparePicture }) {
   }
   for (const button of document.querySelectorAll('[data-page-step]')) {
     button.addEventListener('click', () => {
-      const { lessons, index } = navigation(pendingPage?.q);
-      const next = lessons[index + Number(button.dataset.pageStep)];
-      if (index >= 0 && next) turnPage(next);
+      const next = neighbour(navigation(pendingPage?.q), Number(button.dataset.pageStep));
+      if (next) turnPage(next);
     });
   }
   return { cancelPendingPage, updatePageButtons, renderPicture };
@@ -57,8 +63,8 @@ function enablePageShortcuts({ $, isDragging }) {
   document.addEventListener('keydown', event => {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (isDragging() || document.querySelector('dialog[open]') || event.target.isContentEditable ||
-        event.target.closest?.('select, input, textarea, [role="tablist"]')) return;
+    if (isDragging() || document.querySelector('dialog[open], #choiceMenu:popover-open') || event.target.isContentEditable ||
+        event.target.closest?.('select, input, textarea, [role="tablist"], [role="listbox"]')) return;
     event.preventDefault();
     if (!event.repeat) $(event.key === 'ArrowRight' ? 'next' : 'previous').click();
   });

@@ -131,6 +131,9 @@ function createSceneArtwork(esc = escapeHtml) {
       'at night': [eventClock('night', 90), '時計の針が月と星を描いた夜の時間帯を指している'],
       'before dinner': [eventClock('dinner', -16), '時計の針が夕食の時間帯の少し手前を指している'],
       'at breakfast': [eventClock('breakfast', 14), '時計の針がトーストを描いた朝食の時間帯の中を指している'],
+      'for breakfast': [eventClock('breakfast', 14), '朝食のトーストと時計'],
+      'before lunch': [eventClock('lunch', -16), '時計の針がお弁当の手前を指している'],
+      'in the morning': ['🌅', '朝の太陽'],
       'before school': [eventClock('school', 45), '時計の針が学校の時間帯の少し手前を指している'],
       'at lunchtime': [eventClock('lunch', 180), 'お弁当と12時を指す時計'],
       'every morning': [

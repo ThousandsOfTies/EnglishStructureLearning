@@ -150,6 +150,8 @@ const levelGuides = {
     questionWords: [
       ['what', 'なに（何）', 'What can I buy?', '私は何を買えますか？'],
       ['who', 'だれ（誰）', 'Who gives you a sticker at school?', '学校で、だれがあなたにシールをくれますか？'],
+      ['who', 'だれに', 'Who did he call yesterday?', '彼は昨日だれに電話しましたか？'],
+      ['whose', 'だれの', 'Whose book is this?', 'これはだれの本ですか？'],
       ['when', 'いつ（何時）', 'When do you clean your room?', 'あなたはいつ自分の部屋をそうじしますか？'],
       ['where', 'どこ（何処）', 'Where do you play soccer?', 'あなたはどこでサッカーをしますか？'],
       ['why', 'なぜ（何故）', 'Why are you happy?', 'あなたはなぜうれしいのですか？'],
@@ -166,12 +168,12 @@ function createLevelGuide({ $, esc, levels, examplesById, state, getQ, usingList
   let guideLevel = null, guideForFirstVisit = false;
   function maybeOpenLevelGuide() {
     if ($('lessonDrawer').open || $('exercise').hidden) return;
-    const level = getQ().level;
+    const level = state.level;
     if (levelGuide.open && guideLevel !== level) levelGuide.close();
     if (!levelGuide.open && !state.seenGuides.includes(level)) openLevelGuide(true);
   }
   function openLevelGuide(firstVisit) {
-    const level = levels.find(level => level.id === getQ().level);
+    const level = levels.find(level => level.id === state.level);
     const guide = levelGuides[level.id];
     guideLevel = level.id;
     guideForFirstVisit = firstVisit;

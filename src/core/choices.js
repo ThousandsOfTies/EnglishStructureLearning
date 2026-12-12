@@ -12,7 +12,7 @@ const ConstructionChoices = (() => {
   }
   const questionChoices = {
     whether: 'かどうか', what: 'なに（何）', who: 'だれ（誰）', where: 'どこ（何処）',
-    when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう'
+    when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう', whose: 'だれの'
   };
   const subjectChoices = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
   const frequencyChoiceOrder = new Map(['いつも', 'たいてい', 'よく', 'ときどき'].map((label, rank) => [label, rank]));
@@ -113,7 +113,8 @@ const ConstructionChoices = (() => {
     return index;
   }
   function advancedPredicateChoices(data, q, target, block) {
-    const [category, , correct] = block;
+    const [category, english, correct] = block;
+    if (english === 'yours') return foundationChoices.predicate.yours.split(' ');
     const form = predicateForm(q, block);
     const nearby = new Set();
     const other = new Set();
@@ -149,6 +150,19 @@ const ConstructionChoices = (() => {
     if (q.level === 1 && q.slots?.[role]) {
       const { en, ja } = q.slots[role];
       let words = foundationChoices[role]?.[en];
+      if (q.group === 'comparison') {
+        if (role === 'predicate' && en.startsWith('your ')) {
+          return ['私', 'あなた', '彼', '彼女'].map(person => person + 'の' + ja.slice('あなたの'.length));
+        }
+        if (role === 'S' && /^(赤い|青い|黄色い|緑の)/.test(ja)) {
+          const noun = ja.replace(/^(赤い|青い|黄色い|緑の)/, '');
+          return ['赤い', '青い', '黄色い', '緑の'].map(color => color + noun);
+        }
+        if (role === 'predicate') {
+          const peers = vocabularyByAnswer.comparisonPredicate.get(ja);
+          if (peers) return [ja, ...distinctAlternatives(ja, peers).slice(0, 3)];
+        }
+      }
       if (role === 'P2' && q.frame === 'object-companion' && en !== 'together') {
         words = 'ひとりで お父さんと お母さんと 友だちと 先生と';
       }
@@ -177,6 +191,12 @@ const ConstructionChoices = (() => {
     }
   }
   function pictureCandidates(data, q, menuRole, answer, scene) {
+    if (menuRole === 'S') {
+      if (q.practiceFormat === 'modifiers') return;
+      const peers = vocabularyByAnswer.S.get(answer);
+      if (peers) return [answer, ...distinctAlternatives(answer, peers).slice(0, 3)];
+      return;
+    }
     if (scene?.group === 'pronouns-object' && menuRole === 'P1') return [...subjectChoices];
     if (scene?.group === 'pronouns-reflexive' && menuRole === 'P1') {
       return [answer, 'お父さん', 'お母さん', '先生'];

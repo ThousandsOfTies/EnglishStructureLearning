@@ -24,15 +24,18 @@ const ConstructionProgress = (() => {
 
   function restore(data, raw) {
     const migrated = migrateProgress(data, raw);
-    const saved = migrated?.version === 2 ? migrated : {};
+    const saved = [2, 3].includes(migrated?.version) ? migrated : {};
     const byId = new Map(data.examples.map(q => [q.id, q]));
     const knownIds = values => Array.isArray(values) ? [...new Set(values.filter(id => byId.has(id)))] : [];
     const levelIds = data.levels.map(level => level.id);
     const knownLevels = values => levelIds.filter(id => Array.isArray(values) && values.includes(id));
     const resume = byId.get(saved.current) ?? byId.get(replacements.get(saved.current));
-    const level = levelIds.includes(saved.level) ? saved.level : 1;
-    // Missing filters used to hide the restored exercise. An explicit empty list is intentional.
-    const levels = Array.isArray(saved.levels) ? knownLevels(saved.levels) : [resume?.level ?? level];
+    // In older multi-select saves prefer the level containing the open exercise.
+    // A v3 save can be showing an earlier lesson inside a higher-level course.
+    const selected = knownLevels(saved.levels);
+    const level = saved.version === 3 && levelIds.includes(saved.level) ? saved.level
+      : resume && (!selected.length || selected.includes(resume.level)) ? resume.level
+      : selected.at(-1) ?? (levelIds.includes(saved.level) ? saved.level : 1);
     const extraLevel2 = typeof saved.extraLevel2 === 'boolean' ? saved.extraLevel2
       : resume?.level === 2 && resume.variant > 1;
     return {
@@ -40,11 +43,12 @@ const ConstructionProgress = (() => {
       completed: knownIds(saved.completed),
       mistakes: knownIds(saved.mistakes),
       seenGuides: knownLevels(saved.seenGuides),
-      level, levels,
+      level,
+      shuffleSeed: Number.isInteger(saved.shuffleSeed) && saved.shuffleSeed > 0 && saved.shuffleSeed <= 0xffffffff
+        ? saved.shuffleSeed : 0,
       group: saved.group === 'all' || data.groups.some(g => g.key === saved.group) ? saved.group : 'go',
       search: typeof saved.search === 'string' ? saved.search.slice(0, 200) : '',
       extraLevel2,
-      standardLevel2: typeof saved.standardLevel2 === 'boolean' ? saved.standardLevel2 : !extraLevel2,
       unfinishedOnly: (saved.unfinishedOnly ?? saved.mistakesOnly) === true,
       mode: ['cards', 'listen'].includes(saved.mode) ? saved.mode : 'select',
       courseView: saved.courseView === 'all' ? 'all' : 'mini',
@@ -53,9 +57,7 @@ const ConstructionProgress = (() => {
   }
 
   function restoreSession(data, raw) {
-    // Older clients restore a single level and search filters. The drawer uses levels
-    // and treats a direct link to the tense pictures as a temporary group filter.
-    const { completed, level, ...state } = restore(data, raw);
+    const { completed, ...state } = restore(data, raw);
     state.group = 'all';
     state.search = '';
     return { state, completed: new Set(completed) };
@@ -63,7 +65,7 @@ const ConstructionProgress = (() => {
 
   function serializeProgress({ state, completed }) {
     const { group, search, ...preferences } = state;
-    return { ...preferences, completed: [...completed], version: 2 };
+    return { ...preferences, completed: [...completed], version: 3 };
   }
 
   function openProgress(data, onStorageError, getStorage = () => localStorage) {

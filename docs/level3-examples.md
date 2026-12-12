@@ -1,4 +1,4 @@
-# レベル4：疑問文と倒置・286文
+# レベル4：疑問文と倒置・400文
 
 日本語のカードを、できあがる英文の順に並べます。
 
@@ -74,6 +74,8 @@ doesが付くと、playsはplayになります。
 
 **Do you read books at home?**
 
+元の文：You read books at home.
+
 | 疑問主部１ | 疑問の支え | S | 述語 | P1 | 場所 |
 | --- | --- | --- | --- | --- | --- |
 | かどうか | する | あなた | 読む | 本 | 家で |
@@ -85,6 +87,8 @@ doesが付くと、playsはplayになります。
 
 **Do you play soccer after school?**
 
+元の文：You play soccer after school.
+
 | 疑問主部１ | 疑問の支え | S | 述語 | P1 | 時 |
 | --- | --- | --- | --- | --- | --- |
 | かどうか | する | あなた | プレーする | サッカー | 放課後に |
@@ -95,6 +99,8 @@ doesが付くと、playsはplayになります。
 あなたは昨日、自分の部屋をそうじしましたか。
 
 **Did you clean your room yesterday?**
+
+元の文：You cleaned your room yesterday.
 
 | 疑問主部１ | 疑問の支え | S | 述語 | P1 | 時 |
 | --- | --- | --- | --- | --- | --- |
@@ -108,6 +114,8 @@ doesが付くと、playsはplayになります。
 あなたは紙のぼうしを作れますか。
 
 **Can you make a paper hat?**
+
+元の文：You can make a paper hat.
 
 | 疑問主部１ | 助動詞 | S | 述語 | P1 |
 | --- | --- | --- | --- | --- |
@@ -1149,6 +1157,8 @@ doesが付くと、playsはplayになります。
 
 **What can you make?**
 
+元の文：You can make a paper hat.
+
 | 疑問主部１＝P1 | 助動詞 | S | 述語 |
 | --- | --- | --- | --- |
 | なに（何） | 〜できる（可能だと言える） | あなた | 作る |
@@ -1160,6 +1170,8 @@ doesが付くと、playsはplayになります。
 
 **What do you play after school?**
 
+元の文：You play soccer after school.
+
 | 疑問主部１＝P1 | 疑問の支え | S | 述語 | 時 |
 | --- | --- | --- | --- | --- |
 | なに（何） | する | あなた | 遊ぶ | 放課後に |
@@ -1170,6 +1182,8 @@ doesが付くと、playsはplayになります。
 あなたは彼女に何をあげますか。
 
 **What do you give her?**
+
+元の文：You give her a flower.
 
 | 疑問主部１＝P2 | 疑問の支え | S | 述語 | P1 |
 | --- | --- | --- | --- | --- |
@@ -1910,9 +1924,191 @@ kind of animal（種類の動物）も、ひとまとまりとして疑問主部
 | なに（何） | 〜できる（可能だと言える） | あなた | 見つける | 公園で |
 | What | can | you | find | in the park |
 
+### 147　what・なに（何）
+
+これは何ですか。
+
+**What is this?**
+
+元の文：This is a ball.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| なに（何） | である | これ |
+| What | is | this |
+
+### 148　what・なに（何）
+
+あれは何ですか。
+
+**What is that?**
+
+元の文：That is a book.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| なに（何） | である | あれ |
+| What | is | that |
+
+### 149　what・なに（何）
+
+カップは何色ですか。
+
+**What color is the cup?**
+
+元の文：The cup is red.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | カップ |
+| What | color | is | the cup |
+
+### 150　what・なに（何）
+
+かさは何色ですか。
+
+**What color is the umbrella?**
+
+元の文：The umbrella is blue.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | かさ |
+| What | color | is | the umbrella |
+
+### 151　what・なに（何）
+
+かばんは何色ですか。
+
+**What color is the bag?**
+
+元の文：The bag is red.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | かばん |
+| What | color | is | the bag |
+
+### 152　what・なに（何）
+
+ぼうしは何色ですか。
+
+**What color is the cap?**
+
+元の文：The cap is blue.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | ぼうし |
+| What | color | is | the cap |
+
+### 153　what・なに（何）
+
+えんぴつは何色ですか。
+
+**What color is the pencil?**
+
+元の文：The pencil is yellow.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | えんぴつ |
+| What | color | is | the pencil |
+
+### 154　what・なに（何）
+
+おもちゃの車は何色ですか。
+
+**What color is the toy car?**
+
+元の文：The toy car is green.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 色 | である | おもちゃの車 |
+| What | color | is | the toy car |
+
+### 155　what・なに（何）
+
+あなたの誕生日会は何時ですか。
+
+**What time is your birthday party?**
+
+元の文：Your birthday party is at two.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | あなたの誕生日会 |
+| What | time | is | your birthday party |
+
+### 156　what・なに（何）
+
+かけっこは何時ですか。
+
+**What time is the race?**
+
+元の文：The race is at ten.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | かけっこ |
+| What | time | is | the race |
+
+### 157　what・なに（何）
+
+バスに乗る時間は何時ですか。
+
+**What time is the bus ride?**
+
+元の文：The bus ride is at eight.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | バスに乗る時間 |
+| What | time | is | the bus ride |
+
+### 158　what・なに（何）
+
+音楽会は何時ですか。
+
+**What time is the concert?**
+
+元の文：The concert is at four.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | 音楽会 |
+| What | time | is | the concert |
+
+### 159　what・なに（何）
+
+サッカーの試合は何時ですか。
+
+**What time is the soccer game?**
+
+元の文：The soccer game is at three.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | サッカーの試合 |
+| What | time | is | the soccer game |
+
+### 160　what・なに（何）
+
+お祭りは何時ですか。
+
+**What time is the festival?**
+
+元の文：The festival is at six.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| なに（何） | 時刻 | である | お祭り |
+| What | time | is | the festival |
+
 ## だれ（誰）
 
-### 147　who：Sをたずねる
+### 161　who：Sをたずねる
 
 学校で、だれがあなたにシールをくれますか。
 
@@ -1927,7 +2123,7 @@ kind of animal（種類の動物）も、ひとまとまりとして疑問主部
 
 Who が主語です。助述部の「する」は、レベル１と同じ黙助述部です。英文では Who gives … と続けます。
 
-### 148　who：P1の相手をたずねる
+### 162　who：P1の相手をたずねる
 
 あなたは日曜日にだれに電話しますか。
 
@@ -1940,11 +2136,13 @@ Who が主語です。助述部の「する」は、レベル１と同じ黙助�
 | だれ（誰） | する | あなた | 電話する | 日曜日に |
 | Who | do | you | call | on Sundays |
 
-### 149　who：だれ（誰）
+### 163　who：だれ（誰）
 
 だれが自転車に乗れますか。
 
 **Who can ride a bike?**
+
+元の文：You can ride a bike.
 
 | 疑問主部１＝S | 助動詞 | 述語 | P1 |
 | --- | --- | --- | --- |
@@ -1953,7 +2151,7 @@ Who が主語です。助述部の「する」は、レベル１と同じ黙助�
 
 Who が主語です。助述部の can は Who のあとに続きます。
 
-### 150　who：ドアを開ける人をたずねる
+### 164　who：ドアを開ける人をたずねる
 
 だれがドアを開けますか。
 
@@ -1968,7 +2166,7 @@ Who が主語です。助述部の can は Who のあとに続きます。
 
 Who が主語です。助述部の「する」は声に出さず、Who opens … と続けます。
 
-### 151　who＋した
+### 165　who＋した
 
 だれが昨日、木の下に立ちましたか。
 
@@ -1981,7 +2179,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 立つ | 木の下に | 昨日 |
 | Who | （発音なし） | stood | under a tree | yesterday |
 
-### 152　who＋する
+### 166　who＋する
 
 だれが週末に公園で赤いたこを飛ばしますか。
 
@@ -1994,7 +2192,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 飛ばす | 赤いたこ | 公園で | 週末に |
 | Who | （発音なし） | flies | a red kite | in the park | on weekends |
 
-### 153　who＋is
+### 167　who＋is
 
 だれが今、おばあちゃんに電話していますか。
 
@@ -2007,7 +2205,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 電話している | おばあちゃん | 今 |
 | Who | is | calling | Grandma | now |
 
-### 154　who＋is
+### 168　who＋is
 
 だれが今、学校でうさぎをかいていますか。
 
@@ -2020,7 +2218,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | かいている | うさぎ | 学校で | 今 |
 | Who | is | drawing | a rabbit | at school | now |
 
-### 155　who＋する
+### 169　who＋する
 
 だれが夕食の前に家でお父さんを手伝いますか。
 
@@ -2033,7 +2231,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 手伝う | お父さん | 家で | 夕食の前に |
 | Who | （発音なし） | helps | Dad | at home | before dinner |
 
-### 156　who＋した
+### 170　who＋した
 
 だれが昨日、家でバナナの皮をむきましたか。
 
@@ -2046,7 +2244,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | むく | バナナの皮 | 家で | 昨日 |
 | Who | （発音なし） | peeled | a banana | at home | yesterday |
 
-### 157　who＋する
+### 171　who＋する
 
 だれがお昼ごはんのときにベンチに座りますか。
 
@@ -2059,7 +2257,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 座る | ベンチに | お昼ごはんのときに |
 | Who | （発音なし） | sits | on a bench | at lunchtime |
 
-### 158　who＋する
+### 172　who＋する
 
 だれが木の下に立ちますか。
 
@@ -2072,7 +2270,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 立つ | 木の下に |
 | Who | （発音なし） | stands | under a tree |
 
-### 159　who＋する
+### 173　who＋する
 
 だれが授業中に学校でうさぎをかきますか。
 
@@ -2085,7 +2283,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | かく | うさぎ | 学校で | 授業中に |
 | Who | （発音なし） | draws | a rabbit | at school | in class |
 
-### 160　who＋する
+### 174　who＋する
 
 だれが風を感じますか。
 
@@ -2098,7 +2296,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 感じる | 風 |
 | Who | （発音なし） | feels | the wind |
 
-### 161　who＋する
+### 175　who＋する
 
 だれが家でいすを引きますか。
 
@@ -2111,7 +2309,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 引く | いす | 家で |
 | Who | （発音なし） | pulls | a chair | at home |
 
-### 162　who＋する
+### 176　who＋する
 
 だれが家でおもちゃの車輪を回しますか。
 
@@ -2124,7 +2322,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 回す | おもちゃの車輪 | 家で |
 | Who | （発音なし） | turns | a toy wheel | at home |
 
-### 163　who＋する
+### 177　who＋する
 
 だれが家で私に予定を伝えますか。
 
@@ -2137,7 +2335,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 伝える | 私 | 予定 | 家で |
 | Who | （発音なし） | tells | me | the plan | at home |
 
-### 164　who＋する
+### 178　who＋する
 
 パズルが好きなのはだれですか。
 
@@ -2150,7 +2348,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 好き | パズル |
 | Who | （発音なし） | likes | puzzles |
 
-### 165　who＋する
+### 179　who＋する
 
 新しいノートがほしいのはだれですか。
 
@@ -2163,7 +2361,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | ほしい | 新しいノート |
 | Who | （発音なし） | wants | a new notebook |
 
-### 166　who＋する
+### 180　who＋する
 
 水が要るのはだれですか。
 
@@ -2176,7 +2374,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | する | 要る | 水 |
 | Who | （発音なし） | needs | water |
 
-### 167　who＋した
+### 181　who＋した
 
 だれが昨日プールで泳ぎましたか。
 
@@ -2189,7 +2387,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 泳ぐ | プールで | 昨日 |
 | Who | （発音なし） | swam | in the pool | yesterday |
 
-### 168　who＋した
+### 182　who＋した
 
 だれが昨日公園で赤いたこを飛ばしましたか。
 
@@ -2202,7 +2400,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 飛ばす | 赤いたこ | 公園で | 昨日 |
 | Who | （発音なし） | flew | a red kite | in the park | yesterday |
 
-### 169　who＋した
+### 183　who＋した
 
 だれが昨日コップにジュースをそそぎましたか。
 
@@ -2215,7 +2413,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | そそぐ | ジュース | コップに | 昨日 |
 | Who | （発音なし） | poured | juice | into a cup | yesterday |
 
-### 170　who＋した
+### 184　who＋した
 
 だれが昨日部屋に入るためにドアのつまみを回しましたか。
 
@@ -2228,7 +2426,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 回す | ドアのつまみ | 部屋に入るために | 昨日 |
 | Who | （発音なし） | turned | the doorknob | to get into the room | yesterday |
 
-### 171　who＋した
+### 185　who＋した
 
 だれが昨日家で彼にロボットを見せましたか。
 
@@ -2241,7 +2439,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 見せる | 彼 | ロボット | 家で | 昨日 |
 | Who | （発音なし） | showed | him | a robot | at home | yesterday |
 
-### 172　who＋した
+### 186　who＋した
 
 だれが昨日家でお母さんと話しましたか。
 
@@ -2254,7 +2452,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 話す | お母さん | 家で | 昨日 |
 | Who | （発音なし） | talked with | Mom | at home | yesterday |
 
-### 173　who＋した
+### 187　who＋した
 
 だれが昨日おばあちゃんに電話しましたか。
 
@@ -2267,7 +2465,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 電話する | おばあちゃん | 昨日 |
 | Who | （発音なし） | called | Grandma | yesterday |
 
-### 174　who＋した
+### 188　who＋した
 
 だれが昨日家でお父さんを手伝いましたか。
 
@@ -2280,7 +2478,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 手伝う | お父さん | 家で | 昨日 |
 | Who | （発音なし） | helped | Dad | at home | yesterday |
 
-### 175　who＋した
+### 189　who＋した
 
 だれが昨日おばあちゃんのところに遊びに行きましたか。
 
@@ -2293,7 +2491,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 遊びに行く | おばあちゃんのところ | 昨日 |
 | Who | （発音なし） | visited | Grandma | yesterday |
 
-### 176　who＋した
+### 190　who＋した
 
 だれが昨日家でお父さんと小さなロボットを直しましたか。
 
@@ -2306,7 +2504,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | した | 直す | 小さなロボット | お父さんと | 家で | 昨日 |
 | Who | （発音なし） | fixed | a little robot | with Dad | at home | yesterday |
 
-### 177　who＋is
+### 191　who＋is
 
 だれが今川のそばを歩いていますか。
 
@@ -2319,7 +2517,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 歩いている | 川のそば | 今 |
 | Who | is | walking | by the river | now |
 
-### 178　who＋is
+### 192　who＋is
 
 だれが今テントでねていますか。
 
@@ -2332,7 +2530,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | ねている | テントで | 今 |
 | Who | is | sleeping | in a tent | now |
 
-### 179　who＋is
+### 193　who＋is
 
 だれが今木の下で休んでいますか。
 
@@ -2345,7 +2543,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 休んでいる | 木の下で | 今 |
 | Who | is | resting | under a tree | now |
 
-### 180　who＋is
+### 194　who＋is
 
 だれが今家でバナナの皮をむいていますか。
 
@@ -2358,7 +2556,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | むいている | バナナの皮 | 家で | 今 |
 | Who | is | peeling | a banana | at home | now |
 
-### 181　who＋is
+### 195　who＋is
 
 だれが今学校で先生の質問に答えていますか。
 
@@ -2371,7 +2569,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 答えている | 先生の質問 | 学校で | 今 |
 | Who | is | answering | the teacher's question | at school | now |
 
-### 182　who＋is
+### 196　who＋is
 
 だれが今家で小さなワゴンを引いていますか。
 
@@ -2384,7 +2582,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 引いている | 小さなワゴン | 家で | 今 |
 | Who | is | pulling | a little wagon | at home | now |
 
-### 183　who＋is
+### 197　who＋is
 
 だれが今家で新しい鉛筆をもらっていますか。
 
@@ -2397,7 +2595,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | もらっている | 新しい鉛筆 | 家で | 今 |
 | Who | is | getting | a new pencil | at home | now |
 
-### 184　who＋is
+### 198　who＋is
 
 だれが今家で彼に新しいゲームを教えていますか。
 
@@ -2410,7 +2608,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | 教えている | 彼 | 新しいゲーム | 家で | 今 |
 | Who | is | teaching | him | a new game | at home | now |
 
-### 185　who＋is
+### 199　who＋is
 
 だれが今駅で切符のお金を払っていますか。
 
@@ -2423,7 +2621,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | である | お金を払っている | 切符 | 駅で | 今 |
 | Who | is | paying for | a ticket | at the station | now |
 
-### 186　who＋must＋be
+### 200　who＋must＋be
 
 だれが図書館で静かにしていなければなりませんか。
 
@@ -2436,7 +2634,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | 〜しなければならない（必要だと言える） | である | 静か | 図書館で |
 | Who | must | be | quiet | in the library |
 
-### 187　who＋can＋always＋be
+### 201　who＋can＋always＋be
 
 だれが家でいつもうれしい気持ちでいられますか。
 
@@ -2449,9 +2647,413 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | だれ（誰） | 〜できる（可能だと言える） | いつも | である | うれしい | 家で |
 | Who | can | always | be | happy | at home |
 
+### 202　who・だれ（誰）
+
+彼女はだれですか。
+
+**Who is she?**
+
+元の文：She is my grandmother.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | 彼女 |
+| Who | is | she |
+
+### 203　who・だれ（誰）
+
+彼はだれですか。
+
+**Who is he?**
+
+元の文：He is my grandfather.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | 彼 |
+| Who | is | he |
+
+### 204　who・だれ（誰）
+
+あの女の人はだれですか。
+
+**Who is that woman?**
+
+元の文：That woman is our teacher.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | あの女の人 |
+| Who | is | that woman |
+
+### 205　who・だれ（誰）
+
+あの男の人はだれですか。
+
+**Who is that man?**
+
+元の文：That man is our coach.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | あの男の人 |
+| Who | is | that man |
+
+### 206　who・だれ（誰）
+
+この女の人はだれですか。
+
+**Who is this woman?**
+
+元の文：This woman is my doctor.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | この女の人 |
+| Who | is | this woman |
+
+### 207　who・だれ（誰）
+
+この男の人はだれですか。
+
+**Who is this man?**
+
+元の文：This man is the baker.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | この男の人 |
+| Who | is | this man |
+
+### 208　who・だれ（誰）
+
+運転手さんはだれですか。
+
+**Who is the driver?**
+
+元の文：The driver is my aunt.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | 運転手さん |
+| Who | is | the driver |
+
+### 209　who・だれ（誰）
+
+農家の人はだれですか。
+
+**Who is the farmer?**
+
+元の文：The farmer is my uncle.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| だれ（誰） | である | 農家の人 |
+| Who | is | the farmer |
+
+### 210　who・だれ（誰）
+
+彼は日曜日にだれに電話しますか。
+
+**Who does he call on Sundays?**
+
+元の文：He calls Grandma on Sundays.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 時 |
+| --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 電話する | 日曜日に |
+| Who | does | he | call | on Sundays |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 211　who・だれ（誰）
+
+彼は昨日だれに電話しましたか。
+
+**Who did he call yesterday?**
+
+元の文：He called Grandma yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 時 |
+| --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 電話する | 昨日 |
+| Who | did | he | call | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 212　who・だれ（誰）
+
+あなたは放課後に家でだれを手伝いますか。
+
+**Who do you help at home after school?**
+
+元の文：You help a friend at home after school.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | あなた | 手伝う | 家で | 放課後に |
+| Who | do | you | help | at home | after school |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 213　who・だれ（誰）
+
+あなたは昨日家でだれを手伝いましたか。
+
+**Who did you help at home yesterday?**
+
+元の文：You helped a friend at home yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | あなた | 手伝う | 家で | 昨日 |
+| Who | did | you | help | at home | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 214　who・だれ（誰）
+
+彼は週末に駅でだれに会いますか。
+
+**Who does he meet at the station on weekends?**
+
+元の文：He meets Grandma at the station on weekends.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 会う | 駅で | 週末に |
+| Who | does | he | meet | at the station | on weekends |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 215　who・だれ（誰）
+
+彼は昨日駅でだれに会いましたか。
+
+**Who did he meet at the station yesterday?**
+
+元の文：He met Grandma at the station yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 会う | 駅で | 昨日 |
+| Who | did | he | meet | at the station | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 216　who・だれ（誰）
+
+あなたは学校でだれにお礼を言いますか。
+
+**Who do you thank at school?**
+
+元の文：You thank your friend at school.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 |
+| --- | --- | --- | --- | --- |
+| だれ（誰） | する | あなた | お礼を言う | 学校で |
+| Who | do | you | thank | at school |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 217　who・だれ（誰）
+
+あなたは昨日学校でだれにお礼を言いましたか。
+
+**Who did you thank at school yesterday?**
+
+元の文：You thanked your friend at school yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | あなた | お礼を言う | 学校で | 昨日 |
+| Who | did | you | thank | at school | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 218　who・だれ（誰）
+
+彼女は公園でだれについていきますか。
+
+**Who does she follow in the park?**
+
+元の文：She follows her teacher in the park.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 |
+| --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼女 | ついていく | 公園で |
+| Who | does | she | follow | in the park |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 219　who・だれ（誰）
+
+彼女は昨日公園でだれについていきましたか。
+
+**Who did she follow in the park yesterday?**
+
+元の文：She followed her teacher in the park yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼女 | ついていく | 公園で | 昨日 |
+| Who | did | she | follow | in the park | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 220　who・だれ（誰）
+
+彼は家でだれに地図を見せますか。
+
+**Who does he show a map at home?**
+
+元の文：He shows his friend a map at home.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 見せる | 地図 | 家で |
+| Who | does | he | show | a map | at home |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 221　who・だれ（誰）
+
+彼は昨日家でだれに地図を見せましたか。
+
+**Who did he show a map at home yesterday?**
+
+元の文：He showed his friend a map at home yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 見せる | 地図 | 家で | 昨日 |
+| Who | did | he | show | a map | at home | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 222　who・だれ（誰）
+
+彼女は夕食のあとに家でだれに質問をしますか。
+
+**Who does she ask a question at home after dinner?**
+
+元の文：She asks Dad a question at home after dinner.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼女 | たずねる | 質問 | 家で | 夕食のあとに |
+| Who | does | she | ask | a question | at home | after dinner |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 223　who・だれ（誰）
+
+彼女は昨日家でだれに質問をしましたか。
+
+**Who did she ask a question at home yesterday?**
+
+元の文：She asked Dad a question at home yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼女 | たずねる | 質問 | 家で | 昨日 |
+| Who | did | she | ask | a question | at home | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 224　who・だれ（誰）
+
+彼は家で誕生日会にだれを招きますか。
+
+**Who does he invite to the birthday party at home?**
+
+元の文：He invites a friend to the birthday party at home.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 招く | 誕生日会に | 家で |
+| Who | does | he | invite | to the birthday party | at home |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 225　who・だれ（誰）
+
+彼は昨日家で誕生日会にだれを招きましたか。
+
+**Who did he invite to the birthday party at home yesterday?**
+
+元の文：He invited a friend to the birthday party at home yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 招く | 誕生日会に | 家で | 昨日 |
+| Who | did | he | invite | to the birthday party | at home | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 226　who・だれ（誰）
+
+彼は放課後に家でだれにダンスを教えますか。
+
+**Who does he teach a dance at home after school?**
+
+元の文：He teaches her a dance at home after school.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 教える | ダンス | 家で | 放課後に |
+| Who | does | he | teach | a dance | at home | after school |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 227　who・だれ（誰）
+
+彼は昨日家でだれにダンスを教えましたか。
+
+**Who did he teach a dance at home yesterday?**
+
+元の文：He taught her a dance at home yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 教える | ダンス | 家で | 昨日 |
+| Who | did | he | teach | a dance | at home | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 228　who・だれ（誰）
+
+彼は放課後にここでだれを待ちますか。
+
+**Who does he wait for here after school?**
+
+元の文：He waits for his friend here after school.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | する | 彼 | 待つ | ここ | 放課後に |
+| Who | does | he | wait for | here | after school |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
+### 229　who・だれ（誰）
+
+彼は昨日ここでだれを待ちましたか。
+
+**Who did he wait for here yesterday?**
+
+元の文：He waited for his friend here yesterday.
+
+| 疑問主部１＝P1 | 疑問の支え | S | 述語 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| だれ（誰） | した | 彼 | 待つ | ここ | 昨日 |
+| Who | did | he | wait for | here | yesterday |
+
+動作の相手を聞く Who です。主語の前に助述部が出ます。
+
 ## どこ（何処）
 
-### 188　where：場所をたずねる
+### 230　where：場所をたずねる
 
 あなたは放課後、どこでサッカーをしますか。
 
@@ -2464,18 +3066,20 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | あなた | プレーする | サッカー | 放課後に |
 | Where | do | you | play | soccer | after school |
 
-### 189　where：どこ（何処）
+### 231　where：どこ（何処）
 
 あなたはどこで本を読みますか。
 
 **Where do you read books?**
+
+元の文：You read books at home.
 
 | 疑問主部１＝場所 | 疑問の支え | S | 述語 | P1 |
 | --- | --- | --- | --- | --- |
 | どこ（何処） | する | あなた | 読む | 本 |
 | Where | do | you | read | books |
 
-### 190　where：たこをあげる場所をたずねる
+### 232　where：たこをあげる場所をたずねる
 
 あなたはどこでたこをあげますか。
 
@@ -2488,7 +3092,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | あなた | あげる | たこ |
 | Where | do | you | fly | a kite |
 
-### 191　where＋does
+### 233　where＋does
 
 彼女は週末にどこでお父さんとカレーを作りますか。
 
@@ -2501,7 +3105,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼女 | 作る | カレー | お父さんと | 週末に |
 | Where | does | she | cook | curry | with Dad | on weekends |
 
-### 192　where＋did
+### 234　where＋did
 
 彼女は昨日、どこで魚の絵に色をぬりましたか。
 
@@ -2514,7 +3118,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼女 | 色をぬる | 魚の絵 | 昨日 |
 | Where | did | she | color | a fish | yesterday |
 
-### 193　where＋are
+### 235　where＋are
 
 彼らは今、どこで音楽を聞いていますか。
 
@@ -2527,7 +3131,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼ら | 聞いている | 音楽 | 今 |
 | Where | are | they | listening to | music | now |
 
-### 194　where＋are
+### 236　where＋are
 
 彼らは今、どこで動物の本を選んでいますか。
 
@@ -2540,7 +3144,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼ら | 選んでいる | 動物の本 | 今 |
 | Where | are | they | choosing | an animal book | now |
 
-### 195　where＋does
+### 237　where＋does
 
 彼は週末にどこでおばあちゃんに会いますか。
 
@@ -2553,7 +3157,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼 | 会う | おばあちゃん | 週末に |
 | Where | does | he | meet | Grandma | on weekends |
 
-### 196　where＋does
+### 238　where＋does
 
 彼女は週末にどこで小さな丘に登りますか。
 
@@ -2566,7 +3170,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼女 | 登る | 小さな丘 | 週末に |
 | Where | does | she | climb | a small hill | on weekends |
 
-### 197　where＋do
+### 239　where＋do
 
 彼らはどこで箱を動かしますか。
 
@@ -2579,7 +3183,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼ら | 動かす | 箱 |
 | Where | do | they | move | a box |
 
-### 198　where＋does
+### 240　where＋does
 
 彼女は夕食の前にどこでじゃがいもの皮をむきますか。
 
@@ -2592,7 +3196,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼女 | むく | じゃがいもの皮 | 夕食の前に |
 | Where | does | she | peel | a potato | before dinner |
 
-### 199　where＋does
+### 241　where＋does
 
 彼女は授業中にどこで魚の絵に色をぬりますか。
 
@@ -2605,7 +3209,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼女 | 色をぬる | 魚の絵 | 授業中に |
 | Where | does | she | color | a fish | in class |
 
-### 200　where＋do
+### 242　where＋do
 
 彼らは放課後にどこで音楽を聞きますか。
 
@@ -2618,7 +3222,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼ら | 聞く | 音楽 | 放課後に |
 | Where | do | they | listen to | music | after school |
 
-### 201　where＋does
+### 243　where＋does
 
 彼女はどこで小さな虫を見ますか。
 
@@ -2631,7 +3235,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼女 | 見る | 小さな虫 |
 | Where | does | she | look at | a little bug |
 
-### 202　where＋do
+### 244　where＋do
 
 彼らはお昼ごはんのときにどこでお母さんと話しますか。
 
@@ -2644,7 +3248,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | 彼ら | 話す | お母さん | お昼ごはんのときに |
 | Where | do | they | talk with | Mom | at lunchtime |
 
-### 203　where＋do
+### 245　where＋do
 
 あなたは放課後にどこで友だちを手伝いますか。
 
@@ -2657,7 +3261,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | する | あなた | 手伝う | 友だち | 放課後に |
 | Where | do | you | help | a friend | after school |
 
-### 204　where＋did
+### 246　where＋did
 
 彼女は昨日どこでお父さんとカレーを作りましたか。
 
@@ -2670,7 +3274,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼女 | 作る | カレー | お父さんと | 昨日 |
 | Where | did | she | cook | curry | with Dad | yesterday |
 
-### 205　where＋did
+### 247　where＋did
 
 彼らは昨日どこで私にカードをくれましたか。
 
@@ -2683,7 +3287,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼ら | くれる | 私 | カード | 昨日 |
 | Where | did | they | give | me | a card | yesterday |
 
-### 206　where＋did
+### 248　where＋did
 
 彼は昨日どこで先生に質問をしましたか。
 
@@ -2696,7 +3300,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼 | たずねる | 先生 | 質問 | 昨日 |
 | Where | did | he | ask | the teacher | a question | yesterday |
 
-### 207　where＋did
+### 249　where＋did
 
 私たちは昨日どこでクッキーを分け合いましたか。
 
@@ -2709,7 +3313,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 私たち | 分け合う | クッキー | 昨日 |
 | Where | did | we | share | cookies | yesterday |
 
-### 208　where＋did
+### 250　where＋did
 
 彼は昨日どこでおばあちゃんに会いましたか。
 
@@ -2722,7 +3326,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼 | 会う | おばあちゃん | 昨日 |
 | Where | did | he | meet | Grandma | yesterday |
 
-### 209　where＋did
+### 251　where＋did
 
 彼は昨日どこで男の人についていきましたか。
 
@@ -2735,7 +3339,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼 | ついていく | 男の人 | 昨日 |
 | Where | did | he | follow | the man | yesterday |
 
-### 210　where＋did
+### 252　where＋did
 
 彼らは昨日どこで動物の本を選びましたか。
 
@@ -2748,7 +3352,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼ら | 選ぶ | 動物の本 | 昨日 |
 | Where | did | they | choose | an animal book | yesterday |
 
-### 211　where＋did
+### 253　where＋did
 
 彼らは昨日どこでお父さんと小さなロボットを直しましたか。
 
@@ -2761,7 +3365,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | した | 彼ら | 直す | 小さなロボット | お父さんと | 昨日 |
 | Where | did | they | fix | a little robot | with Dad | yesterday |
 
-### 212　where＋is
+### 254　where＋is
 
 彼は今どこでスクーターに乗っていますか。
 
@@ -2774,7 +3378,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼 | 乗っている | スクーター | 今 |
 | Where | is | he | riding | a scooter | now |
 
-### 213　where＋are
+### 255　where＋are
 
 あなたは今どこで花の絵に色をぬっていますか。
 
@@ -2787,7 +3391,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | あなた | 色をぬっている | 花の絵 | 今 |
 | Where | are | you | coloring | a flower | now |
 
-### 214　where＋is
+### 256　where＋is
 
 彼は今どこで月を見ていますか。
 
@@ -2800,7 +3404,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼 | 見ている | 月 | 今 |
 | Where | is | he | looking at | the moon | now |
 
-### 215　where＋is
+### 257　where＋is
 
 それは今どこで小さな箱を持ち上げていますか。
 
@@ -2813,7 +3417,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | それ | 持ち上げている | 小さな箱 | 今 |
 | Where | is | it | lifting | a small box | now |
 
-### 216　where＋is
+### 258　where＋is
 
 彼は今どこで毛布を運んでいますか。
 
@@ -2826,7 +3430,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼 | 運んでいる | 毛布 | 今 |
 | Where | is | he | carrying | a blanket | now |
 
-### 217　where＋are
+### 259　where＋are
 
 彼らは今どこで私にカードをくれていますか。
 
@@ -2839,7 +3443,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼ら | くれている | 私 | カード | 今 |
 | Where | are | they | giving | me | a card | now |
 
-### 218　where＋is
+### 260　where＋is
 
 彼女は今どこでお父さんに質問をしていますか。
 
@@ -2852,7 +3456,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼女 | たずねている | お父さん | 質問 | 今 |
 | Where | is | she | asking | Dad | a question | now |
 
-### 219　where＋is
+### 261　where＋is
 
 それは今どこで青いカードを選んでいますか。
 
@@ -2865,7 +3469,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | それ | 選んでいる | 青いカード | 今 |
 | Where | is | it | choosing | a blue card | now |
 
-### 220　where＋are
+### 262　where＋are
 
 彼らは今どこで時間割を確かめていますか。
 
@@ -2878,7 +3482,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | である | 彼ら | 確かめている | 時間割 | 今 |
 | Where | are | they | checking | their timetable | now |
 
-### 221　where＋must＋be
+### 263　where＋must＋be
 
 私たちはどこで静かにしていなければなりませんか。
 
@@ -2891,9 +3495,165 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | どこ（何処） | 〜しなければならない（必要だと言える） | 私たち | である | 静か |
 | Where | must | we | be | quiet |
 
+### 264　where・どこ（何処）
+
+ボールはどこにありますか。
+
+**Where is the ball?**
+
+元の文：The ball is on the chair.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | ボール |
+| Where | is | the ball |
+
+### 265　where・どこ（何処）
+
+本はどこにありますか。
+
+**Where is the book?**
+
+元の文：The book is on the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | 本 |
+| Where | is | the book |
+
+### 266　where・どこ（何処）
+
+カップはどこにありますか。
+
+**Where is the cup?**
+
+元の文：The cup is under the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | カップ |
+| Where | is | the cup |
+
+### 267　where・どこ（何処）
+
+かさはどこにありますか。
+
+**Where is the umbrella?**
+
+元の文：The umbrella is on the chair.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | かさ |
+| Where | is | the umbrella |
+
+### 268　where・どこ（何処）
+
+かばんはどこにありますか。
+
+**Where is the bag?**
+
+元の文：The bag is on the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | かばん |
+| Where | is | the bag |
+
+### 269　where・どこ（何処）
+
+ぼうしはどこにありますか。
+
+**Where is the cap?**
+
+元の文：The cap is under the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | ぼうし |
+| Where | is | the cap |
+
+### 270　where・どこ（何処）
+
+えんぴつはどこにありますか。
+
+**Where is the pencil?**
+
+元の文：The pencil is on the chair.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | えんぴつ |
+| Where | is | the pencil |
+
+### 271　where・どこ（何処）
+
+おもちゃの車はどこにありますか。
+
+**Where is the toy car?**
+
+元の文：The toy car is on the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | おもちゃの車 |
+| Where | is | the toy car |
+
+### 272　where・どこ（何処）
+
+腕時計はどこにありますか。
+
+**Where is the watch?**
+
+元の文：The watch is under the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | 腕時計 |
+| Where | is | the watch |
+
+### 273　where・どこ（何処）
+
+くつはどこにありますか。
+
+**Where is the shoe?**
+
+元の文：The shoe is on the chair.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | くつ |
+| Where | is | the shoe |
+
+### 274　where・どこ（何処）
+
+定規はどこにありますか。
+
+**Where is the ruler?**
+
+元の文：The ruler is on the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | 定規 |
+| Where | is | the ruler |
+
+### 275　where・どこ（何処）
+
+マフラーはどこにありますか。
+
+**Where is the scarf?**
+
+元の文：The scarf is under the desk.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| どこ（何処） | である | マフラー |
+| Where | is | the scarf |
+
 ## いつ（何時）
 
-### 222　when：時をたずねる
+### 276　when：時をたずねる
 
 あなたはいつ自分の部屋をそうじしますか。
 
@@ -2906,18 +3666,20 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | あなた | そうじする | 自分の部屋 |
 | When | do | you | clean | your room |
 
-### 223　when：いつ（何時）
+### 277　when：いつ（何時）
 
 あなたはいつおばあちゃんに電話しますか。
 
 **When do you call Grandma?**
+
+元の文：You call Grandma on Sundays.
 
 | 疑問主部１＝時 | 疑問の支え | S | 述語 | P1 |
 | --- | --- | --- | --- | --- |
 | いつ（何時） | する | あなた | 電話する | おばあちゃん |
 | When | do | you | call | Grandma |
 
-### 224　when：花に水をやる時をたずねる
+### 278　when：花に水をやる時をたずねる
 
 あなたはいつ花に水をやりますか。
 
@@ -2930,7 +3692,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | あなた | 水をやる | 花 |
 | When | do | you | water | the flowers |
 
-### 225　when＋does
+### 279　when＋does
 
 彼女はいつ流し台で手を洗いますか。
 
@@ -2943,7 +3705,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼女 | 洗う | 手 | 流し台で |
 | When | does | she | wash | her hands | at the sink |
 
-### 226　when＋does
+### 280　when＋does
 
 彼はいつ台所でお父さんとスープを作りますか。
 
@@ -2956,7 +3718,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼 | 作る | スープ | お父さんと | 台所で |
 | When | does | he | cook | soup | with Dad | in the kitchen |
 
-### 227　when＋do
+### 281　when＋do
 
 彼らはいつソファで動物の本を読みますか。
 
@@ -2969,7 +3731,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼ら | 読む | 動物の本 | ソファで |
 | When | do | they | read | an animal book | on the sofa |
 
-### 228　when＋does
+### 282　when＋does
 
 彼女はいつ学校で黒板をそうじしますか。
 
@@ -2982,7 +3744,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼女 | そうじする | 黒板 | 学校で |
 | When | does | she | clean | the board | at school |
 
-### 229　when＋did
+### 283　when＋did
 
 私たちはいつ流し台でコップを洗いましたか。
 
@@ -2995,7 +3757,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 私たち | 洗う | コップ | 流し台で |
 | When | did | we | wash | a cup | at the sink |
 
-### 230　when＋did
+### 284　when＋did
 
 私たちはいつ公園で青いシャツを着ていましたか。
 
@@ -3008,7 +3770,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 私たち | 着る | 青いシャツ | 公園で |
 | When | did | we | wear | blue shirts | in the park |
 
-### 231　when＋does
+### 285　when＋does
 
 彼はいつプールに行きますか。
 
@@ -3021,7 +3783,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼 | 行く | プール |
 | When | does | he | go to | the pool |
 
-### 232　when＋do
+### 286　when＋do
 
 あなたはいつ公園で小さな馬に乗りますか。
 
@@ -3034,7 +3796,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | あなた | 乗る | 小さな馬 | 公園で |
 | When | do | you | ride | a pony | in the park |
 
-### 233　when＋do
+### 287　when＋do
 
 あなたはいつテントにとまりますか。
 
@@ -3047,7 +3809,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | あなた | とまる | テントに |
 | When | do | you | stay | in a tent |
 
-### 234　when＋does
+### 288　when＋does
 
 彼はいつおばあちゃんに電話しますか。
 
@@ -3060,7 +3822,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼 | 電話する | おばあちゃん |
 | When | does | he | call | Grandma |
 
-### 235　when＋do
+### 289　when＋do
 
 彼らはいつ彼のところに遊びに行きますか。
 
@@ -3073,7 +3835,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼ら | 遊びに行く | 彼のところ |
 | When | do | they | visit | him |
 
-### 236　when＋does
+### 290　when＋does
 
 彼はいつ家で机をそうじしますか。
 
@@ -3086,7 +3848,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼 | そうじする | 机 | 家で |
 | When | does | he | clean | his desk | at home |
 
-### 237　when＋does
+### 291　when＋does
 
 彼はいつ公園で赤いぼうしをかぶっていますか。
 
@@ -3099,7 +3861,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | する | 彼 | かぶる | 赤いぼうし | 公園で |
 | When | does | he | wear | a red hat | in the park |
 
-### 238　when＋did
+### 292　when＋did
 
 彼女はいつここに来ましたか。
 
@@ -3112,7 +3874,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼女 | 来る | ここ |
 | When | did | she | come | here |
 
-### 239　when＋did
+### 293　when＋did
 
 あなたはいつ森の中を歩いていきましたか。
 
@@ -3125,7 +3887,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | あなた | 歩いて通る | 森の中 |
 | When | did | you | walk through | the woods |
 
-### 240　when＋did
+### 294　when＋did
 
 彼らはいつ教科書を閉じましたか。
 
@@ -3138,7 +3900,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼ら | 閉じる | 教科書 |
 | When | did | they | close | their textbooks |
 
-### 241　when＋did
+### 295　when＋did
 
 あなたはいつ家で新しい鉛筆をもらいましたか。
 
@@ -3151,7 +3913,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | あなた | もらう | 新しい鉛筆 | 家で |
 | When | did | you | get | a new pencil | at home |
 
-### 242　when＋did
+### 296　when＋did
 
 彼らはいつ学校で先生にお礼を言いましたか。
 
@@ -3164,7 +3926,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼ら | お礼を言う | 先生 | 学校で |
 | When | did | they | thank | their teacher | at school |
 
-### 243　when＋did
+### 297　when＋did
 
 彼はいつ学校でゲームに加わりましたか。
 
@@ -3177,7 +3939,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼 | 加わる | ゲーム | 学校で |
 | When | did | he | join | the game | at school |
 
-### 244　when＋did
+### 298　when＋did
 
 あなたはいつ学校でパズルをやってみましたか。
 
@@ -3190,7 +3952,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | あなた | やってみる | パズル | 学校で |
 | When | did | you | try | a puzzle | at school |
 
-### 245　when＋did
+### 299　when＋did
 
 彼はいつお店でお母さんと消しゴムを買いましたか。
 
@@ -3203,7 +3965,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼 | 買う | 消しゴム | お母さんと | お店で |
 | When | did | he | buy | an eraser | with Mom | at a shop |
 
-### 246　when＋did
+### 300　when＋did
 
 彼女はいつ自転車のためにおこづかいをためましたか。
 
@@ -3216,7 +3978,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | した | 彼女 | ためる | おこづかい | 自転車のために |
 | When | did | she | save | her pocket money | for a bike |
 
-### 247　when＋must＋be
+### 301　when＋must＋be
 
 彼らはいつ準備万端でいなければなりませんか。
 
@@ -3229,9 +3991,87 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 | いつ（何時） | 〜しなければならない（必要だと言える） | 彼ら | である | 準備万端 |
 | When | must | they | be | ready |
 
+### 302　when・いつ（何時）
+
+あなたの誕生日はいつですか。
+
+**When is your birthday?**
+
+元の文：Your birthday is on June first.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | あなたの誕生日 |
+| When | is | your birthday |
+
+### 303　when・いつ（何時）
+
+運動会はいつですか。
+
+**When is sports day?**
+
+元の文：Sports day is on May fifth.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | 運動会 |
+| When | is | sports day |
+
+### 304　when・いつ（何時）
+
+遠足はいつですか。
+
+**When is the school trip?**
+
+元の文：The school trip is on April tenth.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | 遠足 |
+| When | is | the school trip |
+
+### 305　when・いつ（何時）
+
+音楽会はいつですか。
+
+**When is the concert?**
+
+元の文：The concert is on July third.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | 音楽会 |
+| When | is | the concert |
+
+### 306　when・いつ（何時）
+
+サッカーの試合はいつですか。
+
+**When is the soccer game?**
+
+元の文：The soccer game is on October second.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | サッカーの試合 |
+| When | is | the soccer game |
+
+### 307　when・いつ（何時）
+
+お祭りはいつですか。
+
+**When is the festival?**
+
+元の文：The festival is on August eighth.
+
+| 疑問主部１＝述語 | be | S |
+| --- | --- | --- |
+| いつ（何時） | である | お祭り |
+| When | is | the festival |
+
 ## どれ・どの
 
-### 248　which：選ぶものをたずねる
+### 308　which：選ぶものをたずねる
 
 あなたはどの本がほしいですか？
 
@@ -3246,7 +4086,7 @@ Who が主語です。助述部の「する」は声に出さず、Who opens …
 
 Which と book は「どの本」というまとまりとして、疑問主部１・疑問主部２に並べて先頭に置きます。
 
-### 249　which：どちらの傘がほしいかをたずねる
+### 309　which：どちらの傘がほしいかをたずねる
 
 あなたはどの傘がほしいですか。
 
@@ -3259,7 +4099,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | 傘 | する | あなた | ほしい |
 | Which | umbrella | do | you | want |
 
-### 250　which：どのバスに乗るかをたずねる
+### 310　which：どのバスに乗るかをたずねる
 
 あなたはどのバスに乗りますか。
 
@@ -3272,7 +4112,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | バス | する | あなた | 乗る |
 | Which | bus | do | you | take |
 
-### 251　which（単独）：どちらがほしいかをたずねる
+### 311　which（単独）：どちらがほしいかをたずねる
 
 あなたはどちらがほしいですか。
 
@@ -3287,7 +4127,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 目の前のものから「どれ・どちら」とだけ聞くときは、疑問主部１に Which だけを置き、疑問主部２は使いません。
 
-### 252　which（単独）＋be：どちらが相手のかばんかをたずねる
+### 312　which（単独）＋be：どちらが相手のかばんかをたずねる
 
 あなたのかばんはどちらですか。
 
@@ -3300,7 +4140,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | である | あなたのかばん |
 | Which | is | your bag |
 
-### 253　which＋名詞＋did：選んだぼうしをたずねる
+### 313　which＋名詞＋did：選んだぼうしをたずねる
 
 彼女はお店でどのぼうしを選びましたか。
 
@@ -3313,7 +4153,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | ぼうし | した | 彼女 | 選ぶ | お店で |
 | Which | hat | did | she | choose | at a shop |
 
-### 254　which＋名詞：使うコップをたずねる
+### 314　which＋名詞：使うコップをたずねる
 
 あなたは家でどのコップを使いますか。
 
@@ -3326,7 +4166,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | コップ | する | あなた | 使う | 家で |
 | Which | cup | do | you | use | at home |
 
-### 255　which＋名詞＋can：遊べるゲームをたずねる
+### 315　which＋名詞＋can：遊べるゲームをたずねる
 
 私たちは家でどのゲームをして遊べますか。
 
@@ -3339,7 +4179,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | ゲーム | 〜できる（可能だと言える） | 私たち | 遊ぶ | 家で |
 | Which | game | can | we | play | at home |
 
-### 256　which＋名詞＋進行形：色をぬっている絵をたずねる
+### 316　which＋名詞＋進行形：色をぬっている絵をたずねる
 
 彼は授業中にどの絵に色をぬっていますか。
 
@@ -3352,7 +4192,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どれ・どの | 絵 | である | 彼 | 色をぬっている | 授業中に |
 | Which | picture | is | he | coloring | in class |
 
-### 257　which＋名詞（主語）：どの女の子がひけるかをたずねる
+### 317　which＋名詞（主語）：どの女の子がひけるかをたずねる
 
 どの女の子がピアノをひけますか。
 
@@ -3367,9 +4207,139 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 「どの女の子が」が主語なので、助述部の can はその後ろに続き、空席はできません。
 
+### 318　which・どれ・どの
+
+どのボールがあなたのものですか。
+
+**Which ball is yours?**
+
+元の文：The red ball is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | ボール | である | あなたのもの |
+| Which | ball | is | yours |
+
+### 319　which・どれ・どの
+
+どの本があなたのものですか。
+
+**Which book is yours?**
+
+元の文：The blue book is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | 本 | である | あなたのもの |
+| Which | book | is | yours |
+
+### 320　which・どれ・どの
+
+どのカップがあなたのものですか。
+
+**Which cup is yours?**
+
+元の文：The red cup is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | カップ | である | あなたのもの |
+| Which | cup | is | yours |
+
+### 321　which・どれ・どの
+
+どのかさがあなたのものですか。
+
+**Which umbrella is yours?**
+
+元の文：The blue umbrella is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | かさ | である | あなたのもの |
+| Which | umbrella | is | yours |
+
+### 322　which・どれ・どの
+
+どのかばんがあなたのものですか。
+
+**Which bag is yours?**
+
+元の文：The red bag is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | かばん | である | あなたのもの |
+| Which | bag | is | yours |
+
+### 323　which・どれ・どの
+
+どのぼうしがあなたのものですか。
+
+**Which cap is yours?**
+
+元の文：The blue cap is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | ぼうし | である | あなたのもの |
+| Which | cap | is | yours |
+
+### 324　which・どれ・どの
+
+どのえんぴつがあなたのものですか。
+
+**Which pencil is yours?**
+
+元の文：The yellow pencil is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | えんぴつ | である | あなたのもの |
+| Which | pencil | is | yours |
+
+### 325　which・どれ・どの
+
+どのおもちゃの車があなたのものですか。
+
+**Which toy car is yours?**
+
+元の文：The green toy car is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | おもちゃの車 | である | あなたのもの |
+| Which | toy car | is | yours |
+
+### 326　which・どれ・どの
+
+どの腕時計があなたのものですか。
+
+**Which watch is yours?**
+
+元の文：The yellow watch is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | 腕時計 | である | あなたのもの |
+| Which | watch | is | yours |
+
+### 327　which・どれ・どの
+
+どのくつがあなたのものですか。
+
+**Which shoe is yours?**
+
+元の文：The green shoe is yours.
+
+| 疑問主部１＝S | 疑問主部２ | be | 述語 |
+| --- | --- | --- | --- |
+| どれ・どの | くつ | である | あなたのもの |
+| Which | shoe | is | yours |
+
 ## なぜ（何故）
 
-### 258　why：理由をたずねる
+### 328　why：理由をたずねる
 
 あなたはなぜうれしいのですか？
 
@@ -3382,7 +4352,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | あなた | うれしい |
 | Why | are | you | happy |
 
-### 259　why：泣いている理由をたずねる
+### 329　why：泣いている理由をたずねる
 
 あなたはなぜ泣いているのですか。
 
@@ -3395,7 +4365,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | あなた | 泣いている |
 | Why | are | you | crying |
 
-### 260　why＋do：手を洗う理由をたずねる
+### 330　why＋do：手を洗う理由をたずねる
 
 あなたはなぜ昼食の前に手を洗いますか。
 
@@ -3408,7 +4378,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | する | あなた | 洗う | 手 | 昼食の前に |
 | Why | do | you | wash | your hands | before lunch |
 
-### 261　why＋does：はさみが要る理由をたずねる
+### 331　why＋does：はさみが要る理由をたずねる
 
 彼女はなぜはさみが要りますか。
 
@@ -3421,7 +4391,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | する | 彼女 | 要る | はさみ |
 | Why | does | she | need | scissors |
 
-### 262　why＋did：図書館へ行った理由をたずねる
+### 332　why＋did：図書館へ行った理由をたずねる
 
 彼は昨日、なぜ図書館に行きましたか。
 
@@ -3434,7 +4404,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | した | 彼 | 行く | 図書館 | 昨日 |
 | Why | did | he | go to | the library | yesterday |
 
-### 263　why＋進行形：コートを着ている理由をたずねる
+### 333　why＋進行形：コートを着ている理由をたずねる
 
 彼らは今日、なぜコートを着ていますか。
 
@@ -3447,7 +4417,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | 彼ら | 着ている | コート | 今日 |
 | Why | are | they | wearing | coats | today |
 
-### 264　why＋was：眠かった理由をたずねる
+### 334　why＋was：眠かった理由をたずねる
 
 彼女は授業中に、なぜ眠かったのですか。
 
@@ -3460,7 +4430,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | であった | 彼女 | 眠い | 授業中に |
 | Why | was | she | sleepy | in class |
 
-### 265　why＋is
+### 335　why＋is
 
 彼はなぜ今、流し台でりんごを洗っていますか。
 
@@ -3473,7 +4443,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | 彼 | 洗っている | りんご | 流し台で | 今 |
 | Why | is | he | washing | an apple | at the sink | now |
 
-### 266　why＋did
+### 336　why＋did
 
 彼はなぜ昨日、おばあちゃんに電話しましたか。
 
@@ -3486,7 +4456,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | した | 彼 | 電話する | おばあちゃん | 昨日 |
 | Why | did | he | call | Grandma | yesterday |
 
-### 267　why＋are
+### 337　why＋are
 
 あなたはなぜ今、家で自分の部屋をそうじしていますか。
 
@@ -3499,7 +4469,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | あなた | そうじしている | 自分の部屋 | 家で | 今 |
 | Why | are | you | cleaning | your room | at home | now |
 
-### 268　why＋did
+### 338　why＋did
 
 彼らはなぜ昨日、家で私にカードをくれましたか。
 
@@ -3512,7 +4482,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | した | 彼ら | くれる | 私 | カード | 家で | 昨日 |
 | Why | did | they | give | me | a card | at home | yesterday |
 
-### 269　why＋does
+### 339　why＋does
 
 彼はなぜ授業中に学校で理科を勉強しますか。
 
@@ -3525,7 +4495,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | する | 彼 | 勉強する | 理科 | 学校で | 授業中に |
 | Why | does | he | study | science | at school | in class |
 
-### 270　why＋are
+### 340　why＋are
 
 私たちはなぜ今、台所でお父さんとごはんを作っていますか。
 
@@ -3538,7 +4508,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | である | 私たち | 作っている | ごはん | お父さんと | 台所で | 今 |
 | Why | are | we | cooking | rice | with Dad | in the kitchen | now |
 
-### 271　why＋must＋be
+### 341　why＋must＋be
 
 私たちはなぜ図書館で静かにしていなければならないのですか。
 
@@ -3551,9 +4521,139 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | なぜ（何故） | 〜しなければならない（必要だと言える） | 私たち | である | 静か | 図書館で |
 | Why | must | we | be | quiet | in the library |
 
+### 342　why・なぜ（何故）
+
+彼はなぜ日曜日におばあちゃんに電話しますか。
+
+**Why does he call Grandma on Sundays?**
+
+元の文：He calls Grandma on Sundays.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 時 |
+| --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 電話する | おばあちゃん | 日曜日に |
+| Why | does | he | call | Grandma | on Sundays |
+
+### 343　why・なぜ（何故）
+
+あなたはなぜ放課後に家で友だちを手伝いますか。
+
+**Why do you help a friend at home after school?**
+
+元の文：You help a friend at home after school.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | あなた | 手伝う | 友だち | 家で | 放課後に |
+| Why | do | you | help | a friend | at home | after school |
+
+### 344　why・なぜ（何故）
+
+彼はなぜ週末に駅でおばあちゃんに会いますか。
+
+**Why does he meet Grandma at the station on weekends?**
+
+元の文：He meets Grandma at the station on weekends.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 会う | おばあちゃん | 駅で | 週末に |
+| Why | does | he | meet | Grandma | at the station | on weekends |
+
+### 345　why・なぜ（何故）
+
+あなたはなぜ学校で友だちにお礼を言いますか。
+
+**Why do you thank your friend at school?**
+
+元の文：You thank your friend at school.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | あなた | お礼を言う | 友だち | 学校で |
+| Why | do | you | thank | your friend | at school |
+
+### 346　why・なぜ（何故）
+
+彼女はなぜ公園で先生についていきますか。
+
+**Why does she follow her teacher in the park?**
+
+元の文：She follows her teacher in the park.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼女 | ついていく | 先生 | 公園で |
+| Why | does | she | follow | her teacher | in the park |
+
+### 347　why・なぜ（何故）
+
+彼はなぜ家で友だちに地図を見せますか。
+
+**Why does he show his friend a map at home?**
+
+元の文：He shows his friend a map at home.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 見せる | 友だち | 地図 | 家で |
+| Why | does | he | show | his friend | a map | at home |
+
+### 348　why・なぜ（何故）
+
+彼女はなぜ夕食のあとに家でお父さんに質問をしますか。
+
+**Why does she ask Dad a question at home after dinner?**
+
+元の文：She asks Dad a question at home after dinner.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼女 | たずねる | お父さん | 質問 | 家で | 夕食のあとに |
+| Why | does | she | ask | Dad | a question | at home | after dinner |
+
+### 349　why・なぜ（何故）
+
+彼はなぜ家で誕生日会に友だちを招きますか。
+
+**Why does he invite a friend to the birthday party at home?**
+
+元の文：He invites a friend to the birthday party at home.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 招く | 友だち | 誕生日会に | 家で |
+| Why | does | he | invite | a friend | to the birthday party | at home |
+
+### 350　why・なぜ（何故）
+
+彼はなぜ放課後に家で彼女にダンスを教えますか。
+
+**Why does he teach her a dance at home after school?**
+
+元の文：He teaches her a dance at home after school.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 教える | 彼女 | ダンス | 家で | 放課後に |
+| Why | does | he | teach | her | a dance | at home | after school |
+
+### 351　why・なぜ（何故）
+
+彼はなぜ放課後にここで彼の友だちを待ちますか。
+
+**Why does he wait for his friend here after school?**
+
+元の文：He waits for his friend here after school.
+
+| 疑問主部１＝理由 | 疑問の支え | S | 述語 | P1 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- |
+| なぜ（何故） | する | 彼 | 待つ | 彼の友だち | ここ | 放課後に |
+| Why | does | he | wait for | his friend | here | after school |
+
 ## どう
 
-### 272　how：方法をたずねる
+### 352　how：方法をたずねる
 
 あなたは紙のぼうしをどうやって作りますか？
 
@@ -3566,7 +4666,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | する | あなた | 作る | 紙のぼうし |
 | How | do | you | make | a paper hat |
 
-### 273　how：紙ひこうきの作り方をたずねる
+### 353　how：紙ひこうきの作り方をたずねる
 
 あなたは紙ひこうきをどうやって作りますか。
 
@@ -3579,7 +4679,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | する | あなた | 作る | 紙ひこうき |
 | How | do | you | make | a paper airplane |
 
-### 274　how（状態）：今日の調子をたずねる
+### 354　how（状態）：今日の調子をたずねる
 
 あなたは今日、調子はどうですか。
 
@@ -3594,7 +4694,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 「どんなようすか」そのものを How（どう）で聞くため、後ろの述語欄は空欄になります。
 
-### 275　how（状態）：スープの味やようすをたずねる
+### 355　how（状態）：スープの味やようすをたずねる
 
 そのスープはどうですか。
 
@@ -3607,7 +4707,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | である | そのスープ |
 | How | is | the soup |
 
-### 276　how（過去の状態）：試合がどうだったかをたずねる
+### 356　how（過去の状態）：試合がどうだったかをたずねる
 
 昨日のサッカーの試合はどうでしたか。
 
@@ -3620,7 +4720,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | であった | サッカーの試合 | 昨日 |
 | How | was | the soccer game | yesterday |
 
-### 277　how（手段）：学校への行き方をたずねる
+### 357　how（手段）：学校への行き方をたずねる
 
 あなたは毎朝、どうやって学校に行きますか。
 
@@ -3633,7 +4733,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | する | あなた | 行く | 学校 | 毎朝 |
 | How | do | you | go to | school | every morning |
 
-### 278　how（方法）＋did：箱を開けた方法をたずねる
+### 358　how（方法）＋did：箱を開けた方法をたずねる
 
 彼はどうやって箱を開けましたか。
 
@@ -3646,7 +4746,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | した | 彼 | 開ける | 箱 |
 | How | did | he | open | the box |
 
-### 279　how（方法）＋can：手伝い方をたずねる
+### 359　how（方法）＋can：手伝い方をたずねる
 
 私はどうやってあなたを手伝えますか。
 
@@ -3659,7 +4759,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | 〜できる（可能だと言える） | 私 | 手伝う | あなた |
 | How | can | I | help | you |
 
-### 280　how＋形容詞：犬の大きさをたずねる
+### 360　how＋形容詞：犬の大きさをたずねる
 
 あの犬はどれくらい大きいですか。
 
@@ -3674,7 +4774,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 「どれくらい大きいか」は、How（どう）が述語の big（大きい）を連れて先頭へ出るため、疑問主部１・疑問主部２に並べます。
 
-### 281　how＋形容詞：木の高さをたずねる
+### 361　how＋形容詞：木の高さをたずねる
 
 あの木はどれくらい高いですか。
 
@@ -3687,7 +4787,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | 高い | である | あの木 |
 | How | tall | is | that tree |
 
-### 282　how＋形容詞：かばんの重さをたずねる
+### 362　how＋形容詞：かばんの重さをたずねる
 
 あなたのかばんはどれくらい重いですか。
 
@@ -3700,7 +4800,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | 重い | である | あなたのかばん |
 | How | heavy | is | your bag |
 
-### 283　how＋形容詞：年齢をたずねる
+### 363　how＋形容詞：年齢をたずねる
 
 あなたは何歳ですか。
 
@@ -3715,7 +4815,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 英語では年齢を聞くとき、How（どう・どれくらい）＋ old（年をとった）で「どれくらい年を重ねているか」とたずねます。
 
-### 284　how＋many：持っている本の数をたずねる
+### 364　how＋many：持っている本の数をたずねる
 
 あなたは家に何冊の本を持っていますか。
 
@@ -3730,7 +4830,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 
 数を聞くときは、How（どう・どれくらい）＋ many books（たくさんの本）を疑問主部１・疑問主部２に並べます。
 
-### 285　how＋many：ほしいシールの枚数をたずねる
+### 365　how＋many：ほしいシールの枚数をたずねる
 
 彼女は何枚のシールがほしいですか。
 
@@ -3743,7 +4843,7 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | どう | たくさんのシール | する | 彼女 | ほしい |
 | How | many stickers | does | she | want |
 
-### 286　how＋many＋can：見える鳥の数をたずねる
+### 366　how＋many＋can：見える鳥の数をたずねる
 
 あなたは木に何羽の鳥が見えますか。
 
@@ -3755,3 +4855,447 @@ Which と book は「どの本」というまとまりとして、疑問主部�
 | --- | --- | --- | --- | --- | --- |
 | どう | たくさんの鳥 | 〜できる（可能だと言える） | あなた | 見る | 木に |
 | How | many birds | can | you | see | in the tree |
+
+### 367　how・どう
+
+このボールはいくらですか。
+
+**How much is this ball?**
+
+元の文：This ball is three hundred yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | このボール |
+| How | much | is | this ball |
+
+### 368　how・どう
+
+この本はいくらですか。
+
+**How much is this book?**
+
+元の文：This book is five hundred yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | この本 |
+| How | much | is | this book |
+
+### 369　how・どう
+
+このカップはいくらですか。
+
+**How much is this cup?**
+
+元の文：This cup is two hundred yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | このカップ |
+| How | much | is | this cup |
+
+### 370　how・どう
+
+このかさはいくらですか。
+
+**How much is this umbrella?**
+
+元の文：This umbrella is eight hundred yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | このかさ |
+| How | much | is | this umbrella |
+
+### 371　how・どう
+
+このかばんはいくらですか。
+
+**How much is this bag?**
+
+元の文：This bag is two thousand yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | このかばん |
+| How | much | is | this bag |
+
+### 372　how・どう
+
+このぼうしはいくらですか。
+
+**How much is this cap?**
+
+元の文：This cap is six hundred yen.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | いくら | である | このぼうし |
+| How | much | is | this cap |
+
+### 373　how・どう
+
+えんぴつの長さはどれくらいですか。
+
+**How long is the pencil?**
+
+元の文：The pencil is fifteen centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | えんぴつ |
+| How | long | is | the pencil |
+
+### 374　how・どう
+
+おもちゃの車の長さはどれくらいですか。
+
+**How long is the toy car?**
+
+元の文：The toy car is ten centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | おもちゃの車 |
+| How | long | is | the toy car |
+
+### 375　how・どう
+
+腕時計の長さはどれくらいですか。
+
+**How long is the watch?**
+
+元の文：The watch is twenty centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | 腕時計 |
+| How | long | is | the watch |
+
+### 376　how・どう
+
+くつの長さはどれくらいですか。
+
+**How long is the shoe?**
+
+元の文：The shoe is eighteen centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | くつ |
+| How | long | is | the shoe |
+
+### 377　how・どう
+
+定規の長さはどれくらいですか。
+
+**How long is the ruler?**
+
+元の文：The ruler is thirty centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | 定規 |
+| How | long | is | the ruler |
+
+### 378　how・どう
+
+マフラーの長さはどれくらいですか。
+
+**How long is the scarf?**
+
+元の文：The scarf is ninety centimeters long.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| どう | 長い | である | マフラー |
+| How | long | is | the scarf |
+
+### 379　how・どう
+
+ここから学校までどれくらいの距離ですか。
+
+**How far is the school from here?**
+
+元の文：The school is one kilometer from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | 学校 | ここから |
+| How | far | is | the school | from here |
+
+### 380　how・どう
+
+ここから公園までどれくらいの距離ですか。
+
+**How far is the park from here?**
+
+元の文：The park is two kilometers from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | 公園 | ここから |
+| How | far | is | the park | from here |
+
+### 381　how・どう
+
+ここから図書館までどれくらいの距離ですか。
+
+**How far is the library from here?**
+
+元の文：The library is three kilometers from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | 図書館 | ここから |
+| How | far | is | the library | from here |
+
+### 382　how・どう
+
+ここから駅までどれくらいの距離ですか。
+
+**How far is the station from here?**
+
+元の文：The station is four kilometers from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | 駅 | ここから |
+| How | far | is | the station | from here |
+
+### 383　how・どう
+
+ここから海辺までどれくらいの距離ですか。
+
+**How far is the beach from here?**
+
+元の文：The beach is five kilometers from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | 海辺 | ここから |
+| How | far | is | the beach | from here |
+
+### 384　how・どう
+
+ここからスーパーまでどれくらいの距離ですか。
+
+**How far is the supermarket from here?**
+
+元の文：The supermarket is six kilometers from here.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S | 場所 |
+| --- | --- | --- | --- | --- |
+| どう | 遠い | である | スーパー | ここから |
+| How | far | is | the supermarket | from here |
+
+### 385　how・どう
+
+私たちはどのくらいの頻度で公園に来ますか。
+
+**How often do we come to the park?**
+
+元の文：We come to the park once a week.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | P1 |
+| --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 私たち | 来る | 公園 |
+| How | often | do | we | come to | the park |
+
+### 386　how・どう
+
+彼はどのくらいの頻度で公園で赤いたこを飛ばしますか。
+
+**How often does he fly a red kite in the park?**
+
+元の文：He flies a red kite in the park on weekends.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 彼 | 飛ばす | 赤いたこ | 公園で |
+| How | often | does | he | fly | a red kite | in the park |
+
+### 387　how・どう
+
+彼らはどのくらいの頻度でベンチで休みますか。
+
+**How often do they rest on a bench?**
+
+元の文：They rest on a bench.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 彼ら | 休む | ベンチで |
+| How | often | do | they | rest | on a bench |
+
+### 388　how・どう
+
+私たちはどのくらいの頻度で学校でうさぎをかきますか。
+
+**How often do we draw a rabbit at school?**
+
+元の文：We draw a rabbit at school in class.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 私たち | かく | うさぎ | 学校で |
+| How | often | do | we | draw | a rabbit | at school |
+
+### 389　how・どう
+
+彼はどのくらいの頻度で部屋でおどりますか。
+
+**How often does he dance in his room?**
+
+元の文：He dances in his room after school.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 彼 | おどる | 部屋で |
+| How | often | does | he | dance | in his room |
+
+### 390　how・どう
+
+彼女はどのくらいの頻度で学校で黒板をそうじしますか。
+
+**How often does she clean the board at school?**
+
+元の文：She cleans the board at school after school.
+
+| 疑問主部１＝頻度 | 疑問主部２ | 疑問の支え | S | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- | --- | --- |
+| どう | 頻度 | する | 彼女 | そうじする | 黒板 | 学校で |
+| How | often | does | she | clean | the board | at school |
+
+## だれの
+
+### 391　whose・だれの
+
+これはだれのボールですか。
+
+**Whose ball is this?**
+
+元の文：This is your ball.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | ボール | である | これ |
+| Whose | ball | is | this |
+
+### 392　whose・だれの
+
+これはだれの本ですか。
+
+**Whose book is this?**
+
+元の文：This is your book.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | 本 | である | これ |
+| Whose | book | is | this |
+
+### 393　whose・だれの
+
+これはだれのカップですか。
+
+**Whose cup is this?**
+
+元の文：This is your cup.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | カップ | である | これ |
+| Whose | cup | is | this |
+
+### 394　whose・だれの
+
+これはだれのかさですか。
+
+**Whose umbrella is this?**
+
+元の文：This is your umbrella.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | かさ | である | これ |
+| Whose | umbrella | is | this |
+
+### 395　whose・だれの
+
+これはだれのかばんですか。
+
+**Whose bag is this?**
+
+元の文：This is your bag.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | かばん | である | これ |
+| Whose | bag | is | this |
+
+### 396　whose・だれの
+
+これはだれのぼうしですか。
+
+**Whose cap is this?**
+
+元の文：This is your cap.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | ぼうし | である | これ |
+| Whose | cap | is | this |
+
+### 397　whose・だれの
+
+これはだれのえんぴつですか。
+
+**Whose pencil is this?**
+
+元の文：This is your pencil.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | えんぴつ | である | これ |
+| Whose | pencil | is | this |
+
+### 398　whose・だれの
+
+これはだれのおもちゃの車ですか。
+
+**Whose toy car is this?**
+
+元の文：This is your toy car.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | おもちゃの車 | である | これ |
+| Whose | toy car | is | this |
+
+### 399　whose・だれの
+
+これはだれの腕時計ですか。
+
+**Whose watch is this?**
+
+元の文：This is your watch.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | 腕時計 | である | これ |
+| Whose | watch | is | this |
+
+### 400　whose・だれの
+
+これはだれのくつですか。
+
+**Whose shoe is this?**
+
+元の文：This is your shoe.
+
+| 疑問主部１＝述語 | 疑問主部２ | be | S |
+| --- | --- | --- | --- |
+| だれの | くつ | である | これ |
+| Whose | shoe | is | this |

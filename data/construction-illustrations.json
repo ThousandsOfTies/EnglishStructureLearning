@@ -14520,7 +14520,7 @@
         53.3,
         76.4,
         3.1,
-        63.0
+        63
       ],
       "clue": "",
       "alt": "私は4月から今までずっとクラスの当番をしています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
@@ -14534,7 +14534,7 @@
         53.3,
         76.4,
         3.1,
-        63.0
+        63
       ],
       "clue": "",
       "alt": "彼女はけさから今までずっと眠くて、今も眠気が続いています。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
@@ -14548,7 +14548,7 @@
         53.3,
         76.4,
         3.1,
-        63.0
+        63
       ],
       "clue": "",
       "alt": "彼らはけさから今までずっと準備ができていて、今も準備万端です。左の場面から今の話し手に向かって、4本の線が短く淡くなる。",
@@ -15001,6 +15001,1589 @@
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
       "questionMarkInArt": true,
       "source": "assets/construction/build-cook-3-ongoing.png"
+    },
+    "pair-basic-12": {
+      "file": "assets/construction/standard/level2-02.webp",
+      "alt": "私たちは紙のぼうしを作ります。",
+      "clue": ""
+    },
+    "pair-basic-17": {
+      "file": "assets/construction/comparisons/pair-basic-17.webp",
+      "alt": "彼女は牛乳を飲みます。",
+      "clue": ""
+    },
+    "pair-base-20": {
+      "file": "assets/construction/comparisons/pair-base-20.webp",
+      "alt": "私は猫を描きます。",
+      "clue": ""
+    },
+    "pair-basic-04": {
+      "file": "assets/construction/comparisons/pair-basic-04.webp",
+      "alt": "あなたは手を洗います。",
+      "clue": ""
+    },
+    "pair-base-22": {
+      "file": "assets/construction/comparisons/pair-base-22.webp",
+      "alt": "私は海辺へ行きます。",
+      "clue": ""
+    },
+    "pair-basic-18": {
+      "file": "assets/construction/level2-07.png",
+      "alt": "私は動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-base-31": {
+      "file": "assets/construction/comparisons/pair-base-31.webp",
+      "alt": "私たちは雪だるまを作ります。",
+      "clue": ""
+    },
+    "pair-base-21": {
+      "file": "assets/construction/comparisons/pair-base-21.webp",
+      "alt": "あなたはぼうしをかぶります。",
+      "clue": ""
+    },
+    "pair-base-29": {
+      "file": "assets/construction/comparisons/pair-base-29.webp",
+      "alt": "あなたはコートを着ます。",
+      "clue": ""
+    },
+    "pair-basic-06": {
+      "file": "assets/construction/comparisons/pair-basic-06.webp",
+      "alt": "私はいそがしいです。",
+      "clue": ""
+    },
+    "pair-basic-08": {
+      "file": "assets/construction/level2-08.png",
+      "alt": "彼女は自分のかばんを確かめます。",
+      "clue": ""
+    },
+    "pair-simple-04": {
+      "file": "assets/construction/comparisons/pair-simple-04.webp",
+      "alt": "あなたは自転車に乗ります。",
+      "clue": ""
+    },
+    "pair-simple-20": {
+      "file": "assets/construction/comparisons/pair-simple-20.webp",
+      "alt": "あなたは本を読みます。",
+      "clue": ""
+    },
+    "pair-simple-23": {
+      "file": "assets/construction/comparisons/pair-simple-23.webp",
+      "alt": "あなたは紙のぼうしを作ります。",
+      "clue": ""
+    },
+    "pair-simple-37": {
+      "file": "assets/construction/comparisons/pair-simple-20.webp",
+      "alt": "あなたは本を読みます。",
+      "clue": ""
+    },
+    "pair-simple-q-do-eat-lunch-at-school": {
+      "file": "assets/construction/standard/level3-q-do-eat-lunch-at-school.webp",
+      "alt": "彼女はお弁当を食べます。",
+      "clue": ""
+    },
+    "pair-simple-q-do-read-picture-books-at-home": {
+      "file": "assets/construction/comparisons/pair-simple-q-do-read-picture-books-at-home.webp",
+      "alt": "彼らは絵本を読みます。",
+      "clue": ""
+    },
+    "pair-simple-q-did-sing-at-school": {
+      "file": "assets/construction/comparisons/pair-simple-q-did-sing-at-school.webp",
+      "alt": "彼女は歌を歌います。",
+      "clue": ""
+    },
+    "pair-simple-05": {
+      "file": "assets/construction/comparisons/pair-simple-05.webp",
+      "alt": "あなたは動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-simple-10": {
+      "file": "assets/construction/comparisons/pair-simple-10.webp",
+      "alt": "あなたは彼女に花をあげます。",
+      "clue": ""
+    },
+    "pair-simple-30": {
+      "file": "assets/construction/comparisons/pair-simple-30.webp",
+      "alt": "あなたはトーストを食べます。",
+      "clue": ""
+    },
+    "pair-simple-38": {
+      "file": "assets/construction/comparisons/pair-simple-38.webp",
+      "alt": "彼女は箱を持ちます。",
+      "clue": ""
+    },
+    "pair-simple-43": {
+      "file": "assets/construction/comparisons/pair-simple-43.webp",
+      "alt": "あなたは青が好きです。",
+      "clue": ""
+    },
+    "pair-simple-45": {
+      "file": "assets/construction/comparisons/pair-simple-45.webp",
+      "alt": "あなたは白い猫を見ます。",
+      "clue": ""
+    },
+    "pair-simple-46": {
+      "file": "assets/construction/comparisons/pair-simple-q-did-sing-at-school.webp",
+      "alt": "彼女は誕生日の歌を歌います。",
+      "clue": ""
+    },
+    "pair-simple-48": {
+      "file": "assets/construction/comparisons/pair-simple-48.webp",
+      "alt": "あなたはうさぎが好きです。",
+      "clue": ""
+    },
+    "pair-simple-49": {
+      "file": "assets/construction/comparisons/pair-simple-49.webp",
+      "alt": "彼は動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-simple-51": {
+      "file": "assets/construction/comparisons/pair-simple-51.webp",
+      "alt": "あなたはバナナケーキを焼きます。",
+      "clue": ""
+    },
+    "pair-simple-what-do-eat-at-home": {
+      "file": "assets/construction/comparisons/pair-simple-what-do-eat-at-home.webp",
+      "alt": "彼女はカレーを食べます。",
+      "clue": ""
+    },
+    "pair-simple-06": {
+      "file": "assets/construction/comparisons/pair-simple-06.webp",
+      "alt": "彼女はあなたにシールをくれます。",
+      "clue": ""
+    },
+    "pair-simple-09": {
+      "file": "assets/construction/comparisons/pair-simple-09.webp",
+      "alt": "あなたはおばあちゃんに電話します。",
+      "clue": ""
+    },
+    "pair-simple-32": {
+      "file": "assets/construction/comparisons/pair-simple-32.webp",
+      "alt": "彼女はドアを開けます。",
+      "clue": ""
+    },
+    "pair-simple-40": {
+      "file": "assets/construction/comparisons/pair-simple-40.webp",
+      "alt": "あなたはたこを飛ばします。",
+      "clue": ""
+    },
+    "pair-simple-34": {
+      "file": "assets/construction/comparisons/pair-simple-34.webp",
+      "alt": "あなたは花に水をやります。",
+      "clue": ""
+    },
+    "pair-simple-16": {
+      "file": "assets/construction/comparisons/pair-simple-16.webp",
+      "alt": "あなたは青い本がほしいです。",
+      "clue": ""
+    },
+    "pair-simple-33": {
+      "file": "assets/construction/comparisons/pair-simple-33.webp",
+      "alt": "あなたは黄色いかさがほしいです。",
+      "clue": ""
+    },
+    "pair-simple-52": {
+      "file": "assets/construction/comparisons/pair-simple-52.webp",
+      "alt": "あなたは青いカードがほしいです。",
+      "clue": ""
+    },
+    "pair-simple-39": {
+      "file": "assets/construction/comparisons/pair-simple-39.webp",
+      "alt": "あなたは青いバスに乗ります。",
+      "clue": ""
+    },
+    "pair-simple-54": {
+      "file": "assets/construction/comparisons/pair-simple-54.webp",
+      "alt": "彼女は赤いぼうしを選びます。",
+      "clue": ""
+    },
+    "pair-simple-55": {
+      "file": "assets/construction/comparisons/pair-simple-55.webp",
+      "alt": "あなたは青いカップを使います。",
+      "clue": ""
+    },
+    "pair-simple-56": {
+      "file": "assets/construction/comparisons/pair-simple-56.webp",
+      "alt": "私たちはカードゲームで遊びます。",
+      "clue": ""
+    },
+    "pair-simple-57": {
+      "file": "assets/construction/comparisons/pair-simple-57.webp",
+      "alt": "彼は花の絵に色をぬります。",
+      "clue": ""
+    },
+    "pair-simple-58": {
+      "file": "assets/construction/comparisons/pair-simple-58.webp",
+      "alt": "彼女はピアノをひきます。",
+      "clue": ""
+    },
+    "pair-simple-61": {
+      "file": "assets/construction/comparisons/pair-simple-61.webp",
+      "alt": "彼は図書館へ行きます。",
+      "clue": ""
+    },
+    "pair-simple-62": {
+      "file": "assets/construction/comparisons/pair-simple-62.webp",
+      "alt": "彼らはコートを着ます。",
+      "clue": ""
+    },
+    "pair-simple-17": {
+      "file": "assets/construction/comparisons/pair-simple-23.webp",
+      "alt": "あなたは紙を折って紙のぼうしを作ります。",
+      "clue": ""
+    },
+    "pair-simple-36": {
+      "file": "assets/construction/comparisons/pair-simple-36.webp",
+      "alt": "あなたは紙を折って紙ひこうきを作ります。",
+      "clue": ""
+    },
+    "pair-simple-76": {
+      "file": "assets/construction/comparisons/pair-simple-76.webp",
+      "alt": "あなたは2羽の鳥を見ます。",
+      "clue": ""
+    },
+    "pair-cry": {
+      "file": "assets/construction/comparisons/pair-cry-v2.webp",
+      "alt": "あなたは泣きます。",
+      "clue": ""
+    },
+    "pair-name-ball": {
+      "file": "assets/construction/comparisons/pair-name-ball.webp",
+      "alt": "これはボールです。",
+      "clue": ""
+    },
+    "pair-choice-ball": {
+      "file": "assets/construction/comparisons/pair-choice-ball.webp",
+      "alt": "赤いボールはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-ball": {
+      "file": "assets/construction/comparisons/pair-owner-ball.webp",
+      "alt": "これはあなたのボールです。",
+      "clue": ""
+    },
+    "pair-price-ball": {
+      "file": "assets/construction/comparisons/pair-price-ball.webp",
+      "alt": "このボールは300円です。",
+      "clue": ""
+    },
+    "pair-location-book": {
+      "file": "assets/construction/comparisons/pair-location-book.webp",
+      "alt": "本は机の上にあります。",
+      "clue": ""
+    },
+    "pair-name-book": {
+      "file": "assets/construction/comparisons/pair-name-book.webp",
+      "alt": "あれは本です。",
+      "clue": ""
+    },
+    "pair-choice-book": {
+      "file": "assets/construction/comparisons/pair-choice-book.webp",
+      "alt": "青い本はあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-book": {
+      "file": "assets/construction/comparisons/pair-owner-book.webp",
+      "alt": "これはあなたの本です。",
+      "clue": ""
+    },
+    "pair-price-book": {
+      "file": "assets/construction/comparisons/pair-price-book.webp",
+      "alt": "この本は500円です。",
+      "clue": ""
+    },
+    "pair-location-cup": {
+      "file": "assets/construction/comparisons/pair-location-cup.webp",
+      "alt": "カップは机の下にあります。",
+      "clue": ""
+    },
+    "pair-color-cup": {
+      "file": "assets/construction/comparisons/pair-color-cup.webp",
+      "alt": "カップは赤です。",
+      "clue": ""
+    },
+    "pair-choice-cup": {
+      "file": "assets/construction/comparisons/pair-choice-cup.webp",
+      "alt": "赤いカップはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-cup": {
+      "file": "assets/construction/comparisons/pair-owner-cup.webp",
+      "alt": "これはあなたのカップです。",
+      "clue": ""
+    },
+    "pair-price-cup": {
+      "file": "assets/construction/comparisons/pair-price-cup.webp",
+      "alt": "このカップは200円です。",
+      "clue": ""
+    },
+    "pair-location-umbrella": {
+      "file": "assets/construction/comparisons/pair-location-umbrella.webp",
+      "alt": "かさはいすの上にあります。",
+      "clue": ""
+    },
+    "pair-color-umbrella": {
+      "file": "assets/construction/comparisons/pair-color-umbrella.webp",
+      "alt": "かさは青です。",
+      "clue": ""
+    },
+    "pair-choice-umbrella": {
+      "file": "assets/construction/comparisons/pair-choice-umbrella.webp",
+      "alt": "青いかさはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-umbrella": {
+      "file": "assets/construction/comparisons/pair-owner-umbrella.webp",
+      "alt": "これはあなたのかさです。",
+      "clue": ""
+    },
+    "pair-price-umbrella": {
+      "file": "assets/construction/comparisons/pair-price-umbrella.webp",
+      "alt": "このかさは800円です。",
+      "clue": ""
+    },
+    "pair-location-bag": {
+      "file": "assets/construction/comparisons/pair-location-bag.webp",
+      "alt": "かばんは机の上にあります。",
+      "clue": ""
+    },
+    "pair-color-bag": {
+      "file": "assets/construction/comparisons/pair-color-bag.webp",
+      "alt": "かばんは赤です。",
+      "clue": ""
+    },
+    "pair-choice-bag": {
+      "file": "assets/construction/comparisons/pair-choice-bag.webp",
+      "alt": "赤いかばんはあなたのものです。",
+      "clue": ""
+    },
+    "pair-price-bag": {
+      "file": "assets/construction/comparisons/pair-price-bag.webp",
+      "alt": "このかばんは2000円です。",
+      "clue": ""
+    },
+    "pair-location-cap": {
+      "file": "assets/construction/comparisons/pair-location-cap.webp",
+      "alt": "ぼうしは机の下にあります。",
+      "clue": ""
+    },
+    "pair-color-cap": {
+      "file": "assets/construction/comparisons/pair-color-cap.webp",
+      "alt": "ぼうしは青です。",
+      "clue": ""
+    },
+    "pair-choice-cap": {
+      "file": "assets/construction/comparisons/pair-choice-cap.webp",
+      "alt": "青いぼうしはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-cap": {
+      "file": "assets/construction/comparisons/pair-owner-cap.webp",
+      "alt": "これはあなたのぼうしです。",
+      "clue": ""
+    },
+    "pair-price-cap": {
+      "file": "assets/construction/comparisons/pair-price-cap.webp",
+      "alt": "このぼうしは600円です。",
+      "clue": ""
+    },
+    "pair-location-pencil": {
+      "file": "assets/construction/comparisons/pair-location-pencil.webp",
+      "alt": "えんぴつはいすの上にあります。",
+      "clue": ""
+    },
+    "pair-color-pencil": {
+      "file": "assets/construction/comparisons/pair-color-pencil.webp",
+      "alt": "えんぴつは黄色です。",
+      "clue": ""
+    },
+    "pair-choice-pencil": {
+      "file": "assets/construction/comparisons/pair-choice-pencil.webp",
+      "alt": "黄色いえんぴつはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-pencil": {
+      "file": "assets/construction/comparisons/pair-owner-pencil.webp",
+      "alt": "これはあなたのえんぴつです。",
+      "clue": ""
+    },
+    "pair-length-pencil": {
+      "file": "assets/construction/comparisons/pair-length-pencil.webp",
+      "alt": "えんぴつの長さは15センチです。",
+      "clue": ""
+    },
+    "pair-location-toy-car": {
+      "file": "assets/construction/comparisons/pair-location-toy-car.webp",
+      "alt": "おもちゃの車は机の上にあります。",
+      "clue": ""
+    },
+    "pair-color-toy-car": {
+      "file": "assets/construction/comparisons/pair-color-toy-car.webp",
+      "alt": "おもちゃの車は緑です。",
+      "clue": ""
+    },
+    "pair-choice-toy-car": {
+      "file": "assets/construction/comparisons/pair-choice-toy-car.webp",
+      "alt": "緑のおもちゃの車はあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-toy-car": {
+      "file": "assets/construction/comparisons/pair-owner-toy-car.webp",
+      "alt": "これはあなたのおもちゃの車です。",
+      "clue": ""
+    },
+    "pair-length-toy-car": {
+      "file": "assets/construction/comparisons/pair-length-toy-car.webp",
+      "alt": "おもちゃの車の長さは10センチです。",
+      "clue": ""
+    },
+    "pair-location-watch": {
+      "file": "assets/construction/comparisons/pair-location-watch.webp",
+      "alt": "腕時計は机の下にあります。",
+      "clue": ""
+    },
+    "pair-choice-watch": {
+      "file": "assets/construction/comparisons/pair-choice-watch.webp",
+      "alt": "黄色い腕時計はあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-watch": {
+      "file": "assets/construction/comparisons/pair-owner-watch.webp",
+      "alt": "これはあなたの腕時計です。",
+      "clue": ""
+    },
+    "pair-length-watch": {
+      "file": "assets/construction/comparisons/pair-length-watch.webp",
+      "alt": "腕時計の長さは20センチです。",
+      "clue": ""
+    },
+    "pair-location-shoe": {
+      "file": "assets/construction/comparisons/pair-location-shoe.webp",
+      "alt": "くつはいすの上にあります。",
+      "clue": ""
+    },
+    "pair-choice-shoe": {
+      "file": "assets/construction/comparisons/pair-choice-shoe.webp",
+      "alt": "緑のくつはあなたのものです。",
+      "clue": ""
+    },
+    "pair-owner-shoe": {
+      "file": "assets/construction/comparisons/pair-owner-shoe.webp",
+      "alt": "これはあなたのくつです。",
+      "clue": ""
+    },
+    "pair-length-shoe": {
+      "file": "assets/construction/comparisons/pair-length-shoe.webp",
+      "alt": "くつの長さは18センチです。",
+      "clue": ""
+    },
+    "pair-location-ruler": {
+      "file": "assets/construction/comparisons/pair-location-ruler.webp",
+      "alt": "定規は机の上にあります。",
+      "clue": ""
+    },
+    "pair-length-ruler": {
+      "file": "assets/construction/comparisons/pair-length-ruler.webp",
+      "alt": "定規の長さは30センチです。",
+      "clue": ""
+    },
+    "pair-location-scarf": {
+      "file": "assets/construction/comparisons/pair-location-scarf.webp",
+      "alt": "マフラーは机の下にあります。",
+      "clue": ""
+    },
+    "pair-length-scarf": {
+      "file": "assets/construction/comparisons/pair-length-scarf.webp",
+      "alt": "マフラーの長さは90センチです。",
+      "clue": ""
+    },
+    "pair-identity-0": {
+      "file": "assets/construction/comparisons/pair-identity-0.webp",
+      "alt": "彼女は私のおばあちゃんです。",
+      "clue": ""
+    },
+    "pair-identity-1": {
+      "file": "assets/construction/comparisons/pair-identity-1.webp",
+      "alt": "彼は私のおじいちゃんです。",
+      "clue": ""
+    },
+    "pair-identity-2": {
+      "file": "assets/construction/comparisons/pair-identity-2.webp",
+      "alt": "あの女の人は私たちの先生です。",
+      "clue": ""
+    },
+    "pair-identity-3": {
+      "file": "assets/construction/comparisons/pair-identity-3.webp",
+      "alt": "あの男の人は私たちのコーチです。",
+      "clue": ""
+    },
+    "pair-identity-4": {
+      "file": "assets/construction/comparisons/pair-identity-4.webp",
+      "alt": "この女の人は私のお医者さんです。",
+      "clue": ""
+    },
+    "pair-identity-5": {
+      "file": "assets/construction/comparisons/pair-identity-5.webp",
+      "alt": "この男の人はパン屋さんです。",
+      "clue": ""
+    },
+    "pair-identity-6": {
+      "file": "assets/construction/comparisons/pair-identity-6.webp",
+      "alt": "運転手さんは私のおばさんです。",
+      "clue": ""
+    },
+    "pair-identity-7": {
+      "file": "assets/construction/comparisons/pair-identity-7.webp",
+      "alt": "農家の人は私のおじさんです。",
+      "clue": ""
+    },
+    "pair-date-0": {
+      "file": "assets/construction/comparisons/pair-date-0.webp",
+      "alt": "あなたの誕生日は6月1日です。",
+      "clue": ""
+    },
+    "pair-clock-0": {
+      "file": "assets/construction/comparisons/pair-clock-0.webp",
+      "alt": "あなたの誕生日会は2時です。",
+      "clue": ""
+    },
+    "pair-date-1": {
+      "file": "assets/construction/comparisons/pair-date-1.webp",
+      "alt": "運動会は5月5日です。",
+      "clue": ""
+    },
+    "pair-clock-1": {
+      "file": "assets/construction/comparisons/pair-clock-1.webp",
+      "alt": "かけっこは10時です。",
+      "clue": ""
+    },
+    "pair-date-2": {
+      "file": "assets/construction/comparisons/pair-date-2.webp",
+      "alt": "遠足は4月10日です。",
+      "clue": ""
+    },
+    "pair-clock-2": {
+      "file": "assets/construction/comparisons/pair-clock-2.webp",
+      "alt": "バスに乗る時間は8時です。",
+      "clue": ""
+    },
+    "pair-date-3": {
+      "file": "assets/construction/comparisons/pair-date-3.webp",
+      "alt": "音楽会は7月3日です。",
+      "clue": ""
+    },
+    "pair-clock-3": {
+      "file": "assets/construction/comparisons/pair-clock-3.webp",
+      "alt": "音楽会は4時です。",
+      "clue": ""
+    },
+    "pair-date-4": {
+      "file": "assets/construction/comparisons/pair-date-4.webp",
+      "alt": "サッカーの試合は10月2日です。",
+      "clue": ""
+    },
+    "pair-clock-4": {
+      "file": "assets/construction/comparisons/pair-clock-4.webp",
+      "alt": "サッカーの試合は3時です。",
+      "clue": ""
+    },
+    "pair-date-5": {
+      "file": "assets/construction/comparisons/pair-date-5.webp",
+      "alt": "お祭りは8月8日です。",
+      "clue": ""
+    },
+    "pair-clock-5": {
+      "file": "assets/construction/comparisons/pair-clock-5.webp",
+      "alt": "お祭りは6時です。",
+      "clue": ""
+    },
+    "pair-distance-school": {
+      "file": "assets/construction/comparisons/pair-distance-school.webp",
+      "alt": "学校はここから1キロです。",
+      "clue": ""
+    },
+    "pair-distance-park": {
+      "file": "assets/construction/comparisons/pair-distance-park.webp",
+      "alt": "公園はここから2キロです。",
+      "clue": ""
+    },
+    "pair-distance-library": {
+      "file": "assets/construction/comparisons/pair-distance-library.webp",
+      "alt": "図書館はここから3キロです。",
+      "clue": ""
+    },
+    "pair-distance-station": {
+      "file": "assets/construction/comparisons/pair-distance-station.webp",
+      "alt": "駅はここから4キロです。",
+      "clue": ""
+    },
+    "pair-distance-beach": {
+      "file": "assets/construction/comparisons/pair-distance-beach.webp",
+      "alt": "海辺はここから5キロです。",
+      "clue": ""
+    },
+    "pair-distance-supermarket": {
+      "file": "assets/construction/comparisons/pair-distance-supermarket.webp",
+      "alt": "スーパーはここから6キロです。",
+      "clue": ""
+    },
+    "pair-base-11": {
+      "file": "assets/construction/level2-01.png",
+      "alt": "私は公園で自転車に乗ります。",
+      "clue": ""
+    },
+    "pair-base-12": {
+      "file": "assets/construction/standard/level2-02.webp",
+      "alt": "私たちは家で紙のぼうしを作ります。",
+      "clue": ""
+    },
+    "pair-base-17": {
+      "file": "assets/construction/comparisons/pair-basic-17.webp",
+      "alt": "彼女は朝食のときに牛乳を飲みます。",
+      "clue": ""
+    },
+    "pair-base-04": {
+      "file": "assets/construction/comparisons/pair-basic-04.webp",
+      "alt": "あなたは昼食の前に手を洗います。",
+      "clue": ""
+    },
+    "pair-base-18": {
+      "file": "assets/construction/level2-07.png",
+      "alt": "私は放課後に家で動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-base-26": {
+      "file": "assets/construction/comparisons/pair-base-26.webp",
+      "alt": "あなたは赤信号で止まります。",
+      "clue": ""
+    },
+    "pair-base-06": {
+      "file": "assets/construction/comparisons/pair-basic-06.webp",
+      "alt": "私は今日いそがしいです。",
+      "clue": ""
+    },
+    "pair-base-08": {
+      "file": "assets/construction/level2-08.png",
+      "alt": "彼女は朝に自分のかばんを確かめます。",
+      "clue": ""
+    },
+    "pair-base-09": {
+      "file": "assets/construction/level2-09.png",
+      "alt": "私たちは家で彼女に花をあげます。",
+      "clue": ""
+    },
+    "pair-scene-02": {
+      "file": "assets/construction/level3-02.png",
+      "alt": "彼女は公園でサッカーをします。",
+      "clue": ""
+    },
+    "pair-scene-03": {
+      "file": "assets/construction/standard/level3-03-today.webp",
+      "alt": "あなたは今日うれしいです。",
+      "clue": ""
+    },
+    "pair-scene-20": {
+      "file": "assets/construction/comparisons/pair-simple-20.webp",
+      "alt": "あなたは家で本を読みます。",
+      "clue": ""
+    },
+    "pair-scene-21": {
+      "file": "assets/construction/comparisons/pair-scene-21.webp",
+      "alt": "あなたは放課後にサッカーをします。",
+      "clue": ""
+    },
+    "pair-scene-22": {
+      "file": "assets/construction/comparisons/pair-scene-22.webp",
+      "alt": "あなたは昨日自分の部屋をそうじしました。",
+      "clue": ""
+    },
+    "pair-scene-37": {
+      "file": "assets/construction/comparisons/pair-scene-37.webp",
+      "alt": "あなたは本を読んでいます。",
+      "clue": ""
+    },
+    "pair-scene-q-do-eat-lunch-at-school": {
+      "file": "assets/construction/standard/level3-q-do-eat-lunch-at-school.webp",
+      "alt": "彼女は毎日学校でお弁当を食べます。",
+      "clue": ""
+    },
+    "pair-scene-q-do-read-picture-books-at-home": {
+      "file": "assets/construction/comparisons/pair-simple-q-do-read-picture-books-at-home.webp",
+      "alt": "彼らは毎日家で絵本を読みます。",
+      "clue": ""
+    },
+    "pair-scene-q-did-sing-at-school": {
+      "file": "assets/construction/comparisons/pair-scene-q-did-sing-at-school.webp",
+      "alt": "彼女は昨日学校で歌を歌いました。",
+      "clue": ""
+    },
+    "pair-scene-q-can-sing-with-a-friend": {
+      "file": "assets/construction/comparisons/pair-scene-q-can-sing-with-a-friend.webp",
+      "alt": "あなたは家で友だちと歌を歌います。",
+      "clue": ""
+    },
+    "pair-scene-05": {
+      "file": "assets/construction/comparisons/pair-simple-05.webp",
+      "alt": "あなたは家で動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-scene-10": {
+      "file": "assets/construction/comparisons/pair-simple-10.webp",
+      "alt": "あなたは家で彼女に花をあげます。",
+      "clue": ""
+    },
+    "pair-scene-30": {
+      "file": "assets/construction/comparisons/pair-simple-30.webp",
+      "alt": "あなたは朝食にトーストを食べます。",
+      "clue": ""
+    },
+    "pair-scene-38": {
+      "file": "assets/construction/comparisons/pair-scene-38.webp",
+      "alt": "彼女は箱を持っています。",
+      "clue": ""
+    },
+    "pair-scene-45": {
+      "file": "assets/construction/comparisons/pair-simple-45.webp",
+      "alt": "あなたは公園で白い猫を見ます。",
+      "clue": ""
+    },
+    "pair-scene-46": {
+      "file": "assets/construction/comparisons/pair-scene-q-did-sing-at-school.webp",
+      "alt": "彼女は学校で誕生日の歌を歌いました。",
+      "clue": ""
+    },
+    "pair-scene-49": {
+      "file": "assets/construction/comparisons/pair-simple-49.webp",
+      "alt": "彼は家で動物の本を読みます。",
+      "clue": ""
+    },
+    "pair-scene-51": {
+      "file": "assets/construction/comparisons/pair-scene-51.webp",
+      "alt": "あなたは台所でバナナケーキを焼いています。",
+      "clue": ""
+    },
+    "pair-scene-what-do-eat-at-home": {
+      "file": "assets/construction/comparisons/pair-simple-what-do-eat-at-home.webp",
+      "alt": "彼女は毎日家でカレーを食べます。",
+      "clue": ""
+    },
+    "pair-scene-06": {
+      "file": "assets/construction/comparisons/pair-simple-06.webp",
+      "alt": "彼女は学校であなたにシールをくれます。",
+      "clue": ""
+    },
+    "pair-scene-09": {
+      "file": "assets/construction/comparisons/pair-simple-09.webp",
+      "alt": "あなたは日曜日におばあちゃんに電話します。",
+      "clue": ""
+    },
+    "pair-scene-07": {
+      "file": "assets/construction/comparisons/pair-scene-21.webp",
+      "alt": "あなたは放課後に公園でサッカーをします。",
+      "clue": ""
+    },
+    "pair-scene-40": {
+      "file": "assets/construction/comparisons/pair-simple-40.webp",
+      "alt": "あなたは公園でたこを飛ばします。",
+      "clue": ""
+    },
+    "pair-scene-08": {
+      "file": "assets/construction/comparisons/pair-scene-08.webp",
+      "alt": "あなたは土曜日に自分の部屋をそうじします。",
+      "clue": ""
+    },
+    "pair-scene-34": {
+      "file": "assets/construction/comparisons/pair-simple-34.webp",
+      "alt": "あなたは朝に花に水をやります。",
+      "clue": ""
+    },
+    "pair-scene-54": {
+      "file": "assets/construction/comparisons/pair-scene-54.webp",
+      "alt": "彼女はお店で赤いぼうしを選びました。",
+      "clue": ""
+    },
+    "pair-scene-55": {
+      "file": "assets/construction/comparisons/pair-simple-55.webp",
+      "alt": "あなたは家で青いカップを使います。",
+      "clue": ""
+    },
+    "pair-scene-56": {
+      "file": "assets/construction/comparisons/pair-simple-56.webp",
+      "alt": "私たちは家でカードゲームで遊びます。",
+      "clue": ""
+    },
+    "pair-scene-57": {
+      "file": "assets/construction/comparisons/pair-scene-57.webp",
+      "alt": "彼は授業中に花の絵に色をぬっています。",
+      "clue": ""
+    },
+    "pair-scene-61": {
+      "file": "assets/construction/comparisons/pair-scene-61.webp",
+      "alt": "彼は昨日図書館へ行きました。",
+      "clue": ""
+    },
+    "pair-scene-62": {
+      "file": "assets/construction/comparisons/pair-scene-62.webp",
+      "alt": "彼らは今日コートを着ています。",
+      "clue": ""
+    },
+    "pair-scene-63": {
+      "file": "assets/construction/comparisons/pair-scene-63.webp",
+      "alt": "彼女は授業中に眠かったです。",
+      "clue": ""
+    },
+    "pair-scene-64": {
+      "file": "assets/construction/comparisons/pair-scene-64.webp",
+      "alt": "あなたは今日元気です。",
+      "clue": ""
+    },
+    "pair-scene-66": {
+      "file": "assets/construction/comparisons/pair-scene-66.webp",
+      "alt": "昨日のサッカーの試合は楽しかったです。",
+      "clue": ""
+    },
+    "pair-scene-67": {
+      "file": "assets/construction/comparisons/pair-scene-67.webp",
+      "alt": "あなたは毎朝バスで学校へ行きます。",
+      "clue": ""
+    },
+    "pair-scene-68": {
+      "file": "assets/construction/comparisons/pair-scene-68.webp",
+      "alt": "彼は鍵で箱を開けました。",
+      "clue": ""
+    },
+    "pair-scene-74": {
+      "file": "assets/construction/comparisons/pair-scene-74.webp",
+      "alt": "あなたは家にたくさんの本を持っています。",
+      "clue": ""
+    },
+    "pair-scene-76": {
+      "file": "assets/construction/comparisons/pair-simple-76.webp",
+      "alt": "あなたは木の中に2羽の鳥を見ます。",
+      "clue": ""
+    },
+    "pair-crying": {
+      "file": "assets/construction/comparisons/pair-crying-v2.webp",
+      "alt": "あなたは泣いています。",
+      "clue": ""
+    },
+    "pair-can-04": {
+      "file": "assets/construction/comparisons/pair-can-04.webp",
+      "alt": "あなたは自転車に乗れます。",
+      "clue": ""
+    },
+    "pair-can-23": {
+      "file": "assets/construction/comparisons/pair-can-23.webp",
+      "alt": "あなたは紙のぼうしを作れます。",
+      "clue": ""
+    },
+    "pair-can-q-can-sing-with-a-friend": {
+      "file": "assets/construction/comparisons/pair-can-q-can-sing-with-a-friend.webp",
+      "alt": "あなたは家で友だちと歌を歌えます。",
+      "clue": ""
+    },
+    "pair-can-45": {
+      "file": "assets/construction/comparisons/pair-can-45.webp",
+      "alt": "あなたは公園で白い猫を見ることができます。",
+      "clue": ""
+    },
+    "pair-can-56": {
+      "file": "assets/construction/comparisons/pair-can-56.webp",
+      "alt": "私たちは家でカードゲームで遊べます。",
+      "clue": ""
+    },
+    "pair-can-58": {
+      "file": "assets/construction/comparisons/pair-can-58.webp",
+      "alt": "彼女はピアノをひけます。",
+      "clue": ""
+    },
+    "pair-can-69": {
+      "file": "assets/construction/comparisons/pair-can-69.webp",
+      "alt": "私はあなたを手伝えます。",
+      "clue": ""
+    },
+    "pair-can-76": {
+      "file": "assets/construction/comparisons/pair-can-76.webp",
+      "alt": "あなたは木の中に2羽の鳥を見ることができます。",
+      "clue": ""
+    },
+    "ask-name-ball": {
+      "file": "assets/construction/comparisons/ask-name-ball.webp",
+      "alt": "これは何ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-name-book": {
+      "file": "assets/construction/comparisons/ask-name-book.webp",
+      "alt": "あれは何ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-cup": {
+      "file": "assets/construction/comparisons/ask-color-cup.webp",
+      "alt": "カップは何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-umbrella": {
+      "file": "assets/construction/comparisons/ask-color-umbrella.webp",
+      "alt": "かさは何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-bag": {
+      "file": "assets/construction/comparisons/ask-color-bag.webp",
+      "alt": "かばんは何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-cap": {
+      "file": "assets/construction/comparisons/ask-color-cap.webp",
+      "alt": "ぼうしは何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-pencil": {
+      "file": "assets/construction/comparisons/ask-color-pencil.webp",
+      "alt": "えんぴつは何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-color-toy-car": {
+      "file": "assets/construction/comparisons/ask-color-toy-car.webp",
+      "alt": "おもちゃの車は何色ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-0": {
+      "file": "assets/construction/comparisons/ask-clock-0.webp",
+      "alt": "あなたの誕生日会は何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-1": {
+      "file": "assets/construction/comparisons/ask-clock-1.webp",
+      "alt": "かけっこは何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-2": {
+      "file": "assets/construction/comparisons/ask-clock-2.webp",
+      "alt": "バスに乗る時間は何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-3": {
+      "file": "assets/construction/comparisons/ask-clock-3.webp",
+      "alt": "音楽会は何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-4": {
+      "file": "assets/construction/comparisons/ask-clock-4.webp",
+      "alt": "サッカーの試合は何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-clock-5": {
+      "file": "assets/construction/comparisons/ask-clock-5.webp",
+      "alt": "お祭りは何時ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-0": {
+      "file": "assets/construction/comparisons/ask-identity-0.webp",
+      "alt": "彼女はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-1": {
+      "file": "assets/construction/comparisons/ask-identity-1.webp",
+      "alt": "彼はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-2": {
+      "file": "assets/construction/comparisons/ask-identity-2.webp",
+      "alt": "あの女の人はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-3": {
+      "file": "assets/construction/comparisons/ask-identity-3.webp",
+      "alt": "あの男の人はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-4": {
+      "file": "assets/construction/comparisons/ask-identity-4.webp",
+      "alt": "この女の人はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-5": {
+      "file": "assets/construction/comparisons/ask-identity-5.webp",
+      "alt": "この男の人はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-6": {
+      "file": "assets/construction/comparisons/ask-identity-6.webp",
+      "alt": "運転手さんはだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-identity-7": {
+      "file": "assets/construction/comparisons/ask-identity-7.webp",
+      "alt": "農家の人はだれですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-call-1": {
+      "file": "assets/construction/comparisons/ask-who-call-1.webp",
+      "alt": "彼は日曜日にだれに電話しますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-call-1-past": {
+      "file": "assets/construction/comparisons/ask-who-call-1-past.webp",
+      "alt": "彼は昨日だれに電話しましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-help-2": {
+      "file": "assets/construction/comparisons/ask-who-help-2.webp",
+      "alt": "あなたは放課後に家でだれを手伝いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-help-2-past": {
+      "file": "assets/construction/comparisons/ask-who-help-2-past.webp",
+      "alt": "あなたは昨日家でだれを手伝いましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-meet-3": {
+      "file": "assets/construction/comparisons/ask-who-meet-3.webp",
+      "alt": "彼は週末に駅でだれに会いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-meet-3-past": {
+      "file": "assets/construction/comparisons/ask-who-meet-3-past.webp",
+      "alt": "彼は昨日駅でだれに会いましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-thank-3": {
+      "file": "assets/construction/comparisons/ask-who-thank-3.webp",
+      "alt": "あなたは学校でだれにお礼を言いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-thank-3-past": {
+      "file": "assets/construction/comparisons/ask-who-thank-3-past.webp",
+      "alt": "あなたは昨日学校でだれにお礼を言いましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-follow-1": {
+      "file": "assets/construction/comparisons/ask-who-follow-1.webp",
+      "alt": "彼女は公園でだれについていきますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-follow-1-past": {
+      "file": "assets/construction/comparisons/ask-who-follow-1-past.webp",
+      "alt": "彼女は昨日公園でだれについていきましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-show-2": {
+      "file": "assets/construction/comparisons/ask-who-show-2.webp",
+      "alt": "彼は家でだれに地図を見せますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-show-2-past": {
+      "file": "assets/construction/comparisons/ask-who-show-2-past.webp",
+      "alt": "彼は昨日家でだれに地図を見せましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-ask-2": {
+      "file": "assets/construction/comparisons/ask-who-ask-2.webp",
+      "alt": "彼女は夕食のあとに家でだれに質問をしますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-ask-2-past": {
+      "file": "assets/construction/comparisons/ask-who-ask-2-past.webp",
+      "alt": "彼女は昨日家でだれに質問をしましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-invite-2": {
+      "file": "assets/construction/comparisons/ask-who-invite-2.webp",
+      "alt": "彼は家で誕生日会にだれを招きますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-invite-2-past": {
+      "file": "assets/construction/comparisons/ask-who-invite-2-past.webp",
+      "alt": "彼は昨日家で誕生日会にだれを招きましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-teach-3": {
+      "file": "assets/construction/comparisons/ask-who-teach-3.webp",
+      "alt": "彼は放課後に家でだれにダンスを教えますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-teach-3-past": {
+      "file": "assets/construction/comparisons/ask-who-teach-3-past.webp",
+      "alt": "彼は昨日家でだれにダンスを教えましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-wait-2": {
+      "file": "assets/construction/comparisons/ask-who-wait-2.webp",
+      "alt": "彼は放課後にここでだれを待ちますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-who-wait-2-past": {
+      "file": "assets/construction/comparisons/ask-who-wait-2-past.webp",
+      "alt": "彼は昨日ここでだれを待ちましたか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-ball": {
+      "file": "assets/construction/comparisons/ask-where-ball.webp",
+      "alt": "ボールはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-book": {
+      "file": "assets/construction/comparisons/ask-where-book.webp",
+      "alt": "本はどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-cup": {
+      "file": "assets/construction/comparisons/ask-where-cup.webp",
+      "alt": "カップはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-umbrella": {
+      "file": "assets/construction/comparisons/ask-where-umbrella.webp",
+      "alt": "かさはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-bag": {
+      "file": "assets/construction/comparisons/ask-where-bag.webp",
+      "alt": "かばんはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-cap": {
+      "file": "assets/construction/comparisons/ask-where-cap.webp",
+      "alt": "ぼうしはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-pencil": {
+      "file": "assets/construction/comparisons/ask-where-pencil.webp",
+      "alt": "えんぴつはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-toy-car": {
+      "file": "assets/construction/comparisons/ask-where-toy-car.webp",
+      "alt": "おもちゃの車はどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-watch": {
+      "file": "assets/construction/comparisons/ask-where-watch.webp",
+      "alt": "腕時計はどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-shoe": {
+      "file": "assets/construction/comparisons/ask-where-shoe.webp",
+      "alt": "くつはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-ruler": {
+      "file": "assets/construction/comparisons/ask-where-ruler.webp",
+      "alt": "定規はどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-where-scarf": {
+      "file": "assets/construction/comparisons/ask-where-scarf.webp",
+      "alt": "マフラーはどこにありますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-date-0": {
+      "file": "assets/construction/comparisons/ask-date-0.webp",
+      "alt": "あなたの誕生日はいつですか。",
+      "clue": ""
+    },
+    "ask-date-1": {
+      "file": "assets/construction/comparisons/ask-date-1.webp",
+      "alt": "運動会はいつですか。",
+      "clue": ""
+    },
+    "ask-date-2": {
+      "file": "assets/construction/comparisons/ask-date-2.webp",
+      "alt": "遠足はいつですか。",
+      "clue": ""
+    },
+    "ask-date-3": {
+      "file": "assets/construction/comparisons/ask-date-3.webp",
+      "alt": "音楽会はいつですか。",
+      "clue": ""
+    },
+    "ask-date-4": {
+      "file": "assets/construction/comparisons/ask-date-4.webp",
+      "alt": "サッカーの試合はいつですか。",
+      "clue": ""
+    },
+    "ask-date-5": {
+      "file": "assets/construction/comparisons/ask-date-5.webp",
+      "alt": "お祭りはいつですか。",
+      "clue": ""
+    },
+    "ask-choice-ball": {
+      "file": "assets/construction/comparisons/ask-choice-ball.webp",
+      "alt": "どのボールがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-book": {
+      "file": "assets/construction/comparisons/ask-choice-book.webp",
+      "alt": "どの本があなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-cup": {
+      "file": "assets/construction/comparisons/ask-choice-cup.webp",
+      "alt": "どのカップがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-umbrella": {
+      "file": "assets/construction/comparisons/ask-choice-umbrella.webp",
+      "alt": "どのかさがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-bag": {
+      "file": "assets/construction/comparisons/ask-choice-bag.webp",
+      "alt": "どのかばんがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-cap": {
+      "file": "assets/construction/comparisons/ask-choice-cap.webp",
+      "alt": "どのぼうしがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-pencil": {
+      "file": "assets/construction/comparisons/ask-choice-pencil.webp",
+      "alt": "どのえんぴつがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-toy-car": {
+      "file": "assets/construction/comparisons/ask-choice-toy-car.webp",
+      "alt": "どのおもちゃの車があなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-watch": {
+      "file": "assets/construction/comparisons/ask-choice-watch.webp",
+      "alt": "どの腕時計があなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-choice-shoe": {
+      "file": "assets/construction/comparisons/ask-choice-shoe.webp",
+      "alt": "どのくつがあなたのものですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-call-1": {
+      "file": "assets/construction/comparisons/ask-why-call-1.webp",
+      "alt": "彼はなぜ日曜日におばあちゃんに電話しますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-help-2": {
+      "file": "assets/construction/comparisons/ask-why-help-2.webp",
+      "alt": "あなたはなぜ放課後に家で友だちを手伝いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-meet-3": {
+      "file": "assets/construction/comparisons/ask-why-meet-3.webp",
+      "alt": "彼はなぜ週末に駅でおばあちゃんに会いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-thank-3": {
+      "file": "assets/construction/comparisons/ask-why-thank-3.webp",
+      "alt": "あなたはなぜ学校で友だちにお礼を言いますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-follow-1": {
+      "file": "assets/construction/comparisons/ask-why-follow-1.webp",
+      "alt": "彼女はなぜ公園で先生についていきますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-show-2": {
+      "file": "assets/construction/comparisons/ask-why-show-2.webp",
+      "alt": "彼はなぜ家で友だちに地図を見せますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-ask-2": {
+      "file": "assets/construction/comparisons/ask-why-ask-2.webp",
+      "alt": "彼女はなぜ夕食のあとに家でお父さんに質問をしますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-invite-2": {
+      "file": "assets/construction/comparisons/ask-why-invite-2.webp",
+      "alt": "彼はなぜ家で誕生日会に友だちを招きますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-teach-3": {
+      "file": "assets/construction/comparisons/ask-why-teach-3.webp",
+      "alt": "彼はなぜ放課後に家で彼女にダンスを教えますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-why-wait-2": {
+      "file": "assets/construction/comparisons/ask-why-wait-2.webp",
+      "alt": "彼はなぜ放課後にここで彼の友だちを待ちますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-ball": {
+      "file": "assets/construction/comparisons/ask-price-ball.webp",
+      "alt": "このボールはいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-book": {
+      "file": "assets/construction/comparisons/ask-price-book.webp",
+      "alt": "この本はいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-cup": {
+      "file": "assets/construction/comparisons/ask-price-cup.webp",
+      "alt": "このカップはいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-umbrella": {
+      "file": "assets/construction/comparisons/ask-price-umbrella.webp",
+      "alt": "このかさはいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-bag": {
+      "file": "assets/construction/comparisons/ask-price-bag.webp",
+      "alt": "このかばんはいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-price-cap": {
+      "file": "assets/construction/comparisons/ask-price-cap.webp",
+      "alt": "このぼうしはいくらですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-pencil": {
+      "file": "assets/construction/comparisons/ask-length-pencil.webp",
+      "alt": "えんぴつの長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-toy-car": {
+      "file": "assets/construction/comparisons/ask-length-toy-car.webp",
+      "alt": "おもちゃの車の長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-watch": {
+      "file": "assets/construction/comparisons/ask-length-watch.webp",
+      "alt": "腕時計の長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-shoe": {
+      "file": "assets/construction/comparisons/ask-length-shoe.webp",
+      "alt": "くつの長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-ruler": {
+      "file": "assets/construction/comparisons/ask-length-ruler.webp",
+      "alt": "定規の長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-length-scarf": {
+      "file": "assets/construction/comparisons/ask-length-scarf.webp",
+      "alt": "マフラーの長さはどれくらいですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-school": {
+      "file": "assets/construction/comparisons/ask-distance-school.webp",
+      "alt": "ここから学校までどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-park": {
+      "file": "assets/construction/comparisons/ask-distance-park.webp",
+      "alt": "ここから公園までどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-library": {
+      "file": "assets/construction/comparisons/ask-distance-library.webp",
+      "alt": "ここから図書館までどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-station": {
+      "file": "assets/construction/comparisons/ask-distance-station.webp",
+      "alt": "ここから駅までどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-beach": {
+      "file": "assets/construction/comparisons/ask-distance-beach.webp",
+      "alt": "ここから海辺までどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-distance-supermarket": {
+      "file": "assets/construction/comparisons/ask-distance-supermarket.webp",
+      "alt": "ここからスーパーまでどれくらいの距離ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-come-3": {
+      "file": "assets/construction/comparisons/ask-frequency-come-3.webp",
+      "alt": "私たちはどのくらいの頻度で公園に来ますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-fly-1": {
+      "file": "assets/construction/comparisons/ask-frequency-fly-1.webp",
+      "alt": "彼はどのくらいの頻度で公園で赤いたこを飛ばしますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-rest-3": {
+      "file": "assets/construction/comparisons/ask-frequency-rest-3.webp",
+      "alt": "彼らはどのくらいの頻度でベンチで休みますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-draw-1": {
+      "file": "assets/construction/comparisons/ask-frequency-draw-1.webp",
+      "alt": "私たちはどのくらいの頻度で学校でうさぎをかきますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-dance-3": {
+      "file": "assets/construction/comparisons/ask-frequency-dance-3.webp",
+      "alt": "彼はどのくらいの頻度で部屋でおどりますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-frequency-clean-3": {
+      "file": "assets/construction/comparisons/ask-frequency-clean-3.webp",
+      "alt": "彼女はどのくらいの頻度で学校で黒板をそうじしますか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-ball": {
+      "file": "assets/construction/comparisons/ask-owner-ball.webp",
+      "alt": "これはだれのボールですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-book": {
+      "file": "assets/construction/comparisons/ask-owner-book.webp",
+      "alt": "これはだれの本ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-cup": {
+      "file": "assets/construction/comparisons/ask-owner-cup.webp",
+      "alt": "これはだれのカップですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-umbrella": {
+      "file": "assets/construction/comparisons/ask-owner-umbrella.webp",
+      "alt": "これはだれのかさですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-bag": {
+      "file": "assets/construction/comparisons/ask-owner-bag.webp",
+      "alt": "これはだれのかばんですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-cap": {
+      "file": "assets/construction/comparisons/ask-owner-cap.webp",
+      "alt": "これはだれのぼうしですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-pencil": {
+      "file": "assets/construction/comparisons/ask-owner-pencil.webp",
+      "alt": "これはだれのえんぴつですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-toy-car": {
+      "file": "assets/construction/comparisons/ask-owner-toy-car.webp",
+      "alt": "これはだれのおもちゃの車ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-watch": {
+      "file": "assets/construction/comparisons/ask-owner-watch.webp",
+      "alt": "これはだれの腕時計ですか。",
+      "clue": "",
+      "questionMarkInArt": true
+    },
+    "ask-owner-shoe": {
+      "file": "assets/construction/comparisons/ask-owner-shoe.webp",
+      "alt": "これはだれのくつですか。",
+      "clue": "",
+      "questionMarkInArt": true
     }
   },
   "details": {

@@ -64,7 +64,8 @@
 }
 
 .practice-toolbar .mode-switcher button {
-  height: var(--mode-height);
+  min-height: var(--mode-height);
+  padding-block: 4px;
 }
 
 .example-position {
@@ -96,7 +97,7 @@
 }
 
 .example-position span {
-  min-width: 8em;
+  min-width: 5em;
   text-align: right;
 }
 

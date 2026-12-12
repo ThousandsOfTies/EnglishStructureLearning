@@ -23,7 +23,7 @@ def write_lesson_guides(docs_dir, result, rows, there, modifiers, questions):
              f'{foundation_title}。レベル2：時と場面。レベル3：助動詞・否定・頻度。レベル4：疑問文。', '',
              '「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。', '',
              f"追加例文：[レベル3・{result['counts']['level3']}文](level2-examples.md) / [レベル4・{result['counts']['level4']}文](level3-examples.md)", '']
-    for group in groups:
+    for group in [*groups, dict(key='comparison', label='文のくらべ方', ja='発展問題のもとの文')]:
         lines.extend([f"## {group['label']}：{group['ja']}", '',
                       '| 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |', '| --- | --- | --- | --- | --- | --- | --- | --- |'])
         examples = [q for q in rows if q['group'] == group['key']]

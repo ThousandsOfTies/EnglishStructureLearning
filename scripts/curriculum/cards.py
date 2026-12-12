@@ -63,7 +63,7 @@ def japanese_card_order(q, frame):
     # A raised question phrase returns to its Japanese position as a whole:
     # e.g. the two cards for "Which book" both occupy the object position.
     positions = {
-        'time': '時', 'place': '場所', 'reason': '理由', 'method': '方法',
+        'time': '時', 'place': '場所', 'reason': '理由', 'method': '方法', 'frequency': '頻度',
         'predicate': '述語', '述語の残り': '述語', 'いるもの': 'P1',
         'be': '助述部', 'support': '助述部', '疑問の支え': '助述部', '否定': '助述部',
         '助動詞＋否定': '助動詞',

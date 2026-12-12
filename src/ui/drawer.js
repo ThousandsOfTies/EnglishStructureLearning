@@ -4,20 +4,12 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
   const { data: DATA, state, completed, getCourse, navigation, firstUnfinished } = session;
   const sceneThemes = [{ id: 'all', label: 'すべての場面' }, ...DATA.themes];
   function synchronizeFilters() {
-    const choices = $('levelChoices').querySelectorAll('input');
-    let checkedCount = 0;
-    for (const checkbox of choices) {
-      if (checkbox.value === '2') checkbox.checked = state.levels.includes(2) && state.standardLevel2;
-      else if (checkbox.value === '2-extra') checkbox.checked = state.levels.includes(2) && Boolean(state.extraLevel2);
-      else checkbox.checked = state.levels.includes(Number(checkbox.value));
-      if (checkbox.checked) checkedCount++;
-    }
-    const allLevels = $('allLevels');
-    allLevels.checked = checkedCount === choices.length;
-    allLevels.indeterminate = checkedCount > 0 && checkedCount < choices.length;
-    const numbers = DATA.levels.filter(level => state.levels.includes(level.id))
-      .map(level => level.id.toLocaleString('ja-JP-u-nu-fullwide'));
-    $('levelMenuLabel').textContent = 'レベル' + (numbers.length ? numbers.join('、') : '未選択');
+    $('levelChoices').querySelector(`input[value="${state.level}"]`).checked = true;
+    $('level2Size').hidden = state.level !== 2;
+    $('level2Size').querySelector(state.extraLevel2 ? '[value="extra"]' : '[value="standard"]').checked = true;
+    $('levelMenuLabel').textContent = 'レベル' + state.level.toLocaleString('ja-JP-u-nu-fullwide') +
+      (state.level === 2 ? (state.extraLevel2 ? '（たっぷり）' : '（標準）') : '');
+    $('courseOrder').querySelector(state.shuffleSeed ? '[value="random"]' : '[value="ordered"]').checked = true;
   }
   function completionCount(lessons) {
     return lessons.filter(q => completed.has(q.id)).length;
@@ -41,6 +33,8 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
   }
   // The position slider is visible even when the full lesson list is closed.
   function renderPosition({ lessons, index }) {
+    const { matching } = getCourse();
+    $('reshuffle').hidden = !state.shuffleSeed || matching.length < 2 || matching.at(-1).id !== state.current;
     const bar = $('examplePosition');
     bar.max = Math.max(1, lessons.length);
     bar.value = Math.max(1, index + 1);
@@ -50,8 +44,10 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
   function showPosition(position, total) {
     const bar = $('examplePosition');
     const remaining = total - position;
-    $('examplePositionText').textContent = position ? `残り ${remaining} 問` : '';
-    const description = position ? `${total}問中${position}問目（残り${remaining}問）` : '表示する例文はありません';
+    const lesson = navigation().lessons[position - 1];
+    const review = lesson?.level < state.level ? `レベル${lesson.level}の復習　` : '';
+    $('examplePositionText').textContent = position ? `${review}残り ${remaining} 問` : '';
+    const description = position ? `${review}${total}問中${position}問目（残り${remaining}問）` : '表示する例文はありません';
     bar.setAttribute('aria-valuetext', description);
     bar.title = description;
   }
@@ -71,7 +67,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
   }
   function renderNav({ lessons }) {
     const listed = listedLessons(lessons);
-    let emptyMessage = state.levels.length ? 'この組み合わせの問題はありません。ほかの場面かレベルをえらんでね。' : 'レベルをえらぶと、例文が表示されます。';
+    let emptyMessage = 'この組み合わせの問題はありません。ほかの場面かレベルをえらんでね。';
     if (state.unfinishedOnly && getCourse().matching.length) {
       emptyMessage = getCourse().mini ? 'このミニセットには、未クリアの問題はありません。' : 'この範囲には、未クリアの問題はありません。';
     }
@@ -79,40 +75,31 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
       const heading = q.unit && q.unit !== listed[i - 1]?.unit
         ? `<h3 class="lesson-unit">${esc(DATA.units[q.unit])}</h3>` : '';
       const reviewMark = q.needsReview ? ' <span class="muted">［要見直し］</span>' : '';
-      return `${heading}<button data-lesson="${esc(q.id)}" aria-current="${state.current === q.id}">${completed.has(q.id) ? '✓ ' : ''}${esc(q.ja)}${reviewMark}</button>`;
+      const review = q.level < state.level ? '<span class="muted">復習 ・ </span>' : '';
+      return `${heading}<button data-lesson="${esc(q.id)}" aria-current="${state.current === q.id}">${completed.has(q.id) ? '✓ ' : ''}${review}${esc(q.ja)}${reviewMark}</button>`;
     }).join('') : `<p class="muted">${emptyMessage}</p>`;
     updateLessonScrollbar();
   }
-  function changeFilters() {
-    const checked = [...$('levelChoices').querySelectorAll('input:checked')].map(input => input.value);
-    state.standardLevel2 = checked.includes('2');
-    state.extraLevel2 = checked.includes('2-extra');
-    state.levels = [...new Set(checked.map(value => value === '2-extra' ? 2 : Number(value)))];
-    state.group = 'all';
-    applyFilters();
-  }
-  const levelOptions = DATA.levels.flatMap(level => {
-    const base = { key: String(level.id), label: level.label, summary: levelGuides[level.id].summary };
-    return level.id === 2
-      ? [base, { key: '2-extra', label: `${level.label}（たっぷり）`, summary: '主語や場面を変えた問題もすべて含めて練習します。' }]
-      : [base];
-  });
-  $('levelChoices').innerHTML = levelOptions.map(level => `
+  $('levelChoices').innerHTML = DATA.levels.map(level => `
     <label>
-      <input type="checkbox" value="${esc(level.key)}" aria-labelledby="levelName-${esc(level.key)}" aria-describedby="levelSummary-${esc(level.key)}">
+      <input type="radio" name="level" value="${level.id}" aria-labelledby="levelName-${level.id}" aria-describedby="levelSummary-${level.id}">
       <span>
-        <strong class="level-choice-name" id="levelName-${esc(level.key)}">${esc(level.label)}</strong>
-        <span class="level-choice-summary" id="levelSummary-${esc(level.key)}">${esc(level.summary)}</span>
+        <strong class="level-choice-name" id="levelName-${level.id}">${esc(level.label)}</strong>
+        <span class="level-choice-summary" id="levelSummary-${level.id}">${esc(levelGuides[level.id].summary)}</span>
       </span>
     </label>`).join('');
-  $('levels').addEventListener('change', event => {
-    if (event.target === $('allLevels')) {
-      for (const checkbox of $('levelChoices').querySelectorAll('input')) {
-        checkbox.checked = event.target.checked;
-      }
-    }
-    changeFilters();
+  $('levels').addEventListener('change', ({ target }) => {
+    if (target.name === 'level') state.level = Number(target.value);
+    else state.extraLevel2 = target.value === 'extra';
+    state.group = 'all';
+    applyFilters(null, true);
   });
+  function changeOrder(random) {
+    session.startRound(random);
+    applyFilters(null, true);
+  }
+  $('courseOrder').addEventListener('change', event => changeOrder(event.target.value === 'random'));
+  $('reshuffle').addEventListener('click', () => changeOrder(true));
   $('unfinishedOnly').addEventListener('change', event => {
     state.unfinishedOnly = event.target.checked;
     save();
@@ -128,7 +115,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
     state.sceneTheme = choice.dataset.theme;
     $('courseTheme').hidePopover();
     $('themeMenu').focus({ preventScroll: true });
-    applyFilters();
+    applyFilters(null, true);
   });
   $('courseSet').addEventListener('click', event => {
     const choice = event.target.closest('[data-set-index]');
@@ -136,7 +123,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
     const set = getCourse().sets[Number(choice.dataset.setIndex)];
     $('courseSet').hidePopover();
     $('setMenu').focus({ preventScroll: true });
-    choose((firstUnfinished(set) || set[0]).id);
+    choose((state.unfinishedOnly ? firstUnfinished(set) ?? set[0] : set[0]).id);
   });
   const lessonDrawer = $('lessonDrawer');
   function renderDrawer(position) {
@@ -154,7 +141,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
     function positionPanel() {
       const button = trigger.getBoundingClientRect();
       panel.style.setProperty('--menu-left', (button.right + 4) + 'px');
-      panel.style.setProperty('--menu-top', Math.max(6, button.top) + 'px');
+      panel.style.setProperty('--menu-top', Math.max(6, Math.min(button.top, innerHeight - 320)) + 'px');
     }
     panel.addEventListener('beforetoggle', event => {
       if (event.newState === 'open') positionPanel();
@@ -169,7 +156,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
       if (event.key !== 'ArrowRight') return;
       event.preventDefault();
       panel.showPopover();
-      panel.querySelector('input, [aria-pressed="true"]').focus();
+      panel.querySelector('input:checked, [aria-pressed="true"]').focus();
     });
     panel.addEventListener('keydown', event => {
       if (event.key !== 'ArrowLeft') return;

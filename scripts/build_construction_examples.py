@@ -9,6 +9,7 @@ from pathlib import Path
 from construction_settings import UNITS
 from curriculum.advanced import derive_advanced_scenes, prepare_advanced_exercises, prepare_modifiers
 from curriculum.cards import japanese_card_order, prepare_card_labels
+from curriculum.comparisons import add_comparisons
 from curriculum.foundation import foundation_lessons, link_foundations, location_forms
 from curriculum.guides import write_lesson_guides
 from curriculum.source import build_source_scenes
@@ -47,7 +48,7 @@ def assemble_levels(rows, groups, modifiers, ordered, data_dir):
         lessons.sort(key=lambda q: tuple(UNITS).index(q['unit']))
     all_examples = (intro + [q for q in there if q['level'] == 1] + rows +
                     [q for q in there if q['level'] == 2] + modifiers + questions)
-    return all_examples, there, questions
+    return all_examples, there
 
 
 def build_examples():
@@ -61,13 +62,23 @@ def build_examples():
         rows, advanced.modifiers, advanced.modal_meanings, advanced.extra_modifier_choices,
     )
     silent_question = prepare_advanced_exercises(advanced.modifiers, advanced.ordered)
-    all_examples, there, questions = assemble_levels(rows, groups, advanced.modifiers, advanced.ordered, data_dir)
+    all_examples, there = assemble_levels(rows, groups, advanced.modifiers, advanced.ordered, data_dir)
+    link_foundations(all_examples, data_dir)
+    for q in add_comparisons(all_examples):
+        if q['level'] == 2:
+            rows.append(q)
+        elif q['level'] == 3:
+            for role, word, label in q['blocks']:
+                modifier_choices.setdefault(role, {}).setdefault(word, label)
+    for q in rows:
+        if q['group'] == 'pronouns-independent':
+            predicate = q['slots']['predicate']
+            modifier_choices['述語'].setdefault(predicate['en'], predicate['ja'])
     validate_curriculum_examples(all_examples, themes)
     for q in all_examples:
         source = scenes_by_id[q['derivedFrom']] if 'derivedFrom' in q else q
         q['japaneseOrder'] = japanese_card_order(q, source.get('frame'))
         q.pop('japanesePattern', None)
-    link_foundations(all_examples, data_dir)
 
     result = {
         'edition': 'original-six-slots-v2',
@@ -101,14 +112,17 @@ def build_examples():
         'level2Choices': modifier_choices,  # Historical key for the level 3 menus.
         'units': UNITS,
         'counts': {**{f'level{n}': sum(q['level'] == n for q in all_examples) for n in range(1, 5)}, 'total': len(all_examples),
-                   'core': sum(q.get('contrastFamily') == q['id'] for q in rows), 'pronounPractice': 39,
+                   'core': sum(q['meaning'] in ('routine', 'state') and not q.get('pronounFocus') for q in rows),
+                   'pronounPractice': sum(bool(q.get('pronounFocus')) for q in rows),
                    'ongoing': sum(q['meaning'] == 'ongoing' and not q.get('pronounFocus') for q in rows),
                    'past': sum(q['meaning'] == 'past' for q in rows),
                    'presentPerfect': sum(q['meaning'] == 'experience' for q in rows)},
         'themes': themes, 'groups': groups, 'examples': all_examples,
     }
     (data_dir / 'construction-examples.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    write_lesson_guides(ROOT / 'docs', result, rows, there, advanced.modifiers, questions)
+    modifiers = [q for q in all_examples if q['level'] == 3]
+    questions = [q for q in all_examples if q['level'] == 4]
+    write_lesson_guides(ROOT / 'docs', result, rows, there, modifiers, questions)
     print(json.dumps(result['counts'], ensure_ascii=False))
 
 

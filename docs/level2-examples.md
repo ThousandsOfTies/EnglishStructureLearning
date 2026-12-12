@@ -1,4 +1,4 @@
-# レベル3：助動詞・否定・頻度・180文
+# レベル3：助動詞・否定・頻度・188文
 
 日本語のカードを、できあがる英文の順に並べます。
 
@@ -1375,9 +1375,113 @@
 | 彼女 | 〜かもしれない（言い切れないが、ありえる） | である | 使っている | 定規 | 家で | 今 |
 | She | might | be | using | a ruler | at home | now |
 
+### 106　can・できる
+
+あなたは自転車に乗れます。
+
+**You can ride a bike.**
+
+元の文：You ride a bike.
+
+| S | 助動詞 | 述語 | P1 |
+| --- | --- | --- | --- |
+| あなた | 〜できる（可能だと言える） | 乗る | 自転車 |
+| You | can | ride | a bike |
+
+### 107　can・できる
+
+あなたは紙のぼうしを作れます。
+
+**You can make a paper hat.**
+
+元の文：You make a paper hat.
+
+| S | 助動詞 | 述語 | P1 |
+| --- | --- | --- | --- |
+| あなた | 〜できる（可能だと言える） | 作る | 紙のぼうし |
+| You | can | make | a paper hat |
+
+### 108　can・できる
+
+あなたは家で友だちと歌を歌えます。
+
+**You can sing a song with your friend at home.**
+
+元の文：You sing a song with your friend at home.
+
+| S | 助動詞 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| あなた | 〜できる（可能だと言える） | 歌う | 歌 | 友だちと | 家で |
+| You | can | sing | a song | with your friend | at home |
+
+### 109　can・できる
+
+あなたは公園で白い猫を見ることができます。
+
+**You can see a white cat in the park.**
+
+元の文：You see a white cat in the park.
+
+| S | 助動詞 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| あなた | 〜できる（可能だと言える） | 見る | 白い猫 | 公園で |
+| You | can | see | a white cat | in the park |
+
+### 110　can・できる
+
+私たちは家でカードゲームで遊べます。
+
+**We can play a card game at home.**
+
+元の文：We play a card game at home.
+
+| S | 助動詞 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 私たち | 〜できる（可能だと言える） | 遊ぶ | カードゲーム | 家で |
+| We | can | play | a card game | at home |
+
+### 111　can・できる
+
+彼女はピアノをひけます。
+
+**She can play the piano.**
+
+元の文：She plays the piano.
+
+| S | 助動詞 | 述語 | P1 |
+| --- | --- | --- | --- |
+| 彼女 | 〜できる（可能だと言える） | ひく | ピアノ |
+| She | can | play | the piano |
+
+### 112　can・できる
+
+私はあなたを手伝えます。
+
+**I can help you.**
+
+元の文：I help you.
+
+| S | 助動詞 | 述語 | P1 |
+| --- | --- | --- | --- |
+| 私 | 〜できる（可能だと言える） | 手伝う | あなた |
+| I | can | help | you |
+
+### 113　can・できる
+
+あなたは木の中に2羽の鳥を見ることができます。
+
+**You can see two birds in the tree.**
+
+元の文：You see two birds in the tree.
+
+| S | 助動詞 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| あなた | 〜できる（可能だと言える） | 見る | 2羽の鳥 | 木の中に |
+| You | can | see | two birds | in the tree |
+
 ## ふだん〜しない
 
-### 106　does not：しない
+### 114　does not：しない
 
 彼女は朝食のときに牛乳を飲みません。
 
@@ -1392,7 +1496,7 @@
 
 doesが付くと、drinksはdrinkになります。
 
-### 107　do not・does not：しない
+### 115　do not・does not：しない
 
 彼は先生のとなりに立ちません。
 
@@ -1405,7 +1509,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜しない | 立つ | 先生のとなりに |
 | He | does not | stand | next to the teacher |
 
-### 108　do not・does not：しない
+### 116　do not・does not：しない
 
 彼は海の近くに住んでいません。
 
@@ -1418,7 +1522,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜しない | 住む | 海の近くに |
 | He | does not | live | near the sea |
 
-### 109　do not・does not：しない
+### 117　do not・does not：しない
 
 私は放課後に学校で英語を勉強しません。
 
@@ -1431,7 +1535,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜しない | 勉強する | 英語 | 学校で | 放課後に |
 | I | do not | study | English | at school | after school |
 
-### 110　do not・does not：しない
+### 118　do not・does not：しない
 
 あなたは赤いバスを見かけません。
 
@@ -1444,7 +1548,7 @@ doesが付くと、drinksはdrinkになります。
 | あなた | 〜しない | 見かける | 赤いバス |
 | You | do not | see | a red bus |
 
-### 111　do not・does not：しない
+### 119　do not・does not：しない
 
 それは週末に通りで花の写真をとりません。
 
@@ -1457,7 +1561,7 @@ doesが付くと、drinksはdrinkになります。
 | それ | 〜しない | とる | 花の写真 | 通りで | 週末に |
 | It | does not | take | a photo of a flower | on the street | on weekends |
 
-### 112　do not・does not：しない
+### 120　do not・does not：しない
 
 彼は家でシールをもらいません。
 
@@ -1470,7 +1574,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜しない | もらう | シール | 家で |
 | He | does not | get | a sticker | at home |
 
-### 113　do not・does not：しない
+### 121　do not・does not：しない
 
 彼らは日曜日に彼のところに遊びに行きません。
 
@@ -1483,7 +1587,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜しない | 遊びに行く | 彼のところ | 日曜日に |
 | They | do not | visit | him | on Sundays |
 
-### 114　do not・does not：しない
+### 122　do not・does not：しない
 
 彼女は公園で先生についていきません。
 
@@ -1496,7 +1600,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜しない | ついていく | 先生 | 公園で |
 | She | does not | follow | her teacher | in the park |
 
-### 115　do not・does not：しない
+### 123　do not・does not：しない
 
 彼らは日曜日に公園で黄色いコートを着ていません。
 
@@ -1509,7 +1613,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜しない | 着る | 黄色いコート | 公園で | 日曜日に |
 | They | do not | wear | yellow coats | in the park | on Sundays |
 
-### 116　do not・does not：しない
+### 124　do not・does not：しない
 
 私たちは自分の部屋をきれいに保ちません。
 
@@ -1524,7 +1628,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## 〜しなかった
 
-### 117　did not：しなかった
+### 125　did not：しなかった
 
 彼女は昨日校庭で走りませんでした。
 
@@ -1537,7 +1641,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜しなかった | 走る | 校庭で | 昨日 |
 | She | did not | run | in the schoolyard | yesterday |
 
-### 118　did not：しなかった
+### 126　did not：しなかった
 
 それは昨日家で好きな歌を歌いませんでした。
 
@@ -1550,7 +1654,7 @@ doesが付くと、drinksはdrinkになります。
 | それ | 〜しなかった | 歌う | 好きな歌 | 家で | 昨日 |
 | It | did not | sing | its favorite song | at home | yesterday |
 
-### 119　did not：しなかった
+### 127　did not：しなかった
 
 彼らは昨日家で木の葉にさわりませんでした。
 
@@ -1563,7 +1667,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜しなかった | さわる | 木の葉 | 家で | 昨日 |
 | They | did not | touch | a leaf | at home | yesterday |
 
-### 120　did not：しなかった
+### 128　did not：しなかった
 
 彼女は昨日家でおもちゃの車輪を回しませんでした。
 
@@ -1576,7 +1680,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜しなかった | 回す | おもちゃの車輪 | 家で | 昨日 |
 | She | did not | turn | a toy wheel | at home | yesterday |
 
-### 121　did not：しなかった
+### 129　did not：しなかった
 
 彼は昨日家で友だちに地図を見せませんでした。
 
@@ -1589,7 +1693,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜しなかった | 見せる | 友だち | 地図 | 家で | 昨日 |
 | He | did not | show | his friend | a map | at home | yesterday |
 
-### 122　did not：しなかった
+### 130　did not：しなかった
 
 私は昨日家でおじいちゃんと話しませんでした。
 
@@ -1602,7 +1706,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜しなかった | 話す | おじいちゃん | 家で | 昨日 |
 | I | did not | talk with | Grandpa | at home | yesterday |
 
-### 123　did not：しなかった
+### 131　did not：しなかった
 
 彼は昨日家で日本語を話しませんでした。
 
@@ -1615,7 +1719,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜しなかった | 話す | 日本語 | 家で | 昨日 |
 | He | did not | speak | Japanese | at home | yesterday |
 
-### 124　did not：しなかった
+### 132　did not：しなかった
 
 彼らは昨日家で動物の本を選びませんでした。
 
@@ -1628,7 +1732,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜しなかった | 選ぶ | 動物の本 | 家で | 昨日 |
 | They | did not | choose | an animal book | at home | yesterday |
 
-### 125　did not：しなかった
+### 133　did not：しなかった
 
 彼らは昨日駅で切符のお金を払いませんでした。
 
@@ -1641,7 +1745,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜しなかった | お金を払う | 切符 | 駅で | 昨日 |
 | They | did not | pay for | a ticket | at the station | yesterday |
 
-### 126　did not：しなかった
+### 134　did not：しなかった
 
 彼女は昨日公園で松ぼっくりを見つけませんでした。
 
@@ -1656,7 +1760,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## 今〜していない
 
-### 127　be＋not＋ing：していない
+### 135　be＋not＋ing：していない
 
 私は今公園に向かっていません。
 
@@ -1669,7 +1773,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | 向かっている | 公園 | 今 |
 | I | am not | going to | the park | now |
 
-### 128　be＋not＋ing：していない
+### 136　be＋not＋ing：していない
 
 彼らは今公園でロープをとびこえていません。
 
@@ -1682,7 +1786,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜ではない | とびこえている | ロープ | 公園で | 今 |
 | They | are not | jumping over | a rope | in the park | now |
 
-### 129　be＋not＋ing：していない
+### 137　be＋not＋ing：していない
 
 私は今公園で自転車に乗っていません。
 
@@ -1695,7 +1799,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | 乗っている | 自転車 | 公園で | 今 |
 | I | am not | riding | a bike | in the park | now |
 
-### 130　be＋not＋ing：していない
+### 138　be＋not＋ing：していない
 
 彼は今公園で木に登っていません。
 
@@ -1708,7 +1812,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜ではない | 登っている | 木 | 公園で | 今 |
 | He | is not | climbing | a tree | in the park | now |
 
-### 131　be＋not＋ing：していない
+### 139　be＋not＋ing：していない
 
 私たちは今ベッドでねていません。
 
@@ -1721,7 +1825,7 @@ doesが付くと、drinksはdrinkになります。
 | 私たち | 〜ではない | ねている | ベッドで | 今 |
 | We | are not | sleeping | in a bed | now |
 
-### 132　be＋not＋ing：していない
+### 140　be＋not＋ing：していない
 
 あなたは今学校で花の絵に色をぬっていません。
 
@@ -1734,7 +1838,7 @@ doesが付くと、drinksはdrinkになります。
 | あなた | 〜ではない | 色をぬっている | 花の絵 | 学校で | 今 |
 | You | are not | coloring | a flower | at school | now |
 
-### 133　be＋not＋ing：していない
+### 141　be＋not＋ing：していない
 
 それは今家で地図を見ていません。
 
@@ -1747,7 +1851,7 @@ doesが付くと、drinksはdrinkになります。
 | それ | 〜ではない | 見ている | 地図 | 家で | 今 |
 | It | is not | looking at | a map | at home | now |
 
-### 134　be＋not＋ing：していない
+### 142　be＋not＋ing：していない
 
 彼らは今おもちゃを取り出すためにふたを持ち上げていません。
 
@@ -1760,7 +1864,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜ではない | 持ち上げている | ふた | おもちゃを取り出すために | 今 |
 | They | are not | lifting | the lid | to get their toys out | now |
 
-### 135　be＋not＋ing：していない
+### 143　be＋not＋ing：していない
 
 彼は今家でお父さんに写真を送っていません。
 
@@ -1773,7 +1877,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜ではない | 送っている | お父さん | 写真 | 家で | 今 |
 | He | is not | sending | Dad | a photo | at home | now |
 
-### 136　be＋not＋ing：していない
+### 144　be＋not＋ing：していない
 
 彼女は今家で誕生日会に私を招いていません。
 
@@ -1788,7 +1892,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## 〜ではない・〜ではなかった
 
-### 137　be＋not：そうではない
+### 145　be＋not：そうではない
 
 私は今日はいそがしくありません。
 
@@ -1801,7 +1905,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | いそがしい | 今日 |
 | I | am not | busy | today |
 
-### 138　be＋not：ではない
+### 146　be＋not：ではない
 
 私は生徒ではありません。
 
@@ -1814,7 +1918,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | 生徒 |
 | I | am not | a student |
 
-### 139　was・were＋not：ではなかった
+### 147　was・were＋not：ではなかった
 
 あなたは昨日図書館でお手伝い係ではありませんでした。
 
@@ -1827,7 +1931,7 @@ doesが付くと、drinksはdrinkになります。
 | あなた | 〜ではなかった | お手伝い係 | 図書館で | 昨日 |
 | You | were not | a helper | at the library | yesterday |
 
-### 140　be＋not：ではない
+### 148　be＋not：ではない
 
 彼女は今日家でうれしくありません。
 
@@ -1840,7 +1944,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜ではない | うれしい | 家で | 今日 |
 | She | is not | happy | at home | today |
 
-### 141　was・were＋not：ではなかった
+### 149　was・were＋not：ではなかった
 
 彼は昨日学校でいそがしくありませんでした。
 
@@ -1853,7 +1957,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼 | 〜ではなかった | いそがしい | 学校で | 昨日 |
 | He | was not | busy | at school | yesterday |
 
-### 142　was・were＋not：ではなかった
+### 150　was・were＋not：ではなかった
 
 私たちは昨日図書館で静かではありませんでした。
 
@@ -1866,7 +1970,7 @@ doesが付くと、drinksはdrinkになります。
 | 私たち | 〜ではなかった | 静か | 図書館で | 昨日 |
 | We | were not | quiet | in the library | yesterday |
 
-### 143　be＋not：ではない
+### 151　be＋not：ではない
 
 私はクラスの当番ではありません。
 
@@ -1879,7 +1983,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | クラスの当番 |
 | I | am not | a class helper |
 
-### 144　be＋not：ではない
+### 152　be＋not：ではない
 
 彼女は眠くありません。
 
@@ -1892,7 +1996,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜ではない | 眠い |
 | She | is not | sleepy |
 
-### 145　was・were＋not：ではなかった
+### 153　was・were＋not：ではなかった
 
 彼女は昨日眠くありませんでした。
 
@@ -1905,7 +2009,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜ではなかった | 眠い | 昨日 |
 | She | was not | sleepy | yesterday |
 
-### 146　be＋not：ではない
+### 154　be＋not：ではない
 
 彼らは準備万端ではありません。
 
@@ -1918,7 +2022,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜ではない | 準備万端 |
 | They | are not | ready |
 
-### 147　was・were＋not：ではなかった
+### 155　was・were＋not：ではなかった
 
 彼らは昨日準備万端ではありませんでした。
 
@@ -1931,7 +2035,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼ら | 〜ではなかった | 準備万端 | 昨日 |
 | They | were not | ready | yesterday |
 
-### 148　場所を補語にする be の文
+### 156　場所を補語にする be の文
 
 私はここにいません。
 
@@ -1944,7 +2048,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | 〜ではない | ここにいる |
 | I | am not | here |
 
-### 149　場所を補語にする be の文
+### 157　場所を補語にする be の文
 
 彼女は家にいません。
 
@@ -1957,7 +2061,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | 〜ではない | 家に |
 | She | is not | at home |
 
-### 150　場所を補語にする be の文
+### 158　場所を補語にする be の文
 
 猫はそこにいません。
 
@@ -1970,7 +2074,7 @@ doesが付くと、drinksはdrinkになります。
 | 猫 | 〜ではない | そこに |
 | A cat | is not | there |
 
-### 151　場所を補語にする be の文
+### 159　場所を補語にする be の文
 
 ボールはいすの上にありません。
 
@@ -1985,7 +2089,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## 〜したことがない
 
-### 152　have not：したことがない
+### 160　have not：したことがない
 
 私はこれまでに自転車に乗ったことが一度もなく、今もその経験をもっていません。
 
@@ -1998,7 +2102,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 乗った | 自転車 |
 | I | have not | ridden | a bike |
 
-### 153　have not：したことがない
+### 161　have not：したことがない
 
 私はこれまでにポニーに乗ったことが一度もなく、今もその経験をもっていません。
 
@@ -2011,7 +2115,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 乗った | ポニー |
 | I | have not | ridden | a pony |
 
-### 154　have not：したことがない
+### 162　have not：したことがない
 
 私はこれまでにたこをあげたことが一度もなく、今もその経験をもっていません。
 
@@ -2024,7 +2128,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | あげた | たこ |
 | I | have not | flown | a kite |
 
-### 155　have not：したことがない
+### 163　have not：したことがない
 
 私はこれまでになわとびをしたことが一度もなく、今もその経験をもっていません。
 
@@ -2037,7 +2141,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 跳んだ | ロープ |
 | I | have not | jumped | rope |
 
-### 156　have not：したことがない
+### 164　have not：したことがない
 
 私はこれまでにバイオリンを弾いたことが一度もなく、今もその経験をもっていません。
 
@@ -2050,7 +2154,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 弾いた | バイオリン |
 | I | have not | played | the violin |
 
-### 157　have not：したことがない
+### 165　have not：したことがない
 
 私はこれまでにボールをけったことが一度もなく、今もその経験をもっていません。
 
@@ -2063,7 +2167,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | けった | ボール |
 | I | have not | kicked | a ball |
 
-### 158　have not：したことがない
+### 166　have not：したことがない
 
 私はこれまでにピアノを弾いたことが一度もなく、今もその経験をもっていません。
 
@@ -2076,7 +2180,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 弾いた | ピアノ |
 | I | have not | played | the piano |
 
-### 159　have not：したことがない
+### 167　have not：したことがない
 
 私は花にまだ水をやっておらず、今も水やりは済んでいません。
 
@@ -2089,7 +2193,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 水やりした | 花 |
 | I | have not | watered | the flowers |
 
-### 160　have not：したことがない
+### 168　have not：したことがない
 
 私はこれまでに絵を描いたことが一度もなく、今もその経験をもっていません。
 
@@ -2102,7 +2206,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | もっていない | 描いた | 絵 |
 | I | have not | painted | a picture |
 
-### 161　have not：したことがない
+### 169　have not：したことがない
 
 私はこれまでにのり巻きを作ったことが一度もなく、今もその経験をもっていません。
 
@@ -2117,7 +2221,7 @@ doesが付くと、drinksはdrinkになります。
 
 ## いつも・よく・ときどき・たいてい
 
-### 162　often：よくする
+### 170　often：よくする
 
 私は放課後、家でよく動物の本を読みます。
 
@@ -2130,7 +2234,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | する | よく | 読む | 動物の本 | 家で | 放課後に |
 | I | （発音なし） | often | read | an animal book | at home | after school |
 
-### 163　always：いつもする
+### 171　always：いつもする
 
 彼女は朝、いつも自分のかばんを確かめます。
 
@@ -2143,7 +2247,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | する | いつも | 確かめる | 自分のかばん | 朝に |
 | She | （発音なし） | always | checks | her bag | in the morning |
 
-### 164　sometimes＋P1・P2：ときどきする
+### 172　sometimes＋P1・P2：ときどきする
 
 私たちは家で、ときどき彼女に花をあげます。
 
@@ -2156,7 +2260,7 @@ doesが付くと、drinksはdrinkになります。
 | 私たち | する | ときどき | あげる | 彼女 | 花 | 家で |
 | We | （発音なし） | sometimes | give | her | a flower | at home |
 
-### 165　can＋not＋always＋be：いつもできるとは限らない
+### 173　can＋not＋always＋be：いつもできるとは限らない
 
 私はいつもうれしい気持ちでいられるわけではありません。
 
@@ -2171,7 +2275,7 @@ doesが付くと、drinksはdrinkになります。
 
 can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜とは限らない」で、never「一度も〜ない」とは違います。
 
-### 166　often：よくする
+### 174　often：よくする
 
 私はよく日曜日に公園に行きます。
 
@@ -2184,7 +2288,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私 | する | よく | 行く | 公園 | 日曜日に |
 | I | （発音なし） | often | go to | the park | on Sundays |
 
-### 167　often：よくする
+### 175　often：よくする
 
 私たちはよく公園に来ます。
 
@@ -2197,7 +2301,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | よく | 来る | 公園 |
 | We | （発音なし） | often | come to | the park |
 
-### 168　sometimes：ときどきする
+### 176　sometimes：ときどきする
 
 彼はときどき週末に公園で赤いたこを飛ばします。
 
@@ -2210,7 +2314,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | 飛ばす | 赤いたこ | 公園で | 週末に |
 | He | （発音なし） | sometimes | flies | a red kite | in the park | on weekends |
 
-### 169　often：よくする
+### 177　often：よくする
 
 彼らはよくベンチで休みます。
 
@@ -2223,7 +2327,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | よく | 休む | ベンチで |
 | They | （発音なし） | often | rest | on a bench |
 
-### 170　usually：たいていする
+### 178　usually：たいていする
 
 彼らはたいてい授業中にテーブルで紙を切ります。
 
@@ -2236,7 +2340,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | たいてい | 切る | 紙 | テーブルで | 授業中に |
 | They | （発音なし） | usually | cut | paper | at the table | in class |
 
-### 171　sometimes：ときどきする
+### 179　sometimes：ときどきする
 
 彼はときどきお昼ごはんのときにコップにジュースをそそぎます。
 
@@ -2249,7 +2353,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | そそぐ | ジュース | コップに | お昼ごはんのときに |
 | He | （発音なし） | sometimes | pours | juice | into a cup | at lunchtime |
 
-### 172　always：いつもする
+### 180　always：いつもする
 
 それはいつも授業中に学校で英語の単語を書きます。
 
@@ -2262,7 +2366,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | それ | する | いつも | 書く | 英語の単語 | 学校で | 授業中に |
 | It | （発音なし） | always | writes | an English word | at school | in class |
 
-### 173　usually：たいていする
+### 181　usually：たいていする
 
 私たちはたいてい授業中に学校でうさぎをかきます。
 
@@ -2275,7 +2379,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | たいてい | かく | うさぎ | 学校で | 授業中に |
 | We | （発音なし） | usually | draw | a rabbit | at school | in class |
 
-### 174　always：いつもする
+### 182　always：いつもする
 
 彼はいつも放課後に部屋でおどります。
 
@@ -2288,7 +2392,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | いつも | おどる | 部屋で | 放課後に |
 | He | （発音なし） | always | dances | in his room | after school |
 
-### 175　always：いつもする
+### 183　always：いつもする
 
 彼女はいつも放課後に学校で黒板をそうじします。
 
@@ -2301,7 +2405,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | する | いつも | そうじする | 黒板 | 学校で | 放課後に |
 | She | （発音なし） | always | cleans | the board | at school | after school |
 
-### 176　be＋always：いつも〜である
+### 184　be＋always：いつも〜である
 
 彼女はいつも家でうれしいです。
 
@@ -2314,7 +2418,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | いつも | うれしい | 家で |
 | She | is | always | happy | at home |
 
-### 177　be＋often：よく〜である
+### 185　be＋often：よく〜である
 
 彼はよく学校でいそがしいです。
 
@@ -2327,7 +2431,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | である | よく | いそがしい | 学校で |
 | He | is | often | busy | at school |
 
-### 178　be＋always：いつも〜である
+### 186　be＋always：いつも〜である
 
 私たちはいつも図書館で静かです。
 
@@ -2340,7 +2444,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | である | いつも | 静か | 図書館で |
 | We | are | always | quiet | in the library |
 
-### 179　be＋sometimes：ときどき〜である
+### 187　be＋sometimes：ときどき〜である
 
 彼女はときどき眠いです。
 
@@ -2353,7 +2457,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | ときどき | 眠い |
 | She | is | sometimes | sleepy |
 
-### 180　be＋usually：たいてい〜である
+### 188　be＋usually：たいてい〜である
 
 彼らはたいてい準備万端です。
 

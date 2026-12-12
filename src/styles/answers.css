@@ -77,15 +77,15 @@
   gap: 8px;
   overflow-x: auto;
   padding: 6px;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
 }
 
 .spoken>.answer-part {
   flex: none;
   max-width: min(100%,18rem);
-}
-
-.spoken>.answer-part {
-  touch-action: pan-y pinch-zoom;
+  touch-action: none;
   -webkit-user-select: none;
   user-select: none;
   -webkit-touch-callout: none;
@@ -135,8 +135,103 @@
 }
 
 .slots .list-choice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  width: 100%;
   height: 44px;
+  text-align: left;
+  background: var(--slot-bg,#f7f9fa);
+  border-color: var(--slot-color,#c7d2d8);
+}
+
+.slots .list-choice:hover:enabled {
+  background: var(--slot-bg,#f7f9fa);
+  border-color: var(--blue);
+}
+
+.slots .list-choice[aria-expanded="true"] {
+  border-color: var(--blue);
+}
+
+.list-choice-label {
+  flex: 1 1 auto;
+  min-width: 0;
+  overflow: hidden;
   text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.slots .list-choice:not(.unused-choice)::after {
+  content: "";
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-right: 2px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+  opacity: .65;
+}
+
+.choice-menu {
+  position: fixed;
+  inset: var(--choice-top,8px) auto auto var(--choice-left,8px);
+  box-sizing: border-box;
+  min-width: min(260px,calc(100vw - 16px));
+  max-width: min(360px,calc(100vw - 16px));
+  max-height: var(--choice-max-height,calc(100dvh - 16px));
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #b9c9d2;
+  border-radius: 14px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 10px 28px #263e5033;
+}
+
+.choice-menu:popover-open {
+  display: grid;
+  gap: 6px;
+}
+
+.choice-option {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  min-height: 52px;
+  padding: 10px 16px;
+  text-align: left;
+  font-size: clamp(18px,2.2vw,22px);
+  line-height: 1.35;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.choice-option-clear {
+  color: var(--muted);
+  background: #f7f9fa;
+  font-size: clamp(16px,1.9vw,19px);
+}
+
+.choice-option[aria-selected="true"] {
+  background: #e7f0f8;
+  border-color: var(--blue);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.choice-option[aria-selected="true"]::after {
+  content: "✓";
+  flex: none;
+  color: var(--blue);
 }
 
 :is(.list-choice,.card-slot) {
@@ -198,6 +293,35 @@
   flex-grow: .6;
 }
 
+/* On small screens give answerable menus room for the labels. Keep the
+   question word and its partner, or a support and its modifier, together. */
+@media(max-width:640px) {
+  .slot-stack:has(.list-choice) {
+    grid-template-rows: 12px auto 8px;
+  }
+  #slots:has(.list-choice) {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  #slots>.list-choice.unused-choice {
+    display: none;
+  }
+  #slots:has(.list-choice)>:is(.list-choice,.question-group) {
+    flex: 1 0 5.5rem;
+  }
+  #slots:has(.list-choice)>.support-group {
+    flex: 1 0 calc(5.5rem * var(--support-columns));
+  }
+  #slots:has(.list-choice)>.seat {
+    flex: 0 0 2.6rem;
+  }
+  #slots .list-choice {
+    font-size: 12px;
+  }
+}
+
 @media(max-width:365px) {
   .practice-toolbar {
     column-gap: 4px;
@@ -212,12 +336,7 @@
 }
 
 .mini-set-row {
-  width: min(100%,max(8.5rem,calc(100vw - 22rem)));
   margin-top: 6px;
-}
-
-.mini-set-row>.cascade-trigger {
-  width: 100%;
 }
 
 .check-option {

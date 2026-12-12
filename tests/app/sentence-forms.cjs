@@ -6,9 +6,11 @@ const { app, data, get } = require('./fixtures.cjs');
 test('level two past actions keep their Japanese predicate and use the natural English past form', () => {
   for (const q of data.examples.filter(q => q.practiceFormat === 'slots' && q.meaning === 'past' && !q.slots.support.en)) {
     assert.deepEqual(q.slots.support, { ja: 'した', en: '' }, q.id);
-    const expectedPredicate = get(q.contrastFamily).slots.predicate.ja;
+    const expectedPredicate = get(q.contrastFamily ?? q.foundationId).slots.predicate.ja;
     assert.equal(q.slots.predicate.ja, expectedPredicate, q.id);
-    assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した', 'である', 'であった', 'もっている'], q.id);
+    const choices = ['する', 'した', 'である', 'であった'];
+    if (q.contrastFamily) choices.push('もっている');
+    assert.deepEqual(app.choicesFor(data, q, 'support'), choices, q.id);
   }
   const q = get('build-eat-1-past');
   assert.deepEqual(q.slots.predicate, { ja: '食べる', en: 'ate' });
@@ -82,7 +84,7 @@ test('level three begins with the four degree modals before negative and frequen
   assert.deepEqual([...new Set(lessons.map(q => q.unit))],
     ['degree', 'not-routine', 'not-past', 'not-ongoing', 'not-state', 'not-experience', 'frequency']);
   assert.deepEqual([...new Set(data.examples.filter(q => q.level === 4).map(q => q.unit))],
-    ['whether', 'what', 'who', 'where', 'when', 'which', 'why', 'how']);
+    ['whether', 'what', 'who', 'where', 'when', 'which', 'why', 'how', 'whose']);
   assert.ok(Object.keys(data.units).every(unit => data.units[unit]));
   assert.deepEqual(new Set(lessons.filter(q => q.unit === 'degree').map(q => q.blocks[1][1])),
     new Set(['can', 'might', 'must', 'should']));
@@ -174,7 +176,7 @@ test('foundation begins with action and both complements, then changes viewpoint
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);
-  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 286);
+  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 400);
 });
 
 test('location complements stay in the predicate, and the four flower exchanges can be heard together', () => {

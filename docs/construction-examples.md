@@ -184,6 +184,131 @@
 - He saves his pocket money for a new book. — 彼は新しい本を買うためにおこづかいをためます。
 - He turns the doorknob to get into the room. — 彼は部屋に入るためにドアのつまみを回します。
 - They lift the lid to get their toys out. — 彼らはおもちゃを取り出すためにふたを持ち上げます。
+- We make a paper hat. — 私たちは紙のぼうしを作ります。
+- She drinks milk. — 彼女は牛乳を飲みます。
+- I draw a cat. — 私は猫を描きます。
+- You wash your hands. — あなたは手を洗います。
+- I go to the beach. — 私は海辺へ行きます。
+- I read an animal book. — 私は動物の本を読みます。
+- We build a snowman. — 私たちは雪だるまを作ります。
+- You wear a hat. — あなたはぼうしをかぶります。
+- You put on a coat. — あなたはコートを着ます。
+- I am busy. — 私はいそがしいです。
+- She checks her bag. — 彼女は自分のかばんを確かめます。
+- You ride a bike. — あなたは自転車に乗ります。
+- You read books. — あなたは本を読みます。
+- You make a paper hat. — あなたは紙のぼうしを作ります。
+- You read a book. — あなたは本を読みます。
+- She eats her lunch. — 彼女はお弁当を食べます。
+- They read picture books. — 彼らは絵本を読みます。
+- She sings a song. — 彼女は歌を歌います。
+- You read an animal book. — あなたは動物の本を読みます。
+- You give her a flower. — あなたは彼女に花をあげます。
+- You eat toast. — あなたはトーストを食べます。
+- She holds a box. — 彼女は箱を持ちます。
+- You like blue. — あなたは青が好きです。
+- You see a white cat. — あなたは白い猫を見ます。
+- She sings a birthday song. — 彼女は誕生日の歌を歌います。
+- You like rabbits. — あなたはうさぎが好きです。
+- He reads animal books. — 彼は動物の本を読みます。
+- You bake a banana cake. — あなたはバナナケーキを焼きます。
+- She eats curry. — 彼女はカレーを食べます。
+- She gives you a sticker. — 彼女はあなたにシールをくれます。
+- You call Grandma. — あなたはおばあちゃんに電話します。
+- She opens the door. — 彼女はドアを開けます。
+- You fly a kite. — あなたはたこを飛ばします。
+- You water the flowers. — あなたは花に水をやります。
+- You want the blue book. — あなたは青い本がほしいです。
+- You want the yellow umbrella. — あなたは黄色いかさがほしいです。
+- You want the blue card. — あなたは青いカードがほしいです。
+- You take the blue bus. — あなたは青いバスに乗ります。
+- She chooses the red hat. — 彼女は赤いぼうしを選びます。
+- You use the blue cup. — あなたは青いカップを使います。
+- We play a card game. — 私たちはカードゲームで遊びます。
+- He colors a flower picture. — 彼は花の絵に色をぬります。
+- She plays the piano. — 彼女はピアノをひきます。
+- He goes to the library. — 彼は図書館へ行きます。
+- They wear coats. — 彼らはコートを着ます。
+- You make a paper hat by folding paper. — あなたは紙を折って紙のぼうしを作ります。
+- You make a paper airplane by folding paper. — あなたは紙を折って紙ひこうきを作ります。
+- You see two birds. — あなたは2羽の鳥を見ます。
+- You cry. — あなたは泣きます。
+- This is a ball. — これはボールです。
+- The red ball is yours. — 赤いボールはあなたのものです。
+- This is your ball. — これはあなたのボールです。
+- This ball is three hundred yen. — このボールは300円です。
+- The book is on the desk. — 本は机の上にあります。
+- That is a book. — あれは本です。
+- The blue book is yours. — 青い本はあなたのものです。
+- This is your book. — これはあなたの本です。
+- This book is five hundred yen. — この本は500円です。
+- The cup is under the desk. — カップは机の下にあります。
+- The cup is red. — カップは赤です。
+- The red cup is yours. — 赤いカップはあなたのものです。
+- This is your cup. — これはあなたのカップです。
+- This cup is two hundred yen. — このカップは200円です。
+- The umbrella is on the chair. — かさはいすの上にあります。
+- The umbrella is blue. — かさは青です。
+- The blue umbrella is yours. — 青いかさはあなたのものです。
+- This is your umbrella. — これはあなたのかさです。
+- This umbrella is eight hundred yen. — このかさは800円です。
+- The bag is on the desk. — かばんは机の上にあります。
+- The bag is red. — かばんは赤です。
+- The red bag is yours. — 赤いかばんはあなたのものです。
+- This bag is two thousand yen. — このかばんは2000円です。
+- The cap is under the desk. — ぼうしは机の下にあります。
+- The cap is blue. — ぼうしは青です。
+- The blue cap is yours. — 青いぼうしはあなたのものです。
+- This is your cap. — これはあなたのぼうしです。
+- This cap is six hundred yen. — このぼうしは600円です。
+- The pencil is on the chair. — えんぴつはいすの上にあります。
+- The pencil is yellow. — えんぴつは黄色です。
+- The yellow pencil is yours. — 黄色いえんぴつはあなたのものです。
+- This is your pencil. — これはあなたのえんぴつです。
+- The pencil is fifteen centimeters long. — えんぴつの長さは15センチです。
+- The toy car is on the desk. — おもちゃの車は机の上にあります。
+- The toy car is green. — おもちゃの車は緑です。
+- The green toy car is yours. — 緑のおもちゃの車はあなたのものです。
+- This is your toy car. — これはあなたのおもちゃの車です。
+- The toy car is ten centimeters long. — おもちゃの車の長さは10センチです。
+- The watch is under the desk. — 腕時計は机の下にあります。
+- The yellow watch is yours. — 黄色い腕時計はあなたのものです。
+- This is your watch. — これはあなたの腕時計です。
+- The watch is twenty centimeters long. — 腕時計の長さは20センチです。
+- The shoe is on the chair. — くつはいすの上にあります。
+- The green shoe is yours. — 緑のくつはあなたのものです。
+- This is your shoe. — これはあなたのくつです。
+- The shoe is eighteen centimeters long. — くつの長さは18センチです。
+- The ruler is on the desk. — 定規は机の上にあります。
+- The ruler is thirty centimeters long. — 定規の長さは30センチです。
+- The scarf is under the desk. — マフラーは机の下にあります。
+- The scarf is ninety centimeters long. — マフラーの長さは90センチです。
+- She is my grandmother. — 彼女は私のおばあちゃんです。
+- He is my grandfather. — 彼は私のおじいちゃんです。
+- That woman is our teacher. — あの女の人は私たちの先生です。
+- That man is our coach. — あの男の人は私たちのコーチです。
+- This woman is my doctor. — この女の人は私のお医者さんです。
+- This man is the baker. — この男の人はパン屋さんです。
+- The driver is my aunt. — 運転手さんは私のおばさんです。
+- The farmer is my uncle. — 農家の人は私のおじさんです。
+- Your birthday is on June first. — あなたの誕生日は6月1日です。
+- Your birthday party is at two. — あなたの誕生日会は2時です。
+- Sports day is on May fifth. — 運動会は5月5日です。
+- The race is at ten. — かけっこは10時です。
+- The school trip is on April tenth. — 遠足は4月10日です。
+- The bus ride is at eight. — バスに乗る時間は8時です。
+- The concert is on July third. — 音楽会は7月3日です。
+- The concert is at four. — 音楽会は4時です。
+- The soccer game is on October second. — サッカーの試合は10月2日です。
+- The soccer game is at three. — サッカーの試合は3時です。
+- The festival is on August eighth. — お祭りは8月8日です。
+- The festival is at six. — お祭りは6時です。
+- The school is one kilometer from here. — 学校はここから1キロです。
+- The park is two kilometers from here. — 公園はここから2キロです。
+- The library is three kilometers from here. — 図書館はここから3キロです。
+- The station is four kilometers from here. — 駅はここから4キロです。
+- The beach is five kilometers from here. — 海辺はここから5キロです。
+- The supermarket is six kilometers from here. — スーパーはここから6キロです。
 - There is a cat. — 猫がいます。
 - There are two birds in the tree. — 木に鳥が二羽います。
 - There is a ball on the grass. — 芝生にボールが一つあります。
@@ -193,7 +318,7 @@
 
 基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。
 
-内訳：基本312文＋今の動き274文＋過去290文＋現在完了286文＋代名詞39文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。
+内訳：基本346文＋今の動き280文＋過去298文＋現在完了286文＋代名詞39文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。
 
 同じ場面の「いつも」「今」「過去」を比べ、過去形のすぐ後で「過去から今につながる」現在完了を練習します。再帰代名詞8文は発展扱いです。
 
@@ -213,7 +338,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 
 「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。
 
-追加例文：[レベル3・180文](level2-examples.md) / [レベル4・286文](level3-examples.md)
+追加例文：[レベル3・188文](level2-examples.md) / [レベル4・400文](level3-examples.md)
 
 ## 10の動作：時制の絵くらべ
 
@@ -3300,5 +3425,107 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 - She was at home yesterday. — 彼女は昨日家にいました。
 - A cat was there yesterday. — 猫は昨日そこにいました。
 - The ball was on the chair yesterday. — ボールは昨日いすの上にありました。
+
+## 文のくらべ方：発展問題のもとの文
+
+| 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| いつもの動き | I | する | ride | a bike | — | in the park | — |
+| いつもの動き | We | する | make | a paper hat | — | at home | — |
+| いつもの動き | She | する | drinks | milk | — | — | at breakfast |
+| いつもの動き | You | する | wash | your hands | — | — | before lunch |
+| いつもの動き | I | する | read | an animal book | — | at home | after school |
+| いつもの動き | You | する | stop | — | — | at a red light | — |
+| 状態 | I | am | busy | — | — | — | today |
+| いつもの動き | She | する | checks | her bag | — | — | in the morning |
+| いつもの動き | We | する | give | her | a flower | at home | — |
+| いつもの動き | She | する | plays | soccer | — | in the park | — |
+| 状態 | You | are | happy | — | — | — | today |
+| いつもの動き | You | する | read | books | — | at home | — |
+| いつもの動き | You | する | play | soccer | — | — | after school |
+| 過去 | You | した | cleaned | your room | — | — | yesterday |
+| 今している | You | are | reading | a book | — | — | — |
+| いつもの動き | She | する | eats | her lunch | — | at school | every day |
+| いつもの動き | They | する | read | picture books | — | at home | every day |
+| 過去 | She | した | sang | a song | — | at school | yesterday |
+| いつもの動き | You | する | sing | a song | with your friend | at home | — |
+| いつもの動き | You | する | read | an animal book | — | at home | — |
+| いつもの動き | You | する | give | her | a flower | at home | — |
+| いつもの動き | You | する | eat | toast | — | — | for breakfast |
+| 今している | She | is | holding | a box | — | — | — |
+| いつもの動き | You | する | see | a white cat | — | in the park | — |
+| 過去 | She | した | sang | a birthday song | — | at school | — |
+| いつもの動き | He | する | reads | animal books | — | at home | — |
+| 今している | You | are | baking | a banana cake | — | in the kitchen | — |
+| いつもの動き | She | する | eats | curry | — | at home | every day |
+| いつもの動き | She | する | gives | you | a sticker | at school | — |
+| いつもの動き | You | する | call | Grandma | — | — | on Sundays |
+| いつもの動き | You | する | play | soccer | — | in the park | after school |
+| いつもの動き | You | する | fly | a kite | — | in the park | — |
+| いつもの動き | You | する | clean | your room | — | — | on Saturdays |
+| いつもの動き | You | する | water | the flowers | — | — | in the morning |
+| 過去 | She | した | chose | the red hat | — | at a shop | — |
+| いつもの動き | You | する | use | the blue cup | — | at home | — |
+| いつもの動き | We | する | play | a card game | — | at home | — |
+| 今している | He | is | coloring | a flower picture | — | — | in class |
+| 過去 | He | した | went to | the library | — | — | yesterday |
+| 今している | They | are | wearing | coats | — | — | today |
+| 過去 | She | was | sleepy | — | — | — | in class |
+| 状態 | You | are | fine | — | — | — | today |
+| 過去 | The soccer game | was | fun | — | — | — | yesterday |
+| いつもの動き | You | する | go to | school | by bus | — | every morning |
+| 過去 | He | した | opened | the box | with a key | — | — |
+| いつもの動き | You | する | have | many books | — | at home | — |
+| いつもの動き | You | する | see | two birds | — | in the tree | — |
+| 今している | You | are | crying | — | — | — | — |
+
+- I ride a bike in the park. — 私は公園で自転車に乗ります。
+- We make a paper hat at home. — 私たちは家で紙のぼうしを作ります。
+- She drinks milk at breakfast. — 彼女は朝食のときに牛乳を飲みます。
+- You wash your hands before lunch. — あなたは昼食の前に手を洗います。
+- I read an animal book at home after school. — 私は放課後に家で動物の本を読みます。
+- You stop at a red light. — あなたは赤信号で止まります。
+- I am busy today. — 私は今日いそがしいです。
+- She checks her bag in the morning. — 彼女は朝に自分のかばんを確かめます。
+- We give her a flower at home. — 私たちは家で彼女に花をあげます。
+- She plays soccer in the park. — 彼女は公園でサッカーをします。
+- You are happy today. — あなたは今日うれしいです。
+- You read books at home. — あなたは家で本を読みます。
+- You play soccer after school. — あなたは放課後にサッカーをします。
+- You cleaned your room yesterday. — あなたは昨日自分の部屋をそうじしました。
+- You are reading a book. — あなたは本を読んでいます。
+- She eats her lunch at school every day. — 彼女は毎日学校でお弁当を食べます。
+- They read picture books at home every day. — 彼らは毎日家で絵本を読みます。
+- She sang a song at school yesterday. — 彼女は昨日学校で歌を歌いました。
+- You sing a song with your friend at home. — あなたは家で友だちと歌を歌います。
+- You read an animal book at home. — あなたは家で動物の本を読みます。
+- You give her a flower at home. — あなたは家で彼女に花をあげます。
+- You eat toast for breakfast. — あなたは朝食にトーストを食べます。
+- She is holding a box. — 彼女は箱を持っています。
+- You see a white cat in the park. — あなたは公園で白い猫を見ます。
+- She sang a birthday song at school. — 彼女は学校で誕生日の歌を歌いました。
+- He reads animal books at home. — 彼は家で動物の本を読みます。
+- You are baking a banana cake in the kitchen. — あなたは台所でバナナケーキを焼いています。
+- She eats curry at home every day. — 彼女は毎日家でカレーを食べます。
+- She gives you a sticker at school. — 彼女は学校であなたにシールをくれます。
+- You call Grandma on Sundays. — あなたは日曜日におばあちゃんに電話します。
+- You play soccer in the park after school. — あなたは放課後に公園でサッカーをします。
+- You fly a kite in the park. — あなたは公園でたこを飛ばします。
+- You clean your room on Saturdays. — あなたは土曜日に自分の部屋をそうじします。
+- You water the flowers in the morning. — あなたは朝に花に水をやります。
+- She chose the red hat at a shop. — 彼女はお店で赤いぼうしを選びました。
+- You use the blue cup at home. — あなたは家で青いカップを使います。
+- We play a card game at home. — 私たちは家でカードゲームで遊びます。
+- He is coloring a flower picture in class. — 彼は授業中に花の絵に色をぬっています。
+- He went to the library yesterday. — 彼は昨日図書館へ行きました。
+- They are wearing coats today. — 彼らは今日コートを着ています。
+- She was sleepy in class. — 彼女は授業中に眠かったです。
+- You are fine today. — あなたは今日元気です。
+- The soccer game was fun yesterday. — 昨日のサッカーの試合は楽しかったです。
+- You go to school by bus every morning. — あなたは毎朝バスで学校へ行きます。
+- He opened the box with a key. — 彼は鍵で箱を開けました。
+- You have many books at home. — あなたは家にたくさんの本を持っています。
+- You see two birds in the tree. — あなたは木の中に2羽の鳥を見ます。
+- You are crying. — あなたは泣いています。
 
 - There was a white cat under a tree yesterday. — 昨日、木の下に白い猫が一匹いました。

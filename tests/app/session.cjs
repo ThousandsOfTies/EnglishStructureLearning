@@ -12,29 +12,30 @@ function start(raw) {
   return session;
 }
 
-test('a fresh session opens picture practice, while an explicit empty filter stays empty', () => {
+test('a fresh session opens picture practice and old empty filters recover the open lesson', () => {
   const fresh = start(null);
   assert.equal(fresh.getQ().id, 'intro-swim-i');
   assert.equal(fresh.usingLists(), true);
   assert.equal(fresh.getCourse().mini, true);
-  assert.deepEqual(fresh.state.levels, [1]);
+  assert.equal(fresh.state.level, 1);
   const empty = start({ version: 2, levels: [], current: 'level3-06' });
-  assert.deepEqual(empty.getCourse().matching, []);
-  assert.deepEqual(empty.navigation().lessons, []);
+  assert.equal(empty.state.level, 4);
+  assert.equal(empty.getQ().id, 'level3-06');
+  assert.ok(empty.navigation().lessons.includes(empty.getQ()));
 });
 
 test('restored exercises survive course filtering when an older record omitted levels', () => {
   for (const current of ['intro-flower', 'build-go-2-past', 'level2-09', 'level3-q-can-ride-2']) {
     const session = start({ version: 2, current, mode: 'reply', completed: [current] });
     assert.equal(session.getQ().id, current);
-    assert.deepEqual(session.state.levels, [get(current).level]);
+    assert.equal(session.state.level, get(current).level);
     assert.equal(session.usingLists(), true);
     assert.equal(session.navigation().lessons[session.navigation().index].id, current);
     assert.ok(session.completed.has(current));
   }
   const old = start({ version: 1, current: 'level3-79', levels: [3], mode: 'cards' });
   assert.equal(old.getQ().id, 'level3-79');
-  assert.deepEqual(old.state.levels, [2, 4]);
+  assert.equal(old.state.level, 2);
   assert.equal(old.state.mode, 'cards');
 });
 
@@ -48,15 +49,15 @@ test('saved filters, progress and guide history round-trip without transient ans
   session.checkAnswer();
   session.state.group = 'tense-pictures';
   const record = serializeProgress(session);
-  assert.equal(record.version, 2);
+  assert.equal(record.version, 3);
   const restored = start(JSON.parse(JSON.stringify(record)));
   assert.equal(restored.getQ().id, current);
-  assert.deepEqual(restored.state.levels, [2, 4]);
+  assert.equal(restored.state.level, 2);
   assert.deepEqual(restored.state.seenGuides, [1, 2]);
   assert.deepEqual(restored.state.mistakes, []);
   assert.deepEqual([...restored.completed], ['intro-flower', current]);
   assert.equal(restored.state.extraLevel2, true);
-  assert.equal(restored.state.standardLevel2, false);
+  assert.ok(!Object.hasOwn(record, 'standardLevel2'));
   assert.equal(restored.state.unfinishedOnly, true);
   assert.equal(restored.state.group, 'all');
   assert.equal(restored.state.sceneTheme, get(current).theme);
@@ -132,4 +133,32 @@ test('switching modes and pages preserves separate attempts and reset affects on
   assert.equal(session.listeningPick(), undefined);
   assert.deepEqual(session.picks(), { S: '私' });
   assert.ok(session.completed.has(id));
+});
+
+test('old checkbox saves prefer the open lesson and fall back to the highest valid level', () => {
+  assert.equal(start({ version: 2, levels: [3, 4], current: 'level2-01' }).state.level, 3);
+  assert.equal(start({ version: 2, levels: [3, 4, 8] }).state.level, 4);
+  assert.equal(start({ version: 2, levels: [2, 4], current: 'build-go-2' }).state.extraLevel2, true);
+});
+
+test('a random round resumes on an earlier lesson without changing levels or losing completions', () => {
+  const session = start({ version: 3, level: 4, shuffleSeed: 197, completed: ['level3-06'], mistakes: ['level3-01'] });
+  const order = session.getCourse().matching;
+  const review = order.find(q => q.level === 1);
+  session.choose(review.id);
+  const saved = serializeProgress(session);
+  const resumed = start(saved);
+  assert.equal(resumed.state.level, 4);
+  assert.equal(resumed.getQ().id, review.id);
+  assert.deepEqual(resumed.getCourse().matching, order);
+  assert.deepEqual(resumed.navigation(), session.navigation());
+  resumed.startRound(true);
+  assert.notEqual(resumed.state.shuffleSeed, saved.shuffleSeed);
+  assert.equal(resumed.refreshCourse(null, true), resumed.getCourse().matching[0].id);
+  resumed.startRound(false);
+  resumed.refreshCourse();
+  assert.equal(resumed.state.shuffleSeed, 0);
+  assert.deepEqual(resumed.getCourse().matching, start({ version: 3, level: 4 }).getCourse().matching);
+  assert.deepEqual([...resumed.completed], saved.completed);
+  assert.deepEqual(resumed.state.mistakes, saved.mistakes);
 });

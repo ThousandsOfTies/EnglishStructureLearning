@@ -18,8 +18,18 @@ __CONSTRUCTION_CSS__
 <div class="drawer-heading"><h2 id="drawerTitle">例文をえらぶ</h2><button id="closeMenu" class="drawer-close" type="button" aria-label="例文メニューを閉じる" autofocus>×</button></div>
 <button id="levelMenu" class="cascade-trigger" type="button" popovertarget="levels"><span id="levelMenuLabel">レベル</span><span aria-hidden="true">›</span></button>
 <fieldset id="levels" class="cascade-panel" popover="auto" aria-label="レベル">
-<label class="all-levels"><input id="allLevels" type="checkbox" aria-controls="levelChoices">すべてのレベル</label>
 <div id="levelChoices" class="level-choices"></div>
+<fieldset class="course-options" id="level2Size" hidden>
+<legend>レベル２の問題数</legend>
+<label><input type="radio" name="size" value="standard">標準</label>
+<label><input type="radio" name="size" value="extra">たっぷり</label>
+</fieldset>
+<p class="level-choice-summary">前のレベルで学んだ関連する文もいっしょに練習します。</p>
+</fieldset>
+<fieldset class="course-options" id="courseOrder">
+<legend>出題順</legend>
+<label><input type="radio" name="order" value="ordered">順番どおり</label>
+<label><input type="radio" name="order" value="random">ランダム</label>
 </fieldset>
 <button id="themeMenu" class="cascade-trigger" type="button" popovertarget="courseTheme"><span>場面のテーマ<span id="themeMenuLabel"></span></span><span aria-hidden="true">›</span></button>
 <div id="courseTheme" class="cascade-panel cascade-options" popover="auto" role="group" aria-label="場面のテーマ"></div>
@@ -66,6 +76,7 @@ __CONSTRUCTION_CSS__
 <div class="slot-stack">
 <div id="slots" class="slots" role="group" aria-label="英文を組み立てる欄" tabindex="-1"></div>
 </div>
+<div id="choiceMenu" class="choice-menu" popover="auto" role="listbox" aria-label="選択肢"></div>
 <button id="check" class="check-answer" type="button"><span aria-hidden="true">✅</span> チェックする</button>
 <div id="answerArea" role="group" aria-label="解答">
 <button id="previous" class="scene-arrow" data-page-step="-1" type="button" aria-label="前の場面"></button>
@@ -76,6 +87,7 @@ __CONSTRUCTION_CSS__
 </div>
 <button id="next" class="scene-arrow" data-page-step="1" type="button" aria-label="次の場面"></button>
 </div>
+<button type="button" id="reshuffle" hidden>もう一度まぜて最初から</button>
 </div>
 </main><footer>オリジナル教材・試作版。進み具合はこのブラウザーに保存されます。<span id="storageStatus"></span></footer></div></div>
 <script id="curriculum" type="application/json">__CONSTRUCTION_DATA__</script><script id="illustrations" type="application/json">__ILLUSTRATION_DATA__</script><script>

@@ -25,14 +25,21 @@ const ConstructionListening = (() => {
     return options;
   }
   function listeningChoices(q, examples, visualKey) {
-    const groups = [[], [], [], [], []];
+    const groups = Array.from({ length: 10 }, () => []);
     const family = q.listeningFamily || q.contrastFamily || q.id, origin = q.derivedFrom || q.id;
     const offset = choiceSeed(q.id) % examples.length;
     for (let i = 0; i < examples.length; i++) {
       const item = examples[(offset + i) % examples.length];
-      const rank = (item.listeningFamily || item.contrastFamily || item.id) === family ? 0 :
-        (item.derivedFrom || item.id) === origin ? 1 : q.group && item.group === q.group ? 2 :
-        (q.unit && item.unit === q.unit) || item.theme === q.theme ? 3 : 4;
+      // First compare different questions about the same statement.
+      let rank;
+      if (q.question && item.question) {
+        if (q.practiceBaseId && q.practiceBaseId === item.practiceBaseId) rank = item.unit === q.unit ? 1 : 0;
+        else if (item.theme === q.theme) rank = item.unit === q.unit ? 2 : 3;
+        else rank = 4;
+      } else if ((item.listeningFamily || item.contrastFamily || item.id) === family) rank = 5;
+      else if ((item.derivedFrom || item.id) === origin) rank = 6;
+      else if (q.group && item.group === q.group) rank = 7;
+      else rank = (q.unit && item.unit === q.unit) || item.theme === q.theme ? 8 : 9;
       groups[rank].push(item);
     }
     const keys = new Set([visualKey(q)]), spoken = new Set([q.en.toLowerCase()]), others = [];

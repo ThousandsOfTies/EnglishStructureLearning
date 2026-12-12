@@ -83,24 +83,26 @@ test('mini sets partition the selected levels and scene themes into short ordere
 });
 
 test('the position bar and lesson list follow the same filters across set boundaries', () => {
-  const filters = { levels: [2, 4], group: 'all', search: '', sceneTheme: 'theme-eat', courseView: 'mini' };
+  const filters = { level: 4, group: 'all', search: '', sceneTheme: 'theme-eat', courseView: 'mini' };
   const mini = app.practiceCourse(data, filters);
   const current = mini.sets[1][0];
-  const visible = app.visibleExamples(data, filters);
-  assert.deepEqual(mini.matching, app.sceneExamples(visible, filters.sceneTheme));
+  const visible = mini.byTheme.get('all');
+  assert.deepEqual(mini.matching.filter(q => q.level === 4).map(q => q.id).sort(),
+    data.examples.filter(q => q.level === 4 && q.theme === filters.sceneTheme).map(q => q.id).sort());
+  assert.ok(mini.matching.some(q => q.level < 4));
   assert.deepEqual(app.coursePosition(mini, current), { lessons: mini.sets[1], setIndex: 1, index: 0 });
 
   const all = app.practiceCourse(data, { ...filters, courseView: 'all' });
-  const themed = app.sceneExamples(visible, filters.sceneTheme);
+  const themed = mini.matching;
   assert.deepEqual(app.coursePosition(all, current), { lessons: themed, setIndex: 1, index: themed.indexOf(current) });
   const unthemed = app.practiceCourse(data, { ...filters, sceneTheme: 'all', courseView: 'all' });
   assert.deepEqual(app.coursePosition(unthemed, current), { lessons: visible, setIndex: unthemed.sets.findIndex(set => set.includes(current)), index: visible.indexOf(current) });
-  const empty = app.practiceCourse(data, { ...filters, levels: [] });
+  const empty = app.practiceCourse(data, { ...filters, search: 'no-such-example' });
   assert.deepEqual(app.coursePosition(empty, current), { lessons: [], setIndex: 0, index: -1 });
 });
 
 test('the unfinished list follows first completion without changing the set or current position', () => {
-  const filters = { levels: [4], sceneTheme: 'all', courseView: 'mini', group: 'all', search: '' };
+  const filters = { level: 4, sceneTheme: 'all', courseView: 'mini', group: 'all', search: '' };
   const normal = app.practiceCourse(data, filters);
   const current = normal.sets[1][0];
   const position = app.coursePosition(normal, current);
@@ -139,10 +141,10 @@ test('expanding the foundation resumes the saved exercise by ID and leaves new l
 });
 
 test('the unfinished list respects the standard and extended Level 2 selections', () => {
-  const filters = {levels:[2], group:'all', search:'', sceneTheme:'all', courseView:'all', extraLevel2:false};
+  const filters = {level:2, group:'all', search:'', sceneTheme:'all', courseView:'all', extraLevel2:false};
   const course = options => app.practiceCourse(data, {...filters, ...options}).matching;
-  assert.equal(course({}).length, 384);
-  assert.equal(course({extraLevel2:true}).length, 1202);
+  assert.equal(course({}).filter(q => q.level === 2).length, 432);
+  assert.equal(course({extraLevel2:true}).filter(q => q.level === 2).length, 1250);
   const extra = course({extraLevel2:true}).find(q=>q.variant===2);
   const completed = new Set(course({}).map(q => q.id));
   assert.deepEqual(app.listedLessons(course({}), true, completed), []);
@@ -172,4 +174,47 @@ test('the next exercise respects unfinished practice and mini-set boundaries', (
   completed.add('a');
   assert.deepEqual(app.nextAfterAnswer(course, position, completed, false), { id: 'd', label: '次のセットへ →' });
   assert.deepEqual(app.nextAfterAnswer(course, position, completed, true), { label: 'この範囲はクリア' });
+});
+
+test('each theme has every selected lesson exactly once, with its direct base in the same set', () => {
+  const ids = items => items.map(q => q.id).sort();
+  for (const options of [{ level: 1 }, { level: 2 }, { level: 2, extraLevel2: true }, { level: 3 }, { level: 4 }]) {
+    const { level } = options;
+    const targets = data.examples.filter(q => q.level === level &&
+      (level !== 2 || options.extraLevel2 || (q.variant ?? 1) === 1));
+    if (level === 2) assert.equal(targets.length, options.extraLevel2 ? 1250 : 432);
+    const all = app.practiceCourse(data, options);
+    for (const [sceneTheme, items] of all.byTheme) {
+      const filters = { ...options, sceneTheme, courseView: 'mini' };
+      const course = app.practiceCourse(data, filters);
+      const expected = targets.filter(q => sceneTheme === 'all' || q.theme === sceneTheme);
+      assert.deepEqual(ids(items.filter(q => q.level === level)), ids(expected));
+      assert.ok(items.every(q => q.level <= level));
+      assert.equal(new Set(ids(items)).size, items.length);
+      assert.deepEqual(course.sets.flat(), items);
+      const setOf = new Map(course.sets.flatMap((set, i) => set.map(q => [q.id, i])));
+      for (const q of expected) {
+        const base = level === 2 ? q.contrastFamily : q.practiceBaseId;
+        if (base) assert.equal(setOf.get(base), setOf.get(q.id), q.id);
+      }
+      const random = app.practiceCourse(data, { ...filters, shuffleSeed: 781 });
+      assert.deepEqual(ids(random.matching), ids(items));
+      assert.deepEqual(random.sets.flat(), random.matching);
+    }
+  }
+});
+
+test('questions alternate by scene and an eleven-item comparison remains intact', () => {
+  const course = app.practiceCourse(data, { level: 4, courseView: 'mini' });
+  const questions = course.matching.filter(q => q.level === 4);
+  assert.equal(new Set(questions.slice(0, 12).map(q => q.unit)).size, 9);
+  const library = course.sets.find(set => set.some(q => q.en === 'Must we be quiet in the library?'));
+  assert.deepEqual(library.map(q => q.level), [1, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4]);
+  assert.equal(library[0].en, 'We are quiet.');
+  assert.equal(library[1].en, 'We are quiet in the library.');
+  const third = app.practiceCourse(data, { level: 3 });
+  assert.deepEqual(third.matching.filter(q => library.includes(q)), library.slice(0, 5));
+  const drill = app.practiceCourse(data, { level: 2, group: 'tense-pictures' });
+  assert.equal(drill.matching.length, 40);
+  assert.ok(drill.matching.every(q => q.group === 'tense-pictures'));
 });

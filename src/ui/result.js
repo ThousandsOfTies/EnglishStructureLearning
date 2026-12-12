@@ -44,7 +44,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
             </div>
           </div>
         </div>
-        ${q.base && q.practiceFormat !== 'ordered' ? `<p class="muted"><span class="result-explanation">もとの文 </span><span lang="en">${esc(q.base)}</span></p>` : ''}
+        ${q.base && q.level >= 3 ? `<p class="muted"><span class="result-explanation">もとの文 </span><span lang="en">${esc(q.base)}</span></p>` : ''}
         ${q.note ? `<p class="result-explanation">${esc(q.note)}</p>` : ''}
       </div>`;
     populateVoices();
@@ -52,7 +52,11 @@ function createResultView({ $, esc, session, labelParts, speech }) {
 
   $('result').addEventListener('click', event => {
     const button = event.target.closest('button'); if (!button || button.disabled) return;
-    if (button.hasAttribute('data-speak-part')) { speak(Construction.cardsFor(getQ())[Number(button.dataset.speakPart)]?.en); return; }
+    if (button.hasAttribute('data-speak-part')) {
+      if (speech.suppressPartClick(event)) { event.preventDefault(); return; }
+      speak(Construction.cardsFor(getQ())[Number(button.dataset.speakPart)]?.en, undefined, [button]);
+      return;
+    }
     if (button.dataset.speed) speech.speakAtSpeed(button.dataset.speed);
   });
   return { renderResult, renderSlotFeedback };

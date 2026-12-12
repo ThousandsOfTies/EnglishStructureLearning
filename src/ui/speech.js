@@ -9,6 +9,24 @@ function voiceName(name) {
     .trim() || '標準';
 }
 
+function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
+  if (!rects.length) return -1;
+  const top = Math.min(...rects.map(r => r.top)) - verticalTolerance;
+  const bottom = Math.max(...rects.map(r => r.bottom)) + verticalTolerance;
+  if (y < top || y > bottom) return -1;
+  let nearest = 0, bestDistance = Infinity;
+  for (let i = 0; i < rects.length; i++) {
+    const r = rects[i];
+    if (x >= r.left && x <= r.right) return i;
+    const distance = x < r.left ? r.left - x : x - r.right;
+    if (distance < bestDistance) {
+      bestDistance = distance;
+      nearest = i;
+    }
+  }
+  return nearest;
+}
+
 function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   const SPEED_KEY = 'construction-workshop-speech-speed-v1';
   const speechRates = { normal: 1, slow: .6 };
@@ -19,6 +37,8 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   let speechSpeed = 'normal', speechRun = 0;
   let speechStatus = '';
   let speechRange = null;
+  let suppressClickUntil = 0;
+  let activeUtterance = null;
   let feedbackAudio, feedbackSoundEnd = 0;
   try {
     const savedSpeed = localStorage.getItem(SPEED_KEY);
@@ -43,9 +63,11 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   function stopSpeech() {
     clearHighlight();
     speechRun++;
+    activeUtterance = null;
     if (hasSpeech) {
       setSpeechStatus('');
-      speechSynthesis.cancel();
+      // Avoid calling cancel() when idle; WebKit/iPadOS Safari can drop the next speak().
+      if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
     }
   }
   async function playSuccessSound() {
@@ -114,9 +136,11 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     cards.forEach(card => card.classList.remove('range-selected'));
     if (row.hasPointerCapture(pointerId)) row.releasePointerCapture(pointerId);
   }
-  function rangeCardAt(x, y) {
-    const card = document.elementFromPoint(x, y)?.closest('.answer-part');
-    return speechRange.cards.indexOf(card);
+  function rangeCardAt(cards, x, y, verticalTolerance = 48) {
+    const direct = document.elementFromPoint(x, y)?.closest('.answer-part');
+    const hit = cards.indexOf(direct);
+    if (hit >= 0) return hit;
+    return cardIndexAtPoint(cards.map(card => card.getBoundingClientRect()), x, y, verticalTolerance);
   }
   function markRange(end) {
     const { cards, start } = speechRange;
@@ -126,39 +150,50 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   }
   // Let a held finger reach the rest of a horizontally scrolling sentence.
   function scrollSpeechRange() {
-    const { row, x, y } = speechRange;
+    if (!speechRange) return;
+    const { row, cards, x, y } = speechRange;
     speechRange.frame = 0;
     const rect = row.getBoundingClientRect();
-    if (y < rect.top || y > rect.bottom) return;
+    if (y < rect.top - 48 || y > rect.bottom + 48) return;
     const step = Math.max(0, x - rect.right + 25) - Math.max(0, rect.left + 25 - x);
     const before = row.scrollLeft;
     row.scrollLeft += Math.max(-12, Math.min(12, step));
     if (row.scrollLeft === before) return;
-    markRange(rangeCardAt(x, y));
+    markRange(rangeCardAt(cards, x, y));
     speechRange.frame = requestAnimationFrame(scrollSpeechRange);
   }
   $('result').addEventListener('pointerdown', event => {
-    const card = event.target.closest('.spoken > .answer-part');
-    if (!hasSpeech || !card || speechRange || !event.isPrimary || event.button !== 0) return;
-    const row = card.closest('.spoken');
+    const row = event.target.closest('.spoken');
+    if (!hasSpeech || !row || speechRange || !event.isPrimary || event.button !== 0) return;
     const cards = [...row.querySelectorAll('.answer-part')];
-    speechRange = { row, cards, start: cards.indexOf(card), pointerId: event.pointerId, startX: event.clientX, frame: 0 };
-    // Capture on the row so release produces one range playback, not a second button click.
-    row.setPointerCapture(event.pointerId);
-    markRange(speechRange.start);
+    if (!cards.length) return;
+    let start = cards.indexOf(event.target.closest('.spoken > .answer-part'));
+    if (start < 0) {
+      const rects = cards.map(card => card.getBoundingClientRect());
+      if (event.clientX < rects[0].left || event.clientX > rects.at(-1).right) return;
+      start = cardIndexAtPoint(rects, event.clientX, event.clientY, 12);
+      if (start < 0) return;
+    }
+    speechRange = { row, cards, start, end: -1, pointerId: event.pointerId, startX: event.clientX, frame: 0 };
+    // Capture on the row so release stays paired with pointerdown; click suppression below prevents iPadOS Safari from replaying the first card.
+    try { row.setPointerCapture(event.pointerId); } catch { /* ignore if pointer cannot be captured */ }
+    markRange(start);
   });
   document.addEventListener('pointermove', event => {
     if (speechRange?.pointerId !== event.pointerId) return;
     speechRange.x = event.clientX;
     speechRange.y = event.clientY;
-    markRange(rangeCardAt(event.clientX, event.clientY));
+    markRange(rangeCardAt(speechRange.cards, event.clientX, event.clientY));
     if (!speechRange.frame && Math.abs(event.clientX - speechRange.startX) > 6) scrollSpeechRange();
   });
   document.addEventListener('pointerup', event => {
     if (speechRange?.pointerId !== event.pointerId) return;
-    const { row, cards, start } = speechRange;
-    const end = rangeCardAt(event.clientX, event.clientY);
+    const { row, cards, start, end: lastEnd } = speechRange;
+    const hit = rangeCardAt(cards, event.clientX, event.clientY);
+    const end = hit >= 0 ? hit : lastEnd;
     clearSpeechRange();
+    // Suppress the synthetic click that iPadOS Safari may dispatch on the starting button after release.
+    suppressClickUntil = Date.now() + 500;
     if (end < 0) return;
     const parts = cards.slice(Math.min(start, end), Math.max(start, end) + 1)
       .filter(card => card.hasAttribute('data-speak-part'));
@@ -167,6 +202,9 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       : parts.map(part => part.querySelector('[lang="en"]').textContent).join(' ');
     speak(text, undefined, parts);
   });
+  function suppressPartClick(event) {
+    return event.detail !== 0 && Date.now() < suppressClickUntil;
+  }
   for (const type of ['pointercancel', 'lostpointercapture']) {
     document.addEventListener(type, event => {
       if (event.pointerId === speechRange?.pointerId) clearSpeechRange();
@@ -183,8 +221,10 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       return;
     }
     const utterance = new SpeechSynthesisUtterance(text); // Never derive speech from the internal question marker.
+    activeUtterance = utterance;
     if (voice) utterance.voice = voice;
     utterance.lang = 'en-US'; utterance.rate = speechRates[exerciseRate || speechSpeed];
+    if (speechSynthesis.paused) speechSynthesis.resume();
     const parts = selectedParts ?? (text === getQ().en && answered() ? [...document.querySelectorAll('.answer-part[data-speak-part]')] : []);
     let offset = 0;
     const starts = parts.map(part => {
@@ -221,6 +261,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     };
     const finish = message => {
       if (run !== speechRun) return;
+      activeUtterance = null;
       clearHighlight();
       setSpeechStatus(message);
       speechRun++;
@@ -235,7 +276,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     speak(getQ().en);
     try { localStorage.setItem(SPEED_KEY, speed); } catch { onStorageError(); }
   }
-  return { speak, speakAtSpeed, stopSpeech, hasSpeech, populateVoices, clearSpeechRange, playSuccessSound,
+  return { speak, speakAtSpeed, stopSpeech, hasSpeech, populateVoices, clearSpeechRange, suppressPartClick, playSuccessSound,
     get status() { return speechStatus; } };
 }
-if (typeof module !== 'undefined' && module.exports) module.exports = { voiceName };
+if (typeof module !== 'undefined' && module.exports) module.exports = { voiceName, cardIndexAtPoint };

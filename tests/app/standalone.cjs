@@ -35,7 +35,7 @@ test('the local-file page embeds the current curriculum and app source', () => {
     ...manifest,
     images: Object.fromEntries(Object.entries(manifest.images).map(([id, { clue, ...image }]) => [id, image])),
   });
-  assert.ok(Object.keys(manifest.images).length >= 4);
+  assert.deepEqual(Object.keys(manifest.images).sort(), data.examples.map(q => q.id).sort());
   for (const [id, illustration] of Object.entries(manifest.images)) {
     assert.ok(get(id), id);
     assert.ok(illustration.alt);

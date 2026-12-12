@@ -13,11 +13,21 @@ function createPracticeSession(data, { state, completed }) {
   const navigation = (q = getQ()) => rules.coursePosition(course, q);
   const firstUnfinished = lessons => lessons.find(q => !completed.has(q.id));
 
-  function refreshCourse(preferredId) {
+  function refreshCourse(preferredId, restart = false) {
     course = rules.practiceCourse(data, state);
     const { matching } = course;
     if (preferredId && matching.includes(examplesById.get(preferredId))) return preferredId;
+    if (restart && matching.length) return matching[0].id;
     if (matching.length && !matching.includes(getQ())) return (firstUnfinished(matching) ?? matching[0]).id;
+  }
+
+  function startRound(random) {
+    const seed = 1 + Math.floor(Math.random() * 0xffffffff);
+    state.shuffleSeed = !random ? 0 : seed === state.shuffleSeed ? (seed % 0xffffffff) + 1 : seed;
+    attempts.clear();
+    selections.clear();
+    listeningPicks.clear();
+    selected = answerResult = null;
   }
 
   function choose(id) {
@@ -79,7 +89,7 @@ function createPracticeSession(data, { state, completed }) {
   }
 
   return { data, state, completed, examplesById, getQ, usingLists, listening, getCourse, navigation,
-    firstUnfinished, refreshCourse, choose, reset, picks, attempt, listeningPick, enabledTargets,
+    firstUnfinished, refreshCourse, startRound, choose, reset, picks, attempt, listeningPick, enabledTargets,
     targetAllowed, changeChoice, pickPicture, selectCard, moveCard, wrongTargets, checkAnswer,
     get selected() { return selected; }, get answerResult() { return answerResult; } };
 }

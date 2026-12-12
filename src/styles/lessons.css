@@ -4,7 +4,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  width: min(100%,max(6rem,calc(100vw - 22rem)));
+  width: 100%;
   text-align: left;
 }
 
@@ -26,9 +26,9 @@
 
 .cascade-panel {
   position: fixed;
-  inset: var(--menu-top) auto auto var(--menu-left);
+  inset: var(--menu-top) auto auto clamp(6px,var(--menu-left),100% - 20rem - 6px);
   box-sizing: border-box;
-  width: min(20rem,calc(100% - var(--menu-left) - 6px));
+  width: min(20rem,calc(100% - 12px));
   max-height: calc(100dvh - var(--menu-top) - 6px);
   overflow: auto;
   overscroll-behavior: contain;
@@ -62,11 +62,33 @@
   font-size: 14px;
 }
 
-.all-levels {
-  min-height: 44px;
+.course-options {
+  margin: 6px 0;
+  padding: 0;
+  min-width: 0;
+  border: none;
+}
+
+.course-options legend {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.course-options label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 42px;
+  margin-right: 8px;
   font-size: 14px;
-  font-weight: 600;
   cursor: pointer;
+}
+
+#reshuffle {
+  margin-top: 10px;
+  width: 100%;
+  border-color: var(--blue);
+  color: var(--blue);
 }
 
 .level-choices {
@@ -75,14 +97,14 @@
   margin-top: 4px;
 }
 
-.all-levels,.level-choices label,.mini-set-row {
+.level-choices label,.mini-set-row {
   display: grid;
   grid-template-columns: 16px minmax(0,1fr);
   align-items: center;
   gap: 8px;
 }
 
-#levels input,.mini-set-row input {
+#levels input,.mini-set-row input,.course-options input {
   width: 16px;
   height: 16px;
   min-height: 0;

@@ -4,21 +4,42 @@ const assert = require('node:assert/strict');
 const { app, data, get } = require('./fixtures.cjs');
 const basicSubjects = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
 
-test('the match subject is chosen among sporting events and other lessons retain their subject menus', () => {
+test('pronouns keep their order and illustrated nouns are chosen from comparable subjects', () => {
   for (const q of data.examples) {
     for (const target of app.targetsFor(q).filter(id => app.targetRole(q, id) === 'S')) {
       const correct = q.practiceFormat === 'slots' ? q.slots.S.ja : q.blocks[Number(target)][2];
       const offered = app.choicesFor(data, q, target);
-      if (q.id === 'intro-game-fun') {
+      if (q.level === 1 && correct === 'サッカーの試合') {
         assert.deepEqual(new Set(offered), new Set(['サッカーの試合', '野球の試合', 'バスケットボールの試合', 'テニスの試合']));
+      } else if (basicSubjects.includes(correct)) {
+        assert.deepEqual(offered, basicSubjects, q.id);
+      } else if (q.group === 'comparison' || q.id.startsWith('ask-')) {
+        assert.ok(offered.includes(correct) && offered.length >= 2, q.id);
+        assert.ok(offered.every(label => !basicSubjects.includes(label)), q.id);
       } else {
-        const expected = basicSubjects.includes(correct) ? basicSubjects : [...basicSubjects, correct];
-        assert.deepEqual(offered, expected, q.id);
+        assert.ok(offered.includes(correct), q.id);
       }
       for (const subject of offered) {
         assert.equal(app.choiceMatches(q, { [target]: subject }, target), subject === correct, q.id);
       }
     }
+  }
+});
+
+test('picture menus compare like units, colors and owners', () => {
+  for (const [id, role, format] of [
+    ['pair-price-book', 'predicate', /^\d+円$/],
+    ['pair-date-0', 'predicate', /^\d+月\d+日$/],
+    ['pair-clock-3', 'predicate', /^\d+時$/],
+    ['pair-distance-library', 'predicate', /^ここから\d+キロ$/],
+    ['pair-length-watch', 'predicate', /^長さ\d+センチ$/],
+    ['pair-owner-book', 'predicate', /の本$/],
+    ['ask-choice-book', '3', /のもの$/],
+    ['pair-choice-book', 'S', /^(赤い|青い|黄色い|緑の)本$/],
+  ]) {
+    const options = app.choicesFor(data, get(id), role);
+    assert.equal(options.length, 4);
+    assert.ok(options.every(text => format.test(text)), id);
   }
 });
 
@@ -170,7 +191,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
       } else if (q.question && index === 0) {
         const questionWords = {
           whether: 'かどうか', what: 'なに（何）', who: 'だれ（誰）', where: 'どこ（何処）',
-          when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう'
+          when: 'いつ（何時）', why: 'なぜ（何故）', which: 'どれ・どの', how: 'どう', whose: 'だれの'
         };
         assert.equal(app.choiceLabel(q, target, answer[target]), questionWords[q.question.token], q.id);
         assert.deepEqual(options.map(value => app.choiceLabel(q, target, value)), Object.values(questionWords), q.id);

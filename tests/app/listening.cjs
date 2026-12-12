@@ -33,6 +33,10 @@ test('every listening prompt has four distinct pictures and spoken choices', () 
     assert.equal(new Set(choices.map(visualKey)).size, 4, q.id);
     assert.equal(new Set(choices.map(item => item.en.toLowerCase())).size, 4, q.id);
     assert.ok(choices.includes(q));
+    if (q.question) assert.ok(choices.every(item => item.question), q.id);
+    if (q.en === 'Must we be quiet in the library?') {
+      assert.deepEqual(new Set(choices.map(item => item.unit)), new Set(['whether', 'where', 'why', 'who']));
+    }
   }
 });
 
@@ -41,4 +45,19 @@ test('voice picker names keep the speaker and provide a fallback for language-on
   assert.equal(voiceName('Microsoft Aria Online (Natural) - English (United States)'), 'Aria');
   assert.equal(voiceName('Apple Samantha (Enhanced)'), 'Samantha');
   assert.equal(voiceName('Google US English'), '標準');
+});
+
+test('card range hit-testing tolerates gaps and slight overshoots while ignoring far vertical releases', () => {
+  const { cardIndexAtPoint } = require('../../src/ui/speech.js');
+  const rects = [
+    { left: 10, right: 90, top: 100, bottom: 160 },
+    { left: 98, right: 178, top: 100, bottom: 160 },
+    { left: 186, right: 266, top: 100, bottom: 160 },
+  ];
+  assert.equal(cardIndexAtPoint(rects, 50, 130), 0);
+  assert.equal(cardIndexAtPoint(rects, 93, 130), 0);
+  assert.equal(cardIndexAtPoint(rects, 95, 130), 1);
+  assert.equal(cardIndexAtPoint(rects, 300, 145), 2);
+  assert.equal(cardIndexAtPoint(rects, 50, 195), 0);
+  assert.equal(cardIndexAtPoint(rects, 50, 230), -1);
 });

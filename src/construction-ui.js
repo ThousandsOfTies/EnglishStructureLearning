@@ -55,7 +55,7 @@
     pages.updatePageButtons(position);
     const available = position.lessons.length > 0;
     $('emptyPractice').hidden = available;
-    $('emptyPractice').textContent = state.levels.length && getCourse().mini
+    $('emptyPractice').textContent = getCourse().mini
       ? 'この組み合わせの問題はありません。左上のメニューから、場面かレベルをえらんでね。'
       : '左上のメニューから、練習する例文をえらんでね。';
     $('exercise').hidden = !available;
@@ -68,9 +68,9 @@
     }
     else $('modeSwitcher').hidden = true;
   }
-  function applyFilters(preferredId) {
+  function applyFilters(preferredId, restart = false) {
     pages.cancelPendingPage();
-    const next = session.refreshCourse(preferredId);
+    const next = session.refreshCourse(preferredId, restart);
     if (next) return choose(next);
     if (!getCourse().matching.length) stopSpeech();
     save();
@@ -78,7 +78,7 @@
   }
   function openTensePictures() {
     const first = DATA.examples.find(q => q.group === 'tense-pictures');
-    Object.assign(state, { levels: [first.level], group: first.group, mode: 'select', standardLevel2: false, extraLevel2: true, unfinishedOnly: false, courseView: 'all', sceneTheme: 'all' });
+    Object.assign(state, { level: first.level, group: first.group, mode: 'select', shuffleSeed: 0, extraLevel2: true, unfinishedOnly: false, courseView: 'all', sceneTheme: 'all' });
     applyFilters(first.id);
   }
 
