@@ -18,8 +18,12 @@ test('reading voices omit localized iPad effects from the picker and playback', 
   assert.equal(app.readingVoices(available, 'Kathy').preferred, ordinary[3]);
   assert.equal(app.readingVoices(effects, '').onlyNovelty, true);
   assert.equal(app.readingVoices([], '').onlyNovelty, false);
-  const edge = { ...voice('Microsoft Ana Online (Natural)'), default: true };
-  assert.equal(app.readingVoices([edge, ...available], '').preferred, edge);
+  const ava = voice('Microsoft Ava Online (Natural) - English (United States)');
+  assert.equal(app.readingVoices([ava, ...available], '').preferred, ava);
+  const google = voice('Google US English');
+  const david = voice('Microsoft David - English (United States)');
+  assert.equal(app.readingVoices([david, google], '').preferred, google);
+  assert.equal(app.readingVoices([david], '').preferred, null);
 });
 
 test('every listening prompt has four distinct pictures and spoken choices', () => {
@@ -38,13 +42,6 @@ test('every listening prompt has four distinct pictures and spoken choices', () 
       assert.deepEqual(new Set(choices.map(item => item.unit)), new Set(['whether', 'where', 'why', 'who']));
     }
   }
-});
-
-test('voice picker names keep the speaker and provide a fallback for language-only names', () => {
-  const { voiceName } = require('../../src/ui/speech.js');
-  assert.equal(voiceName('Microsoft Aria Online (Natural) - English (United States)'), 'Aria');
-  assert.equal(voiceName('Apple Samantha (Enhanced)'), 'Samantha');
-  assert.equal(voiceName('Google US English'), '標準');
 });
 
 test('card range hit-testing tolerates gaps and slight overshoots while ignoring far vertical releases', () => {

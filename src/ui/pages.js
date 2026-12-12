@@ -63,7 +63,7 @@ function enablePageShortcuts({ $, isDragging }) {
   document.addEventListener('keydown', event => {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (isDragging() || document.querySelector('dialog[open], #choiceMenu:popover-open') || event.target.isContentEditable ||
+    if (isDragging() || document.querySelector('dialog[open], #choiceMenu:popover-open, #speechSpeedMenu:popover-open') || event.target.isContentEditable ||
         event.target.closest?.('select, input, textarea, [role="tablist"], [role="listbox"]')) return;
     event.preventDefault();
     if (!event.repeat) $(event.key === 'ArrowRight' ? 'next' : 'previous').click();

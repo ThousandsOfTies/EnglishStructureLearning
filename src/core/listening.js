@@ -15,8 +15,12 @@ const ConstructionListening = (() => {
         voiceURI.split(/[.:/]/).pop().replace(/-(compact|enhanced|premium)$/i, '')];
       return !keys.some(key => noveltyVoices.has(key.toLowerCase().replace(/[\s_-]/g, '')));
     });
-    const preferred = voices.find(v => v.voiceURI === savedURI) || voices.find(v => v.default)
-      || voices.find(v => /^(Apple\s+)?Samantha\b/i.test(v.name)) || voices[0];
+    const preferred = (savedURI && voices.find(v => v.voiceURI === savedURI))
+      || voices.find(v => /^(?:(?:Microsoft|Apple)\s+)?Ava\b/i.test(v.name))
+      || voices.find(v => /^(?:(?:Microsoft|Apple)\s+)?AvaMultilingual\b/i.test(v.name))
+      || voices.find(v => /^(?:Apple\s+)?Samantha\b/i.test(v.name))
+      || voices.find(v => /^Google\s+US\s+English\b/i.test(v.name))
+      || null;
     return { voices, preferred, onlyNovelty: english.length > 0 && voices.length === 0 };
   }
   function fourChoices(q, answer, others) {

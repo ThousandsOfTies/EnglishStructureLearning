@@ -936,25 +936,47 @@ footer {
   min-width: 0;
 }
 
-.speech-controls select {
-  width: auto;
-  min-width: 4.5em;
-  max-width: min(7em,100%);
-  field-sizing: content;
-  text-overflow: ellipsis;
-}
-
-.speech-buttons {
-  display: flex;
-  align-items: center;
-  gap: 6px;
+.speech-split {
+  display: inline-flex;
+  align-items: stretch;
   max-width: 100%;
 }
 
-.speech-buttons button {
+.speech-main {
+  min-width: 7.5em;
   white-space: nowrap;
-  padding: 8px clamp(5px,1.4vw,10px);
-  font-size: clamp(13px,3.5vw,16px);
+  padding: 8px 16px;
+  font-size: clamp(14px,3.5vw,16px);
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.speech-speed-toggle {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  padding: 0 12px;
+  border-left: 0;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.speech-speed-toggle::after {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-2px) rotate(45deg);
+}
+
+.speech-speed-toggle[aria-expanded="true"] {
+  background: #e7f0f8;
+  border-color: var(--blue);
+}
+
+.speed-menu {
+  min-width: min(210px,calc(100vw - 16px));
 }
 
 .speech-status {
@@ -1995,6 +2017,7 @@ footer {
 <div id="slots" class="slots" role="group" aria-label="英文を組み立てる欄" tabindex="-1"></div>
 </div>
 <div id="choiceMenu" class="choice-menu" popover="auto" role="listbox" aria-label="選択肢"></div>
+<div id="speechSpeedMenu" class="choice-menu speed-menu" popover="auto" role="listbox" aria-label="読み上げの速さ"></div>
 <button id="check" class="check-answer" type="button"><span aria-hidden="true">✅</span> チェックする</button>
 <div id="answerArea" role="group" aria-label="解答">
 <button id="previous" class="scene-arrow" data-page-step="-1" type="button" aria-label="前の場面"></button>
@@ -2960,8 +2983,12 @@ const ConstructionListening = (() => {
         voiceURI.split(/[.:/]/).pop().replace(/-(compact|enhanced|premium)$/i, '')];
       return !keys.some(key => noveltyVoices.has(key.toLowerCase().replace(/[\s_-]/g, '')));
     });
-    const preferred = voices.find(v => v.voiceURI === savedURI) || voices.find(v => v.default)
-      || voices.find(v => /^(Apple\s+)?Samantha\b/i.test(v.name)) || voices[0];
+    const preferred = (savedURI && voices.find(v => v.voiceURI === savedURI))
+      || voices.find(v => /^(?:(?:Microsoft|Apple)\s+)?Ava\b/i.test(v.name))
+      || voices.find(v => /^(?:(?:Microsoft|Apple)\s+)?AvaMultilingual\b/i.test(v.name))
+      || voices.find(v => /^(?:Apple\s+)?Samantha\b/i.test(v.name))
+      || voices.find(v => /^Google\s+US\s+English\b/i.test(v.name))
+      || null;
     return { voices, preferred, onlyNovelty: english.length > 0 && voices.length === 0 };
   }
   function fourChoices(q, answer, others) {
@@ -4066,15 +4093,6 @@ function enableCardDragging({ targetAllowed, moveCard, stopSpeech }) {
 
 'use strict';
 
-function voiceName(name) {
-  return name.split(/\s+[-–—]\s+/)[0]
-    .replace(/^(?:Microsoft|Apple|Google)\s+/i, '')
-    .replace(/\s*\([^)]*\)/g, '')
-    .replace(/\s+(?:Online|Desktop|Natural|Neural|Enhanced|Premium)\b/gi, '')
-    .replace(/^(?:US\s+)?English(?:\s+(?:US|United States))?$/i, '')
-    .trim() || '標準';
-}
-
 function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
   if (!rects.length) return -1;
   const top = Math.min(...rects.map(r => r.top)) - verticalTolerance;
@@ -4096,10 +4114,6 @@ function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
 function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   const SPEED_KEY = 'construction-workshop-speech-speed-v1';
   const speechRates = { normal: 1, slow: .6 };
-  const VOICE_KEY = 'sentence-workshop-voice-v1';
-  let savedVoice = '';
-  try { savedVoice = JSON.parse(localStorage.getItem(VOICE_KEY))?.voiceURI || ''; }
-  catch (error) { if (error.name !== 'SyntaxError') onStorageError(); }
   let speechSpeed = 'normal', speechRun = 0;
   let speechStatus = '';
   let speechRange = null;
@@ -4112,6 +4126,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   }
   catch { onStorageError(); }
   const hasSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const isAppleWebKit = /AppleWebKit/i.test(navigator.userAgent) && !/Chrome|Chromium|Edg/i.test(navigator.userAgent);
   function setSpeechStatus(text) {
     speechStatus = text;
     const status = $('speechStatus');
@@ -4132,8 +4147,9 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     activeUtterance = null;
     if (hasSpeech) {
       setSpeechStatus('');
-      // Avoid calling cancel() when idle; WebKit/iPadOS Safari can drop the next speak().
-      if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+      // WebKit/iPadOS Safari can drop the next speak() if cancel() is called while idle;
+      // Edge/Chromium needs an explicit cancel() to flush its cloud TTS queue cleanly.
+      if (!isAppleWebKit || speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
     }
   }
   async function playSuccessSound() {
@@ -4172,28 +4188,6 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       // Grading still works when the browser cannot play audio.
     }
   }
-  function englishVoices() {
-    return Construction.readingVoices(hasSpeech ? speechSynthesis.getVoices() : [], savedVoice);
-  }
-  function populateVoices() {
-    const picker = $('voice');
-    if (!picker) return;
-    const { voices, preferred, onlyNovelty } = englishVoices();
-    const options = new Map();
-    for (const voice of voices) {
-      const label = voiceName(voice.name);
-      if (!options.has(label) || voice === preferred) options.set(label, voice.voiceURI);
-    }
-    picker.replaceChildren(...(options.size ? [...options].map(([label, uri]) => new Option(label, uri)) : [new Option(onlyNovelty ? '通常の米国英語音声なし' : '自動', '')]));
-    picker.disabled = !preferred;
-    if (preferred) picker.value = preferred.voiceURI;
-  }
-  $('result').addEventListener('change', event => {
-    if (event.target.id !== 'voice') return;
-    stopSpeech();
-    savedVoice = event.target.value;
-    try { localStorage.setItem(VOICE_KEY, JSON.stringify({ voiceURI: savedVoice })); } catch { onStorageError(); }
-  });
   function clearSpeechRange() {
     if (!speechRange) return;
     const { row, cards, pointerId, frame } = speechRange;
@@ -4281,7 +4275,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     if ((!answered() && !listening()) || !hasSpeech || !text) return;
     stopSpeech();
     const run = speechRun;
-    const { preferred: voice, onlyNovelty } = englishVoices();
+    const { preferred: voice, onlyNovelty } = Construction.readingVoices(speechSynthesis.getVoices(), '');
     if (onlyNovelty) {
       setSpeechStatus('端末で米国英語の通常の読み上げ音声を追加してください。');
       return;
@@ -4336,16 +4330,20 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     utterance.onerror = event => finish(['canceled', 'interrupted'].includes(event.error) ? '' : '音声エラー');
     try { speechSynthesis.speak(utterance); } catch { finish('音声エラー'); }
   }
-  if (hasSpeech) speechSynthesis.addEventListener('voiceschanged', populateVoices);
-  function speakAtSpeed(speed) {
+  function setSpeed(speed) {
+    if (!Object.hasOwn(speechRates, speed)) return;
     speechSpeed = speed;
-    speak(getQ().en);
     try { localStorage.setItem(SPEED_KEY, speed); } catch { onStorageError(); }
   }
-  return { speak, speakAtSpeed, stopSpeech, hasSpeech, populateVoices, clearSpeechRange, suppressPartClick, playSuccessSound,
+  function speakAtSpeed(speed) {
+    setSpeed(speed);
+    speak(getQ().en);
+  }
+  return { speak, setSpeed, speakAtSpeed, stopSpeech, hasSpeech, clearSpeechRange, suppressPartClick, playSuccessSound,
+    get speed() { return speechSpeed; },
     get status() { return speechStatus; } };
 }
-if (typeof module !== 'undefined' && module.exports) module.exports = { voiceName, cardIndexAtPoint };
+if (typeof module !== 'undefined' && module.exports) module.exports = { cardIndexAtPoint };
 
 'use strict';
 
@@ -4412,7 +4410,7 @@ function enablePageShortcuts({ $, isDragging }) {
   document.addEventListener('keydown', event => {
     if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
     if (event.defaultPrevented || event.isComposing || event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
-    if (isDragging() || document.querySelector('dialog[open], #choiceMenu:popover-open') || event.target.isContentEditable ||
+    if (isDragging() || document.querySelector('dialog[open], #choiceMenu:popover-open, #speechSpeedMenu:popover-open') || event.target.isContentEditable ||
         event.target.closest?.('select, input, textarea, [role="tablist"], [role="listbox"]')) return;
     event.preventDefault();
     if (!event.repeat) $(event.key === 'ArrowRight' ? 'next' : 'previous').click();
@@ -4423,7 +4421,48 @@ function enablePageShortcuts({ $, isDragging }) {
 
 function createResultView({ $, esc, session, labelParts, speech }) {
   const { getQ, listening } = session;
-  const { speak, hasSpeech, clearSpeechRange, populateVoices } = speech;
+  const { speak, hasSpeech, clearSpeechRange } = speech;
+  const speedLabels = { normal: '普通に読む', slow: 'ゆっくり読む' };
+  const speedMenu = $('speechSpeedMenu');
+  let lastClosedSpeedAt = 0;
+
+  function closeSpeedMenu() {
+    if (speedMenu.matches(':popover-open')) speedMenu.hidePopover();
+    $('speechSpeedToggle')?.setAttribute('aria-expanded', 'false');
+  }
+  function positionSpeedMenu(trigger) {
+    const margin = 8, gap = 6;
+    const rect = trigger.getBoundingClientRect();
+    const spaceBelow = window.innerHeight - rect.bottom - gap - margin;
+    const spaceAbove = rect.top - gap - margin;
+    const placeBelow = spaceBelow >= spaceAbove;
+    const maxHeight = Math.max(120, placeBelow ? spaceBelow : spaceAbove);
+    speedMenu.style.setProperty('--choice-max-height', `${Math.floor(maxHeight)}px`);
+    const menuRect = speedMenu.getBoundingClientRect();
+    const visibleHeight = Math.min(menuRect.height, maxHeight);
+    const top = placeBelow ? rect.bottom + gap : Math.max(margin, rect.top - gap - visibleHeight);
+    const left = Math.max(margin, Math.min(rect.right - menuRect.width, window.innerWidth - menuRect.width - margin));
+    speedMenu.style.setProperty('--choice-left', `${Math.round(left)}px`);
+    speedMenu.style.setProperty('--choice-top', `${Math.round(top)}px`);
+  }
+  function openSpeedMenu(trigger) {
+    if (!hasSpeech || trigger.disabled) return;
+    if (speedMenu.matches(':popover-open')) {
+      closeSpeedMenu();
+      return;
+    }
+    if (Date.now() - lastClosedSpeedAt < 250) {
+      lastClosedSpeedAt = 0;
+      return;
+    }
+    speedMenu.innerHTML = Object.entries(speedLabels).map(([speed, label]) => `
+      <button type="button" class="choice-option" role="option" data-speed-option="${speed}"
+        aria-selected="${speech.speed === speed}">${label}</button>`).join('');
+    trigger.setAttribute('aria-expanded', 'true');
+    speedMenu.showPopover();
+    positionSpeedMenu(trigger);
+    speedMenu.querySelector('[aria-selected="true"]')?.focus({ preventScroll: true });
+  }
   function renderSlotFeedback() {
     const wrong = session.wrongTargets();
     for (const slot of $('slots').querySelectorAll('.slot')) {
@@ -4435,6 +4474,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
   }
   function renderResult(q) {
     const { answerResult } = session;
+    closeSpeedMenu();
     clearSpeechRange();
     if (!listening()) renderSlotFeedback();
     $('feedback').innerHTML = answerResult === false ?  `<div class="feedback">${listening() ? 'もう一度えらんでみよう。' : 'もう少し。点線の欄を見直してみよう。'}</div>` : '';
@@ -4444,6 +4484,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       return;
     }
     const parts = labelParts(Construction.cardsFor(q).map((card, index) => ({ ...card, index })), q);
+    const speedLabel = speedLabels[speech.speed] || speedLabels.normal;
     $('result').innerHTML = `
       <div class="result">
         <div class="spoken" role="group" aria-label="英文の対訳カード">${parts.map(({ role, en, text, index, label }) => {
@@ -4456,20 +4497,55 @@ function createResultView({ $, esc, session, labelParts, speech }) {
             : `<div class="answer-part japanese-only" data-role="${esc(role)}">${content}</div>`;
         }).join('')}<span class="sentence-ending" lang="en">${q.question ? '?' : '.'}</span></div>
         <div class="result-actions">
-          <div class="speech-controls" role="group" aria-label="英文の読み上げ">
-            <select id="voice" aria-label="読み上げる声"></select>
-            <div class="speech-buttons">
-              <button id="speakNormal" data-speed="normal" ${hasSpeech ? '' : 'disabled'}>普通に読む</button>
-              <button id="speakSlow" data-speed="slow" ${hasSpeech ? '' : 'disabled'}>ゆっくり読む</button>
-              <span class="speech-status" id="speechStatus" role="status">${hasSpeech ? esc(speech.status) : '音声非対応'}</span>
+          <div class="speech-controls">
+            <div class="speech-split" role="group" aria-label="英文の読み上げ">
+              <button type="button" id="speakSentence" class="speech-main" ${hasSpeech ? '' : 'disabled'}>${esc(speedLabel)}</button>
+              <button type="button" id="speechSpeedToggle" class="speech-speed-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="speechSpeedMenu" aria-label="読み上げの速さをえらぶ" ${hasSpeech ? '' : 'disabled'}></button>
             </div>
+            <span class="speech-status" id="speechStatus" role="status">${hasSpeech ? esc(speech.status) : '音声非対応'}</span>
           </div>
         </div>
         ${q.base && q.level >= 3 ? `<p class="muted"><span class="result-explanation">もとの文 </span><span lang="en">${esc(q.base)}</span></p>` : ''}
         ${q.note ? `<p class="result-explanation">${esc(q.note)}</p>` : ''}
       </div>`;
-    populateVoices();
   }
+
+  speedMenu.addEventListener('toggle', event => {
+    if (event.newState === 'closed') {
+      lastClosedSpeedAt = Date.now();
+      $('speechSpeedToggle')?.setAttribute('aria-expanded', 'false');
+    }
+  });
+  speedMenu.addEventListener('click', event => {
+    const option = event.target.closest('[data-speed-option]');
+    if (!option) return;
+    const speed = option.dataset.speedOption;
+    closeSpeedMenu();
+    speech.setSpeed(speed);
+    const main = $('speakSentence');
+    if (main) main.textContent = speedLabels[speed] || speedLabels.normal;
+    main?.focus({ preventScroll: true });
+  });
+  speedMenu.addEventListener('keydown', event => {
+    const options = [...speedMenu.querySelectorAll('.choice-option')];
+    if (!options.length) return;
+    const currentIndex = options.indexOf(document.activeElement);
+    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+      event.preventDefault();
+      const step = event.key === 'ArrowDown' ? 1 : -1;
+      options[(currentIndex + step + options.length) % options.length].focus();
+    } else if (event.key === 'Escape') {
+      event.preventDefault();
+      closeSpeedMenu();
+      $('speechSpeedToggle')?.focus({ preventScroll: true });
+    }
+  });
+  function repositionSpeedMenu() {
+    const trigger = $('speechSpeedToggle');
+    if (trigger && speedMenu.matches(':popover-open')) positionSpeedMenu(trigger);
+  }
+  window.addEventListener('resize', repositionSpeedMenu);
+  $('practicePane').addEventListener('scroll', repositionSpeedMenu, { passive: true });
 
   $('result').addEventListener('click', event => {
     const button = event.target.closest('button'); if (!button || button.disabled) return;
@@ -4478,7 +4554,8 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       speak(Construction.cardsFor(getQ())[Number(button.dataset.speakPart)]?.en, undefined, [button]);
       return;
     }
-    if (button.dataset.speed) speech.speakAtSpeed(button.dataset.speed);
+    if (button.id === 'speakSentence') { speech.speakAtSpeed(speech.speed); return; }
+    if (button.id === 'speechSpeedToggle') { openSpeedMenu(button); }
   });
   return { renderResult, renderSlotFeedback };
 }

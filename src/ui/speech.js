@@ -1,14 +1,5 @@
 'use strict';
 
-function voiceName(name) {
-  return name.split(/\s+[-–—]\s+/)[0]
-    .replace(/^(?:Microsoft|Apple|Google)\s+/i, '')
-    .replace(/\s*\([^)]*\)/g, '')
-    .replace(/\s+(?:Online|Desktop|Natural|Neural|Enhanced|Premium)\b/gi, '')
-    .replace(/^(?:US\s+)?English(?:\s+(?:US|United States))?$/i, '')
-    .trim() || '標準';
-}
-
 function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
   if (!rects.length) return -1;
   const top = Math.min(...rects.map(r => r.top)) - verticalTolerance;
@@ -30,10 +21,6 @@ function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
 function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   const SPEED_KEY = 'construction-workshop-speech-speed-v1';
   const speechRates = { normal: 1, slow: .6 };
-  const VOICE_KEY = 'sentence-workshop-voice-v1';
-  let savedVoice = '';
-  try { savedVoice = JSON.parse(localStorage.getItem(VOICE_KEY))?.voiceURI || ''; }
-  catch (error) { if (error.name !== 'SyntaxError') onStorageError(); }
   let speechSpeed = 'normal', speechRun = 0;
   let speechStatus = '';
   let speechRange = null;
@@ -46,6 +33,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   }
   catch { onStorageError(); }
   const hasSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const isAppleWebKit = /AppleWebKit/i.test(navigator.userAgent) && !/Chrome|Chromium|Edg/i.test(navigator.userAgent);
   function setSpeechStatus(text) {
     speechStatus = text;
     const status = $('speechStatus');
@@ -66,8 +54,9 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     activeUtterance = null;
     if (hasSpeech) {
       setSpeechStatus('');
-      // Avoid calling cancel() when idle; WebKit/iPadOS Safari can drop the next speak().
-      if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+      // WebKit/iPadOS Safari can drop the next speak() if cancel() is called while idle;
+      // Edge/Chromium needs an explicit cancel() to flush its cloud TTS queue cleanly.
+      if (!isAppleWebKit || speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
     }
   }
   async function playSuccessSound() {
@@ -106,28 +95,6 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       // Grading still works when the browser cannot play audio.
     }
   }
-  function englishVoices() {
-    return Construction.readingVoices(hasSpeech ? speechSynthesis.getVoices() : [], savedVoice);
-  }
-  function populateVoices() {
-    const picker = $('voice');
-    if (!picker) return;
-    const { voices, preferred, onlyNovelty } = englishVoices();
-    const options = new Map();
-    for (const voice of voices) {
-      const label = voiceName(voice.name);
-      if (!options.has(label) || voice === preferred) options.set(label, voice.voiceURI);
-    }
-    picker.replaceChildren(...(options.size ? [...options].map(([label, uri]) => new Option(label, uri)) : [new Option(onlyNovelty ? '通常の米国英語音声なし' : '自動', '')]));
-    picker.disabled = !preferred;
-    if (preferred) picker.value = preferred.voiceURI;
-  }
-  $('result').addEventListener('change', event => {
-    if (event.target.id !== 'voice') return;
-    stopSpeech();
-    savedVoice = event.target.value;
-    try { localStorage.setItem(VOICE_KEY, JSON.stringify({ voiceURI: savedVoice })); } catch { onStorageError(); }
-  });
   function clearSpeechRange() {
     if (!speechRange) return;
     const { row, cards, pointerId, frame } = speechRange;
@@ -215,7 +182,7 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     if ((!answered() && !listening()) || !hasSpeech || !text) return;
     stopSpeech();
     const run = speechRun;
-    const { preferred: voice, onlyNovelty } = englishVoices();
+    const { preferred: voice, onlyNovelty } = Construction.readingVoices(speechSynthesis.getVoices(), '');
     if (onlyNovelty) {
       setSpeechStatus('端末で米国英語の通常の読み上げ音声を追加してください。');
       return;
@@ -270,13 +237,17 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     utterance.onerror = event => finish(['canceled', 'interrupted'].includes(event.error) ? '' : '音声エラー');
     try { speechSynthesis.speak(utterance); } catch { finish('音声エラー'); }
   }
-  if (hasSpeech) speechSynthesis.addEventListener('voiceschanged', populateVoices);
-  function speakAtSpeed(speed) {
+  function setSpeed(speed) {
+    if (!Object.hasOwn(speechRates, speed)) return;
     speechSpeed = speed;
-    speak(getQ().en);
     try { localStorage.setItem(SPEED_KEY, speed); } catch { onStorageError(); }
   }
-  return { speak, speakAtSpeed, stopSpeech, hasSpeech, populateVoices, clearSpeechRange, suppressPartClick, playSuccessSound,
+  function speakAtSpeed(speed) {
+    setSpeed(speed);
+    speak(getQ().en);
+  }
+  return { speak, setSpeed, speakAtSpeed, stopSpeech, hasSpeech, clearSpeechRange, suppressPartClick, playSuccessSound,
+    get speed() { return speechSpeed; },
     get status() { return speechStatus; } };
 }
-if (typeof module !== 'undefined' && module.exports) module.exports = { voiceName, cardIndexAtPoint };
+if (typeof module !== 'undefined' && module.exports) module.exports = { cardIndexAtPoint };
