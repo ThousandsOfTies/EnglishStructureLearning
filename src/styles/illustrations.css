@@ -1,0 +1,401 @@
+/* Illustrations and calendar cues */
+
+.picture-scene {
+  display: grid;
+  align-items: center;
+  width: 100%;
+  max-width: 760px;
+  aspect-ratio: 860 / 644;
+  max-height: 420px;
+  background: #fff9ee;
+}
+
+.scene-illustration {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: contain;
+  border-radius: 0;
+  background: #fff9ee;
+}
+
+.scene-visual {
+  position: relative;
+}
+
+.scene-visual:has(>.marked-illustration) {
+  container-type: inline-size;
+  background: #fff9ee;
+}
+
+.marked-illustration {
+  position: relative;
+}
+
+.scene-handwriting,.scene-perfect-trail {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.scene-visual>.marked-illustration {
+  width: fit-content;
+  max-width: 100%;
+  margin-inline: auto;
+}
+
+.marked-illustration>.scene-illustration {
+  width: auto;
+  max-width: 100%;
+}
+
+/* Size the overlay canvas before the browser knows the image's intrinsic size. */
+.picture-scene .marked-illustration {
+  width: min(100%, calc(420px * 860 / 644));
+}
+
+.picture-scene .marked-illustration > .scene-illustration {
+  width: 100%;
+}
+
+.scene-question-mark {
+  position: absolute;
+  left: var(--question-x);
+  top: var(--question-y);
+  transform: translate(-50%,-50%) rotate(-8deg);
+  color: #94453b;
+  font: bold clamp(20px,9cqw,53px)/1 "Yu Gothic UI",Meiryo,sans-serif;
+  -webkit-text-stroke: .1em #fff8e9;
+  paint-order: stroke fill;
+  pointer-events: none;
+}
+
+.scene-speaker {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.scene-speaker::before,.scene-speaker::after {
+  content: "";
+  position: absolute;
+}
+
+.scene-speaker::before {
+  inset: 68% auto 0 16.5%;
+  width: 19%;
+  background: #fffcf6;
+  clip-path: polygon(0 0,58% 0,58% 21%,100% 21%,100% 100%,0 100%);
+}
+
+.scene-speaker::after {
+  left: 16.7%;
+  bottom: 3%;
+  width: 22%;
+  aspect-ratio: 1;
+  background: url("assets/character-materials/modal-speakers/girl-modal-poses.png") var(--speaker-pose,0 0)/200% 200% no-repeat;
+}
+
+.scene-speaker[data-placement="near-left"]::before {
+  inset: 54% auto 0 0;
+  width: 26%;
+  background: #fdf9f2;
+  clip-path: polygon(0 0,64% 0,64% 40%,100% 40%,100% 100%,0 100%);
+}
+
+.scene-speaker[data-placement="near-left"]::after {
+  left: -.5%;
+  bottom: 0;
+  width: 29%;
+}
+
+.scene-speaker[data-pose=might] {
+  --speaker-pose: 100% 0;
+}
+
+.scene-speaker[data-pose=must] {
+  --speaker-pose: 0 100%;
+}
+
+.scene-speaker[data-pose=should] {
+  --speaker-pose: 100% 100%;
+}
+
+.guide-illustration .scene-question-mark {
+  font-size: clamp(12px,3.5vw,18px);
+}
+
+.picture-detail {
+  position: absolute;
+  right: 2%;
+  bottom: 2%;
+  width: 29%;
+  height: 34%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  gap: 2px;
+  padding: 2px 3px 3px;
+  background: #fffaf2;
+  border: 1px solid #c7ac89;
+  border-radius: 8px;
+  overflow: hidden;
+  pointer-events: none;
+  color: #664c35;
+}
+
+.picture-detail[data-side=left] {
+  left: 2%;
+  right: auto;
+}
+
+.picture-detail small {
+  flex: none;
+  font-size: clamp(9px,2.8cqw,13px);
+  line-height: 1.2;
+}
+
+.detail-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  gap: 2px;
+}
+
+.detail-visual img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.picture-detail[data-kind=spell] i {
+  font: 700 clamp(12px,4.6cqw,25px)/1.4 Georgia,serif;
+  border: 1px solid #bfa875;
+  background: #f7ebc9;
+  color: #374f64;
+  padding: 0 .13em;
+}
+
+.picture-detail[data-kind=word] b {
+  font: italic 600 clamp(14px,5cqw,28px)/1.4 Georgia,serif;
+  border-bottom: 2px solid #72939e;
+  color: #2a5064;
+}
+
+.picture-detail[data-kind=term] b {
+  white-space: pre-line;
+  background: #fff6df;
+  color: #683f29;
+  border-top: .36em solid #b74c35;
+  text-align: center;
+  font: bold clamp(10px,3.4cqw,18px)/1.3 sans-serif;
+  padding: .12em .45em;
+}
+
+.picture-detail[data-kind=route] b {
+  white-space: nowrap;
+  font-size: clamp(12px,3.8cqw,24px);
+  color: #347d78;
+}
+
+.picture-frequency {
+  position: absolute;
+  top: 23%;
+  left: 16%;
+  width: 23%;
+  display: grid;
+  grid-template-columns: repeat(var(--frequency-columns),1fr);
+  gap: 2%;
+  color: #30654a;
+}
+
+.picture-frequency i {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border: 1px solid #78917b;
+  border-radius: 3px;
+  background: #e0eedb;
+  font: bold clamp(9px,3.2cqw,22px)/1 sans-serif;
+}
+
+.picture-frequency i:empty {
+  background: #f6ebd8;
+  border-color: #b7a585;
+}
+
+.guide-illustration .picture-detail small {
+  font-size: 8px;
+}
+
+.scene-visual:has(>.day-calendar,>.scene-clock) {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) clamp(38px,12%,86px);
+  align-items: start;
+  gap: 1%;
+  padding-right: 2%;
+  background: #fff9ee;
+}
+
+.day-calendar {
+  position: relative;
+  margin-top: 20%;
+  width: 100%;
+  box-sizing: border-box;
+  aspect-ratio: 1/1.04;
+  border: 2px solid #8a5132;
+  border-radius: 12%;
+  background: linear-gradient(#d3503d 20%,#fff5de 20%);
+  isolation: isolate;
+}
+
+.day-calendar::before,.day-calendar::after {
+  content: "";
+  position: absolute;
+  top: -7%;
+  width: 7%;
+  height: 18%;
+  border: 1px solid #704b32;
+  border-radius: 999px;
+  background: #fff2d5;
+}
+
+.day-calendar::before {
+  left: 24%;
+}
+
+.day-calendar::after {
+  right: 24%;
+}
+
+.scene-clock {
+  margin-top: 20%;
+  padding: .25em 0;
+  text-align: center;
+  border: 2px solid #596a68;
+  border-radius: .3em;
+  color: #263735;
+  background: #e8f1e7;
+  font: bold clamp(12px,3vw,24px)/1.2 monospace;
+}
+
+.calendar-symbol {
+  position: absolute;
+  inset: 20% 0 0;
+  display: grid;
+  place-items: center;
+  font: bold clamp(20px,4vw,46px)/1 sans-serif;
+  color: #925221;
+}
+
+.routine-calendar {
+  container-type: inline-size;
+}
+
+.routine-cue {
+  position: absolute;
+  inset: 58% 0 auto;
+  transform: translateY(-50%);
+  text-align: center;
+  white-space: nowrap;
+  font-size: 28cqi;
+  line-height: 1.1;
+  color: #613c25;
+}
+
+.morning-cycle {
+  width: 70cqi;
+  height: 70cqi;
+  vertical-align: middle;
+  color: #267a76;
+}
+
+.event-clock {
+  display: block;
+  width: 78cqi;
+  margin: auto;
+}
+
+.weekend-symbols {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2cqi;
+  font-size: 43cqi;
+}
+
+.sunday-sun {
+  display: block;
+  width: 62%;
+  height: auto;
+}
+
+.weekend-symbols .sunday-sun {
+  width: 42cqi;
+}
+
+.weekly-dots {
+  position: absolute;
+  inset: 30% 6% 10%;
+  display: grid;
+  grid-template-columns: repeat(7,1fr);
+  gap: 2%;
+  align-items: center;
+}
+
+.weekly-dots i {
+  aspect-ratio: 1;
+  background: #d4c9b8;
+  border-radius: 50%;
+}
+
+.weekly-dots i:nth-child(7n + 3) {
+  background: #18734c;
+}
+
+.daily-orbits {
+  position: absolute;
+  inset: 23% 1% 1%;
+  width: 98%;
+  height: 76%;
+}
+
+.day-calendar img {
+  position: absolute;
+  left: 13%;
+  top: 24%;
+  width: 74%;
+  height: 69%;
+  object-fit: contain;
+  pointer-events: none;
+}
+
+.day-pointer {
+  --arrow-outline: #39253e;
+  position: absolute;
+  z-index: 1;
+  color: #ffe24f;
+  filter: drop-shadow(1px 0 0 var(--arrow-outline)) drop-shadow(-1px 0 0 var(--arrow-outline)) drop-shadow(0 1px 0 var(--arrow-outline)) drop-shadow(0 -1px 0 var(--arrow-outline));
+}
+
+.day-pointer {
+  left: 39%;
+  width: 22%;
+  top: 24%;
+  height: 34.5%;
+}
+
+.day-pointer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: currentColor;
+  clip-path: polygon(32% 0,68% 0,68% 60%,100% 60%,50% 100%,0 60%,32% 60%);
+}

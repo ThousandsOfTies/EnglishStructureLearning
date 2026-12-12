@@ -1,0 +1,258 @@
+/* Sentence parts and answer layout */
+
+.slot-stack {
+  display: grid;
+  grid-template-areas: "pre-modifiers" "phrase" "post-modifiers";
+  grid-template-rows: repeat(3,1fr);
+  grid-template-columns: minmax(0,1fr);
+}
+
+.slot-stack>.slots {
+  grid-area: phrase;
+}
+
+.slot-stack:has(.support-group) {
+  grid-template-rows: 54px auto 54px;
+}
+
+.slot-stack:has(.support-modifier,.question-group) {
+  grid-template-rows: 54px auto 5px;
+}
+
+.slots:has(>.support-group,>.question-group) {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0,1fr);
+  align-items: start;
+}
+
+.slots:has(>.question-group) {
+  grid-template-columns: minmax(5rem,1fr);
+}
+
+.question-group {
+  display: grid;
+  grid-template-columns: minmax(0,1fr);
+  row-gap: 5px;
+  min-width: 0;
+}
+
+.support-group {
+  display: grid;
+  grid-template-columns: repeat(var(--support-columns),minmax(0,1fr));
+  gap: 5px 8px;
+  min-width: 0;
+  max-width: 100%;
+}
+
+.support-group>:not(.support-modifier) {
+  grid-row: 1;
+}
+
+.support-modifier {
+  grid-row: 2;
+  grid-column: 1;
+  min-width: 0;
+}
+
+.support-modifier>* {
+  width: 100%;
+  height: 100%;
+}
+
+.slots>.support-group {
+  grid-column: span var(--support-columns);
+  column-gap: inherit;
+}
+
+.guide-parts:has(>.support-group) {
+  flex-wrap: nowrap;
+}
+
+.spoken {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: center;
+  justify-content: safe center;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 6px;
+}
+
+.spoken>.answer-part {
+  flex: none;
+  max-width: min(100%,18rem);
+}
+
+.spoken>.answer-part {
+  touch-action: pan-y pinch-zoom;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.spoken .range-selected {
+  outline: 3px solid var(--blue);
+  outline-offset: -2px;
+}
+
+.spoken>.sentence-ending {
+  flex: none;
+  align-self: flex-end;
+  padding-bottom: 9px;
+  font-weight: 600;
+}
+
+.check-answer {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 6px 12px;
+  background: var(--blue);
+  border-color: var(--blue);
+  color: white;
+  font-weight: 600;
+}
+
+.check-answer:hover:enabled {
+  background: #204c74;
+  color: white;
+}
+
+.slots :is(.list-choice,.card-slot) {
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px clamp(2px,.6vw,8px);
+  border-radius: 9px;
+  font-size: clamp(11px,1.3vw,15px);
+  overflow-wrap: anywhere;
+}
+
+:is(.slot,.answer-part)[data-role=support] {
+  --slot-color: #dbbea2;
+  --slot-bg: #fcf3e9;
+}
+
+.slots .list-choice {
+  height: 44px;
+  text-overflow: ellipsis;
+}
+
+:is(.list-choice,.card-slot) {
+  border-width: 3px;
+}
+
+.slot.unused-choice {
+  appearance: none;
+  border-width: 1px;
+}
+
+.slots>.list-choice:is([data-role=question-marker],[data-role^="疑問主部＝"]) {
+  min-width: 7.2em;
+}
+
+.card-slot {
+  line-height: 1.25;
+}
+
+.card-slot:not([data-card]) {
+  color: var(--muted);
+}
+
+.list-choice.placeholder {
+  color: var(--muted);
+}
+
+:is(.list-choice,.card-slot):disabled {
+  background: #eceeef;
+  border-color: #d4d9dd;
+  color: #85898d;
+  opacity: 1;
+}
+
+.slot.unused-choice:disabled {
+  color: #b1b6ba;
+}
+
+.slot.wrong {
+  border-style: dashed;
+  border-color: #b24b30;
+}
+
+/* The seat a question's first support left behind: an empty dashed frame, not a target. */
+
+.slot.seat {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  border-style: dashed;
+  border-radius: 9px;
+  background: none;
+  color: var(--muted);
+  font-size: clamp(11px,1.2vw,14px);
+  line-height: 1.2;
+}
+
+.slots>.seat {
+  flex-grow: .6;
+}
+
+@media(max-width:365px) {
+  .practice-toolbar {
+    column-gap: 4px;
+  }
+  .practice-toolbar #reset {
+    padding-inline: 4px;
+    font-size: 14px;
+  }
+  .slots>.list-choice:is([data-role=question-marker],[data-role^="疑問主部＝"]) {
+    min-width: 6.2em;
+  }
+}
+
+.mini-set-row {
+  width: min(100%,max(8.5rem,calc(100vw - 22rem)));
+  margin-top: 6px;
+}
+
+.mini-set-row>.cascade-trigger {
+  width: 100%;
+}
+
+.check-option {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.check-option input {
+  width: 16px;
+  height: 16px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--blue);
+}
+
+.result-actions {
+  margin-top: 12px;
+}
+
+.speech-status:empty {
+  display: none;
+}
+
+.answer-part:enabled [lang=en]::after {
+  content: " ▶";
+  color: var(--blue);
+  font-size: 11px;
+}
+
+.answer-part.speaking {
+  outline: 3px solid #b8610b;
+  background: #fff0b6;
+}

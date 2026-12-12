@@ -18451,6 +18451,542 @@
       "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
       "cell": 6,
       "prompt": "二人の子どもが一つの箱を両側から持って運んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。"
+    },
+    {
+      "exampleId": "level3-review-where-cook-1",
+      "file": "assets/construction/derived/level3-review-where-cook-1-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "お父さんと女の子が鍋のカレーを作っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-cook-1-past",
+      "file": "assets/construction/derived/level3-where-did-cook-1-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "お父さんと女の子が鍋のカレーを作っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-review-where-color-3-past",
+      "file": "assets/construction/derived/level3-review-where-color-3-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "女の子が魚の絵をオレンジ色にぬっています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-color-3",
+      "file": "assets/construction/derived/level3-where-do-color-3-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "女の子が魚の絵をオレンジ色にぬっています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-review-where-listen-1-ongoing",
+      "file": "assets/construction/derived/level3-review-where-listen-1-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "二人の子がステレオで音楽を聞いています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-listen-1",
+      "file": "assets/construction/derived/level3-where-do-listen-1-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "二人の子がステレオで音楽を聞いています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-review-where-choose-3-ongoing",
+      "file": "assets/construction/derived/level3-review-where-choose-3-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "二人の子が動物の表紙の本を選んでいます。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-choose-3-past",
+      "file": "assets/construction/derived/level3-where-did-choose-3-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "二人の子が動物の表紙の本を選んでいます。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-climb-1",
+      "file": "assets/construction/derived/level3-where-do-climb-1-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "女の子が小さな丘の斜面を登っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-peel-3",
+      "file": "assets/construction/derived/level3-where-do-peel-3-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-1",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "女の子がじゃがいもの皮をむいています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-look-2",
+      "file": "assets/construction/derived/level3-where-do-look-2-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "女の子がしゃがんで小さな虫を観察しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-help-2",
+      "file": "assets/construction/derived/level3-where-do-help-2-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "二人の女の子が協力して色鉛筆を片づけています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-give-2-past",
+      "file": "assets/construction/derived/level3-where-did-give-2-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "二人の子が星の髪飾りの女の子にカードを渡しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-give-2-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-give-2-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "二人の子が星の髪飾りの女の子にカードを渡しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-share-1-past",
+      "file": "assets/construction/derived/level3-where-did-share-1-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "女の子二人がクッキーを分け合っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-fix-2-past",
+      "file": "assets/construction/derived/level3-where-did-fix-2-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "子ども二人がお父さんと小さなロボットを修理しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-color-1-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-color-1-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-2",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "女の子が花の絵に色をぬっています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-lift-1-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-lift-1-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "ロボットが小さな箱を持ち上げています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-choose-1-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-choose-1-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "ロボットが色の違うカードから青いカードを選んでいます。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-check-3-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-check-3-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "子ども二人が時間割を指さして確かめています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-two-where-must-be-adjective-3",
+      "file": "assets/construction/derived/level3-two-where-must-be-adjective-3-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "女の子二人が口元に指を当てて静かにしています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-follow-2-past",
+      "file": "assets/construction/derived/level3-where-did-follow-2-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "男の子が男の人の後を歩いています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-review-where-meet-3",
+      "file": "assets/construction/derived/level3-review-where-meet-3-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "男の子とおばあちゃんが会って手を振っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-meet-3-past",
+      "file": "assets/construction/derived/level3-where-did-meet-3-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-3",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "男の子とおばあちゃんが会って手を振っています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-do-talk-2",
+      "file": "assets/construction/derived/level3-where-do-talk-2-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-4",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "prompt": "子ども二人がお母さんと話しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-did-ask-1-past",
+      "file": "assets/construction/derived/level3-where-did-ask-1-past-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-4",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "prompt": "男の子が先生に質問しています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-ask-2-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-ask-2-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-4",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "prompt": "女の子がお父さんにたずねています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-where-ing-look-1-ongoing",
+      "file": "assets/construction/derived/level3-where-ing-look-1-ongoing-ground-question.webp",
+      "sceneAtlas": "where-ground-scenes-4",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "prompt": "男の子が月を指さして見上げています。 足元の地面に淡い「？」が描かれています。"
+    },
+    {
+      "exampleId": "level3-09",
+      "file": "assets/construction/standard/level3-09-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "女の子が電話をかけ、電話を受ける人影が小さな吹き出しに描かれています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-27",
+      "file": "assets/construction/standard/level3-27-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が公園で青い自転車をこいでいます。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-stand-2-past",
+      "file": "assets/construction/derived/level3-review-who-stand-2-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が木の下に立っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-stand-2",
+      "file": "assets/construction/derived/level3-who-do-stand-2-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が木の下に立っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-fly-1",
+      "file": "assets/construction/derived/level3-review-who-fly-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が公園で赤いたこを揚げています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-fly-1-past",
+      "file": "assets/construction/derived/level3-who-did-fly-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が公園で赤いたこを揚げています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-call-1-ongoing",
+      "file": "assets/construction/derived/level3-review-who-call-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が電話をかけています。そばにおばあちゃんの写真があります。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-call-1-past",
+      "file": "assets/construction/derived/level3-who-did-call-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "人影が電話をかけています。そばにおばあちゃんの写真があります。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-draw-1-ongoing",
+      "file": "assets/construction/derived/level3-review-who-draw-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "二人の人影が机に並び、ウサギの絵を描いています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-draw-1",
+      "file": "assets/construction/derived/level3-who-do-draw-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-1",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "二人の人影が机に並び、ウサギの絵を描いています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-help-1",
+      "file": "assets/construction/derived/level3-review-who-help-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影が額縁を支え、お父さんが壁に取り付けるのを手伝っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-help-1-past",
+      "file": "assets/construction/derived/level3-who-did-help-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影が額縁を支え、お父さんが壁に取り付けるのを手伝っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-review-who-peel-1-past",
+      "file": "assets/construction/derived/level3-review-who-peel-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影がバナナの皮をむいています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-peel-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-peel-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影がバナナの皮をむいています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-sit-1",
+      "file": "assets/construction/derived/level3-who-do-sit-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "二人の人影がベンチに腰かけています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-feel-1",
+      "file": "assets/construction/derived/level3-who-do-feel-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影が両腕を広げ、風を感じています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-pull-3",
+      "file": "assets/construction/derived/level3-who-do-pull-3-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影がテーブルから椅子を引いています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-turn-3",
+      "file": "assets/construction/derived/level3-who-do-turn-3-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-2",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "人影が手でおもちゃの円盤を回しています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-tell-1",
+      "file": "assets/construction/derived/level3-who-do-tell-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "二人の人影が予定を示す絵を見せ、女の子に説明しています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-like-2",
+      "file": "assets/construction/derived/level3-who-do-like-2-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "人影がジグソーパズルを楽しんでいます。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-want-3",
+      "file": "assets/construction/derived/level3-who-do-want-3-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "人影が店先の新しいノートに手を伸ばしています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-do-need-3",
+      "file": "assets/construction/derived/level3-who-do-need-3-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "人影が空のコップを持ち、水差しに手を伸ばしています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-swim-1-past",
+      "file": "assets/construction/derived/level3-who-did-swim-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "人影がプールでクロールをしています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-pour-3-past",
+      "file": "assets/construction/derived/level3-who-did-pour-3-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-3",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "人影がジュースをコップに注いでいます。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-turn-2-past",
+      "file": "assets/construction/derived/level3-who-did-turn-2-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "人影がドアノブに手をかけて回しています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-show-3-past",
+      "file": "assets/construction/derived/level3-who-did-show-3-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "二人の人影が男の子にロボットを見せています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-talk-2-past",
+      "file": "assets/construction/derived/level3-who-did-talk-2-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "二人の人影がお母さんと話しています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-visit-1-past",
+      "file": "assets/construction/derived/level3-who-did-visit-1-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "二人の人影が玄関でおばあちゃんに迎えられています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-did-fix-2-past",
+      "file": "assets/construction/derived/level3-who-did-fix-2-past-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "二人の人影がお父さんと小さなロボットを直しています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-walk-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-walk-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-4",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "二人の人影が川沿いの道を歩いています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-sleep-2-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-sleep-2-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "二人の人影がテントの中で寝袋に入って眠っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-rest-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-rest-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "人影が木にもたれて休んでいます。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-answer-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-answer-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "教室で二人の人影が先生に向かって手を挙げています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-pull-2-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-pull-2-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 4,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "二人の人影が赤いおもちゃの荷車を動かしています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-get-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-get-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 5,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "人影が差し出された新しい鉛筆を受け取っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-teach-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-teach-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-5",
+      "cell": 6,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "人影が盤の上を指し、男の子にゲームの遊び方を教えています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-who-ing-pay-1-ongoing",
+      "file": "assets/construction/derived/level3-who-ing-pay-1-ongoing-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-6",
+      "cell": 1,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "prompt": "駅で二人の人影が券売機に向かい、切符を買っています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-two-who-must-be-adjective-3",
+      "file": "assets/construction/derived/level3-two-who-must-be-adjective-3-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-6",
+      "cell": 2,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "prompt": "図書館で二人の人影が本を開き、顔の前に指を立てて静かにしています。 人影の顔には白い丸に紺色の「？」があります。"
+    },
+    {
+      "exampleId": "level3-two-who-can-always-be-adjective-1",
+      "file": "assets/construction/derived/level3-two-who-can-always-be-adjective-1-silhouette.webp",
+      "sceneAtlas": "who-silhouettes-6",
+      "cell": 3,
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "prompt": "人影が家でうれしそうに両手を合わせています。 人影の顔には白い丸に紺色の「？」があります。"
     }
   ],
   "sceneAtlases": {
@@ -18644,6 +19180,100 @@
         "assets/character-materials/set-01/04-boy-speaking.png",
         "assets/character-materials/set-01/08-purple-girl-listening.png",
         "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
+    },
+    "where-ground-scenes-1": {
+      "file": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "prompt": "Create a production illustration atlas. Match reference 1 exactly in the composition, warm watercolor paper, muted gray-sage ground question marks, original character designs and neutral cream background. Reference 2 is the cast model sheet. Every cell has a different clear action plus exactly ONE wide, faint, foreshortened '?' painted flat as a road marking on the ground, with center of gravity of mark at actors' contact with ground, upper arc behind soles and oval dot in front, as in ref1. All subjects and props fit their own cell; legible at thumbnail. NO location backdrop, captions, pins, bubbles or other marks. 3 columns x 2 rows of equal square cells, 1536x1024. Row-major scenes: (1) Purple ponytail girl and apron-wearing Dad cooking chunky Japanese curry together in a portable pot, girl stirring. (2) Purple ponytail girl kneeling coloring a fish outline orange on white paper with crayon. (3) Purple ponytail girl and green shirt boy seated on floor enjoying music together from a stereo, small music notes. (4) These two selecting one book with a large animal picture on its cover from a few laid out on ground, both pointing at animal book. (5) Full-body purple ponytail girl visibly hiking UP a little inclined rounded rise of earth, her bent knee and forward uphill stepping pose obvious, a gray-sage '?' painted directly on the slanted ground right under her shoes; no trees, landscape or park furniture. (6) Purple ponytail girl seated peeling brown potato with peeler, curl of potato peel and partly peeled potato clearly visible.",
+      "references": [
+        "assets/character-materials/set-01/05-girl-listening.png",
+        "assets/character-materials/set-01/04-boy-speaking.png",
+        "assets/character-materials/set-01/08-purple-girl-listening.png",
+        "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
+    },
+    "where-ground-scenes-2": {
+      "file": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "prompt": "Create a production illustration atlas. Match reference 1 exactly in the composition, warm watercolor paper, muted gray-sage ground question marks, original character designs and neutral cream background. Reference 2 is the cast model sheet. Every cell has a different clear action plus exactly ONE wide, faint, foreshortened '?' painted flat as a road marking on the ground, with center of gravity of mark at actors' contact with ground, upper arc behind soles and oval dot in front, as in ref1. All subjects and props fit their own cell; legible at thumbnail. NO location backdrop, captions, pins, bubbles or other marks. 3 columns x 2 rows of equal square cells, 1536x1024. Row-major: (1) Purple ponytail girl crouched examining ONE ladybug on ground with a magnifying glass. (2) Star-clip red-cardigan girl kneeling helping purple ponytail friend gather fallen colored pencils into a case. (3) Two children (lavender shirt girl and green shirt boy) give a single decorative greeting card together TO star-clip red-cardigan girl facing them with receiving hands. (4) Star-clip red-cardigan girl and purple ponytail girl sit and divide cookies off a plate, sharing equally. (5) Purple ponytail girl and green shirt boy with adult Dad repairing a LITTLE TOY ROBOT using screwdriver and small tools together. (6) Star-clip red-cardigan girl sits coloring a flower outline in a sketchpad with a red crayon. In each cell, compact full-body group and large muted gray-green '?' painted visibly under their feet or seated contact patch, no tables blocking it.",
+      "references": [
+        "assets/character-materials/set-01/05-girl-listening.png",
+        "assets/character-materials/set-01/04-boy-speaking.png",
+        "assets/character-materials/set-01/08-purple-girl-listening.png",
+        "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
+    },
+    "where-ground-scenes-3": {
+      "file": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "prompt": "Create a production illustration atlas. Match reference 1 exactly in the composition, warm watercolor paper, muted gray-sage ground question marks, original character designs and neutral cream background. Reference 2 is the cast model sheet. Every cell has a different clear action plus exactly ONE wide, faint, foreshortened '?' painted flat as a road marking on the ground, with center of gravity of mark at actors' contact with ground, upper arc behind soles and oval dot in front, as in ref1. All subjects and props fit their own cell; legible at thumbnail. NO location backdrop, captions, pins, bubbles or other marks. 3 columns x 2 rows of equal square cells, 1536x1024. Row-major: (1) small friendly sage-green boxy toy robot with short antenna and black round eyes lifting a small cardboard box up with both grippers. (2) Same robot choosing a BLUE card from several colored cards, blue card in gripper. (3) Purple ponytail girl and green shirt boy seated comparing a timetable paper with large clock pictograms and a simple grid of times, one finger tracing an entry; no text. (4) Star clip red cardigan girl and purple ponytail girl STANDING side-by-side holding a finger to lips to show they must be quiet. (5) Blue hoodie boy walks a few steps BEHIND an adult man in green walking same direction, clearly following him. (6) Blue hoodie boy greets his arriving elderly gray-haired grandmother, approaching from opposite directions with happy waves and recognition. Full-body. No landmarks.",
+      "references": [
+        "assets/character-materials/set-01/05-girl-listening.png",
+        "assets/character-materials/set-01/04-boy-speaking.png",
+        "assets/character-materials/set-01/08-purple-girl-listening.png",
+        "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
+    },
+    "where-ground-scenes-4": {
+      "file": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "prompt": "Create a production illustration atlas. Match reference 1 exactly in the composition, warm watercolor paper, muted gray-sage ground question marks, original character designs and neutral cream background. Reference 2 is the cast model sheet. Every cell has a different clear action plus exactly ONE wide, faint, foreshortened '?' painted flat as a road marking on the ground, with center of gravity of mark at actors' contact with ground, upper arc behind soles and oval dot in front, as in ref1. All subjects and props fit their own cell; legible at thumbnail. NO location backdrop, captions, pins, bubbles or other marks. 2 columns x 2 rows of exactly equal square cells, square 1024x1024 atlas. Row-major: (1) Purple ponytailed girl and green shirt boy talking together with their mother, all seated close, children addressing her, mother responding warmly. (2) Blue hoodie boy holding up his hand and asking an adult teacher with a clipboard, she listens attentively, both standing; no board or classroom. (3) Purple ponytail girl asking her Dad a question, girl palms up in inquiry while Dad attentively listens, both standing. (4) Blue hoodie boy looking up and pointing at one crescent moon above him, soft ivory background, no garden or buildings. In every panel retain the large faint sage-gray '?' painted on ground under contacts. Do not add a second question mark for speaking people.",
+      "references": [
+        "assets/character-materials/set-01/05-girl-listening.png",
+        "assets/character-materials/set-01/04-boy-speaking.png",
+        "assets/character-materials/set-01/08-purple-girl-listening.png",
+        "assets/character-materials/set-01/02-girl-presenting-right.png"
+      ]
+    },
+    "who-silhouettes-1": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) At home the NORMAL fully colored bob-haired star-clip girl is making a phone call. An inset showing the recipient has exactly one anonymous silhouette from shoulders up holding another phone. Caller is visible; only the distant person is unknown. (2) ONE anonymous cyclist riding a blue bicycle in a park. (3) ONE anonymous person standing upright beneath a leafy tree. (4) ONE anonymous person flying a RED kite on a taut string in the park. (5) ONE anonymous caller holds a realistic phone at their ear. On their right clearly show a normal colored, smiling, elderly gray-haired Grandma in a picture frame. The caller is unknown; Grandma is visible. (6) TWO anonymous children working together drawing a rabbit with pencils at a shared school desk. Draw the rabbit on their paper.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
+      ]
+    },
+    "who-silhouettes-2": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) ONE anonymous child helping a normally colored adult father at home to hold a picture frame while he fixes it. (2) ONE anonymous person peeling a clearly yellow banana at home. (3) TWO anonymous people sitting side by side on a bench at midday. (4) ONE anonymous person feels wind blowing; light wind streaks and flying leaves and grasses bend in the wind. (5) ONE anonymous person pulling a wooden chair back from a dining table at home. (6) ONE anonymous person turning a multicolor toy spinner wheel by hand at home.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
+      ]
+    },
+    "who-silhouettes-3": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) TWO anonymous children showing a day plan illustrated with clock and picnic pictures to a NORMAL colored red-cardigan star-clip girl listening at home. (2) ONE anonymous person who loves jigsaw puzzles, heart and colorful puzzle pieces at home. (3) ONE anonymous person reaching longingly for a fresh blue notebook displayed with other notebooks in a stationery shop. (4) ONE thirsty anonymous person on a park bench holds empty cup and reaches for a clear glass water pitcher; show soccer ball and sweat droplets. No colored clothing on this person. (5) ONE anonymous swimmer performing front crawl in blue pool. All visible body including arm and face are anonymous blue-gray. (6) ONE anonymous person pouring orange juice from a transparent jug into a glass at home.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
+      ]
+    },
+    "who-silhouettes-4": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) ONE anonymous person turns a brass doorknob to open a door, close enough to see the knob and the hand turning it. (2) TWO anonymous children together showing a small toy robot to a normal colored younger boy in a yellow striped shirt, at home. (3) TWO anonymous children talking with their mother at home. Their MOTHER is a fully colored normal adult woman with her own visible face. (4) TWO anonymous children at the doorway visiting Grandma. Elderly gray-haired Grandma is clearly visible in color greeting them. (5) TWO anonymous children repairing a small toy robot alongside their fully visible adult Dad, tools and screwdriver on table at home. Dad's face is normal, his shirt is blue. (6) TWO anonymous people walking along a path beside a visible blue river.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
+      ]
+    },
+    "who-silhouettes-5": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) TWO anonymous people sleeping side by side in sleeping bags inside a clearly visible open-front tent. Both heads have uniform white circular question mark badges; keep sleeping bags as separate objects. (2) ONE anonymous person resting with relaxed limbs under a leafy tree, sitting with their back against trunk. (3) TWO anonymous students sitting at school desks with both raising a hand to answer a normal colored female teacher. EXACTLY 2 anonymous children with badges; teacher's face and clothing fully visible. (4) TWO anonymous children pulling a little red toy wagon at home. (5) ONE anonymous recipient accepts a new yellow pencil handed over by a normal colored adult at home. Pencil and giver clearly visible. (6) ONE anonymous person pointing at board game rules, teaching a FULLY VISIBLE younger boy in a yellow striped shirt how to play a new board game at home. Only the teacher of the game is masked.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
+      ]
+    },
+    "who-silhouettes-6": {
+      "file": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "prompt": "A production watercolor atlas for a Japanese children's English textbook. The inset scene in image 1 is the definitive SPEC for hiding people. Draw ONLY the scene panels, no frame, narrators or captions. All anonymous persons are COMPLETELY SOLID matte slate BLUE-GRAY silhouettes from crown through hair, body, sleeves, arms, hands, fingers, legs and shoes. All one color; blank smooth generic head shape, no eyes, no skin tone, no colored clothes, no identity-revealing hair outline or accessories. At the center of EACH unknown face put a white round disc containing one dark navy '?' exactly like ref1. No other question marks or boxes anywhere. Keep the recognizable pose and action and all external props in warm normal colors; every specified known person fully colored and unmasked. Image 2 is the actual cast's model sheet for KNOWN people. Japanese children's book fine lines, natural poses, ivory watercolor paper, warm contextual room/outdoor details, readable at small scale. Fill each cell with a complete independent scene. Exact orthogonal grid square cells no gutters, no outlines dividing cells, no numbers or words, NO context outside the cells.  Row-major panels: (1) TWO anonymous children buying a train ticket at the station. Show coin handed over and paper ticket at ticket machine or counter; both children are hidden. (2) TWO anonymous children sitting side by side with open colored books in a quiet library, each raising an index finger to lips to be quiet. Both children's heads bodies arms and fingers fully anonymized. (3) ONE anonymous person at home clasping hands joyfully, tiny golden joy sparkles plus a cheerful smiley symbol beside their shoulder communicate happiness; no visible face other than the face question badge. (4) ONE anonymous person opening the wooden door to a room. Anonymous hand on brass knob and a short curved arrow clarifying direction of swing.",
+      "references": [
+        "assets/construction/standard/level3-06-giver-question.webp",
+        "assets/character-materials/set-01/02-girl-presenting-right.png",
+        "assets/character-materials/set-01/04-boy-speaking.png"
       ]
     }
   },

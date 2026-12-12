@@ -10,6 +10,19 @@ from construction_artwork import register_perfect_comparisons
 
 ROOT = Path(__file__).resolve().parents[1]
 ART_ROOT = (ROOT / 'assets/construction').resolve()
+APP_SCRIPTS = (
+    'construction-vocab.js', 'core/grading.js', 'core/choices.js',
+    'core/navigation.js', 'core/listening.js', 'core/progress.js',
+    'construction-practice.js', 'core/session.js',
+    'ui/part-layout.js', 'ui/scene-artwork.js', 'ui/level-guides.js',
+    'ui/drawer.js', 'ui/drag-cards.js', 'ui/speech.js', 'ui/pages.js',
+    'ui/result.js', 'ui/exercise.js', 'construction-ui.js',
+)
+# Keep the original cascade, including the responsive overrides between sections.
+APP_STYLES = (
+    'base.css', 'practice.css', 'lessons.css', 'illustrations.css',
+    'controls.css', 'drawer-and-guides.css', 'answers.css', 'listening.css',
+)
 
 
 def check_image(key, filename):
@@ -18,15 +31,24 @@ def check_image(key, filename):
         raise ValueError(f'Invalid illustration asset for {key}: {filename}')
 
 
+def inline_json(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+
+
+def join_sources(folder, filenames):
+    return '\n'.join((folder / filename).read_text(encoding='utf-8') for filename in filenames)
+
+
 def main():
     subprocess.run([sys.executable, str(ROOT / 'scripts/build_construction_examples.py')], check=True)
     curriculum = json.loads((ROOT / 'data/construction-examples.json').read_text(encoding='utf-8'))
     illustrations = json.loads((ROOT / 'data/construction-illustrations.json').read_text(encoding='utf-8'))
     register_perfect_comparisons(curriculum['examples'], illustrations)
     examples = {q['id']: q for q in curriculum['examples']}
-    # Keep sentence hints in the illustration authoring data only.
+    # Scene descriptions and picture hints guide illustrators during authoring.
     for q in examples.values():
         q.pop('pictureHint', None)
+        q.pop('scene', None)
     details = illustrations['details']
     for key, detail in details.items():
         if 'file' in detail:
@@ -41,11 +63,10 @@ def main():
     src = ROOT / 'src'
     template = (src / 'construction-template.html').read_text(encoding='utf-8')
     sections = {
-        '__CONSTRUCTION_CSS__': (src / 'construction.css').read_text(encoding='utf-8'),
-        '__CONSTRUCTION_DATA__': json.dumps(curriculum, ensure_ascii=False).replace('</', '<\\/'),
-        '__ILLUSTRATION_DATA__': json.dumps(illustrations, ensure_ascii=False).replace('</', '<\\/'),
-        '__CONSTRUCTION_SCRIPT__': '\n'.join((src / filename).read_text(encoding='utf-8')
-                                             for filename in ('construction-practice.js', 'construction-ui.js')),
+        '__CONSTRUCTION_CSS__': join_sources(src / 'styles', APP_STYLES),
+        '__CONSTRUCTION_DATA__': inline_json(curriculum),
+        '__ILLUSTRATION_DATA__': inline_json(illustrations),
+        '__CONSTRUCTION_SCRIPT__': join_sources(src, APP_SCRIPTS),
     }
     for marker in sections:
         if template.count(marker) != 1:

@@ -1,6 +1,7 @@
 """Build the fourth member of a Level 2 tense comparison from its reviewed scene."""
 from advanced_variants import verb_forms
-from refine_curriculum import SLOTS, annotate_scene, japanese_sentence, pair
+from curriculum_text import SLOTS, japanese_sentence, slot as pair
+from construction_scenes import annotate_scene
 
 
 # Other verbs in these scenes use the same English form for past and participle.

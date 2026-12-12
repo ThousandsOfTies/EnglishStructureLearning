@@ -125,7 +125,7 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 test('each selectable level has its requested number of examples', () => {
   const foundation = require('../data/foundation-lessons.json');
   assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
-    [foundation.length + 4, 1202, 180, 293]);
+    [foundation.length + 4, 1202, 180, 286]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
   assert.equal(new Set(draft.examples.map(q => q.id)).size, draft.examples.length);
 });
@@ -188,11 +188,11 @@ test('derived practice fills every tense and support combination from the Level 
   const twoSupports = derived.filter(q => q.id.startsWith('level3-two-'));
   assert.equal(twoSupports.length, 10);
   const review = derived.filter(q => q.id.startsWith('level3-review-'));
-  assert.equal(review.length, 36);
+  assert.equal(review.length, 35);
   for (const unit of ['whether', 'what', 'who', 'where', 'when', 'why']) {
-    assert.equal(review.filter(q => q.level === 4 && q.unit === unit).length, 6, unit);
+    assert.equal(review.filter(q => q.level === 4 && q.unit === unit).length, unit === 'where' ? 5 : 6, unit);
   }
-  assert.equal(new Set(draft.examples.filter(q => q.level === 4).map(q => q.en.toLowerCase())).size, 293);
+  assert.equal(new Set(draft.examples.filter(q => q.level === 4).map(q => q.en.toLowerCase())).size, 286);
   const cells = {};
   for (const q of derived.filter(q => !twoSupports.includes(q) && !review.includes(q))) {
     const cell = q.id.slice(0, q.id.length - q.derivedFrom.replace(/^build-/, '').length - 1);
@@ -235,7 +235,8 @@ test('derived practice fills every tense and support combination from the Level 
       continue;
     }
     assert.ok(examples.length >= 5 && examples.length <= 10, cell);
-    if (['level3-who-ing', 'level3-when-did'].includes(cell)) assert.equal(examples.length, 9, cell);
+    if (['level3-where-do', 'level3-where-did'].includes(cell)) assert.equal(examples.length, 8, cell);
+    else if (['level3-who-ing', 'level3-when-did', 'level3-where-ing'].includes(cell)) assert.equal(examples.length, 9, cell);
     else if (!/be-often|when-do|what-can/.test(cell)) assert.equal(examples.length, 10, cell);
   }
   const level1 = new Map(basic.map(q => [q.id, q]));

@@ -11,7 +11,7 @@ import struct
 import tempfile
 import time
 
-from refine_curriculum import has_second_person
+from curriculum_text import has_second_person
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'data/construction-illustrations.json'

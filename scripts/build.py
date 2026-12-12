@@ -9,6 +9,8 @@ from compile_lessons import compile_lessons
 
 def main():
     parser = argparse.ArgumentParser()
+    parser.add_argument('--legacy-640', action='store_true', required=True,
+                        help='Build the archived 640-lesson edition. Use build_construction_app.py for the current app.')
     parser.add_argument('--standalone', type=Path, help='Export a single HTML file with embedded illustrations.')
     parser.add_argument('--allow-pending', action='store_true', help='Development preview only: show pending illustrations honestly.')
     args = parser.parse_args()

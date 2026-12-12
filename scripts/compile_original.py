@@ -4,11 +4,10 @@ import re
 from collections import Counter
 from pathlib import Path
 
+from curriculum_text import SOURCE_SUBJECTS as SUBJECTS, THIRD, source_pair as pair, third_person
+
 ROOT = Path(__file__).resolve().parents[1]
 ROLES = ('S', 'V', 'P', 'M')
-SUBJECTS = [('私は', 'I'), ('姉は', 'My sister'), ('私たちは', 'We')]
-THIRD = {'go': 'goes', 'fly': 'flies', 'study': 'studies', 'try': 'tries',
-         'carry': 'carries', 'tidy': 'tidies'}
 # These existing AI illustrations were visually checked against these specific
 # new scenes. Unmatched scenes deliberately use text rather than a wrong image.
 IMAGES = {
@@ -19,17 +18,6 @@ IMAGES = {
     ('take', 1): '035-1.jpg',
     ('clean', 1): '111-3.jpg',
 }
-
-
-def pair(text):
-    ja, en = text.split('=', 1)
-    return ('', '') if ja == '~' else (ja, en)
-
-
-def third_person(verb):
-    if verb in THIRD:
-        return THIRD[verb]
-    return verb + ('es' if verb.endswith(('s', 'sh', 'ch', 'x', 'o')) else 's')
 
 
 def compile_original():

@@ -1,0 +1,187 @@
+/* Practice cards and feedback */
+
+.pool {
+  border: 2px dashed #bdccd3;
+  border-radius: 14px;
+  padding: 6px 8px;
+  margin: 8px 0;
+}
+
+.card {
+  font-size: 18px;
+  box-shadow: 0 3px 0 #263e5010;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: grab;
+}
+
+.card.selected {
+  outline: 3px solid #e5af43;
+  outline-offset: 2px;
+}
+
+.slot {
+  border: 2px solid var(--slot-color,#c7d2d8);
+  background: var(--slot-bg,#f7f9fa);
+}
+
+:is(.slot,.answer-part)[data-role=S] {
+  --slot-color: #a8c9e7;
+  --slot-bg: #f0f6fc;
+}
+
+:is(.slot,.answer-part):is([data-role=predicate],[data-role=述語],[data-role=述語の残り]) {
+  --slot-color: #dfb5a6;
+  --slot-bg: #fff2eb;
+}
+
+:is(.slot,.answer-part)[data-role=P1] {
+  --slot-color: #d6c68b;
+  --slot-bg: #fcf8e8;
+}
+
+:is(.slot,.answer-part)[data-role=P2] {
+  --slot-color: #a8cfbc;
+  --slot-bg: #eef8f2;
+}
+
+:is(.slot,.answer-part):is([data-role=place],[data-role=場所]) {
+  --slot-color: #b9c1de;
+  --slot-bg: #f2f3fa;
+}
+
+:is(.slot,.answer-part):is([data-role=time],[data-role=時]) {
+  --slot-color: #cbb8d9;
+  --slot-bg: #f8f1fa;
+}
+
+:is(.slot,.answer-part):is([data-role=question-marker],[data-role^="疑問主部"]) {
+  --slot-color: #9ab8d4;
+  --slot-bg: #eef5fb;
+}
+
+.feedback {
+  border-radius: 12px;
+  padding: 13px 16px;
+  margin-top: 18px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.result {
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+  padding-top: 18px;
+  text-align: center;
+}
+
+.answer-part {
+  text-align: left;
+  min-width: 0;
+  background: var(--slot-bg,#f0f4f7);
+  border-bottom: 3px solid var(--slot-color,#b3c8d8);
+  border-radius: 6px;
+  padding: 6px 10px;
+  overflow-wrap: anywhere;
+}
+
+.answer-label,.answer-ja,.answer-part [lang=en] {
+  display: block;
+}
+
+.answer-label {
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.answer-ja {
+  font-size: 13px;
+}
+
+.answer-part [lang=en] {
+  font-weight: 600;
+}
+
+footer {
+  margin-top: 22px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+@media(max-width:720px) {
+  .wrap {
+    padding: 12px;
+  }
+  .sheet {
+    padding: 20px 8px;
+  }
+  .japanese {
+    font-size: 20px;
+  }
+  .card {
+    font-size: 17px;
+  }
+}
+
+.card:active {
+  cursor: grabbing;
+}
+
+.drag-source {
+  opacity: .3;
+}
+
+.drag-ghost {
+  position: fixed;
+  z-index: 1000;
+  pointer-events: none;
+  transform: translate(-40%,-50%) rotate(-2deg);
+  box-shadow: 0 12px 28px #263e5030;
+  max-width: 85vw;
+  background: #fff;
+}
+
+.drop-hover {
+  outline: 3px solid #3d83bd;
+  outline-offset: 3px;
+  background: #e4f1fb!important;
+}
+
+.mode-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.mode-switcher button {
+  border-radius: 24px;
+}
+
+.scene-pending {
+  padding: 24px;
+  border: 1px dashed #b9c9d2;
+  border-radius: 15px;
+  background: #f7f9fa;
+  text-align: center;
+}
+
+/* Keep practice and the lesson list independently scrollable. */
+
+.practice-pane {
+  height: 100%;
+  min-width: 0;
+  overflow: auto;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  padding-bottom: 12px;
+}
+
+@media (display-mode:standalone) {
+  .wrap {
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  .sheet {
+    border-radius: 0;
+  }
+}

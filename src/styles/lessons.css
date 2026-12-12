@@ -1,0 +1,196 @@
+/* Lesson filters and example list */
+
+.cascade-trigger {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: min(100%,max(6rem,calc(100vw - 22rem)));
+  text-align: left;
+}
+
+.cascade-trigger [aria-hidden] {
+  flex: none;
+  font-size: 20px;
+  line-height: 1;
+}
+
+.cascade-trigger>span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.cascade-trigger:has(+ .cascade-panel:popover-open) {
+  background: #e7f0f8;
+  border-color: var(--blue);
+}
+
+.cascade-panel {
+  position: fixed;
+  inset: var(--menu-top) auto auto var(--menu-left);
+  box-sizing: border-box;
+  width: min(20rem,calc(100% - var(--menu-left) - 6px));
+  max-height: calc(100dvh - var(--menu-top) - 6px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  margin: 0;
+  padding: 10px;
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: white;
+  color: var(--ink);
+  box-shadow: 0 6px 22px #263e5026;
+}
+
+.cascade-panel+.cascade-trigger {
+  margin-top: 6px;
+}
+
+#themeMenuLabel {
+  display: block;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.cascade-options:popover-open {
+  display: grid;
+  gap: 4px;
+}
+
+.cascade-options button {
+  text-align: left;
+  font-size: 14px;
+}
+
+.all-levels {
+  min-height: 44px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.level-choices {
+  display: grid;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.all-levels,.level-choices label,.mini-set-row {
+  display: grid;
+  grid-template-columns: 16px minmax(0,1fr);
+  align-items: center;
+  gap: 8px;
+}
+
+#levels input,.mini-set-row input {
+  width: 16px;
+  height: 16px;
+  min-height: 0;
+  margin: 0;
+  padding: 0;
+  accent-color: var(--blue);
+  cursor: pointer;
+}
+
+.level-choices label {
+  cursor: pointer;
+  line-height: 1.35;
+}
+
+.level-choices label>span {
+  min-height: 44px;
+  padding: 5px 9px;
+  border: 1px solid #b9c9d2;
+  border-radius: 9px;
+  background: #fff;
+}
+
+.level-choices input:checked+span {
+  background: #e7f0f8;
+  border-color: var(--blue);
+}
+
+.lesson-list-frame {
+  position: relative;
+  flex: 1;
+  min-height: 56px;
+  --lesson-thumb: #8596a0;
+}
+
+.lesson-list-frame:has(.list-fits)::after {
+  content: "";
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 6px;
+  border-radius: 6px;
+  background: var(--lesson-thumb);
+  pointer-events: none;
+}
+
+@media(forced-colors:active) {
+  .lesson-list-frame:has(.list-fits)::after {
+    background: GrayText;
+  }
+}
+
+.lessons {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  overflow-y: auto;
+  overflow-x: hidden;
+  overscroll-behavior-y: contain;
+  scrollbar-gutter: stable;
+  scrollbar-width: thin;
+  scrollbar-color: var(--lesson-thumb) var(--paper);
+  padding: 3px 8px 5px 3px;
+}
+
+.lessons button {
+  flex-shrink: 0;
+  width: 100%;
+  padding: 9px 11px;
+  text-align: left;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+/* Slots and card pool */
+
+.slots {
+  display: flex;
+  flex-wrap: nowrap;
+  width: 100%;
+  min-width: 0;
+  gap: clamp(3px,1vw,12px);
+  padding: 5px 0;
+  align-items: stretch;
+}
+
+/* The group receives focus for page navigation before Tab enters the first choice. */
+
+#slots:focus {
+  outline: none;
+}
+
+.slots>.slot {
+  flex: 1 1 0;
+  min-width: 0;
+  padding: clamp(3px,1vw,12px);
+  overflow-wrap: anywhere;
+}
+
+.pool-cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  min-height: 44px;
+}
+
+.pool-cards .card {
+  font-size: clamp(14px,1.4vw,17px);
+  padding: 5px 9px;
+}

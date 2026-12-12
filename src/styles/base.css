@@ -1,0 +1,106 @@
+/* Base styles */
+
+:root {
+  --ink: #263e50;
+  --muted: #647887;
+  --line: #d9e2e5;
+  --blue: #275e91;
+  --paper: #f6f4ee;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none!important;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Yu Gothic UI",Meiryo,sans-serif;
+  line-height: 1.7;
+}
+
+button,select,input {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 14px;
+  min-height: 44px;
+}
+
+button:hover:enabled {
+  border-color: var(--blue);
+  background: #edf4fa;
+}
+
+button:disabled {
+  opacity: .5;
+  cursor: default;
+}
+
+button:focus-visible,select:focus-visible,input:focus-visible {
+  outline: 3px solid #d99728;
+  outline-offset: 3px;
+}
+
+button[aria-pressed=true],button[aria-current=true] {
+  background: #e7f0f8;
+  border-color: var(--blue);
+}
+
+h2 {
+  font-size: 22px;
+  margin: 0 0 8px;
+}
+
+p {
+  margin: 8px 0;
+}
+
+.wrap {
+  height: 100dvh;
+  padding: 12px 24px 0;
+}
+
+.muted {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+select,input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #b9c9d2;
+  border-radius: 9px;
+  background: white;
+  padding: 8px;
+}
+
+.sheet {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  padding: 26px;
+  min-width: 0;
+  box-shadow: 0 8px 32px #17394c06;
+}
+
+.prompt {
+  background: #f7f6f1;
+  border-radius: 15px;
+}
+
+.japanese {
+  font-size: 22px;
+  font-weight: 600;
+}

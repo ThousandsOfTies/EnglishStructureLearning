@@ -6145,12 +6145,14 @@
       ]
     },
     "level3-09": {
-      "file": "assets/construction/standard/level3-09-phone-person-question.webp",
-      "alt": "電話をかける女の子と、電話を受ける「？」の顔の人影が並んでいます。太陽のカレンダーもあります。",
+      "file": "assets/construction/standard/level3-09-silhouette.webp",
+      "alt": "女の子が電話をかけ、電話を受ける人影が小さな吹き出しに描かれています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "日曜日と電話をかける動作を残し、電話相手の顔を疑問符にした。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "originalFile": "assets/construction/level3-09-phone-person-question.png"
+      "originalFile": "assets/construction/level3-09-phone-person-question.png",
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-10": {
       "file": "assets/construction/standard/level3-10-home-gift-question.webp",
@@ -6758,12 +6760,14 @@
       "originalFile": "assets/construction/level3-26-after-school-play.png"
     },
     "level3-27": {
-      "file": "assets/construction/standard/level3-27-rider-can-question.webp",
+      "file": "assets/construction/standard/level3-27-silhouette.webp",
       "questionMarkInArt": true,
-      "alt": "親指を立てた男の子が女の子にたずねています。吹き出しの中では、顔が「？」の人影が公園で自転車をこいでいます。",
+      "alt": "人影が公園で青い自転車をこいでいます。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "話し手の親指で「できる」を示し、乗っている人物を疑問符入りの人影にした。",
-      "originalFile": "assets/construction/level3-27-rider-can-question.png"
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
+      "originalFile": "assets/construction/level3-27-rider-can-question.png",
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-28": {
       "file": "assets/construction/standard/level3-28-phone-time-question.webp",
@@ -6787,14 +6791,6 @@
       "review": "朝食の場面と食べる動作を見せ、食べものだけを疑問符で隠した。",
       "questionMarkInArt": true,
       "originalFile": "assets/construction/level3-30.png"
-    },
-    "level3-31": {
-      "file": "assets/construction/standard/level3-31.webp",
-      "alt": "女の子が腕を水面に出して泳いでいます。そばに「？」の地図ピンがあります。",
-      "clue": "",
-      "review": "泳ぐ動作を見せ、場所の手がかりを疑問符付きの地図ピンに置き換えた。",
-      "questionMarkInArt": true,
-      "originalFile": "assets/construction/level3-31.png"
     },
     "level3-32": {
       "file": "assets/construction/standard/level3-32-opening.webp",
@@ -8878,284 +8874,292 @@
       "source": "assets/construction/build-find-1.png"
     },
     "level3-who-do-sit-1": {
-      "file": "assets/construction/derived/level3-who-do-sit-1.webp",
-      "alt": "だれがお昼ごはんのときにベンチに座りますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-sit-1-silhouette.webp",
+      "alt": "二人の人影がベンチに腰かけています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-sit-1-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-stand-2": {
-      "file": "assets/construction/derived/level3-who-do-stand-2.webp",
-      "alt": "だれが木の下に立ちますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-stand-2-silhouette.webp",
+      "alt": "人影が木の下に立っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-stand-2-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-draw-1": {
-      "file": "assets/construction/derived/level3-who-do-draw-1.webp",
-      "alt": "だれが授業中に学校でうさぎをかきますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-draw-1-silhouette.webp",
+      "alt": "二人の人影が机に並び、ウサギの絵を描いています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-draw-1.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-feel-1": {
-      "file": "assets/construction/derived/level3-who-do-feel-1.webp",
-      "alt": "だれが風を感じますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-feel-1-silhouette.webp",
+      "alt": "人影が両腕を広げ、風を感じています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-feel-1.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-pull-3": {
-      "file": "assets/construction/derived/level3-who-do-pull-3.webp",
-      "alt": "だれが家でいすを引きますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-pull-3-silhouette.webp",
+      "alt": "人影がテーブルから椅子を引いています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-pull-3.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-turn-3": {
-      "file": "assets/construction/derived/level3-who-do-turn-3.webp",
-      "alt": "だれが家でおもちゃの車輪を回しますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-turn-3-silhouette.webp",
+      "alt": "人影が手でおもちゃの円盤を回しています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-turn-3.png",
-      "revision": "scene-crop-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-tell-1": {
-      "file": "assets/construction/derived/level3-who-do-tell-1.webp",
-      "alt": "だれが家で私に予定を伝えますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-tell-1-silhouette.webp",
+      "alt": "二人の人影が予定を示す絵を見せ、女の子に説明しています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-tell-1.png",
-      "revision": "spoken-scenes-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-like-2": {
-      "file": "assets/construction/derived/level3-who-do-like-2.webp",
-      "alt": "パズルが好きなのはだれですか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-like-2-silhouette.webp",
+      "alt": "人影がジグソーパズルを楽しんでいます。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-like-2.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-want-3": {
-      "file": "assets/construction/derived/level3-who-do-want-3.webp",
-      "alt": "新しいノートがほしいのはだれですか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-want-3-silhouette.webp",
+      "alt": "人影が店先の新しいノートに手を伸ばしています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-want-3.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-do-need-3": {
-      "file": "assets/construction/derived/level3-who-do-need-3.webp",
-      "alt": "汗をかいた子どもがコップを持ち、水差しのそばに座っています。頭の上部に「？」があります。",
+      "file": "assets/construction/derived/level3-who-do-need-3-silhouette.webp",
+      "alt": "人影が空のコップを持ち、水差しに手を伸ばしています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "汗と口元、コップ、水差しが見えるよう人物マスクを上へ移した。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-need-3.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-swim-1-past": {
-      "file": "assets/construction/derived/level3-who-did-swim-1-past.webp",
-      "alt": "だれが昨日プールで泳ぎましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-swim-1-past-silhouette.webp",
+      "alt": "人影がプールでクロールをしています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-swim-1-past-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-fly-1-past": {
-      "file": "assets/construction/derived/level3-who-did-fly-1-past.webp",
-      "alt": "だれが昨日公園で赤いたこを飛ばしましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-fly-1-past-silhouette.webp",
+      "alt": "人影が公園で赤いたこを揚げています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-fly-1-past-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-pour-3-past": {
-      "file": "assets/construction/derived/level3-who-did-pour-3-past.webp",
-      "alt": "だれが昨日コップにジュースをそそぎましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-pour-3-past-silhouette.webp",
+      "alt": "人影がジュースをコップに注いでいます。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-pour-3-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-3.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-turn-2-past": {
-      "file": "assets/construction/derived/level3-who-did-turn-2-past.webp",
-      "alt": "だれが昨日部屋に入るためにドアのつまみを回しましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-turn-2-past-silhouette.webp",
+      "alt": "人影がドアノブに手をかけて回しています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-turn-2-past.png",
-      "revision": "scene-crop-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-show-3-past": {
-      "file": "assets/construction/derived/level3-who-did-show-3-past.webp",
-      "alt": "だれが昨日家で彼にロボットを見せましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-show-3-past-silhouette.webp",
+      "alt": "二人の人影が男の子にロボットを見せています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-show-3-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-talk-2-past": {
-      "file": "assets/construction/derived/level3-who-did-talk-2-past.webp",
-      "alt": "だれが昨日家でお母さんと話しましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-talk-2-past-silhouette.webp",
+      "alt": "二人の人影がお母さんと話しています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-talk-2-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-call-1-past": {
-      "file": "assets/construction/derived/level3-who-did-call-1-past.webp",
-      "alt": "電話を耳に当てて口を開ける人がいます。顔の上部に「？」があり、そばにおばあちゃんの写真があります。",
+      "file": "assets/construction/derived/level3-who-did-call-1-past-silhouette.webp",
+      "alt": "人影が電話をかけています。そばにおばあちゃんの写真があります。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "受話器、手、口元が見えるよう人物の印を顔の上部に絞った。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-call-1-past.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-help-1-past": {
-      "file": "assets/construction/derived/level3-who-did-help-1-past.webp",
-      "alt": "だれが昨日家でお父さんを手伝いましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-help-1-past-silhouette.webp",
+      "alt": "人影が額縁を支え、お父さんが壁に取り付けるのを手伝っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-help-1-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-visit-1-past": {
-      "file": "assets/construction/derived/level3-who-did-visit-1-past.webp",
-      "alt": "だれが昨日おばあちゃんのところに遊びに行きましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-visit-1-past-silhouette.webp",
+      "alt": "二人の人影が玄関でおばあちゃんに迎えられています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-visit-1-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-did-fix-2-past": {
-      "file": "assets/construction/derived/level3-who-did-fix-2-past.webp",
-      "alt": "だれが昨日家でお父さんと小さなロボットを直しましたか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-did-fix-2-past-silhouette.webp",
+      "alt": "二人の人影がお父さんと小さなロボットを直しています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-fix-2-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-walk-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-walk-1-ongoing.webp",
-      "alt": "だれが今川のそばを歩いていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-walk-1-ongoing-silhouette.webp",
+      "alt": "二人の人影が川沿いの道を歩いています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-walk-1-ongoing-rect.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-4.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-sleep-2-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-sleep-2-ongoing.webp",
-      "alt": "だれが今テントでねていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-sleep-2-ongoing-silhouette.webp",
+      "alt": "二人の人影がテントの中で寝袋に入って眠っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-sleep-2-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-rest-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-rest-1-ongoing.webp",
-      "alt": "だれが今木の下で休んでいますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-rest-1-ongoing-silhouette.webp",
+      "alt": "人影が木にもたれて休んでいます。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-rest-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-peel-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-peel-1-ongoing.webp",
-      "alt": "だれが今家でバナナの皮をむいていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-peel-1-ongoing-silhouette.webp",
+      "alt": "人影がバナナの皮をむいています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-peel-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-answer-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-answer-1-ongoing.webp",
-      "alt": "先生の前で二人の子どもが手を挙げ、口を開けています。二人の顔の上部に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-answer-1-ongoing-silhouette.webp",
+      "alt": "教室で二人の人影が先生に向かって手を挙げています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "答える人の手、口元、先生の呼びかけが見えるよう人物マスクを縮めた。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-answer-1-ongoing.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-pull-2-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-pull-2-ongoing.webp",
-      "alt": "だれが今家で小さなワゴンを引いていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-pull-2-ongoing-silhouette.webp",
+      "alt": "二人の人影が赤いおもちゃの荷車を動かしています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-pull-2-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-get-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-get-1-ongoing.webp",
-      "alt": "だれが今家で新しい鉛筆をもらっていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-get-1-ongoing-silhouette.webp",
+      "alt": "人影が差し出された新しい鉛筆を受け取っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-get-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-teach-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-teach-1-ongoing.webp",
-      "alt": "一人がゲーム盤のマスを指し、向かいの子がその手を見ています。指している人の顔の上側に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-teach-1-ongoing-silhouette.webp",
+      "alt": "人影が盤の上を指し、男の子にゲームの遊び方を教えています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "指さす手と教わる子の視線や表情を残し、人物の印を小さくした。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-teach-1-ongoing.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-5.webp",
+      "revision": "whole-person-1"
     },
     "level3-who-ing-pay-1-ongoing": {
-      "file": "assets/construction/derived/level3-who-ing-pay-1-ongoing.webp",
-      "alt": "だれが今駅で切符のお金を払っていますか。 人物の顔に「？」があります。",
+      "file": "assets/construction/derived/level3-who-ing-pay-1-ongoing-silhouette.webp",
+      "alt": "駅で二人の人影が券売機に向かい、切符を買っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-pay-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "revision": "whole-person-1"
     },
     "level3-two-who-must-be-adjective-3": {
-      "file": "assets/construction/derived/level3-two-who-must-be-adjective-3.webp",
-      "alt": "図書館で本を開く二人のうち一人が、口に指を当てています。二人の額に「？」があります。",
+      "file": "assets/construction/derived/level3-two-who-must-be-adjective-3-silhouette.webp",
+      "alt": "図書館で二人の人影が本を開き、顔の前に指を立てて静かにしています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "静かにするしぐさと指先を見せ、人物の印を額に置いた。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-be-adjective-3.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "revision": "whole-person-1"
     },
     "level3-two-who-can-always-be-adjective-1": {
-      "file": "assets/construction/derived/level3-two-who-can-always-be-adjective-1.webp",
-      "alt": "子どもがにっこり笑い、胸の前で手を合わせています。頭の上部に「？」があります。",
+      "file": "assets/construction/derived/level3-two-who-can-always-be-adjective-1-silhouette.webp",
+      "alt": "人影が家でうれしそうに両手を合わせています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "目と口の表情、胸元の手が見える位置に人物の疑問符を移した。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-be-adjective-1.png",
-      "revision": "action-3"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-6.webp",
+      "revision": "whole-person-1"
     },
     "level3-where-do-climb-1": {
-      "file": "assets/construction/derived/level3-where-do-climb-1.webp",
-      "alt": "彼女は週末にどこで小さな丘に登りますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-climb-1-ground-question.webp",
+      "alt": "女の子が小さな丘の斜面を登っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-climb-1-rect.png"
-    },
-    "level3-where-do-rest-3": {
-      "file": "assets/construction/derived/level3-where-do-rest-3.webp",
-      "alt": "彼らはどこで休みますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-rest-3.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-move-1": {
       "file": "assets/construction/derived/level3-where-do-move-1-ground-question.webp",
@@ -9167,143 +9171,130 @@
       "revision": "ground-question-5"
     },
     "level3-where-do-peel-3": {
-      "file": "assets/construction/derived/level3-where-do-peel-3.webp",
-      "alt": "彼女は夕食の前にどこでじゃがいもの皮をむきますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-peel-3-ground-question.webp",
+      "alt": "女の子がじゃがいもの皮をむいています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-peel-3.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-color-3": {
-      "file": "assets/construction/derived/level3-where-do-color-3.webp",
-      "alt": "彼女は授業中にどこで魚の絵に色をぬりますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-color-3-ground-question.webp",
+      "alt": "女の子が魚の絵をオレンジ色にぬっています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-color-3.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-listen-1": {
-      "file": "assets/construction/derived/level3-where-do-listen-1.webp",
-      "alt": "彼らは放課後にどこで音楽を聞きますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-listen-1-ground-question.webp",
+      "alt": "二人の子がステレオで音楽を聞いています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-listen-1.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-look-2": {
-      "file": "assets/construction/derived/level3-where-do-look-2.webp",
-      "alt": "彼女はどこで小さな虫を見ますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-look-2-ground-question.webp",
+      "alt": "女の子がしゃがんで小さな虫を観察しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-look-2.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-talk-2": {
-      "file": "assets/construction/derived/level3-where-do-talk-2.webp",
-      "alt": "彼らはお昼ごはんのときにどこでお母さんと話しますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-talk-2-ground-question.webp",
+      "alt": "子ども二人がお母さんと話しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-talk-2.png"
-    },
-    "level3-where-do-speak-2": {
-      "file": "assets/construction/derived/level3-where-do-speak-2.webp",
-      "alt": "彼は毎日どこで日本語を話しますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-speak-2.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-do-help-2": {
-      "file": "assets/construction/derived/level3-where-do-help-2.webp",
-      "alt": "あなたは放課後にどこで友だちを手伝いますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-do-help-2-ground-question.webp",
+      "alt": "二人の女の子が協力して色鉛筆を片づけています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-help-2.png",
-      "revision": "help-pencil-case-1"
-    },
-    "level3-where-did-sleep-2-past": {
-      "file": "assets/construction/derived/level3-where-did-sleep-2-past.webp",
-      "alt": "彼らは昨日どこでねましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-sleep-2-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-cook-1-past": {
-      "file": "assets/construction/derived/level3-where-did-cook-1-past.webp",
-      "alt": "彼女は昨日どこでお父さんとカレーを作りましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-cook-1-past-ground-question.webp",
+      "alt": "お父さんと女の子が鍋のカレーを作っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-cook-1-past.png"
-    },
-    "level3-where-did-answer-2-past": {
-      "file": "assets/construction/derived/level3-where-did-answer-2-past.webp",
-      "alt": "彼らは昨日どこでかんたんな質問に答えましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-answer-2-past.png",
-      "revision": "spoken-scenes-3"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-give-2-past": {
-      "file": "assets/construction/derived/level3-where-did-give-2-past.webp",
-      "alt": "彼らは昨日どこで私にカードをくれましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-give-2-past-ground-question.webp",
+      "alt": "二人の子が星の髪飾りの女の子にカードを渡しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-give-2-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-ask-1-past": {
-      "file": "assets/construction/derived/level3-where-did-ask-1-past.webp",
-      "alt": "彼は昨日どこで先生に質問をしましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-ask-1-past-ground-question.webp",
+      "alt": "男の子が先生に質問しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-ask-1-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-share-1-past": {
-      "file": "assets/construction/derived/level3-where-did-share-1-past.webp",
-      "alt": "私たちは昨日どこでクッキーを分け合いましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-share-1-past-ground-question.webp",
+      "alt": "女の子二人がクッキーを分け合っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-share-1-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-meet-3-past": {
-      "file": "assets/construction/derived/level3-where-did-meet-3-past.webp",
-      "alt": "彼は昨日どこでおばあちゃんに会いましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-meet-3-past-ground-question.webp",
+      "alt": "男の子とおばあちゃんが会って手を振っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-meet-3-past.png",
-      "revision": "station-reunion-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-follow-2-past": {
-      "file": "assets/construction/derived/level3-where-did-follow-2-past.webp",
-      "alt": "彼は昨日どこで男の人についていきましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-follow-2-past-ground-question.webp",
+      "alt": "男の子が男の人の後を歩いています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-follow-2-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-choose-3-past": {
-      "file": "assets/construction/derived/level3-where-did-choose-3-past.webp",
-      "alt": "彼らは昨日どこで動物の本を選びましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-choose-3-past-ground-question.webp",
+      "alt": "二人の子が動物の表紙の本を選んでいます。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-choose-3-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-did-fix-2-past": {
-      "file": "assets/construction/derived/level3-where-did-fix-2-past.webp",
-      "alt": "彼らは昨日どこでお父さんと小さなロボットを直しましたか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-did-fix-2-past-ground-question.webp",
+      "alt": "子ども二人がお父さんと小さなロボットを修理しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-fix-2-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-ride-3-ongoing": {
       "file": "assets/construction/derived/level3-where-ing-ride-3-ongoing-ground-question.webp",
@@ -9314,41 +9305,32 @@
       "source": "assets/character-materials/original-scenes/where-ground-questions.webp",
       "revision": "ground-question-5"
     },
-    "level3-where-ing-climb-2-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-climb-2-ongoing.webp",
-      "alt": "彼は今どこで木に登っていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
-      "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-climb-2-ongoing-rect.png",
-      "revision": "centered-1"
-    },
     "level3-where-ing-color-1-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-color-1-ongoing.webp",
-      "alt": "あなたは今どこで花の絵に色をぬっていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-color-1-ongoing-ground-question.webp",
+      "alt": "女の子が花の絵に色をぬっています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-color-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-look-1-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-look-1-ongoing.webp",
-      "alt": "彼は今どこで月を見ていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-look-1-ongoing-ground-question.webp",
+      "alt": "男の子が月を指さして見上げています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-look-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-lift-1-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-lift-1-ongoing.webp",
-      "alt": "それは今どこで小さな箱を持ち上げていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-lift-1-ongoing-ground-question.webp",
+      "alt": "ロボットが小さな箱を持ち上げています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-lift-1-ongoing.png",
-      "revision": "scene-crop-3"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-carry-3-ongoing": {
       "file": "assets/construction/derived/level3-where-ing-carry-3-ongoing-ground-question.webp",
@@ -9360,48 +9342,49 @@
       "revision": "ground-question-5"
     },
     "level3-where-ing-give-2-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-give-2-ongoing.webp",
-      "alt": "彼らは今どこで私にカードをくれていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-give-2-ongoing-ground-question.webp",
+      "alt": "二人の子が星の髪飾りの女の子にカードを渡しています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-give-2-past.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-2.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-ask-2-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-ask-2-ongoing.webp",
-      "alt": "彼女は今どこでお父さんに質問をしていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-ask-2-ongoing-ground-question.webp",
+      "alt": "女の子がお父さんにたずねています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-ask-2-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-4.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-choose-1-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-choose-1-ongoing.webp",
-      "alt": "それは今どこで青いカードを選んでいますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-choose-1-ongoing-ground-question.webp",
+      "alt": "ロボットが色の違うカードから青いカードを選んでいます。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-choose-1-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-where-ing-check-3-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-check-3-ongoing.webp",
-      "alt": "彼らは今どこで時間割を確かめていますか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-where-ing-check-3-ongoing-ground-question.webp",
+      "alt": "子ども二人が時間割を指さして確かめています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-check-3-ongoing.png",
-      "revision": "centered-1"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-two-where-must-be-adjective-3": {
-      "file": "assets/construction/derived/level3-two-where-must-be-adjective-3.webp",
-      "alt": "私たちはどこで静かにしていなければなりませんか。 場所をたずねる青い「？」のピンと地図が描いてあります。",
+      "file": "assets/construction/derived/level3-two-where-must-be-adjective-3-ground-question.webp",
+      "alt": "女の子二人が口元に指を当てて静かにしています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-be-adjective-3.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-when-do-go-3": {
       "file": "assets/construction/derived/level3-when-do-go-3.webp",
@@ -14831,100 +14814,103 @@
       "source": "assets/construction/build-draw-2-ongoing.png"
     },
     "level3-review-who-stand-2-past": {
-      "file": "assets/construction/derived/level3-review-who-stand-2-past.webp",
-      "alt": "だれが昨日、木の下に立ちましたか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-stand-2-past-silhouette.webp",
+      "alt": "人影が木の下に立っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-stand-2-past-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-who-fly-1": {
-      "file": "assets/construction/derived/level3-review-who-fly-1.webp",
-      "alt": "だれが週末に公園で赤いたこを飛ばしますか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-fly-1-silhouette.webp",
+      "alt": "人影が公園で赤いたこを揚げています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-fly-1-rect.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-who-call-1-ongoing": {
-      "file": "assets/construction/derived/level3-review-who-call-1-ongoing.webp",
-      "alt": "だれが今、おばあちゃんに電話していますか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-call-1-ongoing-silhouette.webp",
+      "alt": "人影が電話をかけています。そばにおばあちゃんの写真があります。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-call-1-ongoing.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-who-draw-1-ongoing": {
-      "file": "assets/construction/derived/level3-review-who-draw-1-ongoing.webp",
-      "alt": "だれが今、学校でうさぎをかいていますか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-draw-1-ongoing-silhouette.webp",
+      "alt": "二人の人影が机に並び、ウサギの絵を描いています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-draw-1-ongoing.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-1.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-who-help-1": {
-      "file": "assets/construction/derived/level3-review-who-help-1.webp",
-      "alt": "だれが夕食の前に家でお父さんを手伝いますか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-help-1-silhouette.webp",
+      "alt": "人影が額縁を支え、お父さんが壁に取り付けるのを手伝っています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-help-1.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-who-peel-1-past": {
-      "file": "assets/construction/derived/level3-review-who-peel-1-past.webp",
-      "alt": "だれが昨日、家でバナナの皮をむきましたか。 人物をたずねる青い「？」があります。",
+      "file": "assets/construction/derived/level3-review-who-peel-1-past-silhouette.webp",
+      "alt": "人影がバナナの皮をむいています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-peel-1-past.png"
+      "source": "assets/character-materials/original-scenes/who-silhouettes-2.webp",
+      "revision": "whole-person-1"
     },
     "level3-review-where-cook-1": {
-      "file": "assets/construction/derived/level3-review-where-cook-1.webp",
-      "alt": "彼女は週末にどこでお父さんとカレーを作りますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "file": "assets/construction/derived/level3-review-where-cook-1-ground-question.webp",
+      "alt": "お父さんと女の子が鍋のカレーを作っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-cook-1.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-review-where-color-3-past": {
-      "file": "assets/construction/derived/level3-review-where-color-3-past.webp",
-      "alt": "彼女は昨日、どこで魚の絵に色をぬりましたか。 場所をたずねる青い「？」のピンと地図があります。",
+      "file": "assets/construction/derived/level3-review-where-color-3-past-ground-question.webp",
+      "alt": "女の子が魚の絵をオレンジ色にぬっています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-color-3-past.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-review-where-listen-1-ongoing": {
-      "file": "assets/construction/derived/level3-review-where-listen-1-ongoing.webp",
-      "alt": "彼らは今、どこで音楽を聞いていますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "file": "assets/construction/derived/level3-review-where-listen-1-ongoing-ground-question.webp",
+      "alt": "二人の子がステレオで音楽を聞いています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-listen-1-ongoing.png"
-    },
-    "level3-review-where-climb-2": {
-      "file": "assets/construction/derived/level3-review-where-climb-2.webp",
-      "alt": "彼は週末にどこで木に登りますか。 場所をたずねる青い「？」のピンと地図があります。",
-      "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
-      "questionMarkInArt": true,
-      "source": "assets/construction/build-climb-2-rect.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-review-where-choose-3-ongoing": {
-      "file": "assets/construction/derived/level3-review-where-choose-3-ongoing.webp",
-      "alt": "彼らは今、どこで動物の本を選んでいますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "file": "assets/construction/derived/level3-review-where-choose-3-ongoing-ground-question.webp",
+      "alt": "二人の子が動物の表紙の本を選んでいます。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-choose-3-ongoing.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-1.webp",
+      "revision": "ground-question-1"
     },
     "level3-review-where-meet-3": {
-      "file": "assets/construction/derived/level3-review-where-meet-3.webp",
-      "alt": "彼は週末にどこでおばあちゃんに会いますか。 場所をたずねる青い「？」のピンと地図があります。",
+      "file": "assets/construction/derived/level3-review-where-meet-3-ground-question.webp",
+      "alt": "男の子とおばあちゃんが会って手を振っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
-      "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
+      "review": "動作と足元の疑問符を教材の表示サイズで確認。",
       "questionMarkInArt": true,
-      "source": "assets/construction/build-meet-3.png"
+      "source": "assets/character-materials/original-scenes/where-ground-scenes-3.webp",
+      "revision": "ground-question-1"
     },
     "level3-review-when-wash-1": {
       "file": "assets/construction/derived/level3-review-when-wash-1.webp",

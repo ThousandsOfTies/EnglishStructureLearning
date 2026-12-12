@@ -1,0 +1,74 @@
+/* Listening practice */
+
+#choiceActivity {
+  width: min(100%,780px);
+  margin-inline: auto;
+  text-align: center;
+}
+
+.listen-controls {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  margin: 8px 0;
+}
+
+.listen-grid {
+  display: grid;
+  grid-template-columns: repeat(2,minmax(0,1fr));
+  gap: 8px;
+}
+
+.activity-option {
+  min-width: 0;
+  padding: 5px;
+  overflow: hidden;
+}
+
+.activity-option[aria-pressed=true] {
+  outline: 3px solid #2065a3;
+  outline-offset: -3px;
+  background: #e5f2ff;
+}
+
+#choiceActivity .scene-visual {
+  display: block;
+  width: 100%;
+  padding: 0;
+  background: #fff9ee;
+  container-type: inline-size;
+}
+
+.listen-grid .scene-visual>.marked-illustration,.listen-grid .scene-illustration {
+  width: 100%;
+  max-height: none;
+}
+
+.listen-grid .day-calendar,.listen-grid .scene-clock {
+  position: absolute;
+  right: 1%;
+  top: 1%;
+  width: 14%;
+  margin: 0;
+}
+
+.listen-grid .scene-question-mark {
+  font-size: clamp(14px,11cqw,46px);
+}
+
+.listen-grid .scene-perfect-trail rect {
+  stroke: currentColor;
+  stroke-width: .12;
+  color: #bf744d;
+}
+
+@media(max-width:720px) {
+  .mode-switcher button {
+    flex: 1 1 0;
+    padding-inline: 4px;
+    line-height: 1.2;
+  }
+  .listen-grid {
+    gap: 4px;
+  }
+}

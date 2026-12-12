@@ -1,0 +1,377 @@
+/* Lesson drawer */
+
+.lesson-drawer {
+  position: fixed;
+  inset: 0 auto 0 0;
+  margin: 0;
+  width: min(440px,calc(100% - 44px));
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 0;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: 4px 0 24px #263e5033;
+}
+
+.lesson-drawer[open] {
+  animation: slide-in .2s ease-out;
+}
+
+#openMenu,.lesson-drawer {
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+
+.lesson-drawer::backdrop {
+  background: #263e5040;
+}
+
+@keyframes slide-in {
+  from {
+    transform: translateX(-100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  .lesson-drawer[open] {
+    animation: none;
+  }
+}
+
+.drawer-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: auto;
+  padding: 12px 14px;
+}
+
+.drawer-content>:not(.lesson-list-frame) {
+  flex: none;
+}
+
+.drawer-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.drawer-heading h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.drawer-close {
+  width: 44px;
+  padding: 0;
+  font-size: 24px;
+  line-height: 1;
+}
+
+.lesson-unit {
+  flex: none;
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.level-choice-name {
+  display: block;
+  font-size: 14px;
+}
+
+.level-choice-summary {
+  display: block;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* Level guide */
+
+.level-guide {
+  width: min(620px,calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--ink);
+  background: #fff;
+  box-shadow: 0 16px 48px #263e5033;
+}
+
+.level-guide[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.level-guide::backdrop {
+  background: #263e5066;
+}
+
+.guide-content {
+  min-height: 0;
+  overflow: auto;
+  padding: clamp(14px,4vw,26px);
+}
+
+.guide-content h2 {
+  margin: 0;
+}
+
+.guide-example {
+  margin: 10px 0 0;
+  padding: 10px 12px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+}
+
+.guide-example h3 {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.guide-example :is(.guide-explanation,.guide-practice) {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.guide-explanation {
+  margin: 5px 0 8px;
+}
+
+.guide-practice {
+  margin: 8px 0 0;
+}
+
+.guide-sentence {
+  display: block;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.guide-starting-order {
+  display: block;
+  color: var(--muted);
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.guide-illustration {
+  float: right;
+  width: clamp(76px,28%,145px);
+  margin: 5px 0 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.guide-illustration img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The Level 2 modal pictures share the same narrator position. */
+
+.guide-illustration-speaker {
+  position: relative;
+  aspect-ratio: 215 / 205;
+}
+
+.guide-illustration-speaker img {
+  position: absolute;
+  left: -56%;
+  top: -207%;
+  width: 400%;
+}
+
+.guide-parts {
+  clear: both;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.guide-part {
+  font-size: 14px;
+  padding: 3px 7px;
+}
+
+.guide-part .answer-label {
+  white-space: nowrap;
+}
+
+.guide-part[data-role="question-marker"] {
+  border: 1px dashed #738c9a;
+  background: #fff;
+}
+
+.answer-part.guide-seat {
+  display: grid;
+  place-items: center;
+  align-self: stretch;
+  border: 1px dashed #738c9a;
+  background: #fff;
+}
+
+.guide-question-words {
+  margin-top: 16px;
+}
+
+.guide-question-words h3 {
+  margin: 0;
+  font-size: 16px;
+}
+
+.guide-question-words dl {
+  margin: 6px 0 0;
+}
+
+.guide-question-words dl>div {
+  display: grid;
+  grid-template-columns: 7em minmax(0,1fr);
+  align-items: start;
+  gap: 6px;
+  padding: 6px 0;
+  border-top: 1px solid var(--line);
+}
+
+.guide-question-words dd {
+  margin: 0;
+}
+
+.guide-question-words dt .muted {
+  display: block;
+}
+
+@media(max-width:420px) {
+  .guide-question-words dl>div {
+    grid-template-columns: 4.25em minmax(0,1fr);
+  }
+}
+
+.guide-note {
+  margin: 12px 0 0;
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.guide-actions {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  padding: 10px clamp(14px,4vw,26px);
+  border-top: 1px solid var(--line);
+}
+
+.guide-actions button {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+  font-weight: 600;
+}
+
+.guide-actions button:hover:enabled {
+  background: #204c74;
+  color: #fff;
+}
+
+/* Scene navigation */
+
+.scene-navigation {
+  margin-bottom: 18px;
+}
+
+.scene-navigation .prompt,.scene-navigation .picture-scene {
+  min-width: 0;
+  margin: 0 auto;
+}
+
+.scene-navigation .prompt {
+  width: 100%;
+  padding: 12px clamp(8px,2vw,20px);
+  overflow-wrap: anywhere;
+}
+
+.scene-navigation .prompt:not([hidden]) + .picture-scene {
+  margin-top: 8px;
+}
+
+.scene-arrow {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  grid-row: 1;
+  color: var(--blue);
+}
+
+.scene-arrow::before {
+  content: "";
+  width: 10px;
+  height: 10px;
+  border: solid currentColor;
+  border-width: 2px 2px 0 0;
+  transform: translateX(-2px) rotate(45deg);
+}
+
+.scene-arrow[data-page-step="-1"]::before {
+  transform: translateX(2px) rotate(-135deg);
+}
+
+.scene-arrow[data-page-step="-1"] {
+  grid-column: 1;
+}
+
+.scene-arrow[data-page-step="1"] {
+  grid-column: 3;
+}
+
+#answerArea {
+  display: grid;
+  grid-template-columns: 44px minmax(0,1fr) 44px;
+  gap: clamp(4px,1vw,12px);
+  align-items: center;
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.answer-content {
+  grid-area: 1 / 2;
+  min-width: 0;
+  min-height: 11rem;
+  padding: 8px;
+  border: 1px dashed var(--muted);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.answer-content .result,
+.answer-content .feedback {
+  margin-top: 0;
+}
+
+.answer-content .result {
+  border-top: 0;
+  padding-top: 0;
+}
+
+.answer-content .speech-buttons {
+  flex-wrap: wrap;
+  justify-content: center;
+}

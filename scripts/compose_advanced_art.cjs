@@ -85,6 +85,88 @@ const reviewedPanels = {
   'level3-what-can-read-3': readingPanel,
   'level3-what-did-count-3-past': ['assets/construction/level3-what-do-count-3-counting.webp', [661, 38, 641, 642]],
 };
+// A scene can serve several questions; the narrator and tense frame follow each lesson.
+function addSceneSheet(name, columns, cells) {
+  cells.forEach((ids, index) => {
+    const crop = [2 + index % columns * 512, 2 + Math.floor(index / columns) * 512, 508, 508];
+    for (const id of ids) reviewedPanels[id] = [`assets/character-materials/original-scenes/${name}.webp`, crop];
+  });
+}
+addSceneSheet('where-ground-scenes-1', 3, [
+  ['level3-review-where-cook-1', 'level3-where-did-cook-1-past'],
+  ['level3-review-where-color-3-past', 'level3-where-do-color-3'],
+  ['level3-review-where-listen-1-ongoing', 'level3-where-do-listen-1'],
+  ['level3-review-where-choose-3-ongoing', 'level3-where-did-choose-3-past'],
+  ['level3-where-do-climb-1'],
+  ['level3-where-do-peel-3'],
+]);
+addSceneSheet('where-ground-scenes-2', 3, [
+  ['level3-where-do-look-2'],
+  ['level3-where-do-help-2'],
+  ['level3-where-did-give-2-past', 'level3-where-ing-give-2-ongoing'],
+  ['level3-where-did-share-1-past'],
+  ['level3-where-did-fix-2-past'],
+  ['level3-where-ing-color-1-ongoing'],
+]);
+addSceneSheet('where-ground-scenes-3', 3, [
+  ['level3-where-ing-lift-1-ongoing'],
+  ['level3-where-ing-choose-1-ongoing'],
+  ['level3-where-ing-check-3-ongoing'],
+  ['level3-two-where-must-be-adjective-3'],
+  ['level3-where-did-follow-2-past'],
+  ['level3-review-where-meet-3', 'level3-where-did-meet-3-past'],
+]);
+addSceneSheet('where-ground-scenes-4', 2, [
+  ['level3-where-do-talk-2'],
+  ['level3-where-did-ask-1-past'],
+  ['level3-where-ing-ask-2-ongoing'],
+  ['level3-where-ing-look-1-ongoing'],
+]);
+addSceneSheet('who-silhouettes-1', 3, [
+  ['level3-09'],
+  ['level3-27'],
+  ['level3-review-who-stand-2-past', 'level3-who-do-stand-2'],
+  ['level3-review-who-fly-1', 'level3-who-did-fly-1-past'],
+  ['level3-review-who-call-1-ongoing', 'level3-who-did-call-1-past'],
+  ['level3-review-who-draw-1-ongoing', 'level3-who-do-draw-1'],
+]);
+addSceneSheet('who-silhouettes-2', 3, [
+  ['level3-review-who-help-1', 'level3-who-did-help-1-past'],
+  ['level3-review-who-peel-1-past', 'level3-who-ing-peel-1-ongoing'],
+  ['level3-who-do-sit-1'],
+  ['level3-who-do-feel-1'],
+  ['level3-who-do-pull-3'],
+  ['level3-who-do-turn-3'],
+]);
+addSceneSheet('who-silhouettes-3', 3, [
+  ['level3-who-do-tell-1'],
+  ['level3-who-do-like-2'],
+  ['level3-who-do-want-3'],
+  ['level3-who-do-need-3'],
+  ['level3-who-did-swim-1-past'],
+  ['level3-who-did-pour-3-past'],
+]);
+addSceneSheet('who-silhouettes-4', 3, [
+  ['level3-who-did-turn-2-past'],
+  ['level3-who-did-show-3-past'],
+  ['level3-who-did-talk-2-past'],
+  ['level3-who-did-visit-1-past'],
+  ['level3-who-did-fix-2-past'],
+  ['level3-who-ing-walk-1-ongoing'],
+]);
+addSceneSheet('who-silhouettes-5', 3, [
+  ['level3-who-ing-sleep-2-ongoing'],
+  ['level3-who-ing-rest-1-ongoing'],
+  ['level3-who-ing-answer-1-ongoing'],
+  ['level3-who-ing-pull-2-ongoing'],
+  ['level3-who-ing-get-1-ongoing'],
+  ['level3-who-ing-teach-1-ongoing'],
+]);
+addSceneSheet('who-silhouettes-6', 2, [
+  ['level3-who-ing-pay-1-ongoing'],
+  ['level3-two-who-must-be-adjective-3'],
+  ['level3-two-who-can-always-be-adjective-1'],
+]);
 const doorExample = 'level3-32';
 const originalNegatives = {
   'level2-05': 'level2-05.png',
@@ -248,7 +330,7 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
   const modal = q.blocks.find(([role]) => role === '助動詞')?.[1].toLowerCase();
   const frequency = q.blocks.find(([role]) => role === '頻度')?.[1];
   const negative = q.blocks.find(([role]) => role === '否定' || role === '助動詞＋否定');
-  const addressed = /\b(?:you|your)\b/i.test(q.en);
+  const addressed = q.id === 'level3-27' || /\b(?:you|your)\b/i.test(q.en);
   const mode = base.meaning;
   const past = mode === 'past' || mode === 'experience';
   const ongoing = mode === 'ongoing';
@@ -373,18 +455,13 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
     } else {
       ctx.drawImage(scene, ax, ay, artWidth, artHeight);
     }
-    if (token === 'what' || token === 'who') {
+    if (token === 'what') {
       for (const [i, [l, t, r, b]] of layout.entries()) {
         const bx = ax + l * artWidth / 100, by = ay + t * artHeight / 100;
         const w = (r - l) * artWidth / 100, h = (b - t) * artHeight / 100;
         const cx = bx + w / 2, cy = by + h / 2;
-        if (token === 'who') {
-          rounded(bx, by, w, h, Math.min(w, h) * .32, '#58748f', '#3d5673');
-          textMark(cx, cy, Math.min(70, w * .64, h * .79), '#fff8e7');
-        } else {
-          rounded(bx, by, w, h, Math.min(w, h) * .2, '#fff8e8', '#c4a888');
-          if (!i) textMark(cx, cy, Math.min(75, w * .65, h * .85), '#314b66');
-        }
+        rounded(bx, by, w, h, Math.min(w, h) * .2, '#fff8e8', '#c4a888');
+        if (!i) textMark(cx, cy, Math.min(75, w * .65, h * .85), '#314b66');
       }
     }
     if (q.id === 'level3-what-do-check-1') {
@@ -456,9 +533,10 @@ async function main() {
       return { q, base: base ?? q, file, panelCrop };
     }
     const token = q.question?.token;
+    if (token === 'who') throw Error('Missing whole-person silhouette scene for ' + q.id);
     const key = base.contrastFamily.replace(/^build-/, '');
     const layout = layouts[token]?.[q.id] ?? layouts[token]?.[key];
-    if (['who', 'what', 'where'].includes(token) && !layout) throw Error('Missing visual focus for ' + q.id);
+    if (['what', 'where'].includes(token) && !layout) throw Error('Missing visual focus for ' + q.id);
     // Every tense of a masked scene refers to the same image the coordinates were drawn against.
     const sourceBase = referenceScenes.get(token + ':' + base.contrastFamily) ?? base;
     const sourceArt = manifest[sourceBase.id];

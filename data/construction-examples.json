@@ -775,8 +775,8 @@
     "level1": 188,
     "level2": 1202,
     "level3": 180,
-    "level4": 293,
-    "total": 1863,
+    "level4": 286,
+    "total": 1856,
     "core": 312,
     "pronounPractice": 39,
     "ongoing": 274,
@@ -113069,7 +113069,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I do.",
       "japaneseOrder": "S P1 述語 疑問の支え question-marker",
       "foundationId": "intro-like-you"
     },
@@ -113122,7 +113121,6 @@
       "note": "doesが付くと、playsはplayになります。",
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, she does.",
       "japaneseOrder": "S 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-soccer-she"
     },
@@ -113168,7 +113166,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 時 述語 be question-marker",
       "foundationId": "intro-happy-you"
     },
@@ -113214,7 +113211,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S P1 述語 助動詞 question-marker",
       "foundationId": "intro-ride"
     },
@@ -113265,7 +113261,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I do.",
       "japaneseOrder": "S 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-read"
     },
@@ -113316,7 +113311,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I do.",
       "japaneseOrder": "S 時 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-soccer"
     },
@@ -113368,7 +113362,6 @@
       "note": "助述部に Did を置くと、述語は clean の形です。",
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I did.",
       "japaneseOrder": "S 時 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-clean"
     },
@@ -113413,7 +113406,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S P1 述語 助動詞 question-marker",
       "foundationId": "intro-make-hat"
     },
@@ -113459,7 +113451,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S P1 述語 be question-marker",
       "foundationId": "intro-read"
     },
@@ -113500,7 +113491,6 @@
       ],
       "unit": "whether",
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-cold"
     },
@@ -113562,7 +113552,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, he does.",
       "japaneseOrder": "S 時 場所 P2 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-cook-with"
     },
@@ -113619,7 +113608,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, they are.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-read"
     },
@@ -113681,7 +113669,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, we did.",
       "japaneseOrder": "S 時 場所 P1 P2 述語 疑問の支え question-marker",
       "foundationId": "intro-flower"
     },
@@ -113738,7 +113725,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, we are.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-wear"
     },
@@ -113795,7 +113781,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, we do.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-wash"
     },
@@ -113852,7 +113837,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, he did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-clean"
     },
@@ -113904,7 +113888,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, it does.",
       "japaneseOrder": "S 時 場所 述語 疑問の支え question-marker",
       "foundationId": "intro-run"
     },
@@ -113961,7 +113944,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they do.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-practice-piano"
     },
@@ -114008,7 +113990,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I do.",
       "japaneseOrder": "S P1 述語 疑問の支え question-marker",
       "foundationId": "intro-feel"
     },
@@ -114064,7 +114045,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, she does.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-eat"
     },
@@ -114116,7 +114096,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they do.",
       "japaneseOrder": "S 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-pull"
     },
@@ -114172,7 +114151,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, they do.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-read"
     },
@@ -114229,7 +114207,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he does.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-hold"
     },
@@ -114276,7 +114253,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they do.",
       "japaneseOrder": "S P1 述語 疑問の支え question-marker",
       "foundationId": "intro-like-they"
     },
@@ -114323,7 +114299,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he does.",
       "japaneseOrder": "S P1 述語 疑問の支え question-marker",
       "foundationId": "intro-love"
     },
@@ -114370,7 +114345,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she does.",
       "japaneseOrder": "S P1 述語 疑問の支え question-marker",
       "foundationId": "intro-scissors"
     },
@@ -114427,7 +114401,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-jump-over"
     },
@@ -114479,7 +114452,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he did.",
       "japaneseOrder": "S 時 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-stay-at"
     },
@@ -114536,7 +114508,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-cut"
     },
@@ -114593,7 +114564,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-wash"
     },
@@ -114649,7 +114619,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, she did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-sing"
     },
@@ -114711,7 +114680,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he did.",
       "japaneseOrder": "S 時 場所 P2 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-cards-with-friends"
     },
@@ -114768,7 +114736,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-push"
     },
@@ -114825,7 +114792,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she did.",
       "japaneseOrder": "S 時 場所 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-hold"
     },
@@ -114882,7 +114848,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I did.",
       "japaneseOrder": "S 時 P2 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-put"
     },
@@ -114944,7 +114909,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he did.",
       "japaneseOrder": "S 時 場所 P2 P1 述語 疑問の支え question-marker",
       "foundationId": "intro-invite"
     },
@@ -114996,7 +114960,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-swim-you"
     },
@@ -115053,7 +115016,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she is.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-stop"
     },
@@ -115110,7 +115072,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-eat"
     },
@@ -115172,7 +115133,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 時 場所 P2 P1 述語 be question-marker",
       "foundationId": "intro-cards-with-friends"
     },
@@ -115224,7 +115184,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-dance"
     },
@@ -115281,7 +115240,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they are.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-touch"
     },
@@ -115338,7 +115296,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, it is.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-photo"
     },
@@ -115400,7 +115357,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 時 場所 P1 P2 述語 be question-marker",
       "foundationId": "intro-show"
     },
@@ -115457,7 +115413,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she is.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-use"
     },
@@ -115514,7 +115469,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 時 場所 P1 述語 be question-marker",
       "foundationId": "intro-clean"
     },
@@ -115561,7 +115515,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 場所 述語 be question-marker",
       "foundationId": "intro-library-helper"
     },
@@ -115613,7 +115566,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I was.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-library-helper"
     },
@@ -115660,7 +115612,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 場所 述語 be question-marker",
       "foundationId": "intro-teammate"
     },
@@ -115712,7 +115663,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she is.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-happy-i"
     },
@@ -115764,7 +115714,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she was.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-happy-i"
     },
@@ -115816,7 +115765,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he is.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-busy"
     },
@@ -115868,7 +115816,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, he was.",
       "japaneseOrder": "S 時 場所 述語 be question-marker",
       "foundationId": "intro-busy"
     },
@@ -115910,7 +115857,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she is.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-sleepy"
     },
@@ -115957,7 +115903,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she was.",
       "japaneseOrder": "S 時 述語 be question-marker",
       "foundationId": "intro-sleepy"
     },
@@ -116004,7 +115949,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they were.",
       "japaneseOrder": "S 時 述語 be question-marker",
       "foundationId": "intro-ready"
     },
@@ -116056,7 +116000,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-ride-pony"
     },
@@ -116108,7 +116051,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-wait"
     },
@@ -116155,7 +116097,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S P1 述語 助動詞 question-marker",
       "foundationId": "intro-drink"
     },
@@ -116212,7 +116153,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P2 P1 述語 助動詞 question-marker",
       "foundationId": "intro-bake-with"
     },
@@ -116264,7 +116204,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-carry"
     },
@@ -116321,7 +116260,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 P2 述語 助動詞 question-marker",
       "foundationId": "intro-send"
     },
@@ -116377,7 +116315,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P2 P1 述語 助動詞 question-marker",
       "foundationId": "intro-sing-with"
     },
@@ -116429,7 +116366,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-change"
     },
@@ -116481,7 +116417,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-pay"
     },
@@ -116533,7 +116468,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I can.",
       "japaneseOrder": "S 場所 P1 述語 助動詞 question-marker",
       "foundationId": "intro-find"
     },
@@ -116585,7 +116519,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-ride"
     },
@@ -116637,7 +116570,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-ride-pony"
     },
@@ -116689,7 +116621,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-fly"
     },
@@ -116741,7 +116672,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-jump"
     },
@@ -116793,7 +116723,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-violin"
     },
@@ -116845,7 +116774,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-kick"
     },
@@ -116897,7 +116825,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-piano"
     },
@@ -116949,7 +116876,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-water"
     },
@@ -117001,7 +116927,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-paint"
     },
@@ -117053,7 +116978,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, I have.",
       "japaneseOrder": "S 頻度 P1 述語 support question-marker",
       "foundationId": "intro-make-sushi"
     },
@@ -117105,7 +117029,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, we must.",
       "japaneseOrder": "S 場所 述語 be 助動詞 question-marker",
       "foundationId": "intro-quiet-we"
     },
@@ -117157,7 +117080,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, we should.",
       "japaneseOrder": "S 場所 述語 be 助動詞 question-marker",
       "foundationId": "intro-quiet-we"
     },
@@ -117209,7 +117131,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, we can.",
       "japaneseOrder": "S 場所 述語 be 助動詞 question-marker",
       "foundationId": "intro-quiet-we"
     },
@@ -117266,7 +117187,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, she can.",
       "japaneseOrder": "S 場所 頻度 述語 be 助動詞 question-marker",
       "foundationId": "intro-happy-i"
     },
@@ -117318,7 +117238,6 @@
         "target": "truth"
       },
       "practiceFormat": "ordered",
-      "reply": "Yes, they can.",
       "japaneseOrder": "S 頻度 述語 be 助動詞 question-marker",
       "foundationId": "intro-ready"
     },
@@ -117360,7 +117279,6 @@
           "ここにいる"
         ]
       ],
-      "reply": "Yes, I am.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-here"
     },
@@ -117402,7 +117320,6 @@
           "家に"
         ]
       ],
-      "reply": "Yes, she is.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-home"
     },
@@ -117444,7 +117361,6 @@
           "そこに"
         ]
       ],
-      "reply": "Yes, it is.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-cat-there"
     },
@@ -117486,7 +117402,6 @@
           "いすの上に"
         ]
       ],
-      "reply": "Yes, it is.",
       "japaneseOrder": "S 述語 be question-marker",
       "foundationId": "intro-ball-chair"
     },
@@ -117532,7 +117447,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I read an animal book at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-read"
     },
@@ -117583,7 +117497,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I give her a flower at home.",
       "japaneseOrder": "S 場所 P1 疑問主部＝P2 述語 疑問の支え",
       "foundationId": "intro-flower"
     },
@@ -117623,7 +117536,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I can make a paper hat.",
       "japaneseOrder": "S 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-make-hat"
     },
@@ -117668,7 +117580,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I play soccer after school.",
       "japaneseOrder": "S 時 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-cards"
     },
@@ -117713,7 +117624,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I give her a flower.",
       "japaneseOrder": "S P1 疑問主部＝P2 述語 疑問の支え",
       "foundationId": "intro-flower"
     },
@@ -117759,7 +117669,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I eat toast for breakfast.",
       "japaneseOrder": "S 時 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-eat"
     },
@@ -117800,7 +117709,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "She is holding a box.",
       "japaneseOrder": "S 疑問主部＝P1 述語 be",
       "foundationId": "intro-hold"
     },
@@ -117847,7 +117755,6 @@
       "note": "「どんなくだもの（何のくだもの）」は、What と fruits を疑問主部１・疑問主部２に並べて先頭に置きます。",
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I like strawberries.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-like-you"
     },
@@ -117893,7 +117800,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I like blue.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-like-you"
     },
@@ -117944,7 +117850,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I play soccer after school.",
       "japaneseOrder": "S 時 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-soccer"
     },
@@ -117995,7 +117900,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I can see a white cat in the park.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 助動詞",
       "foundationId": "intro-see"
     },
@@ -118046,7 +117950,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "She sang a birthday song at school.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-sing"
     },
@@ -118092,7 +117995,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I wake up at seven.",
       "japaneseOrder": "S 疑問主部＝時 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-wake"
     },
@@ -118139,7 +118041,6 @@
       "note": "kind of animal（種類の動物）も、ひとまとまりとして疑問主部２に入れます。",
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I like rabbits.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-like-you"
     },
@@ -118190,7 +118091,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "He reads animal books at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-read"
     },
@@ -118237,7 +118137,6 @@
       "note": "対象につなぐ to は、疑問文でも述語の listen to に残ります。",
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "They listen to jazz.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-listen"
     },
@@ -118288,7 +118187,6 @@
       ],
       "unit": "what",
       "practiceFormat": "ordered",
-      "reply": "I am baking a banana cake in the kitchen.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 be",
       "foundationId": "intro-bake"
     },
@@ -118340,7 +118238,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He eats a rice ball at home every morning.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-eat"
     },
@@ -118392,7 +118289,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He flew a red kite in the park yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-fly"
     },
@@ -118444,7 +118340,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "They are singing a happy song at home now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-sing"
     },
@@ -118491,7 +118386,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She holds a red balloon outside.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-hold"
     },
@@ -118543,7 +118437,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He washed an apple at the sink yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-wash"
     },
@@ -118595,7 +118488,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "They are drawing a rainbow at school now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-draw"
     },
@@ -118647,7 +118539,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He flies a red kite in the park on weekends.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-fly"
     },
@@ -118698,7 +118589,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She eats curry at home every day.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-eat"
     },
@@ -118750,7 +118640,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I read a comic at home after school.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-read"
     },
@@ -118802,7 +118691,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They count the cards at school in class.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-count"
     },
@@ -118854,7 +118742,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He studies science at school in class.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-study"
     },
@@ -118906,7 +118793,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They sing a happy song at home after school.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-sing"
     },
@@ -118958,7 +118844,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He makes a sandwich at home before school.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-make-sushi"
     },
@@ -119010,7 +118895,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I build a tall tower at home on weekends.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-build"
     },
@@ -119062,7 +118946,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They wear yellow coats in the park on Sundays.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-wear"
     },
@@ -119114,7 +118997,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "It checks its bag at home before school.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-check"
     },
@@ -119166,7 +119048,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They started their homework at a desk yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-start"
     },
@@ -119218,7 +119099,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They cut paper at the table yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-cut"
     },
@@ -119270,7 +119150,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He mixed the eggs in the kitchen yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-mix"
     },
@@ -119322,7 +119201,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They drew a rainbow at school yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-draw"
     },
@@ -119374,7 +119252,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They counted the cards at school yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-count"
     },
@@ -119426,7 +119303,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "It sang its favorite song at home yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-sing"
     },
@@ -119478,7 +119354,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "She watched a TV show in the living room yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-watch-soccer"
     },
@@ -119530,7 +119405,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "She held a red balloon outside yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-hold"
     },
@@ -119582,7 +119456,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "It used a little spoon at home yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-use"
     },
@@ -119634,7 +119507,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "They wore yellow coats in the park yesterday.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-wear"
     },
@@ -119686,7 +119558,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is eating a rice ball at home now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-eat"
     },
@@ -119738,7 +119609,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is tasting the soup by the window now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-taste"
     },
@@ -119790,7 +119660,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is mixing the eggs in the kitchen now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-mix"
     },
@@ -119842,7 +119711,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is washing an apple at the sink now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-wash"
     },
@@ -119894,7 +119762,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I am reading a comic at home now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-read"
     },
@@ -119946,7 +119813,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is writing his name at school now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-write"
     },
@@ -119998,7 +119864,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "She is learning a new song at school now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-learn"
     },
@@ -120050,7 +119915,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "She is watching a TV show in the living room now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-watch-soccer"
     },
@@ -120102,7 +119966,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "He is making a sandwich at home now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-make-sushi"
     },
@@ -120154,7 +120017,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I am cleaning my room at home now.",
       "japaneseOrder": "S 時 場所 疑問主部＝P1 述語 be",
       "foundationId": "intro-clean"
     },
@@ -120196,7 +120058,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can drink milk every morning.",
       "japaneseOrder": "S 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-drink"
     },
@@ -120243,7 +120104,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can read a comic at home after school.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-read"
     },
@@ -120290,7 +120150,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can study math at school after school.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-study"
     },
@@ -120337,7 +120196,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can practice dancing in the living room after school.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-practice"
     },
@@ -120384,7 +120242,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can carry a basket at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-carry"
     },
@@ -120431,7 +120288,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can build a tall tower at home on weekends.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-build"
     },
@@ -120478,7 +120334,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can clean my room at home on Saturdays.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-clean"
     },
@@ -120525,7 +120380,6 @@
         "target": "P1"
       },
       "practiceFormat": "ordered",
-      "reply": "I can find a red leaf in the park.",
       "japaneseOrder": "S 場所 疑問主部＝P1 述語 助動詞",
       "foundationId": "intro-find"
     },
@@ -120577,7 +120431,6 @@
       "note": "Who が主語です。助述部の「する」は、レベル１と同じ黙助述部です。英文では Who gives … と続けます。",
       "unit": "who",
       "practiceFormat": "ordered",
-      "reply": "She gives me a sticker at school.",
       "japaneseOrder": "場所 疑問主部＝S P1 P2 述語 support",
       "foundationId": "intro-flower"
     },
@@ -120623,7 +120476,6 @@
       ],
       "unit": "who",
       "practiceFormat": "ordered",
-      "reply": "I call Grandma on Sundays.",
       "japaneseOrder": "S 時 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-call"
     },
@@ -120664,7 +120516,6 @@
       "note": "Who が主語です。助述部の can は Who のあとに続きます。",
       "unit": "who",
       "practiceFormat": "ordered",
-      "reply": "My sister can ride a bike.",
       "japaneseOrder": "疑問主部＝S P1 述語 助動詞",
       "foundationId": "intro-ride"
     },
@@ -120706,7 +120557,6 @@
       "note": "Who が主語です。助述部の「する」は声に出さず、Who opens … と続けます。",
       "unit": "who",
       "practiceFormat": "ordered",
-      "reply": "She opens the door.",
       "japaneseOrder": "疑問主部＝S P1 述語 support",
       "foundationId": "intro-open"
     },
@@ -120753,7 +120603,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She stood under a tree yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 support",
       "foundationId": "intro-stand"
     },
@@ -120805,7 +120654,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He flies a red kite in the park on weekends.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-fly"
     },
@@ -120852,7 +120700,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He is calling Grandma now.",
       "japaneseOrder": "疑問主部＝S 時 P1 述語 be",
       "foundationId": "intro-call"
     },
@@ -120904,7 +120751,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "We are drawing a rabbit at school now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-draw"
     },
@@ -120956,7 +120802,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "I help Dad at home before dinner.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-help"
     },
@@ -121008,7 +120853,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "I peeled a banana at home yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-peel"
     },
@@ -121055,7 +120899,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They sit on a bench at lunchtime.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 support",
       "foundationId": "intro-sit"
     },
@@ -121097,7 +120940,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "She stands under a tree.",
       "japaneseOrder": "疑問主部＝S 場所 述語 support",
       "foundationId": "intro-stand"
     },
@@ -121149,7 +120991,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "We draw a rabbit at school in class.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-draw"
     },
@@ -121191,7 +121032,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I feel the wind.",
       "japaneseOrder": "疑問主部＝S P1 述語 support",
       "foundationId": "intro-feel"
     },
@@ -121238,7 +121078,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I pull a chair at home.",
       "japaneseOrder": "疑問主部＝S 場所 P1 述語 support",
       "foundationId": "intro-pull"
     },
@@ -121285,7 +121124,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "She turns a toy wheel at home.",
       "japaneseOrder": "疑問主部＝S 場所 P1 述語 support",
       "foundationId": "intro-turn"
     },
@@ -121337,7 +121175,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They tell you the plan at home.",
       "japaneseOrder": "疑問主部＝S 場所 P1 P2 述語 support",
       "foundationId": "intro-tell"
     },
@@ -121379,7 +121216,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I like puzzles.",
       "japaneseOrder": "P1 述語 support 疑問主部＝S",
       "foundationId": "intro-like-i"
     },
@@ -121421,7 +121257,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I want a new notebook.",
       "japaneseOrder": "P1 述語 support 疑問主部＝S",
       "foundationId": "intro-want"
     },
@@ -121463,7 +121298,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "She needs water.",
       "japaneseOrder": "P1 述語 support 疑問主部＝S",
       "foundationId": "intro-scissors"
     },
@@ -121510,7 +121344,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I swam in the pool yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 support",
       "foundationId": "intro-swim-you"
     },
@@ -121562,7 +121395,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "He flew a red kite in the park yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-fly"
     },
@@ -121614,7 +121446,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "He poured juice into a cup yesterday.",
       "japaneseOrder": "疑問主部＝S 時 P2 P1 述語 support",
       "foundationId": "intro-pour"
     },
@@ -121666,7 +121497,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "He turned the doorknob to get into the room yesterday.",
       "japaneseOrder": "疑問主部＝S 時 P2 P1 述語 support",
       "foundationId": "intro-turn-to"
     },
@@ -121723,7 +121553,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "We showed him a robot at home yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 P2 述語 support",
       "foundationId": "intro-show"
     },
@@ -121775,7 +121604,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They talked with Mom at home yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-talk"
     },
@@ -121822,7 +121650,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "He called Grandma yesterday.",
       "japaneseOrder": "疑問主部＝S 時 P1 述語 support",
       "foundationId": "intro-call"
     },
@@ -121874,7 +121701,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I helped Dad at home yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 support",
       "foundationId": "intro-help"
     },
@@ -121921,7 +121747,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "We visited Grandma yesterday.",
       "japaneseOrder": "疑問主部＝S 時 P1 述語 support",
       "foundationId": "intro-visit"
     },
@@ -121978,7 +121803,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They fixed a little robot with Dad at home yesterday.",
       "japaneseOrder": "疑問主部＝S 時 場所 P2 P1 述語 support",
       "foundationId": "intro-fix-with"
     },
@@ -122025,7 +121849,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They are walking by the river now.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 be",
       "foundationId": "intro-walk"
     },
@@ -122072,7 +121895,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They are sleeping in a tent now.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 be",
       "foundationId": "intro-sleep"
     },
@@ -122119,7 +121941,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "He is resting under a tree now.",
       "japaneseOrder": "疑問主部＝S 時 場所 述語 be",
       "foundationId": "intro-rest"
     },
@@ -122171,7 +121992,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I am peeling a banana at home now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-peel"
     },
@@ -122223,7 +122043,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "We are answering the teacher's question at school now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-answer"
     },
@@ -122275,7 +122094,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They are pulling a little wagon at home now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-pull"
     },
@@ -122327,7 +122145,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I am getting a new pencil at home now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-get"
     },
@@ -122384,7 +122201,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "I am teaching him a new game at home now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 P2 述語 be",
       "foundationId": "intro-teach"
     },
@@ -122436,7 +122252,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "They are paying for a ticket at the station now.",
       "japaneseOrder": "疑問主部＝S 時 場所 P1 述語 be",
       "foundationId": "intro-pay"
     },
@@ -122483,7 +122298,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "We must be quiet in the library.",
       "japaneseOrder": "疑問主部＝S 場所 述語 be 助動詞",
       "foundationId": "intro-quiet-we"
     },
@@ -122535,7 +122349,6 @@
         "target": "S"
       },
       "practiceFormat": "ordered",
-      "reply": "She can always be happy at home.",
       "japaneseOrder": "疑問主部＝S 場所 頻度 述語 be 助動詞",
       "foundationId": "intro-happy-i"
     },
@@ -122586,7 +122399,6 @@
       ],
       "unit": "where",
       "practiceFormat": "ordered",
-      "reply": "I play soccer in the park after school.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-soccer"
     },
@@ -122631,50 +122443,8 @@
       ],
       "unit": "where",
       "practiceFormat": "ordered",
-      "reply": "I read books at home.",
       "japaneseOrder": "S 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-read"
-    },
-    {
-      "id": "level3-31",
-      "theme": "theme-go",
-      "level": 4,
-      "focus": "where：泳ぐ場所をたずねる",
-      "ja": "あなたはどこで泳ぎますか。",
-      "en": "Where do you swim?",
-      "base": "You swim in the pool.",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "do",
-          "する"
-        ],
-        [
-          "S",
-          "you",
-          "あなた"
-        ],
-        [
-          "述語",
-          "swim",
-          "泳ぐ"
-        ]
-      ],
-      "unit": "where",
-      "practiceFormat": "ordered",
-      "reply": "I swim in the pool.",
-      "japaneseOrder": "S 疑問主部＝場所 述語 疑問の支え",
-      "foundationId": "intro-swim-you"
     },
     {
       "id": "level3-40",
@@ -122718,7 +122488,6 @@
       ],
       "unit": "where",
       "practiceFormat": "ordered",
-      "reply": "I fly a kite in the park.",
       "japaneseOrder": "S 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-fly"
     },
@@ -122775,7 +122544,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She cooks curry with Dad in the kitchen on weekends.",
       "japaneseOrder": "S 時 疑問主部＝場所 P2 P1 述語 疑問の支え",
       "foundationId": "intro-cook-with"
     },
@@ -122827,7 +122595,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She colored a fish at school yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-color"
     },
@@ -122879,61 +122646,8 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "They are listening to music at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-listen"
-    },
-    {
-      "id": "level3-review-where-climb-2",
-      "theme": "theme-go",
-      "level": 4,
-      "focus": "where＋does",
-      "ja": "彼は週末にどこで木に登りますか。",
-      "en": "Where does he climb a tree on weekends?",
-      "base": "He climbs a tree in the park on weekends.",
-      "derivedFrom": "build-climb-2",
-      "unit": "where",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "does",
-          "する"
-        ],
-        [
-          "S",
-          "he",
-          "彼"
-        ],
-        [
-          "述語",
-          "climb",
-          "登る"
-        ],
-        [
-          "P1",
-          "a tree",
-          "木"
-        ],
-        [
-          "時",
-          "on weekends",
-          "週末に"
-        ]
-      ],
-      "practiceFormat": "ordered",
-      "reply": "He climbs a tree in the park on weekends.",
-      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
-      "foundationId": "intro-climb"
     },
     {
       "id": "level3-review-where-choose-3-ongoing",
@@ -122983,7 +122697,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "They are choosing an animal book at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-choose"
     },
@@ -123035,7 +122748,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He meets Grandma at the station on weekends.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-meet"
     },
@@ -123087,51 +122799,8 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She climbs a small hill in the park on weekends.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-climb"
-    },
-    {
-      "id": "level3-where-do-rest-3",
-      "theme": "theme-stand",
-      "level": 4,
-      "focus": "where＋do",
-      "ja": "彼らはどこで休みますか。",
-      "en": "Where do they rest?",
-      "base": "They rest on a bench.",
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "do",
-          "する"
-        ],
-        [
-          "S",
-          "they",
-          "彼ら"
-        ],
-        [
-          "述語",
-          "rest",
-          "休む"
-        ]
-      ],
-      "unit": "where",
-      "derivedFrom": "build-rest-3",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "practiceFormat": "ordered",
-      "reply": "They rest on a bench.",
-      "japaneseOrder": "S 疑問主部＝場所 述語 疑問の支え",
-      "foundationId": "intro-rest"
     },
     {
       "id": "level3-where-do-move-1",
@@ -123176,7 +122845,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They move a box at home.",
       "japaneseOrder": "S 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-move"
     },
@@ -123228,7 +122896,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She peels a potato at home before dinner.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-peel"
     },
@@ -123280,7 +122947,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She colors a fish at school in class.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-color"
     },
@@ -123332,7 +122998,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They listen to music at home after school.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-listen"
     },
@@ -123379,7 +123044,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She looks at a little bug at home.",
       "japaneseOrder": "S 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-look"
     },
@@ -123431,61 +123095,8 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They talk with Mom at home at lunchtime.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-talk"
-    },
-    {
-      "id": "level3-where-do-speak-2",
-      "theme": "theme-give",
-      "level": 4,
-      "focus": "where＋does",
-      "ja": "彼は毎日どこで日本語を話しますか。",
-      "en": "Where does he speak Japanese every day?",
-      "base": "He speaks Japanese at home every day.",
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "does",
-          "する"
-        ],
-        [
-          "S",
-          "he",
-          "彼"
-        ],
-        [
-          "述語",
-          "speak",
-          "話す"
-        ],
-        [
-          "P1",
-          "Japanese",
-          "日本語"
-        ],
-        [
-          "時",
-          "every day",
-          "毎日"
-        ]
-      ],
-      "unit": "where",
-      "derivedFrom": "build-speak-2",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "practiceFormat": "ordered",
-      "reply": "He speaks Japanese at home every day.",
-      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
-      "foundationId": "intro-speak"
     },
     {
       "id": "level3-where-do-help-2",
@@ -123535,56 +123146,8 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "I help a friend at home after school.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-help"
-    },
-    {
-      "id": "level3-where-did-sleep-2-past",
-      "theme": "theme-stand",
-      "level": 4,
-      "focus": "where＋did",
-      "ja": "彼らは昨日どこでねましたか。",
-      "en": "Where did they sleep yesterday?",
-      "base": "They slept in a tent yesterday.",
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "did",
-          "した"
-        ],
-        [
-          "S",
-          "they",
-          "彼ら"
-        ],
-        [
-          "述語",
-          "sleep",
-          "ねる"
-        ],
-        [
-          "時",
-          "yesterday",
-          "昨日"
-        ]
-      ],
-      "unit": "where",
-      "derivedFrom": "build-sleep-2-past",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "practiceFormat": "ordered",
-      "reply": "They slept in a tent yesterday.",
-      "japaneseOrder": "S 時 疑問主部＝場所 述語 疑問の支え",
-      "foundationId": "intro-sleep"
     },
     {
       "id": "level3-where-did-cook-1-past",
@@ -123639,61 +123202,8 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She cooked curry with Dad in the kitchen yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P2 P1 述語 疑問の支え",
       "foundationId": "intro-cook-with"
-    },
-    {
-      "id": "level3-where-did-answer-2-past",
-      "theme": "theme-read",
-      "level": 4,
-      "focus": "where＋did",
-      "ja": "彼らは昨日どこでかんたんな質問に答えましたか。",
-      "en": "Where did they answer an easy question yesterday?",
-      "base": "They answered an easy question at school yesterday.",
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "疑問の支え",
-          "did",
-          "した"
-        ],
-        [
-          "S",
-          "they",
-          "彼ら"
-        ],
-        [
-          "述語",
-          "answer",
-          "答える"
-        ],
-        [
-          "P1",
-          "an easy question",
-          "かんたんな質問"
-        ],
-        [
-          "時",
-          "yesterday",
-          "昨日"
-        ]
-      ],
-      "unit": "where",
-      "derivedFrom": "build-answer-2-past",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "practiceFormat": "ordered",
-      "reply": "They answered an easy question at school yesterday.",
-      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
-      "foundationId": "intro-answer"
     },
     {
       "id": "level3-where-did-give-2-past",
@@ -123748,7 +123258,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They gave you a card at home yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 P2 述語 疑問の支え",
       "foundationId": "intro-flower"
     },
@@ -123805,7 +123314,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He asked the teacher a question at school yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 P2 述語 疑問の支え",
       "foundationId": "intro-ask"
     },
@@ -123857,7 +123365,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "We shared cookies in the living room yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-share"
     },
@@ -123909,7 +123416,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He met Grandma at the station yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-meet"
     },
@@ -123961,7 +123467,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He followed the man in the park yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-follow"
     },
@@ -124013,7 +123518,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They chose an animal book at home yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 疑問の支え",
       "foundationId": "intro-choose"
     },
@@ -124070,7 +123574,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They fixed a little robot with Dad at home yesterday.",
       "japaneseOrder": "S 時 疑問主部＝場所 P2 P1 述語 疑問の支え",
       "foundationId": "intro-fix-with"
     },
@@ -124122,61 +123625,8 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He is riding a scooter in the park now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-ride"
-    },
-    {
-      "id": "level3-where-ing-climb-2-ongoing",
-      "theme": "theme-go",
-      "level": 4,
-      "focus": "where＋is",
-      "ja": "彼は今どこで木に登っていますか。",
-      "en": "Where is he climbing a tree now?",
-      "base": "He is climbing a tree in the park now.",
-      "blocks": [
-        [
-          "疑問主部＝場所",
-          "Where",
-          "どこ（何処）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "he",
-          "彼"
-        ],
-        [
-          "述語",
-          "climbing",
-          "登っている"
-        ],
-        [
-          "P1",
-          "a tree",
-          "木"
-        ],
-        [
-          "時",
-          "now",
-          "今"
-        ]
-      ],
-      "unit": "where",
-      "derivedFrom": "build-climb-2-ongoing",
-      "question": {
-        "token": "where",
-        "spoken": true,
-        "target": "place"
-      },
-      "practiceFormat": "ordered",
-      "reply": "He is climbing a tree in the park now.",
-      "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
-      "foundationId": "intro-climb"
     },
     {
       "id": "level3-where-ing-color-1-ongoing",
@@ -124226,7 +123676,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "I am coloring a flower at school now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-color"
     },
@@ -124278,7 +123727,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He is looking at the moon in the garden now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-look"
     },
@@ -124330,7 +123778,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "It is lifting a small box at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-lift"
     },
@@ -124382,7 +123829,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "He is carrying a blanket at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-carry"
     },
@@ -124439,7 +123885,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They are giving you a card at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 P2 述語 be",
       "foundationId": "intro-flower"
     },
@@ -124496,7 +123941,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "She is asking Dad a question at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 P2 述語 be",
       "foundationId": "intro-ask"
     },
@@ -124548,7 +123992,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "It is choosing a blue card at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-choose"
     },
@@ -124600,7 +124043,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "They are checking their timetable at home now.",
       "japaneseOrder": "S 時 疑問主部＝場所 P1 述語 be",
       "foundationId": "intro-check"
     },
@@ -124647,7 +124089,6 @@
         "target": "place"
       },
       "practiceFormat": "ordered",
-      "reply": "We must be quiet in the library.",
       "japaneseOrder": "S 疑問主部＝場所 述語 be 助動詞",
       "foundationId": "intro-quiet-we"
     },
@@ -124693,7 +124134,6 @@
       ],
       "unit": "when",
       "practiceFormat": "ordered",
-      "reply": "I clean my room on Saturdays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-clean"
     },
@@ -124738,7 +124178,6 @@
       ],
       "unit": "when",
       "practiceFormat": "ordered",
-      "reply": "I call Grandma on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-call"
     },
@@ -124784,7 +124223,6 @@
       ],
       "unit": "when",
       "practiceFormat": "ordered",
-      "reply": "I water the flowers in the morning.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-water"
     },
@@ -124836,7 +124274,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She washes her hands at the sink every morning.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-wash"
     },
@@ -124893,7 +124330,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "He cooks soup with Dad in the kitchen before dinner.",
       "japaneseOrder": "S 疑問主部＝時 場所 P2 P1 述語 疑問の支え",
       "foundationId": "intro-cook-with"
     },
@@ -124945,7 +124381,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "They read an animal book on the sofa after dinner.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-read"
     },
@@ -124997,7 +124432,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "She cleans the board at school after school.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-clean"
     },
@@ -125049,7 +124483,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "We washed a cup at the sink yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-wash"
     },
@@ -125101,7 +124534,6 @@
         ]
       ],
       "practiceFormat": "ordered",
-      "reply": "We wore blue shirts in the park yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-wear"
     },
@@ -125148,7 +124580,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He goes to the pool on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-school"
     },
@@ -125200,7 +124631,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "I ride a pony in the park on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-ride-pony"
     },
@@ -125247,7 +124677,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "I stay in a tent on Saturdays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-stay"
     },
@@ -125294,7 +124723,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He calls Grandma on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-call"
     },
@@ -125341,7 +124769,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "They visit him on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-visit"
     },
@@ -125393,7 +124820,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He cleans his desk at home on Saturdays.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-clean"
     },
@@ -125445,7 +124871,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He wears a red hat in the park on Sundays.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-wear"
     },
@@ -125492,7 +124917,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "She came here yesterday.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-come"
     },
@@ -125539,7 +124963,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "I walked through the woods yesterday.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-walk-through"
     },
@@ -125586,7 +125009,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "They closed their textbooks yesterday.",
       "japaneseOrder": "S 疑問主部＝時 P1 述語 疑問の支え",
       "foundationId": "intro-close"
     },
@@ -125638,7 +125060,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "I got a new pencil at home yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-get"
     },
@@ -125690,7 +125111,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "They thanked their teacher at school yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-thank"
     },
@@ -125742,7 +125162,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He joined the game at school yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-join"
     },
@@ -125794,7 +125213,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "I tried a puzzle at school yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-try"
     },
@@ -125851,7 +125269,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "He bought an eraser with Mom at a shop yesterday.",
       "japaneseOrder": "S 疑問主部＝時 場所 P2 P1 述語 疑問の支え",
       "foundationId": "intro-buy-with"
     },
@@ -125903,7 +125320,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "She saved her pocket money for a bike yesterday.",
       "japaneseOrder": "S 疑問主部＝時 P2 P1 述語 疑問の支え",
       "foundationId": "intro-save-for"
     },
@@ -125950,7 +125366,6 @@
         "target": "time"
       },
       "practiceFormat": "ordered",
-      "reply": "They must be ready by nine.",
       "japaneseOrder": "S 疑問主部＝時 述語 be 助動詞",
       "foundationId": "intro-ready"
     },
@@ -125997,7 +125412,6 @@
       "note": "Which と book は「どの本」というまとまりとして、疑問主部１・疑問主部２に並べて先頭に置きます。",
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "I want the blue book.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-want"
     },
@@ -126043,7 +125457,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "I want the yellow umbrella.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-want"
     },
@@ -126089,7 +125502,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "I take the blue bus.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-take-bus"
     },
@@ -126131,7 +125543,6 @@
       "note": "目の前のものから「どれ・どちら」とだけ聞くときは、疑問主部１に Which だけを置き、疑問主部２は使いません。",
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "I want the blue card.",
       "japaneseOrder": "S 疑問主部＝P1 述語 疑問の支え",
       "foundationId": "intro-want"
     },
@@ -126167,7 +125578,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "The blue one is mine.",
       "japaneseOrder": "S 疑問主部＝述語 be",
       "foundationId": "intro-your-bag"
     },
@@ -126218,7 +125628,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "She chose the red hat at a shop.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-choose"
     },
@@ -126269,7 +125678,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "I use the blue cup at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-use"
     },
@@ -126320,7 +125728,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "We can play a card game at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 助動詞",
       "foundationId": "intro-cards"
     },
@@ -126371,7 +125778,6 @@
       ],
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "He is coloring a flower picture in class.",
       "japaneseOrder": "S 時 疑問主部＝P1 疑問主部２ 述語 be",
       "foundationId": "intro-color"
     },
@@ -126418,7 +125824,6 @@
       "note": "「どの女の子が」が主語なので、助述部の can はその後ろに続き、空席はできません。",
       "unit": "which",
       "practiceFormat": "ordered",
-      "reply": "The girl in purple can play the piano.",
       "japaneseOrder": "疑問主部＝S 疑問主部２ P1 述語 助動詞",
       "foundationId": "intro-piano"
     },
@@ -126459,7 +125864,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "I am happy because I got a present.",
       "japaneseOrder": "S 疑問主部＝理由 述語 be",
       "foundationId": "intro-happy-you"
     },
@@ -126500,7 +125904,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "I am crying because I fell.",
       "japaneseOrder": "S 疑問主部＝理由 述語 be",
       "foundationId": "intro-cry"
     },
@@ -126551,7 +125954,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "Because my hands are dirty.",
       "japaneseOrder": "S 疑問主部＝理由 時 P1 述語 疑問の支え",
       "foundationId": "intro-wash"
     },
@@ -126597,7 +125999,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "Because she wants to cut paper.",
       "japaneseOrder": "S 疑問主部＝理由 P1 述語 疑問の支え",
       "foundationId": "intro-scissors"
     },
@@ -126648,7 +126049,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "Because he wanted to borrow a book.",
       "japaneseOrder": "S 時 疑問主部＝理由 P1 述語 疑問の支え",
       "foundationId": "intro-school"
     },
@@ -126699,7 +126099,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "Because it is cold outside.",
       "japaneseOrder": "S 時 疑問主部＝理由 P1 述語 be",
       "foundationId": "intro-wear"
     },
@@ -126745,7 +126144,6 @@
       ],
       "unit": "why",
       "practiceFormat": "ordered",
-      "reply": "Because she went to bed late.",
       "japaneseOrder": "S 時 疑問主部＝理由 述語 be",
       "foundationId": "intro-sleepy"
     },
@@ -126801,7 +126199,6 @@
           "今"
         ]
       ],
-      "reply": "Because he wants to eat it.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 be",
       "foundationId": "intro-wash"
@@ -126853,7 +126250,6 @@
           "昨日"
         ]
       ],
-      "reply": "Because it was her birthday.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 P1 述語 疑問の支え",
       "foundationId": "intro-call"
@@ -126910,7 +126306,6 @@
           "今"
         ]
       ],
-      "reply": "Because my room is messy.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 be",
       "foundationId": "intro-clean"
@@ -126972,7 +126367,6 @@
           "昨日"
         ]
       ],
-      "reply": "Because it was your birthday.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 P2 述語 疑問の支え",
       "foundationId": "intro-flower"
@@ -127029,7 +126423,6 @@
           "授業中に"
         ]
       ],
-      "reply": "Because he wants to learn about plants.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 場所 P1 述語 疑問の支え",
       "foundationId": "intro-study"
@@ -127091,7 +126484,6 @@
           "今"
         ]
       ],
-      "reply": "Because it is almost time for dinner.",
       "practiceFormat": "ordered",
       "japaneseOrder": "S 疑問主部＝理由 時 場所 P2 P1 述語 be",
       "foundationId": "intro-cook-with"
@@ -127144,7 +126536,6 @@
         "target": "reason"
       },
       "practiceFormat": "ordered",
-      "reply": "Because other people are reading.",
       "japaneseOrder": "S 疑問主部＝理由 場所 述語 be 助動詞",
       "foundationId": "intro-quiet-we"
     },
@@ -127190,7 +126581,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I make a paper hat by folding paper.",
       "japaneseOrder": "S P1 疑問主部＝方法 述語 疑問の支え",
       "foundationId": "intro-make-by-folding"
     },
@@ -127236,7 +126626,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I make a paper airplane by folding paper.",
       "japaneseOrder": "S P1 疑問主部＝方法 述語 疑問の支え",
       "foundationId": "intro-make-by-folding"
     },
@@ -127278,7 +126667,6 @@
       "note": "「どんなようすか」そのものを How（どう）で聞くため、後ろの述語欄は空欄になります。",
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I am fine today.",
       "japaneseOrder": "S 時 疑問主部＝述語 be",
       "foundationId": "intro-fine"
     },
@@ -127314,7 +126702,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "The soup is good.",
       "japaneseOrder": "S 疑問主部＝述語 be",
       "foundationId": "intro-soup-good"
     },
@@ -127355,7 +126742,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "The soccer game was fun yesterday.",
       "japaneseOrder": "時 S 疑問主部＝述語 be",
       "foundationId": "intro-game-fun"
     },
@@ -127406,7 +126792,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I go to school by bus every morning.",
       "japaneseOrder": "S 時 疑問主部＝方法 P1 述語 疑問の支え",
       "foundationId": "intro-school-by-bus"
     },
@@ -127452,7 +126837,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "He opened the box with a key.",
       "japaneseOrder": "S 疑問主部＝方法 P1 述語 疑問の支え",
       "foundationId": "intro-open-with-key"
     },
@@ -127498,7 +126882,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "You can help me carry these books.",
       "japaneseOrder": "S 疑問主部＝方法 P1 述語 助動詞",
       "foundationId": "intro-help-you"
     },
@@ -127540,7 +126923,6 @@
       "note": "「どれくらい大きいか」は、How（どう）が述語の big（大きい）を連れて先頭へ出るため、疑問主部１・疑問主部２に並べます。",
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "It is about the size of a wolf.",
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be",
       "foundationId": "intro-big-dog"
     },
@@ -127581,7 +126963,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "It is six meters tall.",
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be",
       "foundationId": "intro-tall"
     },
@@ -127622,7 +127003,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "It weighs two kilos.",
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be",
       "foundationId": "intro-heavy"
     },
@@ -127664,7 +127044,6 @@
       "note": "英語では年齢を聞くとき、How（どう・どれくらい）＋ old（年をとった）で「どれくらい年を重ねているか」とたずねます。",
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I am ten years old.",
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be",
       "foundationId": "intro-age"
     },
@@ -127716,7 +127095,6 @@
       "note": "数を聞くときは、How（どう・どれくらい）＋ many books（たくさんの本）を疑問主部１・疑問主部２に並べます。",
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I have six books at home.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-many-books"
     },
@@ -127762,7 +127140,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "She wants five stickers.",
       "japaneseOrder": "S 疑問主部＝P1 疑問主部２ 述語 疑問の支え",
       "foundationId": "intro-many-stickers"
     },
@@ -127813,7 +127190,6 @@
       ],
       "unit": "how",
       "practiceFormat": "ordered",
-      "reply": "I can see two birds in the tree.",
       "japaneseOrder": "S 場所 疑問主部＝P1 疑問主部２ 述語 助動詞",
       "foundationId": "intro-see-birds"
     }

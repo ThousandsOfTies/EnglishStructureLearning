@@ -3,5 +3,6 @@ __pycache__/
 .venv/
 .env
 .env.*
+/.review-tmp/
 .DS_Store
 Thumbs.db
