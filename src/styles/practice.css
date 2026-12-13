@@ -150,12 +150,12 @@ footer {
 
 .mode-switcher {
   display: flex;
-  flex-wrap: wrap;
   gap: 9px;
 }
 
 .mode-switcher button {
   border-radius: 24px;
+  text-wrap: balance;
 }
 
 .scene-pending {

@@ -3,6 +3,16 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { app, data, get } = require('./fixtures.cjs');
 
+test('birthday songs have their own pictures for the basic and school scenes', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  for (const kind of ['simple', 'scene']) {
+    const birthday = images['pair-' + kind + '-46'];
+    const song = images['pair-' + kind + '-q-did-sing-at-school'];
+    assert.notEqual(birthday.file, song.file, kind);
+  }
+  assert.notEqual(images['pair-simple-46'].file, images['pair-scene-46'].file);
+});
+
 test('yes-or-no questions mark the speaker and other questions mark the unknown in the art', () => {
   const { images } = require('../../data/construction-illustrations.json');
   for (const q of data.examples) {

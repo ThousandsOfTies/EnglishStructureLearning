@@ -365,6 +365,57 @@
   display: none;
 }
 
+#openCompare {
+  font-size: 14px;
+  padding-inline: 8px;
+  color: var(--blue);
+}
+
+@media(max-width:390px) {
+  .speech-controls:has(#openCompare) {
+    margin-inline: -6px;
+    gap: 4px;
+  }
+  .speech-controls:has(#openCompare) .speech-main,#openCompare {
+    min-width: 0;
+    padding-inline: 4px;
+    font-size: clamp(11px,3.5vw,14px);
+  }
+}
+
+#compareRows {
+  display: grid;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+#compareRows button {
+  display: grid;
+  gap: 3px;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+#compareRows button:disabled {
+  opacity: 1;
+}
+
+#compareRows [lang=en] {
+  font-size: 18px;
+}
+
+#compareRows button:enabled [lang=en]::after {
+  content: " ▶";
+  color: var(--blue);
+  font-size: 12px;
+}
+
+#compareRows mark {
+  color: #753b08;
+  background: #ffebad;
+  font-weight: 600;
+}
+
 .answer-part:enabled [lang=en]::after {
   content: " ▶";
   color: var(--blue);

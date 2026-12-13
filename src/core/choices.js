@@ -218,7 +218,14 @@ const ConstructionChoices = (() => {
       const preferred = menuRole === 'P1' ? preferredObjects(verb, q.level, answer) : null;
       const labels = preferred ? [...preferred.split(' '), ...related] : related;
       const alternatives = distinctAlternatives(answer, labels.filter(label => q.practiceFormat === 'slots' || available.has(label)));
-      return [answer, ...pictureAlternatives(menuRole, answer, alternatives, 3)];
+      const selected = pictureAlternatives(menuRole, answer, alternatives, 3);
+      if (menuRole === 'place' && !selected.length) {
+        // A table can also look like a desk or be in a kitchen. Try other
+        // settings from the lesson dictionary, keeping the same conflict checks.
+        const settings = ['公園で', '図書館で', '駅で', '庭で', 'お店で'].filter(label => available.has(label));
+        return [answer, ...pictureAlternatives(menuRole, answer, distinctAlternatives(answer, settings), 3)];
+      }
+      return [answer, ...selected];
     }
   }
   function preferredObjects(verb, level, answer) {

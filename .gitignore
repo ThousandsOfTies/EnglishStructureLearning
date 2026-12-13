@@ -4,5 +4,6 @@ __pycache__/
 .env
 .env.*
 /.review-tmp/
+/tests/browser/node_modules/
 .DS_Store
 Thumbs.db

@@ -4,6 +4,25 @@ const assert = require('node:assert/strict');
 const { app, data, get } = require('./fixtures.cjs');
 const basicSubjects = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
 
+test('each used picture menu has one correct answer and distinct visible alternatives except fixed grammar markers', () => {
+  for (const q of data.examples) {
+    for (const target of app.targetsFor(q)) {
+      if (!app.usesTarget(q, target)) continue;
+      const role = app.targetRole(q, target);
+      const context = q.id + ' ' + role;
+      const options = app.choicesFor(data, q, target);
+      const labels = options.map(value => app.choiceLabel(q, target, value));
+      assert.ok(labels.every(label => label.trim()), context);
+      assert.equal(new Set(labels).size, labels.length, context);
+      assert.equal(options.filter(value => app.choiceMatches(q, { [target]: value }, target)).length, 1, context);
+      // Existential There and level-three be are fixed cues for the construction.
+      if (role === 'there' && q.unit === 'there') assert.deepEqual(labels, ['ほら、いる・あるのは'], context);
+      else if (role === 'be' && q.practiceFormat === 'modifiers') assert.deepEqual(labels, ['である'], context);
+      else assert.ok(labels.length >= 2, context);
+    }
+  }
+});
+
 test('pronouns keep their order and illustrated nouns are chosen from comparable subjects', () => {
   for (const q of data.examples) {
     for (const target of app.targetsFor(q).filter(id => app.targetRole(q, id) === 'S')) {
@@ -79,6 +98,20 @@ test('place menus retain the correct location and avoid visually overlapping cho
     if (correct) assert.ok(options.includes(correct.text), q.id);
     assert.ok(!(options.includes('家で') && options.includes('部屋で')), q.id);
     assert.ok(!(options.includes('バス停で') && options.includes('ここ')), q.id);
+  }
+});
+
+test('table scenes still offer four places after filtering out overlapping locations', () => {
+  for (const id of ['level2-might-taste-2', 'level2-often-cut-2', 'level3-q-did-cut-2-past', 'level3-what-did-cut-2-past']) {
+    const q = get(id);
+    const target = app.targetsFor(q).find(t => app.targetRole(q, t) === '場所');
+    const options = app.choicesFor(data, q, target);
+    assert.equal(options.length, 4, id);
+    assert.ok(options.includes('テーブルで'), id);
+    assert.ok(options.every(place => place.endsWith('で')), id);
+    for (const ambiguous of ['机で', '台所で', '窓のそばで', '学校で', '家で']) {
+      assert.ok(!options.includes(ambiguous), id + ' ' + ambiguous);
+    }
   }
 });
 

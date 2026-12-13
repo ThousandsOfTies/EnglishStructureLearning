@@ -15800,8 +15800,9 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "daily",
-          1
+          "single",
+          "birthday-song",
+          "birthday-song-school"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -16283,8 +16284,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "action",
-          14
+          "single",
+          "open-door-outward"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -115953,8 +115954,9 @@
         "eventTime": "",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「」。時点の違いを目印で示す。",
         "art": [
-          "daily",
-          1
+          "single",
+          "birthday-song",
+          "birthday-song-school"
         ]
       },
       "japaneseOrder": "S place P1 predicate support"

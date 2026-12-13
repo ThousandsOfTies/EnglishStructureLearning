@@ -24,6 +24,10 @@ function createPracticeSession(data, { state, completed }) {
   function startRound(random) {
     const seed = 1 + Math.floor(Math.random() * 0xffffffff);
     state.shuffleSeed = !random ? 0 : seed === state.shuffleSeed ? (seed % 0xffffffff) + 1 : seed;
+    clearAnswers();
+  }
+
+  function clearAnswers() {
     attempts.clear();
     selections.clear();
     listeningPicks.clear();
@@ -89,7 +93,7 @@ function createPracticeSession(data, { state, completed }) {
   }
 
   return { data, state, completed, examplesById, getQ, usingLists, listening, getCourse, navigation,
-    firstUnfinished, refreshCourse, startRound, choose, reset, picks, attempt, listeningPick, enabledTargets,
+    firstUnfinished, refreshCourse, startRound, clearAnswers, choose, reset, picks, attempt, listeningPick, enabledTargets,
     targetAllowed, changeChoice, pickPicture, selectCard, moveCard, wrongTargets, checkAnswer,
     get selected() { return selected; }, get answerResult() { return answerResult; } };
 }

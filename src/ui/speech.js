@@ -18,6 +18,13 @@ function cardIndexAtPoint(rects, x, y, verticalTolerance = 48) {
   return nearest;
 }
 
+function spokenRangeText(partTexts, isFullSentence, includesLast, q) {
+  if (isFullSentence && partTexts.length > 1) return q.en;
+  const joined = partTexts.join(' ');
+  if (!includesLast || partTexts.length <= 1 || /[.?!]$/.test(joined)) return joined;
+  return joined + (q.question ? '?' : '.');
+}
+
 function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   const SPEED_KEY = 'construction-workshop-speech-speed-v1';
   const speechRates = { normal: 1, slow: .6 };
@@ -32,12 +39,16 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     if (Object.hasOwn(speechRates, savedSpeed)) speechSpeed = savedSpeed;
   }
   catch { onStorageError(); }
-  const hasSpeech = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  const hasSpeech = Boolean(window.speechSynthesis && window.SpeechSynthesisUtterance);
   const isAppleWebKit = /AppleWebKit/i.test(navigator.userAgent) && !/Chrome|Chromium|Edg/i.test(navigator.userAgent);
   function setSpeechStatus(text) {
     speechStatus = text;
-    const status = $('speechStatus');
-    if (status) status.textContent = text;
+    if ($('compareDialog').open) {
+      $('compareStatus').textContent = text;
+      return;
+    }
+    if (listening() && $('listenStatus')) $('listenStatus').textContent = text;
+    if ($('speechStatus')) $('speechStatus').textContent = text;
   }
   let highlightTimers = [];
   function cancelHighlightTimers() {
@@ -56,7 +67,9 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       setSpeechStatus('');
       // WebKit/iPadOS Safari can drop the next speak() if cancel() is called while idle;
       // Edge/Chromium needs an explicit cancel() to flush its cloud TTS queue cleanly.
-      if (!isAppleWebKit || speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+      try {
+        if (!isAppleWebKit || speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+      } catch { /* An unavailable voice must not block navigation. */ }
     }
   }
   async function playSuccessSound() {
@@ -162,11 +175,17 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     // Suppress the synthetic click that iPadOS Safari may dispatch on the starting button after release.
     suppressClickUntil = Date.now() + 500;
     if (end < 0) return;
+    const allSpeakable = [...row.querySelectorAll('[data-speak-part]')];
     const parts = cards.slice(Math.min(start, end), Math.max(start, end) + 1)
       .filter(card => card.hasAttribute('data-speak-part'));
     if (!parts.length) return;
-    const text = parts.length > 1 && parts.length === row.querySelectorAll('[data-speak-part]').length ? getQ().en
-      : parts.map(part => part.querySelector('[lang="en"]').textContent).join(' ');
+    const partTexts = parts.map(part => part.querySelector('[lang="en"]').textContent);
+    const text = spokenRangeText(
+      partTexts,
+      parts.length === allSpeakable.length,
+      parts.at(-1) === allSpeakable.at(-1),
+      getQ(),
+    );
     speak(text, undefined, parts);
   });
   function suppressPartClick(event) {
@@ -181,10 +200,20 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
   function speak(text, exerciseRate, selectedParts) {
     if ((!answered() && !listening()) || !hasSpeech || !text) return;
     stopSpeech();
+    const retry = listening() && !answered()
+      ? '音声を再生できませんでした。もう一度「聞く」を押すか、別の練習をえらんでね。'
+      : '音声を再生できませんでした。もう一度押してみてね。';
+    try { play(text, exerciseRate, selectedParts, retry); }
+    catch {
+      stopSpeech();
+      setSpeechStatus(retry);
+    }
+  }
+  function play(text, exerciseRate, selectedParts, retry) {
     const run = speechRun;
     const { preferred: voice, onlyNovelty } = Construction.readingVoices(speechSynthesis.getVoices(), '');
     if (onlyNovelty) {
-      setSpeechStatus('端末で米国英語の通常の読み上げ音声を追加してください。');
+      setSpeechStatus('米国英語の読み上げ音声を端末に追加するか、別の練習をえらんでね。');
       return;
     }
     const utterance = new SpeechSynthesisUtterance(text); // Never derive speech from the internal question marker.
@@ -234,8 +263,8 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
       speechRun++;
     };
     utterance.onend = () => finish('');
-    utterance.onerror = event => finish(['canceled', 'interrupted'].includes(event.error) ? '' : '音声エラー');
-    try { speechSynthesis.speak(utterance); } catch { finish('音声エラー'); }
+    utterance.onerror = event => finish(['canceled', 'interrupted'].includes(event.error) ? '' : retry);
+    speechSynthesis.speak(utterance);
   }
   function setSpeed(speed) {
     if (!Object.hasOwn(speechRates, speed)) return;
@@ -250,4 +279,4 @@ function createSpeech({ $, getQ, listening, answered, onStorageError }) {
     get speed() { return speechSpeed; },
     get status() { return speechStatus; } };
 }
-if (typeof module !== 'undefined' && module.exports) module.exports = { cardIndexAtPoint };
+if (typeof module !== 'undefined' && module.exports) module.exports = { cardIndexAtPoint, spokenRangeText };

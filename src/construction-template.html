@@ -15,7 +15,10 @@ __CONSTRUCTION_CSS__
 <body>
 <dialog id="lessonDrawer" class="lesson-drawer" aria-labelledby="drawerTitle">
 <div class="drawer-content">
-<div class="drawer-heading"><h2 id="drawerTitle">例文をえらぶ</h2><button id="closeMenu" class="drawer-close" type="button" aria-label="例文メニューを閉じる" autofocus>×</button></div>
+<div class="drawer-heading"><h2 id="drawerTitle">例文をえらぶ</h2>
+<button id="openBackup" type="button" aria-haspopup="dialog" aria-controls="backupDialog">引き継ぎ</button>
+<button id="closeMenu" class="drawer-close" type="button" aria-label="例文メニューを閉じる" autofocus>×</button></div>
+<button id="backToCourse" type="button" hidden>通常の練習にもどる</button>
 <button id="levelMenu" class="cascade-trigger" type="button" popovertarget="levels"><span id="levelMenuLabel">レベル</span><span aria-hidden="true">›</span></button>
 <fieldset id="levels" class="cascade-panel" popover="auto" aria-label="レベル">
 <div id="levelChoices" class="level-choices"></div>
@@ -43,6 +46,29 @@ __CONSTRUCTION_CSS__
 <div class="lesson-list-frame"><nav class="lessons wide" id="lessons" aria-label="例文一覧"></nav></div>
 </div>
 </dialog>
+<dialog id="backupDialog" class="level-guide" aria-labelledby="backupTitle">
+<div class="guide-content">
+<h2 id="backupTitle">進み具合の引き継ぎ</h2>
+<p>クリアした問題や練習の続き、出題順をファイルに保存できます。</p>
+<div class="backup-actions">
+<button type="button" id="exportProgress">書き出す</button>
+<button type="button" id="chooseBackup">ファイルを選ぶ</button>
+<input type="file" id="backupFile" accept=".json,application/json" hidden>
+</div>
+<p class="guide-note">別の端末では、書き出したファイルを選んで読み込みます。この端末のクリア記録は残ります。練習の設定と再開位置はファイルのものに変わります。</p>
+<p id="backupStatus" role="status"></p>
+<button type="button" id="importProgress" hidden>読み込む</button>
+</div>
+<form method="dialog" class="guide-actions"><button type="submit" autofocus>閉じる</button></form>
+</dialog>
+<dialog id="compareDialog" class="level-guide" aria-labelledby="compareTitle">
+<div class="guide-content">
+<h2 id="compareTitle">同じ場面の文をくらべる</h2>
+<div id="compareRows"></div>
+<p id="compareStatus" class="speech-status" role="status"></p>
+</div>
+<form method="dialog" class="guide-actions"><button type="submit" autofocus>練習にもどる</button></form>
+</dialog>
 <dialog id="levelGuide" class="level-guide" aria-labelledby="guideTitle" aria-describedby="guideSummary">
 <div class="guide-content" id="guideContent">
 <h2 id="guideTitle"></h2>
@@ -60,7 +86,11 @@ __CONSTRUCTION_CSS__
 <div class="wrap"><div class="practice-pane" id="practicePane"><main class="sheet" id="main">
 <div class="practice-toolbar">
 <button id="openMenu" class="menu-button" type="button" aria-label="例文メニューを開く" aria-controls="lessonDrawer" aria-haspopup="dialog" aria-expanded="false"><span class="menu-icon" aria-hidden="true"></span></button>
-<div class="mode-switcher" id="modeSwitcher" role="group" aria-label="練習のしかた"><button id="cardsMode" aria-pressed="true">カードを並べる</button><button id="selectMode" aria-pressed="false">絵を見てえらぶ</button><button id="listenMode" aria-pressed="false">音を聞いてえらぶ</button></div>
+<div class="mode-switcher" id="modeSwitcher" role="group" aria-label="練習のしかた">
+  <button id="selectMode" aria-pressed="true">絵を見て文をつくる</button>
+  <button id="cardsMode" aria-pressed="false">カードを並べる</button>
+  <button id="listenMode" aria-pressed="false">音を聞いてえらぶ</button>
+</div>
 <button id="reset">初めに戻す</button>
 <button id="openGuide" class="menu-button" type="button" aria-label="このレベルの説明を開く" aria-controls="levelGuide" aria-haspopup="dialog" aria-expanded="false">？</button>
 </div>

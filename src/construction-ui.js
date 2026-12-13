@@ -24,10 +24,20 @@
   const pages = createPageNavigation({ $, session, choose, preparePicture: artwork.preparePicture });
   const exercise = createExerciseView({ $, esc, session, layout, artwork, speech, result, renderPicture: pages.renderPicture });
   enablePageShortcuts({ $, isDragging: exercise.isDragging });
+  enableProgressBackup({ $, progress, data: DATA, onImport() {
+    session.clearAnswers();
+    applyFilters(state.current);
+  } });
+  window.addEventListener('storage', event => {
+    if (event.key !== ConstructionProgress.KEY) return;
+    const count = progress.completed.size;
+    progress.sync({ reconcile: true });
+    if (progress.completed.size !== count) renderDrawer();
+  });
 
   function checkAnswer() {
     const { firstCompletion, becameCorrect } = session.checkAnswer();
-    save();
+    save({ answered: state.current });
     if (firstCompletion) renderDrawer();
     exercise.showAnswer();
     if (becameCorrect) {
@@ -76,10 +86,13 @@
     save();
     render();
   }
-  function openTensePictures() {
-    const first = DATA.examples.find(q => q.group === 'tense-pictures');
-    Object.assign(state, { level: first.level, group: first.group, mode: 'select', shuffleSeed: 0, extraLevel2: true, unfinishedOnly: false, courseView: 'all', sceneTheme: 'all' });
-    applyFilters(first.id);
+  function openCourse() {
+    const drill = location.hash === '#tense-pictures';
+    progress.switchCourse(drill);
+    $('drawerTitle').textContent = drill ? '時制の絵くらべ' : '例文をえらぶ';
+    $('levelMenu').hidden = drill;
+    $('backToCourse').hidden = !drill;
+    applyFilters(state.current);
   }
 
   $('modeSwitcher').addEventListener('click', event => {
@@ -89,9 +102,10 @@
     choose(state.current);
   });
   $('check').addEventListener('click', checkAnswer);
-  if (location.hash === '#tense-pictures') openTensePictures();
-  else applyFilters();
-  window.addEventListener('hashchange', () => {
-    if (location.hash === '#tense-pictures') openTensePictures();
+  $('backToCourse').addEventListener('click', () => {
+    location.hash = '';
+    $('lessonDrawer').close();
   });
+  openCourse();
+  window.addEventListener('hashchange', openCourse);
 })();

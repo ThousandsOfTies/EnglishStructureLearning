@@ -7,3 +7,6 @@ require('./app/artwork.cjs');
 require('./app/standalone.cjs');
 require('./app/listening.cjs');
 require('./app/session.cjs');
+require('./app/menu.cjs');
+require('./app/comparison.cjs');
+require('./app/backup.cjs');

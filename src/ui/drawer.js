@@ -20,6 +20,7 @@ function createLessonDrawer({ $, esc, session, levelGuides, choose, save, applyF
     $('miniView').checked = mini;
     $('courseTheme').innerHTML = sceneThemes.map(theme => {
       const items = byTheme.get(theme.id);
+      if (state.group === 'tense-pictures' && !items.length) return '';
       const count = items.length ? `${completionCount(items)}/${items.length}問` : '0問';
       return `<button type="button" data-theme="${esc(theme.id)}" aria-pressed="${theme.id === state.sceneTheme}">${esc(theme.label)}（${count}）</button>`;
     }).join('');

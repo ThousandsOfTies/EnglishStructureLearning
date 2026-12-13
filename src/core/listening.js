@@ -1,6 +1,9 @@
 'use strict';
 const ConstructionListening = (() => {
-  const { choiceSeed } = typeof module !== 'undefined' && module.exports ? require('./grading.js') : ConstructionGrading;
+  const commonJS = typeof module !== 'undefined' && module.exports;
+  const { foundationGroups } = commonJS ? require('./listening-foundation.js') : ConstructionListeningFoundation;
+  const { tenseGroups } = commonJS ? require('./listening-tense.js') : ConstructionListeningTense;
+  const { advancedGroups } = commonJS ? require('./listening-advanced.js') : ConstructionListeningAdvanced;
   // Web Speech exposes localized names and identifiers, but no novelty-voice flag.
   const noveltyVoices = new Set([
     'albert', 'badnews', 'bahh', 'bells', 'boing', 'bubbles', 'cellos', 'deranged',
@@ -23,39 +26,42 @@ const ConstructionListening = (() => {
       || null;
     return { voices, preferred, onlyNovelty: english.length > 0 && voices.length === 0 };
   }
-  function fourChoices(q, answer, others) {
-    const options = others.slice(0, 3);
-    options.splice(choiceSeed(q.id) % 4, 0, answer);
-    return options;
-  }
-  function listeningChoices(q, examples, visualKey) {
-    const groups = Array.from({ length: 10 }, () => []);
-    const family = q.listeningFamily || q.contrastFamily || q.id, origin = q.derivedFrom || q.id;
-    const offset = choiceSeed(q.id) % examples.length;
-    for (let i = 0; i < examples.length; i++) {
-      const item = examples[(offset + i) % examples.length];
-      // First compare different questions about the same statement.
-      let rank;
-      if (q.question && item.question) {
-        if (q.practiceBaseId && q.practiceBaseId === item.practiceBaseId) rank = item.unit === q.unit ? 1 : 0;
-        else if (item.theme === q.theme) rank = item.unit === q.unit ? 2 : 3;
-        else rank = 4;
-      } else if ((item.listeningFamily || item.contrastFamily || item.id) === family) rank = 5;
-      else if ((item.derivedFrom || item.id) === origin) rank = 6;
-      else if (q.group && item.group === q.group) rank = 7;
-      else rank = (q.unit && item.unit === q.unit) || item.theme === q.theme ? 8 : 9;
-      groups[rank].push(item);
-    }
-    const keys = new Set([visualKey(q)]), spoken = new Set([q.en.toLowerCase()]), others = [];
-    for (const group of groups) {
-      for (const item of group) {
-        const words = item.en.toLowerCase(), key = visualKey(item);
-        if (keys.has(key) || spoken.has(words)) continue;
-        others.push(item); keys.add(key); spoken.add(words);
-        if (others.length === 3) return fourChoices(q, q, others);
+
+  // Build from the complete curriculum, never from the shuffled course or the
+  // first question a learner visits. A board is always in row-major order.
+  const indexes = new WeakMap();
+  function buildBoards(examples, visualKey) {
+    const byId = new Map(examples.map(q => [q.id, q]));
+    const boards = new Map();
+    function register(cards, level, targets = cards) {
+      if (cards.length !== 4 || cards.some(q => !q || q.level > level || Boolean(q.question) !== (level === 4))) return false;
+      if (new Set(cards.map(q => q.en.toLowerCase())).size !== 4 ||
+          new Set(cards.map(visualKey)).size !== 4) return false;
+      // A review sentence can support another board without losing its own.
+      for (const q of targets) {
+        if (q.level === level && !boards.has(q.id)) boards.set(q.id, cards);
       }
+      return true;
     }
-    throw new Error('Missing distinct listening pictures for ' + q.id);
+    function registerRows(rows, level) {
+      for (const row of rows) register(row.split(' ').map(id => byId.get(id)), level);
+    }
+    const context = { examples, byId, boards, register, registerRows };
+    foundationGroups(context);
+    tenseGroups(context);
+    advancedGroups(context);
+    return boards;
+  }
+
+  function listeningChoices(q, examples, visualKey) {
+    let index = indexes.get(examples);
+    if (index?.visualKey !== visualKey) {
+      index = { visualKey, boards: buildBoards(examples, visualKey) };
+      indexes.set(examples, index);
+    }
+    const cards = index.boards.get(q.id);
+    if (!cards) throw new Error('Missing listening group for ' + q.id);
+    return cards;
   }
   return { readingVoices, listeningChoices };
 })();

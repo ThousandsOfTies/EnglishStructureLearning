@@ -19,6 +19,13 @@
   gap: 8px;
 }
 
+#listenStatus:not(:empty) {
+  margin: 8px 0;
+  padding: 6px 10px;
+  border-radius: 9px;
+  background: #fff2e7;
+}
+
 .activity-option {
   min-width: 0;
   padding: 5px;
@@ -64,7 +71,7 @@
 
 @media(max-width:720px) {
   .mode-switcher button {
-    flex: 1 1 0;
+    flex: 1 1 auto;
     font-size: clamp(11px,3.1vw,16px);
     padding-inline: 4px;
     line-height: 1.2;

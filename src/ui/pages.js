@@ -48,7 +48,8 @@ function createPageNavigation({ $, session, choose, preparePicture }) {
       }
       pictures.set(q.id, picture);
     }
-    choose(q.id, true);
+    // Listening starts at the play controls, above the four pictures.
+    choose(q.id, !session.listening());
   }
   for (const button of document.querySelectorAll('[data-page-step]')) {
     button.addEventListener('click', () => {

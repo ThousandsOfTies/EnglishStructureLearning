@@ -12,10 +12,11 @@ ROOT = Path(__file__).resolve().parents[1]
 ART_ROOT = (ROOT / 'assets/construction').resolve()
 APP_SCRIPTS = (
     'construction-vocab.js', 'core/grading.js', 'core/choices.js',
-    'core/navigation.js', 'core/listening.js', 'core/progress.js',
+    'core/navigation.js', 'core/listening-foundation.js', 'core/listening-tense.js',
+    'core/listening-advanced.js', 'core/listening.js', 'core/comparison.js', 'core/progress.js',
     'construction-practice.js', 'core/session.js',
     'ui/part-layout.js', 'ui/scene-artwork.js', 'ui/level-guides.js',
-    'ui/drawer.js', 'ui/drag-cards.js', 'ui/speech.js', 'ui/pages.js',
+    'ui/menu.js', 'ui/drawer.js', 'ui/backup.js', 'ui/drag-cards.js', 'ui/speech.js', 'ui/pages.js',
     'ui/result.js', 'ui/exercise.js', 'construction-ui.js',
 )
 # Keep the original cascade, including the responsive overrides between sections.

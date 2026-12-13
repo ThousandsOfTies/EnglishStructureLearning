@@ -69,6 +69,29 @@
   font-size: 18px;
 }
 
+#openBackup {
+  margin-left: auto;
+  font-size: 13px;
+  padding: 4px 8px;
+  color: var(--blue);
+}
+
+.backup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0;
+}
+
+#backupStatus {
+  overflow-wrap: anywhere;
+}
+
+#importProgress {
+  background: var(--blue);
+  color: white;
+}
+
 .drawer-close {
   width: 44px;
   padding: 0;

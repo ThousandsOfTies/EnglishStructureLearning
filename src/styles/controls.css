@@ -53,12 +53,11 @@
 }
 
 .speech-status {
-  flex: 0 0 6.5em;
-  min-height: 1.7em;
-  font-size: 12px;
-  text-align: left;
-  color: var(--muted);
-  white-space: nowrap;
+  flex: 1 0 100%;
+  font-size: 13px;
+  text-align: center;
+  color: #963e23;
+  overflow-wrap: anywhere;
 }
 
 /* Practice toolbar */
@@ -123,7 +122,7 @@
   text-align: right;
 }
 
-@media(min-width:541px) and (max-width:680px) {
+@media (min-width:541px) and (max-width:680px), (min-width:721px) and (max-width:800px) {
   .practice-toolbar {
     --mode-height: max(44px,2.875rem);
     column-gap: 4px;

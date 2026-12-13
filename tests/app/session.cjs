@@ -2,7 +2,7 @@
 const test = require('node:test');
 const assert = require('node:assert/strict');
 const { data, get } = require('./fixtures.cjs');
-const { openProgress, restoreSession, serializeProgress } = require('../../src/core/progress.js');
+const { KEY, openProgress, restoreSession, serializeProgress } = require('../../src/core/progress.js');
 const { createPracticeSession } = require('../../src/core/session.js');
 
 function start(raw) {
@@ -11,6 +11,167 @@ function start(raw) {
   if (next) session.choose(next);
   return session;
 }
+
+function sharedProgress(initial = null) {
+  let saved = JSON.stringify(initial);
+  const store = {
+    getItem(key) { assert.equal(key, KEY); return saved; },
+    setItem(key, value) { assert.equal(key, KEY); saved = value; },
+  };
+  return () => openProgress(data, () => assert.fail('unexpected storage error'), () => store);
+}
+
+test('another tab can navigate and grade without losing completions, guides or the latest answer per exercise', () => {
+  const open = sharedProgress();
+  const first = open(), second = open();
+  const a = createPracticeSession(data, first), b = createPracticeSession(data, second);
+  function grade(progress, session, id, correct) {
+    session.state.mode = 'listen';
+    session.choose(id);
+    session.pickPicture(correct ? id : 'intro-flower');
+    session.checkAnswer();
+    assert.equal(progress.save({ answered: id }), true);
+  }
+  first.state.seenGuides.push(1);
+  grade(first, a, 'intro-swim-i', true);
+  second.state.seenGuides.push(2);
+  b.choose('intro-student');
+  second.save();
+  assert.deepEqual(open().snapshot().completed, ['intro-swim-i']);
+  assert.deepEqual(open().state.seenGuides, [1, 2]);
+  grade(second, b, 'intro-student', false);
+  grade(first, a, 'intro-swim-i', false);
+  assert.deepEqual(open().state.mistakes, ['intro-student', 'intro-swim-i']);
+  grade(second, b, 'intro-swim-i', true);
+  a.choose('intro-happy-i');
+  first.save();
+  assert.deepEqual(open().state.mistakes, ['intro-student']);
+  grade(second, b, 'intro-student', true);
+  assert.equal(first.sync(), true);
+  assert.equal(a.state.current, 'intro-happy-i');
+  assert.deepEqual(a.state.mistakes, []);
+  assert.deepEqual([...a.completed], ['intro-swim-i', 'intro-student']);
+  assert.equal(open().state.current, 'intro-student');
+});
+
+test('overlapping writes repair lost check marks without stealing the other tab’s position or repeating writes', () => {
+  let text = null, writes = 0;
+  const store = { getItem: () => text, setItem(_, value) { text = value; writes++; } };
+  const local = openProgress(data, assert.fail, () => store);
+  local.completed.add('intro-swim-i');
+  local.state.seenGuides.push(1);
+  local.save();
+  // The other writer read the empty initial snapshot and saved just after us.
+  text = JSON.stringify({ ...JSON.parse(text), current: 'intro-student', mode: 'cards',
+    completed: ['intro-student'], seenGuides: [2] });
+  local.sync({ reconcile: true });
+  local.sync({ reconcile: true });
+  const saved = JSON.parse(text);
+  assert.equal(writes, 2);
+  assert.equal(saved.current, 'intro-student');
+  assert.equal(saved.mode, 'cards');
+  assert.equal(local.state.current, 'intro-swim-i');
+  assert.deepEqual(saved.completed, ['intro-swim-i', 'intro-student']);
+  assert.deepEqual(saved.seenGuides, [1, 2]);
+});
+
+test('normal and picture drill tabs share learning history but resume their own settings', () => {
+  const open = sharedProgress({ version: 3, level: 4, current: 'level3-06', mode: 'cards', shuffleSeed: 197 });
+  const main = open(), special = open();
+  const session = createPracticeSession(data, special);
+  special.switchCourse(true);
+  session.refreshCourse();
+  assert.equal(session.getCourse().matching.length, 40);
+  assert.equal(session.getQ().id, 'tense-bicycle');
+  assert.equal(session.state.mode, 'select');
+  assert.equal(session.state.courseView, 'all');
+  assert.equal(session.state.shuffleSeed, 0);
+  assert.equal(session.state.group, 'tense-pictures');
+  assert.equal(session.state.extraLevel2, true);
+  Object.assign(session.state, { current: 'tense-kite-past', mode: 'listen', courseView: 'mini',
+    shuffleSeed: 842, sceneTheme: 'theme-play', unfinishedOnly: true });
+  session.pickPicture('tense-kite-past');
+  session.checkAnswer();
+  special.save({ answered: session.state.current });
+  assert.equal(open().state.current, 'level3-06');
+  main.state.current = 'level3-04';
+  main.save();
+  special.state.seenGuides.push(2);
+  special.save();
+  const saved = special.snapshot();
+  assert.equal(saved.current, 'level3-04');
+  assert.equal(saved.mode, 'cards');
+  assert.equal(saved.level, 4);
+  assert.equal(saved.shuffleSeed, 197);
+  assert.deepEqual(saved.completed, ['tense-kite-past']);
+  assert.deepEqual(saved.drill, { current: 'tense-kite-past', mode: 'listen', courseView: 'mini',
+    shuffleSeed: 842, sceneTheme: 'theme-play', unfinishedOnly: true, level: 2, extraLevel2: true });
+  special.switchCourse(false);
+  assert.equal(session.state.current, 'level3-04');
+  assert.equal(session.state.group, 'all');
+  assert.equal(session.state.mode, 'cards');
+  assert.ok(session.completed.has('tense-kite-past'));
+  const reopened = open();
+  reopened.switchCourse(true);
+  assert.deepEqual(reopened.state, { ...saved.drill, group: 'tense-pictures', search: '', seenGuides: [2], mistakes: [] });
+  assert.deepEqual(reopened.snapshot(), saved);
+});
+
+test('invalid drill values cannot reopen a different level or an empty picture theme', () => {
+  const progress = sharedProgress({ version: 3, level: 4, current: 'level3-06',
+    drill: { current: 'level3-06', level: 4, sceneTheme: 'nature', mode: 'invalid', shuffleSeed: -1 } })();
+  progress.switchCourse(true);
+  assert.equal(progress.state.level, 2);
+  assert.equal(progress.state.current, 'tense-bicycle');
+  assert.equal(progress.state.mode, 'select');
+  assert.equal(progress.state.sceneTheme, 'all');
+  assert.equal(progress.state.shuffleSeed, 0);
+});
+
+test('import keeps local answer outcomes and applies both resume points while keeping the active course', () => {
+  const open = sharedProgress({ version: 3, completed: ['intro-swim-i'], mistakes: ['intro-student'], seenGuides: [1] });
+  const progress = open(), { state, completed } = progress;
+  progress.switchCourse(true);
+  const backup = { version: 3, current: 'level3-06', level: 4, mode: 'cards', seenGuides: [3],
+    completed: ['intro-student', 'intro-flower'], mistakes: ['intro-swim-i', 'intro-happy-i', 'intro-flower'],
+    drill: { current: 'tense-pony', mode: 'listen' } };
+  assert.equal(progress.applyBackup(backup), true);
+  assert.equal(state.current, 'tense-pony');
+  assert.equal(state.group, 'tense-pictures');
+  assert.equal(state.mode, 'listen');
+  assert.deepEqual([...completed], ['intro-swim-i', 'intro-student', 'intro-flower']);
+  assert.deepEqual(state.seenGuides, [1, 3]);
+  assert.deepEqual(state.mistakes, ['intro-student', 'intro-happy-i', 'intro-flower']);
+  const normal = open();
+  assert.equal(normal.state.current, 'level3-06');
+  assert.equal(normal.state.mode, 'cards');
+  assert.deepEqual(normal.snapshot(), progress.snapshot());
+  normal.applyBackup({ version: 3, current: 'intro-happy-i', level: 1 });
+  assert.equal(normal.state.current, 'intro-happy-i');
+  normal.switchCourse(true);
+  assert.equal(normal.state.current, 'tense-pony');
+});
+
+test('blocked storage keeps imports and grades in memory, and a later save retries them', () => {
+  let stored = null, blocked = true, errors = 0;
+  const store = {
+    getItem() { return stored; },
+    setItem(key, value) { if (blocked) throw new Error('quota'); stored = value; },
+  };
+  const progress = openProgress(data, () => errors++, () => store);
+  assert.equal(progress.applyBackup({ version: 3, current: 'intro-flower', completed: ['intro-flower'],
+    mistakes: ['intro-student'] }), false);
+  assert.equal(progress.state.current, 'intro-flower');
+  assert.ok(progress.completed.has('intro-flower'));
+  progress.state.mistakes.push('intro-happy-i');
+  assert.equal(progress.save({ answered: 'intro-happy-i' }), false);
+  assert.equal(errors, 2);
+  blocked = false;
+  stored = JSON.stringify({ version: 3, completed: ['intro-swim-i'] });
+  assert.equal(progress.save(), true);
+  assert.deepEqual(JSON.parse(stored).completed, ['intro-flower', 'intro-swim-i']);
+  assert.deepEqual(JSON.parse(stored).mistakes, ['intro-student', 'intro-happy-i']);
+});
 
 test('a fresh session opens picture practice and old empty filters recover the open lesson', () => {
   const fresh = start(null);

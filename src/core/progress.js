@@ -63,23 +63,136 @@ const ConstructionProgress = (() => {
     return { state, completed: new Set(completed) };
   }
 
+  function courseSettings({ current, level, shuffleSeed, extraLevel2, unfinishedOnly, mode, courseView, sceneTheme }) {
+    return { current, level, shuffleSeed, extraLevel2, unfinishedOnly, mode, courseView, sceneTheme };
+  }
+
   function serializeProgress({ state, completed }) {
-    const { group, search, ...preferences } = state;
-    return { ...preferences, completed: [...completed], version: 3 };
+    return { ...courseSettings(state), mistakes: [...state.mistakes], seenGuides: [...state.seenGuides],
+      completed: [...completed], version: 3 };
   }
 
   function openProgress(data, onStorageError, getStorage = () => localStorage) {
-    let raw = null;
-    try { raw = JSON.parse(getStorage().getItem(KEY)); }
-    catch (error) { if (error.name !== 'SyntaxError') onStorageError(); }
-    const progress = restoreSession(data, raw);
-    function save() {
-      try { getStorage().setItem(KEY, JSON.stringify(serializeProgress(progress))); }
+    function read() {
+      try { return getStorage().getItem(KEY); }
       catch { onStorageError(); }
     }
-    return { ...progress, save };
+    function parse(text) {
+      try { return JSON.parse(text); }
+      catch { return null; }
+    }
+    const drillExamples = data.examples.filter(q => q.group === 'tense-pictures');
+    function drillSettings(saved) {
+      const settings = courseSettings(restore(data, { courseView: 'all', ...saved, version: 3,
+        level: drillExamples[0].level, extraLevel2: true }));
+      const themed = drillExamples.filter(q => q.theme === settings.sceneTheme);
+      if (!themed.length) settings.sceneTheme = 'all';
+      const available = themed.length ? themed : drillExamples;
+      if (!available.some(q => q.id === settings.current)) settings.current = available[0].id;
+      return settings;
+    }
+
+    let lastRead = read();
+    const initial = parse(lastRead);
+    const { state, completed } = restoreSession(data, initial);
+    let inDrill = false;
+    let normal = courseSettings(state);
+    let drill = initial?.version === 3 && initial.drill ? drillSettings(initial.drill) : null;
+    // Only freshly graded answers may change another tab's latest result.
+    // Keep them pending until storage succeeds, including during a temporary failure.
+    const pending = new Set();
+    function mergeHistory(saved) {
+      for (const id of saved.completed) completed.add(id);
+      state.seenGuides = [...new Set([...state.seenGuides, ...saved.seenGuides])];
+    }
+    function sync({ reconcile = false } = {}) {
+      const text = read();
+      if (text === undefined) return false;
+      if (text === lastRead) return true;
+      lastRead = text;
+      const raw = parse(text);
+      if (!raw) return true;
+      const saved = restore(data, raw);
+      mergeHistory(saved);
+      const mistakes = new Set(saved.mistakes);
+      for (const id of pending) {
+        if (state.mistakes.includes(id)) mistakes.add(id);
+        else mistakes.delete(id);
+      }
+      state.mistakes = [...mistakes];
+      // Keep the open page stable but don't overwrite a different course's resume point.
+      if (inDrill) normal = courseSettings(saved);
+      else if (raw.version === 3 && raw.drill) drill = drillSettings(raw.drill);
+      // Two tabs can both read before either writes. Restore missing check marks
+      // on the storage event without replacing the last writer's resume point.
+      if (reconcile && !pending.size && raw.version === 3 &&
+          (completed.size > saved.completed.length || state.seenGuides.length > saved.seenGuides.length)) {
+        return write({ ...raw, completed: [...completed], seenGuides: state.seenGuides });
+      }
+      return true;
+    }
+    function rememberCourse() {
+      if (inDrill) drill = courseSettings(state);
+      else normal = courseSettings(state);
+    }
+    function showCourse() {
+      if (inDrill && !drill) drill = drillSettings();
+      Object.assign(state, inDrill ? drill : normal, { group: inDrill ? 'tense-pictures' : 'all', search: '' });
+    }
+    function switchCourse(isDrill) {
+      if (isDrill === inDrill) return;
+      sync();
+      rememberCourse();
+      inDrill = isDrill;
+      showCourse();
+    }
+    function record() {
+      rememberCourse();
+      const result = serializeProgress({ state: { ...state, ...normal }, completed });
+      if (drill) result.drill = { ...drill };
+      return result;
+    }
+    function snapshot() {
+      sync();
+      return record();
+    }
+    function write(value = record()) {
+      try {
+        const text = JSON.stringify(value);
+        getStorage().setItem(KEY, text);
+        lastRead = text;
+        pending.clear();
+        return true;
+      } catch {
+        onStorageError();
+        return false;
+      }
+    }
+    function save({ answered } = {}) {
+      if (answered) pending.add(answered);
+      return sync() && write();
+    }
+    function applyBackup(record) {
+      const available = sync();
+      rememberCourse();
+      const saved = restore(data, record);
+      // A backup provides answers only for exercises not yet attempted here.
+      const mistakes = new Set(state.mistakes);
+      for (const id of saved.mistakes) {
+        if (completed.has(id) || mistakes.has(id)) continue;
+        mistakes.add(id);
+        pending.add(id);
+      }
+      state.mistakes = [...mistakes];
+      mergeHistory(saved);
+      normal = courseSettings(saved);
+      if (record.drill) drill = drillSettings(record.drill);
+      showCourse();
+      return available && write();
+    }
+    return { state, completed, save, sync, switchCourse, snapshot, applyBackup };
   }
 
-  return { migrateProgress, restore, restoreSession, serializeProgress, openProgress };
+  return { KEY, migrateProgress, restore, restoreSession, serializeProgress, openProgress };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = ConstructionProgress;

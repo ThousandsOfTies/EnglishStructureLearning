@@ -90,7 +90,7 @@ def question_bases(by_id):
     pair('43', ['home', 3], 'You', ('like', '好き'), 'あなたは青が好きです。', obj=('blue', '青'))
     pair('45', ['daily', 10], 'You', ('see', '見る'), 'あなたは白い猫を見ます。',
          'あなたは公園で白い猫を見ます。', ('a white cat', '白い猫'), place=PARK, modal='あなたは公園で白い猫を見ることができます。')
-    pair('46', ['daily', 1], 'She', ('sings', '歌う'), '彼女は誕生日の歌を歌います。',
+    pair('46', ['single', 'birthday-song', 'birthday-song-school'], 'She', ('sings', '歌う'), '彼女は誕生日の歌を歌います。',
          '彼女は学校で誕生日の歌を歌いました。', ('a birthday song', '誕生日の歌'), place=SCHOOL,
          form=('sang', '歌う'), meaning='past')
     pair('48', ['home', 2], 'You', ('like', '好き'), 'あなたはうさぎが好きです。', obj=('rabbits', 'うさぎ'))
@@ -105,7 +105,7 @@ def question_bases(by_id):
          '彼女は学校であなたにシールをくれます。', ('you', 'あなた'), ('a sticker', 'シール'), place=SCHOOL, frame='recipient-thing')
     pair('09', ['action', 9], 'You', ('call', '電話する'), 'あなたはおばあちゃんに電話します。',
          'あなたは日曜日におばあちゃんに電話します。', ('Grandma', 'おばあちゃん'), time=('on Sundays', '日曜日に'))
-    pair('32', ['action', 14], 'She', ('opens', '開ける'), '彼女はドアを開けます。', obj=('the door', 'ドア'))
+    pair('32', ['single', 'open-door-outward'], 'She', ('opens', '開ける'), '彼女はドアを開けます。', obj=('the door', 'ドア'))
     pair('07', ['action', 13], 'You', PLAY, 'あなたはサッカーをします。',
          'あなたは放課後に公園でサッカーをします。', SOCCER, place=PARK, time=AFTER)
     pair('40', ['daily', 7], 'You', ('fly', '飛ばす'), 'あなたはたこを飛ばします。',

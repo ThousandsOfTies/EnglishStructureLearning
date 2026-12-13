@@ -6,11 +6,10 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
   const { illustratedScene, visualKey } = artwork;
   const { speak, stopSpeech, hasSpeech } = speech;
   const { renderResult, renderSlotFeedback } = result;
-  const listeningSets = new Map();
   const { cancelDrag, suppressCardClick, isDragging } = enableCardDragging({ targetAllowed, moveCard, stopSpeech });
-  const choiceMenu = $('choiceMenu');
-  let activeChoiceTrigger = null;
-  let lastClosedChoice = { id: null, time: 0 };
+  const choiceMenu = createOptionMenu({
+    $, id: 'choiceMenu', triggers: $('slots'), render: renderChoiceOptions, select: selectChoiceValue,
+  });
 
   const seatSlot = `<div class="slot seat" title="${seatTitle}">空席</div>`;
 
@@ -18,20 +17,20 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
     return `<button class="card ${session.selected === i ? 'selected' : ''}" data-card="${i}" aria-pressed="${session.selected === i}">${esc(card.text)}</button>`;
   }
   function renderActivity(q) {
-    if (!listeningSets.has(q.id)) listeningSets.set(q.id, Construction.listeningChoices(q, DATA.examples, visualKey));
-    const options = listeningSets.get(q.id);
+    const options = Construction.listeningChoices(q, DATA.examples, visualKey);
     const pick = session.listeningPick();
     $('choiceActivity').innerHTML =
       `<div class="listen-controls"><button data-hear="normal" ${hasSpeech ? '' : 'disabled'}>🔊 聞く</button>
       <button data-hear="slow" ${hasSpeech ? '' : 'disabled'}>🐢 ゆっくり聞く</button></div>` +
-      (hasSpeech ? '' : '<p>このブラウザーは音声の読み上げに対応していません。</p>') +
+      `<div id="listenStatus" class="speech-status" role="status">${hasSpeech ? esc(speech.status) :
+        'このブラウザーでは音声を再生できません。上のボタンで別の練習をえらんでね。'}</div>` +
       '<div class="listen-grid">' + options.map((item, i) => {
         const content = illustratedScene(item) + (session.answerResult ? `<span lang="en">${esc(item.en)}</span>` : '');
         return `<button class="activity-option" data-option="${esc(item.id)}" aria-pressed="${item.id === pick}"${session.answerResult ? '' : ` aria-label="絵 ${i + 1}"`}>${content}</button>`;
       }).join('') + '</div>';
   }
   function renderExercise(updateResult = true) {
-    closeChoiceMenu();
+    choiceMenu.close();
     cancelDrag();
     const q = getQ();
     const pictureMode = usingLists();
@@ -97,71 +96,27 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
         ${selectable ? '' : 'disabled'}><span class="list-choice-label">${esc(display)}</span></button>`;
     });
   }
-  function closeChoiceMenu() {
-    if (choiceMenu.matches(':popover-open')) choiceMenu.hidePopover();
-    if (activeChoiceTrigger) {
-      activeChoiceTrigger.setAttribute('aria-expanded', 'false');
-      activeChoiceTrigger = null;
-    }
-  }
-  function positionChoiceMenu(trigger) {
-    const margin = 8, gap = 6;
-    const rect = trigger.getBoundingClientRect();
-    const spaceBelow = window.innerHeight - rect.bottom - gap - margin;
-    const spaceAbove = rect.top - gap - margin;
-    const placeBelow = spaceBelow >= spaceAbove;
-    const maxHeight = Math.max(120, placeBelow ? spaceBelow : spaceAbove);
-    choiceMenu.style.setProperty('--choice-max-height', `${Math.floor(maxHeight)}px`);
-    const menuRect = choiceMenu.getBoundingClientRect();
-    const visibleHeight = Math.min(menuRect.height, maxHeight);
-    const top = placeBelow
-      ? rect.bottom + gap
-      : Math.max(margin, rect.top - gap - visibleHeight);
-    const left = Math.max(margin, Math.min(rect.left, window.innerWidth - menuRect.width - margin));
-    choiceMenu.style.setProperty('--choice-left', `${Math.round(left)}px`);
-    choiceMenu.style.setProperty('--choice-top', `${Math.round(top)}px`);
-  }
-  function openChoiceMenu(trigger) {
+  function renderChoiceOptions(trigger, menu) {
     const id = trigger.dataset.choice;
+    if (!usingLists() || !targetAllowed(id)) return;
     const q = getQ();
-    if (!usingLists() || trigger.disabled || !targetAllowed(id)) return;
-    if (activeChoiceTrigger === trigger && choiceMenu.matches(':popover-open')) {
-      closeChoiceMenu();
-      return;
-    }
-    if (lastClosedChoice.id === id && Date.now() - lastClosedChoice.time < 250) {
-      lastClosedChoice = { id: null, time: 0 };
-      return;
-    }
-    if (activeChoiceTrigger) activeChoiceTrigger.setAttribute('aria-expanded', 'false');
     const prompt = trigger.dataset.prompt || trigger.getAttribute('aria-label') || '';
     const selectedValue = picks()[id];
     const choices = Construction.usesTarget(q, id) ? Construction.choicesFor(DATA, q, id) : [];
-    choiceMenu.setAttribute('aria-label', prompt);
-    choiceMenu.innerHTML = `
+    menu.setAttribute('aria-label', prompt);
+    return `
       <button type="button" class="choice-option choice-option-clear" role="option"
         data-choice-value="__unanswered__" aria-selected="${selectedValue === undefined}">${esc(prompt)}</button>
       ${choices.map(text => `<button type="button" class="choice-option" role="option"
         data-choice-value="${esc(text)}" aria-selected="${selectedValue === text}">${esc(Construction.choiceLabel(q, id, text))}</button>`).join('')}`;
-    activeChoiceTrigger = trigger;
-    trigger.setAttribute('aria-expanded', 'true');
-    if (!choiceMenu.matches(':popover-open')) choiceMenu.showPopover();
-    positionChoiceMenu(trigger);
-    const current = choiceMenu.querySelector('[aria-selected="true"]') || choiceMenu.querySelector('.choice-option');
-    current?.focus({ preventScroll: true });
   }
-  function selectChoiceValue(value) {
-    if (!activeChoiceTrigger) return;
-    const trigger = activeChoiceTrigger;
+  function selectChoiceValue(trigger, option) {
     const role = trigger.dataset.choice;
     const q = getQ();
     const hadFeedback = session.answerResult !== null;
+    const value = option.dataset.choiceValue;
     const nextValue = value === '__unanswered__' ? undefined : value;
-    closeChoiceMenu();
-    if (!session.changeChoice(role, nextValue)) {
-      trigger.focus({ preventScroll: true });
-      return;
-    }
+    if (!session.changeChoice(role, nextValue)) return;
     stopSpeech();
     const values = picks();
     const enabled = enabledTargets();
@@ -175,7 +130,6 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
       button.classList.toggle('placeholder', !values[id]);
     }
     if (hadFeedback) renderResult(getQ());
-    trigger.focus({ preventScroll: true });
   }
   function renderCardSlots(active, cards, placements, targets, enabled) {
     $('slots').innerHTML = renderPartGroups(targets, ({ id: target, role, label, index, seat }) => {
@@ -193,54 +147,6 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
     });
   }
 
-  choiceMenu.addEventListener('toggle', event => {
-    if (event.newState === 'closed' && activeChoiceTrigger) {
-      lastClosedChoice = { id: activeChoiceTrigger.dataset.choice, time: Date.now() };
-      activeChoiceTrigger.setAttribute('aria-expanded', 'false');
-      activeChoiceTrigger = null;
-    }
-  });
-  choiceMenu.addEventListener('click', event => {
-    const option = event.target.closest('[data-choice-value]');
-    if (!option) return;
-    selectChoiceValue(option.dataset.choiceValue);
-  });
-  choiceMenu.addEventListener('keydown', event => {
-    const options = [...choiceMenu.querySelectorAll('.choice-option')];
-    if (!options.length) return;
-    const currentIndex = options.indexOf(document.activeElement);
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault();
-      const step = event.key === 'ArrowDown' ? 1 : -1;
-      const next = (currentIndex + step + options.length) % options.length;
-      options[next].focus();
-    } else if (event.key === 'Home' || event.key === 'End') {
-      event.preventDefault();
-      options[event.key === 'Home' ? 0 : options.length - 1].focus();
-    } else if (event.key === 'Escape' || event.key === 'Tab') {
-      const trigger = activeChoiceTrigger;
-      closeChoiceMenu();
-      if (event.key === 'Escape') {
-        event.preventDefault();
-        trigger?.focus({ preventScroll: true });
-      }
-    }
-  });
-  function repositionChoiceMenu() {
-    if (activeChoiceTrigger && choiceMenu.matches(':popover-open')) {
-      positionChoiceMenu(activeChoiceTrigger);
-    }
-  }
-  window.addEventListener('resize', repositionChoiceMenu);
-  $('practicePane').addEventListener('scroll', repositionChoiceMenu, { passive: true });
-  $('slots').addEventListener('keydown', event => {
-    const trigger = event.target.closest('button[data-choice]');
-    if (!trigger || trigger.disabled) return;
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault();
-      openChoiceMenu(trigger);
-    }
-  });
   function moveCard(index, target, focusSelector = `[data-card="${index}"]`) {
     if (!session.moveCard(index, target)) return;
     stopSpeech();
@@ -263,10 +169,6 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
   });
   function clickCard(event) {
     const button = event.target.closest('button'); if (!button || button.disabled) return;
-    if (button.hasAttribute('data-choice')) {
-      openChoiceMenu(button);
-      return;
-    }
     if (button.hasAttribute('data-card') && suppressCardClick(event)) {
       event.preventDefault(); return;
     }

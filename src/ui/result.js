@@ -3,47 +3,48 @@
 function createResultView({ $, esc, session, labelParts, speech }) {
   const { getQ, listening } = session;
   const { speak, hasSpeech, clearSpeechRange } = speech;
-  const speedLabels = { normal: '普通に読む', slow: 'ゆっくり読む' };
-  const speedMenu = $('speechSpeedMenu');
-  let lastClosedSpeedAt = 0;
+  const { comparisonRows, comparisonParts } = ConstructionComparison;
+  const compareDialog = $('compareDialog');
+  let comparisons = [];
 
-  function closeSpeedMenu() {
-    if (speedMenu.matches(':popover-open')) speedMenu.hidePopover();
-    $('speechSpeedToggle')?.setAttribute('aria-expanded', 'false');
+  function openComparison() {
+    if (!session.answerResult || !comparisons.length) return;
+    speech.stopSpeech();
+    $('compareStatus').textContent = hasSpeech ? '' : 'このブラウザーでは音声を再生できません。';
+    $('compareRows').innerHTML = comparisons.map((row, index) => {
+      const english = comparisonParts(comparisons, row).map(({ text, changed }) =>
+        changed ? `<mark>${esc(text)}</mark>` : esc(text)).join('');
+      const current = row.id === getQ().id;
+      return `<button type="button" data-compare="${index}" aria-current="${current}" ${hasSpeech ? '' : 'disabled'}>
+        <span class="muted">${current ? 'この問題　' : ''}${esc(row.ja)}</span>
+        <span lang="en">${english}</span></button>`;
+    }).join('');
+    compareDialog.showModal();
+    $('compareRows').querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
   }
-  function positionSpeedMenu(trigger) {
-    const margin = 8, gap = 6;
-    const rect = trigger.getBoundingClientRect();
-    const spaceBelow = window.innerHeight - rect.bottom - gap - margin;
-    const spaceAbove = rect.top - gap - margin;
-    const placeBelow = spaceBelow >= spaceAbove;
-    const maxHeight = Math.max(120, placeBelow ? spaceBelow : spaceAbove);
-    speedMenu.style.setProperty('--choice-max-height', `${Math.floor(maxHeight)}px`);
-    const menuRect = speedMenu.getBoundingClientRect();
-    const visibleHeight = Math.min(menuRect.height, maxHeight);
-    const top = placeBelow ? rect.bottom + gap : Math.max(margin, rect.top - gap - visibleHeight);
-    const left = Math.max(margin, Math.min(rect.right - menuRect.width, window.innerWidth - menuRect.width - margin));
-    speedMenu.style.setProperty('--choice-left', `${Math.round(left)}px`);
-    speedMenu.style.setProperty('--choice-top', `${Math.round(top)}px`);
-  }
-  function openSpeedMenu(trigger) {
-    if (!hasSpeech || trigger.disabled) return;
-    if (speedMenu.matches(':popover-open')) {
-      closeSpeedMenu();
-      return;
-    }
-    if (Date.now() - lastClosedSpeedAt < 250) {
-      lastClosedSpeedAt = 0;
-      return;
-    }
-    speedMenu.innerHTML = Object.entries(speedLabels).map(([speed, label]) => `
+  $('compareRows').addEventListener('click', event => {
+    const button = event.target.closest('button[data-compare]');
+    if (button) speak(comparisons[button.dataset.compare].en, undefined, []);
+  });
+  compareDialog.addEventListener('close', () => {
+    speech.stopSpeech();
+    $('compareRows').replaceChildren();
+  });
+  const speedLabels = { normal: '普通に読む', slow: 'ゆっくり読む' };
+  const speedMenu = createOptionMenu({
+    $, id: 'speechSpeedMenu', triggers: $('result'), align: 'right',
+    render: () => Object.entries(speedLabels).map(([speed, label]) => `
       <button type="button" class="choice-option" role="option" data-speed-option="${speed}"
-        aria-selected="${speech.speed === speed}">${label}</button>`).join('');
-    trigger.setAttribute('aria-expanded', 'true');
-    speedMenu.showPopover();
-    positionSpeedMenu(trigger);
-    speedMenu.querySelector('[aria-selected="true"]')?.focus({ preventScroll: true });
-  }
+        aria-selected="${speech.speed === speed}">${label}</button>`).join(''),
+    select(trigger, option) {
+      const speed = option.dataset.speedOption;
+      speech.setSpeed(speed);
+      const main = $('speakSentence');
+      if (main) main.textContent = speedLabels[speed] || speedLabels.normal;
+      return main;
+    },
+  });
+
   function renderSlotFeedback() {
     const wrong = session.wrongTargets();
     for (const slot of $('slots').querySelectorAll('.slot')) {
@@ -55,7 +56,8 @@ function createResultView({ $, esc, session, labelParts, speech }) {
   }
   function renderResult(q) {
     const { answerResult } = session;
-    closeSpeedMenu();
+    if (compareDialog.open) compareDialog.close();
+    speedMenu.close();
     clearSpeechRange();
     if (!listening()) renderSlotFeedback();
     $('feedback').innerHTML = answerResult === false ?  `<div class="feedback">${listening() ? 'もう一度えらんでみよう。' : 'もう少し。点線の欄を見直してみよう。'}</div>` : '';
@@ -65,6 +67,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       return;
     }
     const parts = labelParts(Construction.cardsFor(q).map((card, index) => ({ ...card, index })), q);
+    comparisons = comparisonRows(session.data.examples, q);
     const speedLabel = speedLabels[speech.speed] || speedLabels.normal;
     $('result').innerHTML = `
       <div class="result">
@@ -83,6 +86,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
               <button type="button" id="speakSentence" class="speech-main" ${hasSpeech ? '' : 'disabled'}>${esc(speedLabel)}</button>
               <button type="button" id="speechSpeedToggle" class="speech-speed-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="speechSpeedMenu" aria-label="読み上げの速さをえらぶ" ${hasSpeech ? '' : 'disabled'}></button>
             </div>
+            ${comparisons.length ? '<button type="button" id="openCompare" aria-haspopup="dialog" aria-controls="compareDialog">くらべる</button>' : ''}
             <span class="speech-status" id="speechStatus" role="status">${hasSpeech ? esc(speech.status) : '音声非対応'}</span>
           </div>
         </div>
@@ -90,43 +94,6 @@ function createResultView({ $, esc, session, labelParts, speech }) {
         ${q.note ? `<p class="result-explanation">${esc(q.note)}</p>` : ''}
       </div>`;
   }
-
-  speedMenu.addEventListener('toggle', event => {
-    if (event.newState === 'closed') {
-      lastClosedSpeedAt = Date.now();
-      $('speechSpeedToggle')?.setAttribute('aria-expanded', 'false');
-    }
-  });
-  speedMenu.addEventListener('click', event => {
-    const option = event.target.closest('[data-speed-option]');
-    if (!option) return;
-    const speed = option.dataset.speedOption;
-    closeSpeedMenu();
-    speech.setSpeed(speed);
-    const main = $('speakSentence');
-    if (main) main.textContent = speedLabels[speed] || speedLabels.normal;
-    main?.focus({ preventScroll: true });
-  });
-  speedMenu.addEventListener('keydown', event => {
-    const options = [...speedMenu.querySelectorAll('.choice-option')];
-    if (!options.length) return;
-    const currentIndex = options.indexOf(document.activeElement);
-    if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
-      event.preventDefault();
-      const step = event.key === 'ArrowDown' ? 1 : -1;
-      options[(currentIndex + step + options.length) % options.length].focus();
-    } else if (event.key === 'Escape') {
-      event.preventDefault();
-      closeSpeedMenu();
-      $('speechSpeedToggle')?.focus({ preventScroll: true });
-    }
-  });
-  function repositionSpeedMenu() {
-    const trigger = $('speechSpeedToggle');
-    if (trigger && speedMenu.matches(':popover-open')) positionSpeedMenu(trigger);
-  }
-  window.addEventListener('resize', repositionSpeedMenu);
-  $('practicePane').addEventListener('scroll', repositionSpeedMenu, { passive: true });
 
   $('result').addEventListener('click', event => {
     const button = event.target.closest('button'); if (!button || button.disabled) return;
@@ -136,7 +103,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       return;
     }
     if (button.id === 'speakSentence') { speech.speakAtSpeed(speech.speed); return; }
-    if (button.id === 'speechSpeedToggle') { openSpeedMenu(button); }
+    if (button.id === 'openCompare') openComparison();
   });
   return { renderResult, renderSlotFeedback };
 }

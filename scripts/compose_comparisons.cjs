@@ -18,8 +18,11 @@ async function image(file) {
 }
 
 const paper = '#fffbf4', ink = '#284867', red = '#a43e28', gold = '#e7a335';
-// Only reissue the exercises that use the corrected tile of a revised sheet.
-const revisions = { home: { suffix: '-v2', tiles: [1] } };
+// Only reissue the exercises that use a corrected tile or standalone picture.
+const revisions = {
+  home: { suffix: '-v2', tiles: [1] },
+  single: { suffix: '-v3', tiles: ['open-door-outward'] },
+};
 const sheet = name => material + 'comparisons/' + name + (revisions[name]?.suffix ?? '') + '.png';
 const cast = {
   boy: 'set-01/04-boy-speaking.png', girl: 'set-01/02-girl-presenting-right.png',
@@ -105,6 +108,10 @@ async function paint(q) {
     case 'action': await tile('actions', n); break;
     case 'contact': await tile('contacts', n); break;
     case 'daily': case 'home': await tile(kind, n); break;
+    case 'single':
+      // A standalone square can have a different setting in the past-tense scene.
+      c.drawImage(await image(sheet(past && value ? value : n)), 0, 0, 380, 380);
+      break;
     case 'panel': await panel(n); break;
     case 'person':
       await tile('people', n);
