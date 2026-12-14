@@ -44,7 +44,6 @@ PICTURE_PERSON_REFERENCES = {
 ROUTINE_TIMES = {
     ('毎日', 'every day'): 'come-1 run-2 bring-1 speak-1 speak-2 speak-3',
     ('運動会の日に', 'on sports day'): 'pull-1',
-    ('工作が終わったら', 'when I finish a project'): 'close-2',
     ('授業の終わりに', 'at the end of class'): 'close-1',
     ('誕生日に', 'on birthdays'): 'sing-2 give-3',
     ('毎朝', 'every morning'): 'eat-1 drink-1 drink-2 wash-1 open-3 walk-1 run-1 walk-2 listen-3 pour-2 mix-1 change-1',
@@ -54,7 +53,7 @@ ROUTINE_TIMES = {
     ),
     ('放課後に', 'after school'): (
         'start-2 practice-1 practice-2 practice-3 play-1 dance-1 read-3 '
-        'help-2 share-2 share-3 teach-1 teach-2 teach-3 wait-2 wait-3 '
+        'help-2 help-3 share-2 share-3 teach-1 teach-2 teach-3 wait-2 wait-3 '
         'listen-1 draw-2 sing-3 swim-1 study-1 study-2 talk-1 jump-2 fly-3 play-2 show-1 clean-3 meet-2 come-2 dance-3 climb-3'
     ),
     ('お昼ごはんのときに', 'at lunchtime'): 'eat-2 eat-3 drink-3 share-1 talk-2 open-1 taste-2 pour-3 sit-1 choose-2',
@@ -62,8 +61,8 @@ ROUTINE_TIMES = {
     ('授業中に', 'in class'): 'write-1 write-2 draw-1 color-2 spell-1 spell-2 answer-1 answer-2 learn-1 learn-2 write-3 draw-3 spell-3 study-3 count-2 ask-1 answer-3 color-1 cut-2 color-3 count-3',
     ('夏に', 'in summer'): 'swim-2 swim-3 run-3 sit-3 rest-1 fly-2',
     ('雨の日に', 'on rainy days'): 'jump-1 listen-2 hold-2',
-    ('夜に', 'at night'): 'count-1 look-1 carry-3',
-    ('夕食の前に', 'before dinner'): 'cook-2 taste-1 taste-3 peel-3 mix-2 help-1',
+    ('夜に', 'at night'): 'count-1 look-1 carry-3 close-3',
+    ('夕食の前に', 'before dinner'): 'close-2 cook-2 taste-1 taste-3 peel-3 mix-2 help-1',
     ('朝食のときに', 'at breakfast'): 'cut-1 cut-3 peel-1 peel-2 pour-1 wash-2',
     ('登校前に', 'before school'): 'wait-1 check-1 check-3 change-2 change-3 make-2 use-3',
     ('週に一度', 'once a week'): (
@@ -90,7 +89,7 @@ def viewpoint(subject):
         'He': '主役の女の子が話し手。heで指す男の子を吹き出しの中に描く。',
         'She': '主役の女の子が話し手。sheで指す別の女の子を吹き出しの中に描く。',
         'It': '話し手が指す小さなロボットを、吹き出しの中にも同じ目印で描く。人間にはitを使わない。',
-        'We': '吹き出しの中のグループに、外の話し手と同じ人物を含める。',
+        'We': '吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。',
         'They': '吹き出しの中には、外の話し手とは別のグループを描く。',
     }
     result = {'speaker': '吹き出しの外にいる話し手', 'subjectReference': subject,
@@ -172,16 +171,12 @@ def refine(rows, groups):
             q['meaning'] = 'state' if stative else 'routine'
             if not stative:
                 time = q['slots']['time']
+                if q['id'] in {'build-help-3', 'build-close-3'}:
+                    q['slots']['place'] = pair()
                 if verb == 'sleep':
                     q['slots']['time'] = pair()
                 elif verb == 'wake':
                     # The source gives each morning scene a specific wake-up time.
-                    q['slots']['place'] = pair()
-                elif q['id'] == 'build-help-3':
-                    q['slots']['place'] = pair()
-                    q['slots']['time'] = pair('彼女の両手がふさがっているときに', 'when her hands are full')
-                elif q['id'] == 'build-close-3':
-                    q['slots']['time'] = pair('願いごとをするときに', 'when you make a wish')
                     q['slots']['place'] = pair()
                 elif q['id'] == 'build-lift-2':
                     q['frame'] = 'object-companion'
@@ -263,9 +258,7 @@ def refine(rows, groups):
                     changed['slots']['predicate']['ja'] = jp[:-2] + 'ました'
                 if verb == 'wake':
                     changed['slots']['time'] = q['slots']['time'].copy()
-                elif q['id'] == 'build-close-3':
-                    changed['slots']['time'] = pair('願いごとをしたときに', 'when you made a wish')
-                elif q['id'] == 'build-sleep-3':
+                elif q['id'] in {'build-close-3', 'build-sleep-3'}:
                     changed['slots']['time'] = pair('昨夜', 'last night')
                 else:
                     changed['slots']['time'] = pair('昨日', 'yesterday')
@@ -323,24 +316,15 @@ def pronoun_examples():
             ('自分たちのかばんを' if plural else '自分のかばんを', owner + (' bags' if plural else ' bag')),
             f'かばんの持ち主は{reference}。人物・かばんに同じ色の名札を付け、単なる持ち運びと所有を区別する。', owner)
 
-    independent = [('私のものです', 'mine', '話し手'), ('あなたのものです', 'yours', '聞き手一人'),
-                   ('彼のものです', 'his', '第三者の男の子'), ('彼女のものです', 'hers', '第三者の女の子'),
-                   ('私たちのものです', 'ours', '話し手を含むグループ'),
-                   ('彼らのものです', 'theirs', '話し手とは別のグループ'),
-                   ('あなたたちのものです', 'yours', '聞き手二人')]
-    for i, (ja, en, owner) in enumerate(independent, 1):
-        add('independent', i, ('このかばんは', 'This bag'), (ja, 'is ' + en),
-            cue=f'話し手がかばんを指す。持ち主は{owner}。名札と指さしで所有を示す。', form=en, meaning='state')
-
     reflexives = ['myself', 'yourself', 'himself', 'herself', 'itself', 'ourselves', 'themselves', 'yourselves']
     for i, (subject, reflexive, reference) in enumerate(zip(subjects, reflexives, refs), 1):
         add('reflexive', i, subject, ('絵にかいています', present_be(subject[1]) + ' drawing'),
             ('自分たちを' if i in {6, 7, 8} else '自分を', reflexive),
             f'絵をかくのは{reference}。描かれている相手も同じ本人（または同じグループ）。鏡と描きかけの絵で対応を示す。', reflexive)
         rows[-1]['extension'] = True
-    assert len(rows) == 39
+    assert len(rows) == 32
     groups = [{'key': 'pronouns-' + key, 'label': label, 'ja': label} for key, label in [
         ('subject', '代名詞：だれが'), ('object', '代名詞：だれを・だれに'),
-        ('possessive', '代名詞：だれの＋名詞'), ('independent', '代名詞：だれのもの'),
+        ('possessive', '代名詞：だれの＋名詞'),
         ('reflexive', '代名詞の発展：自分自身')]]
     return rows, groups

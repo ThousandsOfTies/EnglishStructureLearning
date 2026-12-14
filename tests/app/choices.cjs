@@ -53,8 +53,8 @@ test('picture menus compare like units, colors and owners', () => {
     ['pair-distance-library', 'predicate', /^ここから\d+キロ$/],
     ['pair-length-watch', 'predicate', /^長さ\d+センチ$/],
     ['pair-owner-book', 'predicate', /の本$/],
-    ['ask-choice-book', '3', /のもの$/],
-    ['pair-choice-book', 'S', /^(赤い|青い|黄色い|緑の)本$/],
+    ['intro-your-bag', 'predicate', /のかばん$/],
+    ['pair-color-umbrella', 'predicate', /^(赤|青|黄色|緑)$/],
   ]) {
     const options = app.choicesFor(data, get(id), role);
     assert.equal(options.length, 4);
@@ -79,6 +79,7 @@ test('picture time menus follow the day or calendar from top to bottom', () => {
   for (const [id, expected] of [
     ['level3-review-whether-wash-3', meals],
     ['build-wash-2', meals],
+    ['build-close-2', meals],
     ['build-close-1', ['登校前に', '授業中に', '授業の終わりに', '放課後に']],
     ['build-go-1', ['月曜日に', '金曜日に', '土曜日に', '日曜日に']],
     ['build-run-3', ['春に', '夏に', '秋に', '冬に']],

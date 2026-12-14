@@ -105,7 +105,9 @@ def prompt_for(q):
         'he': 'Inside the balloon, the subject is a distinct third-party boy. ',
         'she': 'Inside the balloon, the subject is a distinct third-party girl with a dark ponytail and lavender clothes. ',
         'it': 'The subject is a small friendly green toy robot, clearly non-human. ',
-        'we': 'The event group includes the star-clip girl and the lavender ponytail girl, so the speaker is part of the group. ',
+        'we': ('Inside the balloon, show the star-clip girl with the co-actor specified in the brief. '
+               'Leave space on the outer side of the speaker, away from the tail. '
+               'The app places the matching silent companion there separately. '),
         'they': 'The subject group includes the lavender ponytail girl and a green-shirt boy, distinct from the speaker. ',
     }.get(subject.casefold(), 'Use the exact subject and participants in the brief. ' + scene.get('viewpoint', ''))
     meaning = q.get('meaning', '')

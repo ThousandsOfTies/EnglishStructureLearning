@@ -4,8 +4,11 @@ const ConstructionGrading = (() => {
   const advancedOptionalRoles = ['P1', 'P2', '場所', '時'];
   const allOptionalRoles = ['疑問主部２', ...advancedOptionalRoles];
   const predicateSupportRoles = ['support', '助動詞', '助動詞＋否定', '否定', 'be', '疑問の支え'];
-  const predicateRoles = new Set([...predicateSupportRoles, 'predicate', '述語', '述語の残り']);
+  const mainPredicateRoles = new Set(['predicate', '述語', '述語の残り', 'いるもの']);
   function isSupportRole(role) { return role === '頻度' || predicateSupportRoles.includes(role); }
+  function isQuestionRole(role) {
+    return role === 'question-marker' || role === '疑問主部２' || role.startsWith('疑問主部＝');
+  }
   // A question moves the first support in front of the subject. Its seat stays right
   // after the subject, and いつも or a second support stay with that seat.
   function seatAfter(roles) {
@@ -51,27 +54,27 @@ const ConstructionGrading = (() => {
   function usesTarget(q, id) {
     return q.practiceFormat === 'slots' ? Boolean(q.slots[id].ja) : !allOptionalRoles.includes(id);
   }
+  // Unified unlock order across all levels:
+  // question head(s) -> subject -> predicate -> support(s) -> remaining complements.
   function enabledTargets(q, filled) {
     const targets = targetsFor(q).filter(id => usesTarget(q, id));
-    if (q.practiceFormat === 'ordered') {
-      const firstEmpty = targets.findIndex(id => !filled.includes(id));
-      return firstEmpty < 0 ? targets : targets.slice(0, firstEmpty + 1);
+    const roleOf = id => targetRole(q, id);
+    const questions = targets.filter(id => isQuestionRole(roleOf(id)));
+    const subjects = targets.filter(id => roleOf(id) === 'S' || roleOf(id) === 'there');
+    const predicates = targets.filter(id => mainPredicateRoles.has(roleOf(id)));
+    const supports = targets.filter(id => isSupportRole(roleOf(id)));
+    const steps = [
+      ...questions.map(id => [id]),
+      ...(subjects.length ? [subjects] : []),
+      ...(predicates.length ? [predicates] : []),
+      ...supports.map(id => [id]),
+    ];
+    const unlocked = [];
+    for (const step of steps) {
+      unlocked.push(...step);
+      if (step.some(id => !filled.includes(id))) return unlocked;
     }
-    const opening = targets.filter(id => targetRole(q, id) === 'S');
-    if (opening.some(id => !filled.includes(id))) return opening;
-    if (q.practiceFormat === 'modifiers') {
-      const support = targets.filter(id => isSupportRole(targetRole(q, id)));
-      const firstEmpty = support.findIndex(id => !filled.includes(id));
-      if (support.length > 1 && firstEmpty >= 0) {
-        return [...opening, ...support.slice(0, firstEmpty + 1)];
-      }
-    }
-    const predicates = targets.filter(id => {
-      const role = targetRole(q, id);
-      return predicateRoles.has(role) || (q.practiceFormat === 'modifiers' && role === '頻度');
-    });
-    const missingPredicate = predicates.some(id => !filled.includes(id));
-    return missingPredicate ? [...opening, ...predicates] : targets;
+    return targets;
   }
   function place(q, placements, index, target) {
     const cards = cardsFor(q);

@@ -52,7 +52,6 @@ const foundationPanels = {
   'intro-take-bus': complementCell(2, 1),
   'intro-school-by-bus': ['assets/character-materials/original-scenes/bus-approaching-school.webp', [0, 0, 768, 768]],
   'intro-open-with-key': complementCell(1, 2),
-  'intro-many-stickers': complementCell(2, 2),
   'intro-many-books': [manifest['level3-74'].source, [1024, 3123, 397, 397]],
   'intro-see-birds': [manifest['level3-76'].source, [2048, 3105, 449, 449]],
   'intro-stop-walking': [manifest['level2-26'].originalFile, [660, 36, 640, 640]],
@@ -480,7 +479,11 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
   if (addressed) await portrait('listener', listener, 456, 158, past || ongoing ? 'right' : 'left');
   if (q.id === 'intro-hold-ball-plural') await portrait('second-listener', listener + 121, 457, 156, 'right');
   const image = { questionMarkInArt: !!token && !['whether', 'when'].includes(token) };
-  if (token === 'whether') image.questionMark = [Math.round((speaker - (ongoing ? 66 : 0)) / W * 100), ongoing ? 69 : 64];
+  if (token === 'whether') {
+    const we = q.blocks.some(([role, word]) => role === 'S' && word.toLowerCase() === 'we');
+    const markX = ongoing ? speaker + (we ? 66 : -66) : speaker;
+    image.questionMark = [Math.round(markX / W * 100), ongoing ? 69 : 64];
+  }
   return { url: canvas.toDataURL('image/webp', .88), image };
 }
 

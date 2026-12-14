@@ -11,9 +11,11 @@ function attachIllustrations(examples, { images, details }) {
       const revision = illustration.revision ? `?v=${encodeURIComponent(illustration.revision)}` : '';
       q.image = illustration.file + revision;
       q.imageAlt = illustration.alt;
+      q.clockHour = illustration.clockHour;
       q.imageQuestionMark = illustration.questionMark;
       q.imageSpeakerPose = illustration.speakerPose;
       q.imageSpeakerPlacement = illustration.speakerPlacement;
+      q.imageSpeakerCompanion = illustration.speakerCompanion;
       q.pictureDetail = details[illustration.detail];
       q.handwriting = illustration.handwriting;
       q.wordCardOrigin = illustration.wordCardOrigin;
@@ -29,6 +31,26 @@ function attachIllustrations(examples, { images, details }) {
 
 function createSceneArtwork(esc = escapeHtml) {
   const visualKeys = new Map();
+  function routineCalendar(symbol, label) {
+    return `<span class="day-calendar routine-calendar" role="img" aria-label="${label}"><b class="routine-cue" aria-hidden="true">${symbol}</b></span>`;
+  }
+  const hours = new Map([['at six', 6], ['at seven', 7], ['at eight', 8]]);
+  const hourMarks = Array.from({ length: 12 }, (_, i) =>
+    `<path d="M32 5v3" transform="rotate(${i * 30} 32 32)"/>`).join('');
+  function hourClock(hour) {
+    const unknown = hour === '?';
+    const center = unknown
+      ? '<text x="32" y="47" fill="#163745" stroke="none" text-anchor="middle" font-family="Arial,sans-serif" font-size="42" font-weight="bold">?</text>'
+      : `<path class="minute-hand" d="M32 32V11" stroke-width="3"/>
+         <path class="hour-hand" d="M32 32V17" stroke-width="4.2" transform="rotate(${hour * 30} 32 32)"/>
+         <circle cx="32" cy="32" r="2.3" fill="#163745"/>`;
+    const clock = `<svg class="event-clock hour-clock" viewBox="0 0 64 64" aria-hidden="true" stroke="#163745" stroke-linecap="round">
+      <circle cx="32" cy="32" r="30" fill="white" stroke-width="2"/>
+      <g stroke-width="2">${hourMarks}</g>
+      ${center}
+    </svg>`;
+    return routineCalendar(clock, unknown ? '文字盤に「？」がある時計' : `${hour}時の時計`);
+  }
   function eventClock(event, handAngle) {
     const school = event === 'school';
     let band = 'M32 32v30a30 30 0 0 1-25.98-15Z';
@@ -45,17 +67,6 @@ function createSceneArtwork(esc = escapeHtml) {
           <path d="M21 21h4v4h-4zM39 21h4v4h-4z" fill="#b5e6f4"/>
           <circle cx="32" cy="15" r="3.1" fill="white"/><path d="M32 13v2h1.6" fill="none"/>
         </g>`;
-    } else if (event === 'craft') {
-      band = 'M2 32a30 30 0 0 1 60 0Z';
-      color = '#f6d7ae';
-      picture = `<g stroke-linecap="round" stroke-linejoin="round">
-        <path d="m20 25 24-15-10 11-12 6M20 13l24 14-14-4-10-8" fill="#cedee2" stroke="#354958" stroke-width="1.6"/>
-        <g fill="#fff6e6" stroke="#a63d32" stroke-width="3">
-          <ellipse cx="17" cy="12" rx="4.5" ry="3.5" transform="rotate(24 17 12)"/>
-          <ellipse cx="17" cy="27" rx="4.5" ry="3.5" transform="rotate(-24 17 27)"/>
-        </g>
-        <circle cx="29" cy="19" r="1.7" fill="#354958"/>
-      </g>`;
     } else if (event === 'night') {
       band = 'M32 32 6.02 47a30 30 0 0 1 25.98-45Z';
       color = '#293e68';
@@ -96,12 +107,10 @@ function createSceneArtwork(esc = escapeHtml) {
       <circle cx="32" cy="32" r="30" fill="none" stroke="#163745" stroke-width="1.6"/>
     </svg>`;
   }
-  function calendarFor(time) {
-    const hours = { 'at six': 6, 'at seven': 7, 'at eight': 8 };
-    if (Object.hasOwn(hours, time)) {
-      const hour = hours[time];
-      return `<span class="scene-clock" role="img" aria-label="${hour}時の時計">${hour}:00</span>`;
-    }
+  function calendarFor(q) {
+    const time = sceneTime(q);
+    const hour = q.clockHour ?? hours.get(time);
+    if (hour !== undefined) return hourClock(hour);
     const sundaySun = `<svg class="sunday-sun" viewBox="0 0 48 48" aria-hidden="true">
       <path d="M24 3v5m0 32v5M3 24h5m32 0h5M9 9l4 4m22 22 4 4M9 39l4-4m22-22 4-4" fill="none" stroke="#f4a518" stroke-width="3.5" stroke-linecap="round"/>
       <circle cx="24" cy="24" r="11" fill="#ffda43" stroke="#eda018" stroke-width="2"/>
@@ -121,8 +130,6 @@ function createSceneArtwork(esc = escapeHtml) {
       </svg></b></span>`;
     }
     const routineCues = {
-      'when you made a wish': ['🌠', '夜空を流れる星'],
-      'when you make a wish': ['🌠', '夜空を流れる星'],
       'on sports day': ['🏳️🏃', '旗の下で走る運動会の選手'],
       'on my birthday': ['🎂', 'ろうそくの立った誕生日ケーキ'],
       'on birthdays': ['🎂', 'ろうそくの立った誕生日ケーキ'],
@@ -151,14 +158,10 @@ function createSceneArtwork(esc = escapeHtml) {
       'on weekends': [`<span class="weekend-symbols">🪐${sundaySun}</span>`, '土曜と日曜を表す土星と明るい黄色の太陽'],
       'after school': [eventClock('school', -65), '時計の針が学校の時間帯を過ぎている'],
       'after dinner': [eventClock('dinner', 77), '時計の針が夕食の時間帯を過ぎている'],
-      'when I finish a project': [eventClock('craft', -65), '時計の針が工作ばさみのある時間帯を過ぎている'],
       'at the end of class': [eventClock('school', -90), '時計の針が校舎を描いた緑色の時間帯の終わりを指している'],
       'in class': [eventClock('school', 110), '時計の針が校舎を描いた緑色の時間帯の中を指している'],
     };
-    if (Object.hasOwn(routineCues, time)) {
-      const [symbol, label] = routineCues[time];
-      return `<span class="day-calendar routine-calendar" role="img" aria-label="${label}"><b class="routine-cue" aria-hidden="true">${symbol}</b></span>`;
-    }
+    if (Object.hasOwn(routineCues, time)) return routineCalendar(...routineCues[time]);
     if (time === 'once a week') {
       return `<span class="day-calendar" role="img" aria-label="各週の同じ曜日に一つずつ印が付いたカレンダー"><span class="weekly-dots" aria-hidden="true">${'<i></i>'.repeat(21)}</span></span>`;
     }
@@ -209,9 +212,13 @@ function createSceneArtwork(esc = escapeHtml) {
     });
     return `<svg class="scene-perfect-trail" viewBox="0 0 100 100" preserveAspectRatio="none" role="img" aria-label="過去の出来事から今の話し手に届く4本の線">${marks.join('')}</svg>`;
   }
+  function speakerCompanion(person, placement = 'left') {
+    const portrait = person === 'boy' ? 'original-scenes/boyposes.png' : 'set-01/08-purple-girl-listening.png';
+    return `<span class="scene-companion" data-person="${esc(person)}" data-placement="${esc(placement)}" aria-hidden="true"><img src="assets/character-materials/${portrait}" alt=""></span>`;
+  }
   function sceneArtwork(img, q) {
     const wordOrigin = q.wordCardOrigin ?? q.wordBookOrigin;
-    if (!q.imageQuestionMark && !q.imageSpeakerPose && !q.pictureDetail && !q.pictureFrequency && !q.handwriting && !wordOrigin && !q.letterCards && !q.subjectPointer && !q.perfectTrail) return img;
+    if (!q.imageQuestionMark && !q.imageSpeakerPose && !q.imageSpeakerCompanion && !q.pictureDetail && !q.pictureFrequency && !q.handwriting && !wordOrigin && !q.letterCards && !q.subjectPointer && !q.perfectTrail) return img;
     const [x, y] = q.imageQuestionMark ?? [];
     return `<div class="marked-illustration">
       ${img}
@@ -228,6 +235,7 @@ function createSceneArtwork(esc = escapeHtml) {
       ${q.handwriting ? `<svg class="scene-handwriting" viewBox="0 0 400 300" role="img" aria-label="${esc(q.handwriting.text)}"><g transform="translate(${q.handwriting.position.join(' ')}) rotate(${q.handwriting.angle})">${q.handwriting.paperWidth ? `<rect x="-${q.handwriting.paperWidth}" y="-${q.handwriting.size}" width="${q.handwriting.paperWidth + 1}" height="${q.handwriting.size + 2}" rx="1" fill="#fff9ef"/>` : ''}<text text-anchor="end" font-family="Segoe Print, cursive" font-size="${q.handwriting.size}" font-weight="600" fill="#473a35">${esc(q.handwriting.text)}</text></g></svg>` : ''}
       ${q.imageQuestionMark ? `<span class="scene-question-mark" style="--question-x:${esc(x)}%;--question-y:${esc(y)}%" aria-hidden="true">?</span>` : ''}
       ${q.imageSpeakerPose ? `<span class="scene-speaker" data-pose="${esc(q.imageSpeakerPose)}" data-placement="${esc(q.imageSpeakerPlacement ?? '')}" aria-hidden="true"></span>` : ''}
+      ${q.imageSpeakerCompanion ? speakerCompanion(q.imageSpeakerCompanion, q.imageSpeakerPlacement) : ''}
       ${q.pictureFrequency ? `<span class="picture-frequency" style="--frequency-columns:${q.pictureFrequency.length / 2}" role="img" aria-label="${q.pictureFrequency.length}回中${[...q.pictureFrequency].filter(x => x === '1').length}回">${[...q.pictureFrequency].map(x=>`<i>${x === '1' ? '✓' : ''}</i>`).join('')}</span>` : ''}
       ${pictureDetail(q.pictureDetail, q.detailSide)}
     </div>`;
@@ -236,12 +244,11 @@ function createSceneArtwork(esc = escapeHtml) {
     return q.question?.token === 'when' ? 'when' : q.slots?.time.en ?? q.blocks.find(([role]) => role === '時')?.[1];
   }
   function illustratedScene(q) {
-    const time = sceneTime(q);
     const img = `<img class="scene-illustration" src="${esc(q.image)}" alt="${esc(q.imageAlt)}" width="860" height="644">`;
     return `
       <div class="scene-visual">
         ${sceneArtwork(img, q)}
-        ${calendarFor(time)}
+        ${calendarFor(q)}
       </div>`;
   }
   function preparePicture(q) {
@@ -260,7 +267,7 @@ function createSceneArtwork(esc = escapeHtml) {
   function visualKey(q) {
     if (!visualKeys.has(q.id)) {
       const art = sceneArtwork(q.image.split('?')[0], q);
-      visualKeys.set(q.id, art.replace(/aria-label="[^"]*"/g, '') + calendarFor(sceneTime(q)));
+      visualKeys.set(q.id, art.replace(/aria-label="[^"]*"/g, '') + calendarFor(q));
     }
     return visualKeys.get(q.id);
   }

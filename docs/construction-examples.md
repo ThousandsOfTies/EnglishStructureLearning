@@ -67,7 +67,6 @@
 - She wants many stickers. — 彼女はシールを何枚もほしがっています。
 - I have a bag. — 私はかばんを持っています。
 - You have many books. — あなたは本を何冊も持っています。
-- This bag is mine. — このかばんは私のものです。
 - This is your bag. — これはあなたのかばんです。
 - You read a comic. — あなたはまんがを読みます。
 - He writes his name. — 彼は自分の名前を書きます。
@@ -196,9 +195,9 @@
 - I am busy. — 私はいそがしいです。
 - She checks her bag. — 彼女は自分のかばんを確かめます。
 - You ride a bike. — あなたは自転車に乗ります。
-- You read books. — あなたは本を読みます。
+- You read books. — あなたは本を何冊か読みます。
 - You make a paper hat. — あなたは紙のぼうしを作ります。
-- You read a book. — あなたは本を読みます。
+- You read a book. — あなたは本を1冊読みます。
 - She eats her lunch. — 彼女はお弁当を食べます。
 - They read picture books. — 彼らは絵本を読みます。
 - She sings a song. — 彼女は歌を歌います。
@@ -234,63 +233,45 @@
 - You see two birds. — あなたは2羽の鳥を見ます。
 - You cry. — あなたは泣きます。
 - This is a ball. — これはボールです。
-- The red ball is yours. — 赤いボールはあなたのものです。
 - This is your ball. — これはあなたのボールです。
 - This ball is three hundred yen. — このボールは300円です。
 - The book is on the desk. — 本は机の上にあります。
 - That is a book. — あれは本です。
-- The blue book is yours. — 青い本はあなたのものです。
 - This is your book. — これはあなたの本です。
 - This book is five hundred yen. — この本は500円です。
 - The cup is under the desk. — カップは机の下にあります。
 - The cup is red. — カップは赤です。
-- The red cup is yours. — 赤いカップはあなたのものです。
 - This is your cup. — これはあなたのカップです。
 - This cup is two hundred yen. — このカップは200円です。
 - The umbrella is on the chair. — かさはいすの上にあります。
 - The umbrella is blue. — かさは青です。
-- The blue umbrella is yours. — 青いかさはあなたのものです。
 - This is your umbrella. — これはあなたのかさです。
 - This umbrella is eight hundred yen. — このかさは800円です。
 - The bag is on the desk. — かばんは机の上にあります。
 - The bag is red. — かばんは赤です。
-- The red bag is yours. — 赤いかばんはあなたのものです。
 - This bag is two thousand yen. — このかばんは2000円です。
 - The cap is under the desk. — ぼうしは机の下にあります。
 - The cap is blue. — ぼうしは青です。
-- The blue cap is yours. — 青いぼうしはあなたのものです。
 - This is your cap. — これはあなたのぼうしです。
 - This cap is six hundred yen. — このぼうしは600円です。
 - The pencil is on the chair. — えんぴつはいすの上にあります。
 - The pencil is yellow. — えんぴつは黄色です。
-- The yellow pencil is yours. — 黄色いえんぴつはあなたのものです。
 - This is your pencil. — これはあなたのえんぴつです。
 - The pencil is fifteen centimeters long. — えんぴつの長さは15センチです。
 - The toy car is on the desk. — おもちゃの車は机の上にあります。
 - The toy car is green. — おもちゃの車は緑です。
-- The green toy car is yours. — 緑のおもちゃの車はあなたのものです。
 - This is your toy car. — これはあなたのおもちゃの車です。
 - The toy car is ten centimeters long. — おもちゃの車の長さは10センチです。
 - The watch is under the desk. — 腕時計は机の下にあります。
-- The yellow watch is yours. — 黄色い腕時計はあなたのものです。
 - This is your watch. — これはあなたの腕時計です。
 - The watch is twenty centimeters long. — 腕時計の長さは20センチです。
 - The shoe is on the chair. — くつはいすの上にあります。
-- The green shoe is yours. — 緑のくつはあなたのものです。
 - This is your shoe. — これはあなたのくつです。
 - The shoe is eighteen centimeters long. — くつの長さは18センチです。
 - The ruler is on the desk. — 定規は机の上にあります。
 - The ruler is thirty centimeters long. — 定規の長さは30センチです。
 - The scarf is under the desk. — マフラーは机の下にあります。
 - The scarf is ninety centimeters long. — マフラーの長さは90センチです。
-- She is my grandmother. — 彼女は私のおばあちゃんです。
-- He is my grandfather. — 彼は私のおじいちゃんです。
-- That woman is our teacher. — あの女の人は私たちの先生です。
-- That man is our coach. — あの男の人は私たちのコーチです。
-- This woman is my doctor. — この女の人は私のお医者さんです。
-- This man is the baker. — この男の人はパン屋さんです。
-- The driver is my aunt. — 運転手さんは私のおばさんです。
-- The farmer is my uncle. — 農家の人は私のおじさんです。
 - Your birthday is on June first. — あなたの誕生日は6月1日です。
 - Your birthday party is at two. — あなたの誕生日会は2時です。
 - Sports day is on May fifth. — 運動会は5月5日です。
@@ -318,7 +299,7 @@
 
 基本動詞98種類と「be＋名詞」「be＋形容詞」の場面で、いつもの動き・今の動き・過去・現在完了を比べます。代名詞の練習もあります。
 
-内訳：基本346文＋今の動き280文＋過去298文＋現在完了286文＋代名詞39文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。
+内訳：基本346文＋今の動き280文＋過去298文＋現在完了286文＋代名詞32文。過去の There 文も収録します。場所を補語にする4文は、レベル1の基本形からレベル2の過去、レベル3の否定、レベル4の疑問へ進みます。
 
 同じ場面の「いつも」「今」「過去」を比べ、過去形のすぐ後で「過去から今につながる」現在完了を練習します。再帰代名詞8文は発展扱いです。
 
@@ -338,7 +319,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 
 「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。
 
-追加例文：[レベル3・188文](level2-examples.md) / [レベル4・400文](level3-examples.md)
+追加例文：[レベル3・188文](level2-examples.md) / [レベル4・382文](level3-examples.md)
 
 ## 10の動作：時制の絵くらべ
 
@@ -1895,26 +1876,26 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 | 今している | They | are | closing | their textbooks | — | — | now |
 | 過去 | They | した | closed | their textbooks | — | — | yesterday |
 | 現在完了（今につながる） | They | have | closed | their textbooks | — | — | — |
-| いつもの動き | I | する | close | my craft box | — | — | when I finish a project |
+| いつもの動き | I | する | close | my craft box | — | — | before dinner |
 | 今している | I | am | closing | my craft box | — | — | now |
 | 過去 | I | した | closed | my craft box | — | — | yesterday |
 | 現在完了（今につながる） | I | have | closed | my craft box | — | — | — |
-| いつもの動き | You | する | close | your eyes | — | — | when you make a wish |
+| いつもの動き | You | する | close | your eyes | — | — | at night |
 | 今している | You | are | closing | your eyes | — | at home | now |
-| 過去 | You | した | closed | your eyes | — | — | when you made a wish |
+| 過去 | You | した | closed | your eyes | — | — | last night |
 | 現在完了（今につながる） | You | have | closed | your eyes | — | — | — |
 
 - They close their textbooks at the end of class. — 彼らは授業の終わりに教科書を閉じます。
 - They are closing their textbooks now. — 彼らは今教科書を閉じています。
 - They closed their textbooks yesterday. — 彼らは昨日教科書を閉じました。
 - They have closed their textbooks. — 彼らは教科書を閉じて、今も閉じたままです。
-- I close my craft box when I finish a project. — 私は工作が終わったら工作の道具箱を閉じます。
+- I close my craft box before dinner. — 私は夕食の前に工作の道具箱を閉じます。
 - I am closing my craft box now. — 私は今工作の道具箱を閉じています。
 - I closed my craft box yesterday. — 私は昨日工作の道具箱を閉じました。
 - I have closed my craft box. — 私は工作の道具箱を閉じて、今も閉じたままです。
-- You close your eyes when you make a wish. — あなたは願いごとをするときに目を閉じます。
+- You close your eyes at night. — あなたは夜に目を閉じます。
 - You are closing your eyes at home now. — あなたは今家で目を閉じています。
-- You closed your eyes when you made a wish. — あなたは願いごとをしたときに目を閉じました。
+- You closed your eyes last night. — あなたは昨夜目を閉じました。
 - You have closed your eyes. — あなたは目を閉じて、今も閉じたままです。
 
 ## push：押します
@@ -2455,7 +2436,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 | 今している | You | are | helping | a friend | — | at home | now |
 | 過去 | You | した | helped | a friend | — | at home | yesterday |
 | 現在完了（今につながる） | You | have | helped | a friend | — | at home | — |
-| いつもの動き | He | する | helps | her | — | — | when her hands are full |
+| いつもの動き | He | する | helps | her | — | — | after school |
 | 今している | He | is | helping | her | — | — | now |
 | 過去 | He | した | helped | her | — | — | yesterday |
 | 現在完了（今につながる） | He | has | helped | her | — | — | — |
@@ -2468,7 +2449,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 - You are helping a friend at home now. — あなたは今家で友だちを手伝っています。
 - You helped a friend at home yesterday. — あなたは昨日家で友だちを手伝いました。
 - You have helped a friend at home. — あなたはこれまでに家で友だちを手伝ったことがあり、今もその経験をもっています。
-- He helps her when her hands are full. — 彼は彼女の両手がふさがっているときに彼女を手伝います。
+- He helps her after school. — 彼は放課後に彼女を手伝います。
 - He is helping her now. — 彼は今彼女を手伝っています。
 - He helped her yesterday. — 彼は昨日彼女を手伝いました。
 - He has helped her. — 彼はこれまでに彼女を手伝ったことがあり、今もその経験をもっています。
@@ -3355,33 +3336,6 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 - You are carrying your bags now. — あなたたちは今自分たちのかばんを運んでいます。
   場面：かばんの持ち主は聞き手二人。人物・かばんに同じ色の名札を付け、単なる持ち運びと所有を区別する。
 
-## 代名詞：だれのもの：代名詞：だれのもの
-
-| 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| 状態 | This bag | is | mine | — | — | — | — |
-| 状態 | This bag | is | yours | — | — | — | — |
-| 状態 | This bag | is | his | — | — | — | — |
-| 状態 | This bag | is | hers | — | — | — | — |
-| 状態 | This bag | is | ours | — | — | — | — |
-| 状態 | This bag | is | theirs | — | — | — | — |
-| 状態 | This bag | is | yours | — | — | — | — |
-
-- This bag is mine. — このかばんは私のものです。
-  場面：話し手がかばんを指す。持ち主は話し手。名札と指さしで所有を示す。
-- This bag is yours. — このかばんはあなたのものです。
-  場面：話し手がかばんを指す。持ち主は聞き手一人。名札と指さしで所有を示す。
-- This bag is his. — このかばんは彼のものです。
-  場面：話し手がかばんを指す。持ち主は第三者の男の子。名札と指さしで所有を示す。
-- This bag is hers. — このかばんは彼女のものです。
-  場面：話し手がかばんを指す。持ち主は第三者の女の子。名札と指さしで所有を示す。
-- This bag is ours. — このかばんは私たちのものです。
-  場面：話し手がかばんを指す。持ち主は話し手を含むグループ。名札と指さしで所有を示す。
-- This bag is theirs. — このかばんは彼らのものです。
-  場面：話し手がかばんを指す。持ち主は話し手とは別のグループ。名札と指さしで所有を示す。
-- This bag is yours. — このかばんはあなたたちのものです。
-  場面：話し手がかばんを指す。持ち主は聞き手二人。名札と指さしで所有を示す。
-
 ## 代名詞の発展：自分自身：代名詞の発展：自分自身
 
 | 捉え方 | S | 助述部 | 述語 | P1 | P2 | 場所 | 時 |
@@ -3490,10 +3444,10 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 - We give her a flower at home. — 私たちは家で彼女に花をあげます。
 - She plays soccer in the park. — 彼女は公園でサッカーをします。
 - You are happy today. — あなたは今日うれしいです。
-- You read books at home. — あなたは家で本を読みます。
+- You read books at home. — あなたは家で本を何冊か読みます。
 - You play soccer after school. — あなたは放課後にサッカーをします。
 - You cleaned your room yesterday. — あなたは昨日自分の部屋をそうじしました。
-- You are reading a book. — あなたは本を読んでいます。
+- You are reading a book. — あなたは本を1冊読んでいます。
 - She eats her lunch at school every day. — 彼女は毎日学校でお弁当を食べます。
 - They read picture books at home every day. — 彼らは毎日家で絵本を読みます。
 - She sang a song at school yesterday. — 彼女は昨日学校で歌を歌いました。

@@ -70,10 +70,6 @@ def build_examples():
         elif q['level'] == 3:
             for role, word, label in q['blocks']:
                 modifier_choices.setdefault(role, {}).setdefault(word, label)
-    for q in rows:
-        if q['group'] == 'pronouns-independent':
-            predicate = q['slots']['predicate']
-            modifier_choices['述語'].setdefault(predicate['en'], predicate['ja'])
     validate_curriculum_examples(all_examples, themes)
     for q in all_examples:
         source = scenes_by_id[q['derivedFrom']] if 'derivedFrom' in q else q

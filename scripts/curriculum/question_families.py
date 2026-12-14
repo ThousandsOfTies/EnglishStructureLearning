@@ -34,7 +34,7 @@ def be_question(key, source, token, ja, art, second=None):
 OBJECTS = [('ball', 'ボール'), ('book', '本'), ('cup', 'カップ'), ('umbrella', 'かさ'),
            ('bag', 'かばん'), ('cap', 'ぼうし'), ('pencil', 'えんぴつ'), ('toy car', 'おもちゃの車'),
            ('watch', '腕時計'), ('shoe', 'くつ'), ('ruler', '定規'), ('scarf', 'マフラー')]
-COLORS = [('red', '赤い'), ('blue', '青い'), ('yellow', '黄色い'), ('green', '緑の')]
+COLORS = [('red', '赤'), ('blue', '青'), ('yellow', '黄色'), ('green', '緑')]
 PLACES = [('on the chair', 'いすの上に'), ('on the desk', '机の上に'), ('under the desk', '机の下に')]
 
 
@@ -44,7 +44,6 @@ def object_questions(by_id):
         key = word.replace(' ', '-')
         subject = ('The ' + word, noun)
         tile = 2 * i + i % 2
-        color, label = COLORS[(0 if i < 6 else 2) + i % 2]
         if i == 0:
             base = by_id['intro-ball-chair']
         else:
@@ -60,19 +59,12 @@ def object_questions(by_id):
             yield base
             yield be_question('name-' + key, base, 'what', f'{pointer[1]}は何ですか。', ['name?', tile, i])
         if 2 <= i < 8:
-            color_label = ['赤', '青', '黄色', '緑'][COLORS.index((color, label))]
+            color, color_label = COLORS[(0 if i < 6 else 2) + i % 2]
             base = statement('color-' + key, theme, f'{noun}は{color_label}です。', subject,
                              (color, color_label), ['color', tile], be='is')
             yield base
             yield be_question('color-' + key, base, 'what', f'{noun}は何色ですか。', ['color?', tile], ('color', '色'))
         if i < 10:
-            base = statement('choice-' + key, theme, f'{label}{noun}はあなたのものです。',
-                             (f'The {color} {word}', label + noun), ('yours', 'あなたのもの'),
-                             ['choice', tile], be='is')
-            yield base
-            yield question('choice-' + key, base, 'which', 'S', f'どの{noun}があなたのものですか。',
-                           [['be', 'is', 'である'], ['述語', 'yours', 'あなたのもの']],
-                           ['choice?', tile], second=(word, noun))
             if word == 'bag':
                 base = by_id['intro-your-bag']
             else:
@@ -102,16 +94,6 @@ def object_questions(by_id):
                               ['length?', tile], ('long', '長い'))
 
 
-PEOPLE = [
-    ('She', '彼女', 'my grandmother', '私のおばあちゃん'),
-    ('He', '彼', 'my grandfather', '私のおじいちゃん'),
-    ('That woman', 'あの女の人', 'our teacher', '私たちの先生'),
-    ('That man', 'あの男の人', 'our coach', '私たちのコーチ'),
-    ('This woman', 'この女の人', 'my doctor', '私のお医者さん'),
-    ('This man', 'この男の人', 'the baker', 'パン屋さん'),
-    ('The driver', '運転手さん', 'my aunt', '私のおばさん'),
-    ('The farmer', '農家の人', 'my uncle', '私のおじさん'),
-]
 EVENTS = [
     ('Your birthday', 'あなたの誕生日', 'June first', '6月1日', 'Your birthday party', 'あなたの誕生日会', 'two', 2),
     ('Sports day', '運動会', 'May fifth', '5月5日', 'The race', 'かけっこ', 'ten', 10),
@@ -127,24 +109,21 @@ LANDMARKS = [
 ]
 
 
-def people_and_events():
-    for i, (s, label, person, ja) in enumerate(PEOPLE):
-        key = 'identity-' + str(i)
-        base = statement(key, 'theme-help', f'{label}は{ja}です。', (s, label), (person, ja),
-                         ['person', i], be='is')
-        yield base
-        yield be_question(key, base, 'who', f'{label}はだれですか。', ['person?', i])
+def events_and_distances():
     for i, (s, ja, day, date, name, event, time, hour) in enumerate(EVENTS):
         key = 'date-' + str(i)
         base = statement(key, 'theme-read', f'{ja}は{date}です。', (s, ja), ('on ' + day, date),
                          ['date', i+10, date], be='is')
         yield base
-        yield be_question(key, base, 'when', f'{ja}はいつですか。', ['event', i+10])
+        date_question = be_question(key, base, 'when', f'{ja}はいつですか。', ['event', i+10])
+        yield date_question
+        # The unmarked event scene is shared. The calendar carries the time cue.
+        event_image = date_question['id']
         key = 'clock-' + str(i)
         base = statement(key, 'theme-read', f'{event}は{hour}時です。', (name, event), ('at ' + time, f'{hour}時'),
-                         ['clock', i+10, hour], be='is')
+                         ['clock', event_image, hour], be='is')
         yield base
-        yield be_question(key, base, 'what', f'{event}は何時ですか。', ['clock?', i+10], ('time', '時刻'))
+        yield be_question(key, base, 'what', f'{event}は何時ですか。', ['clock?', event_image], ('time', '時刻'))
     for i, (noun, ja, distance, km) in enumerate(LANDMARKS):
         base = statement('distance-' + noun, 'theme-go', f'{ja}はここから{km}キロです。',
                          ('The ' + noun, ja), (distance + ' from here', f'ここから{km}キロ'),
@@ -211,5 +190,5 @@ def action_questions(by_id):
 
 def question_families(by_id):
     yield from object_questions(by_id)
-    yield from people_and_events()
+    yield from events_and_distances()
     yield from action_questions(by_id)

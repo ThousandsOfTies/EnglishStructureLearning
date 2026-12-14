@@ -51,12 +51,31 @@
   max-height: none;
 }
 
-.listen-grid .day-calendar,.listen-grid .scene-clock {
+.listen-grid .day-calendar {
   position: absolute;
   right: 1%;
   top: 1%;
   width: 14%;
   margin: 0;
+}
+
+/* Keep all four scenes at the same scale and use the paper margin beside the frame. */
+.listen-grid:has(.hour-clock) {
+  --clock-size: max(32px, 18%);
+}
+
+.listen-grid:has(.hour-clock) .scene-visual > :is(.scene-illustration, .marked-illustration) {
+  width: calc(105% - var(--clock-size));
+  margin-inline: auto;
+}
+
+.listen-grid .scene-visual:has(.hour-clock) > .scene-illustration {
+  margin-left: 0;
+}
+
+.listen-grid:has(.hour-clock) .day-calendar {
+  width: var(--clock-size);
+  top: 3%;
 }
 
 .listen-grid .scene-question-mark {

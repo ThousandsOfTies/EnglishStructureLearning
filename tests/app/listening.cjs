@@ -34,7 +34,9 @@ const choicesFor = q => app.listeningChoices(q, examples, visualKey);
 const sentences = id => choicesFor(byId.get(id)).map(q => q.en);
 
 test('every listening prompt has four distinct pictures and spoken choices in a stable order', () => {
-  assert.equal(visualKey(byId.get('intro-help')), visualKey(byId.get('build-help-3')));
+  assert.equal(visualKey(byId.get('intro-make-hat')), visualKey(byId.get('intro-make-by-folding')));
+  assert.equal(byId.get('intro-help').image.split('?')[0], byId.get('build-help-3').image.split('?')[0]);
+  assert.notEqual(visualKey(byId.get('intro-help')), visualKey(byId.get('build-help-3')));
   const layouts = new Map();
   for (const q of examples) {
     const choices = choicesFor(q);
@@ -66,6 +68,24 @@ test('beginner choices contrast one feature or two pairs, with no higher-level o
     const family = item => item.listeningFamily || item.contrastFamily || item.id;
     const others = choices.filter(item => item !== q);
     assert.ok(!others.every(item => family(item) === family(others[0])) || family(others[0]) === family(q), q.id);
+  }
+});
+
+test('singular and plural books have separate pictures on the same You read board', () => {
+  const reading = ['You read books.', 'You read a book.', 'You read a comic.', 'You read an animal book.'];
+  for (const id of ['pair-simple-20', 'pair-simple-37']) {
+    assert.deepEqual(sentences(id), reading);
+  }
+  for (const prefix of ['pair-simple-', 'pair-scene-']) {
+    const plural = byId.get(prefix + '20');
+    const single = byId.get(prefix + '37');
+    assert.notDeepEqual(plural.scene.art, single.scene.art);
+    assert.notEqual(visualKey(plural), visualKey(single));
+    assert.equal(plural.slots.P1.ja, '何冊かの本');
+    assert.equal(single.slots.P1.ja, '1冊の本');
+    const menu = app.choicesFor(data, plural, 'P1');
+    assert.deepEqual(app.choicesFor(data, single, 'P1'), menu);
+    assert.ok(menu.includes(plural.slots.P1.ja) && menu.includes(single.slots.P1.ja));
   }
 });
 

@@ -188,13 +188,7 @@
       "pours": "そそぐ",
       "writes": "書く",
       "dances": "おどる",
-      "cleans": "そうじする",
-      "mine": "私のもの",
-      "yours": "あなたのもの",
-      "his": "彼のもの",
-      "hers": "彼女のもの",
-      "ours": "私たちのもの",
-      "theirs": "彼らのもの"
+      "cleans": "そうじする"
     },
     "P1": {
       "a bike": "自転車",
@@ -616,13 +610,9 @@
       "at night": "夜に",
       "on birthdays": "誕生日に",
       "at the end of class": "授業の終わりに",
-      "when I finish a project": "工作が終わったら",
-      "when you make a wish": "願いごとをするときに",
-      "when you made a wish": "願いごとをしたときに",
       "on sports day": "運動会の日に",
       "on my birthday": "私の誕生日に",
       "on the first day of school": "登校初日に",
-      "when her hands are full": "彼女の両手がふさがっているときに",
       "last year": "去年",
       "since April": "4月から",
       "since this morning": "けさから"
@@ -783,13 +773,13 @@
     "there": "ほら、いる・あるのは（There）"
   },
   "counts": {
-    "level1": 313,
-    "level2": 1250,
+    "level1": 294,
+    "level2": 1243,
     "level3": 188,
-    "level4": 400,
-    "total": 2151,
+    "level4": 382,
+    "total": 2107,
     "core": 346,
-    "pronounPractice": 39,
+    "pronounPractice": 32,
     "ongoing": 280,
     "past": 298,
     "presentPerfect": 286
@@ -2162,11 +2152,6 @@
       "ja": "代名詞：だれの＋名詞"
     },
     {
-      "key": "pronouns-independent",
-      "label": "代名詞：だれのもの",
-      "ja": "代名詞：だれのもの"
-    },
-    {
       "key": "pronouns-reflexive",
       "label": "代名詞の発展：自分自身",
       "ja": "代名詞の発展：自分自身"
@@ -2609,7 +2594,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "時の手がかりは使わない。"
@@ -3997,7 +3982,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -4894,7 +4879,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -5022,7 +5007,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -5723,7 +5708,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -6107,7 +6092,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -6238,7 +6223,11 @@
         "viewpoint": "外の話し手と、吹き出しの中の主人公は同じ人。服・髪型・目印をそろえる。",
         "speakerTime": "今",
         "eventTime": "今の状態",
-        "timeCue": "時の手がかりは使わない。"
+        "timeCue": "時の手がかりは使わない。",
+        "art": [
+          "single",
+          "want-new-notebook"
+        ]
       },
       "japaneseOrder": "S P1 predicate support"
     },
@@ -6302,7 +6291,11 @@
         "viewpoint": "主役の女の子が話し手。sheで指す別の女の子を吹き出しの中に描く。",
         "speakerTime": "今",
         "eventTime": "今の状態",
-        "timeCue": "時の手がかりは使わない。"
+        "timeCue": "時の手がかりは使わない。",
+        "art": [
+          "single",
+          "want-many-stickers"
+        ]
       },
       "japaneseOrder": "S P1 predicate support"
     },
@@ -6436,70 +6429,6 @@
       "japaneseOrder": "S P1 predicate support"
     },
     {
-      "group": "pronouns-independent",
-      "theme": "theme-clean",
-      "frame": "no-parameter",
-      "meaning": "state",
-      "id": "intro-mine",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "私のもの",
-          "en": "mine"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "mine"
-        ]
-      ],
-      "ja": "このかばんは私のものです。",
-      "en": "This bag is mine.",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "This bag",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "時の手がかりは使わない。"
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "group": "be-noun",
       "theme": "theme-read",
       "frame": "no-parameter",
@@ -6560,6 +6489,11 @@
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "時の手がかりは使わない。",
+        "art": [
+          "owner",
+          8,
+          "assets/construction/pronoun-independent-2.png"
+        ],
         "listener": "星の髪飾りの女の子"
       },
       "japaneseOrder": "S predicate support"
@@ -6814,7 +6748,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -7520,7 +7454,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -7713,7 +7647,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -8355,7 +8289,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -8997,7 +8931,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -9892,7 +9826,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -11500,7 +11434,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -12171,7 +12105,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -12307,7 +12241,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -12989,7 +12923,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -13127,7 +13061,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -13606,7 +13540,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "時の手がかりは使わない。"
@@ -13674,7 +13608,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "時の手がかりは使わない。"
@@ -13811,7 +13745,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "時の手がかりは使わない。"
@@ -14147,7 +14081,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -14556,7 +14490,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -14929,7 +14863,7 @@
           "en": "read"
         },
         "P1": {
-          "ja": "本",
+          "ja": "何冊かの本",
           "en": "books"
         },
         "P2": {
@@ -14961,7 +14895,7 @@
           "books"
         ]
       ],
-      "ja": "あなたは本を読みます。",
+      "ja": "あなたは本を何冊か読みます。",
       "en": "You read books.",
       "meaning": "routine",
       "scene": {
@@ -14973,8 +14907,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          14
+          "single",
+          "read-books"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -15067,7 +15001,7 @@
           "en": "read"
         },
         "P1": {
-          "ja": "本",
+          "ja": "1冊の本",
           "en": "a book"
         },
         "P2": {
@@ -15099,7 +15033,7 @@
           "a book"
         ]
       ],
-      "ja": "あなたは本を読みます。",
+      "ja": "あなたは本を1冊読みます。",
       "en": "You read a book.",
       "meaning": "routine",
       "scene": {
@@ -15111,8 +15045,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          14
+          "single",
+          "read-one-book"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -16491,8 +16425,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          8
+          "single",
+          "want-blue-book"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -16560,8 +16494,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          9
+          "single",
+          "want-yellow-umbrella"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -16629,8 +16563,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          10
+          "single",
+          "want-blue-card"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -16898,7 +16832,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -17455,8 +17389,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          1
+          "panel",
+          "intro-cry"
         ]
       },
       "japaneseOrder": "S predicate support"
@@ -17525,74 +17459,6 @@
         "art": [
           "name",
           0,
-          0
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-choice-ball",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "赤いボール",
-          "en": "The red ball"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The red ball"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "赤いボールはあなたのものです。",
-      "en": "The red ball is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The red ball",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
           0
         ]
       },
@@ -17874,74 +17740,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-book",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "青い本",
-          "en": "The blue book"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The blue book"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "青い本はあなたのものです。",
-      "en": "The blue book is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The blue book",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          3
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-owner-book",
       "theme": "theme-clean",
       "level": 1,
@@ -18210,74 +18008,6 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "color",
-          4
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-choice-cup",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "赤いカップ",
-          "en": "The red cup"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The red cup"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "赤いカップはあなたのものです。",
-      "en": "The red cup is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The red cup",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
           4
         ]
       },
@@ -18558,74 +18288,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-umbrella",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "青いかさ",
-          "en": "The blue umbrella"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The blue umbrella"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "青いかさはあなたのものです。",
-      "en": "The blue umbrella is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The blue umbrella",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          7
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-owner-umbrella",
       "theme": "theme-clean",
       "level": 1,
@@ -18900,74 +18562,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-bag",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "赤いかばん",
-          "en": "The red bag"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The red bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "赤いかばんはあなたのものです。",
-      "en": "The red bag is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The red bag",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          8
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-price-bag",
       "theme": "theme-clean",
       "level": 1,
@@ -19168,74 +18762,6 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "color",
-          11
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-choice-cap",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "青いぼうし",
-          "en": "The blue cap"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The blue cap"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "青いぼうしはあなたのものです。",
-      "en": "The blue cap is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The blue cap",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
           11
         ]
       },
@@ -19516,74 +19042,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-pencil",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "黄色いえんぴつ",
-          "en": "The yellow pencil"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The yellow pencil"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "黄色いえんぴつはあなたのものです。",
-      "en": "The yellow pencil is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The yellow pencil",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          12
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-owner-pencil",
       "theme": "theme-clean",
       "level": 1,
@@ -19858,74 +19316,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-toy-car",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "緑のおもちゃの車",
-          "en": "The green toy car"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The green toy car"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "緑のおもちゃの車はあなたのものです。",
-      "en": "The green toy car is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The green toy car",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          15
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-owner-toy-car",
       "theme": "theme-clean",
       "level": 1,
@@ -20132,74 +19522,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-choice-watch",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "黄色い腕時計",
-          "en": "The yellow watch"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The yellow watch"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "黄色い腕時計はあなたのものです。",
-      "en": "The yellow watch is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The yellow watch",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          16
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-owner-watch",
       "theme": "theme-clean",
       "level": 1,
@@ -20401,74 +19723,6 @@
           "location",
           19,
           0
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-choice-shoe",
-      "theme": "theme-clean",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "緑のくつ",
-          "en": "The green shoe"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The green shoe"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "ja": "緑のくつはあなたのものです。",
-      "en": "The green shoe is yours.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The green shoe",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "choice",
-          19
         ]
       },
       "japaneseOrder": "S predicate support"
@@ -20887,550 +20141,6 @@
       "japaneseOrder": "S predicate support"
     },
     {
-      "id": "pair-identity-0",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "彼女",
-          "en": "She"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私のおばあちゃん",
-          "en": "my grandmother"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "She"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "my grandmother"
-        ]
-      ],
-      "ja": "彼女は私のおばあちゃんです。",
-      "en": "She is my grandmother.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "She",
-        "viewpoint": "主役の女の子が話し手。sheで指す別の女の子を吹き出しの中に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          0
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-1",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "彼",
-          "en": "He"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私のおじいちゃん",
-          "en": "my grandfather"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "He"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "my grandfather"
-        ]
-      ],
-      "ja": "彼は私のおじいちゃんです。",
-      "en": "He is my grandfather.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "He",
-        "viewpoint": "主役の女の子が話し手。heで指す男の子を吹き出しの中に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          1
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-2",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "あの女の人",
-          "en": "That woman"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私たちの先生",
-          "en": "our teacher"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "That woman"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "our teacher"
-        ]
-      ],
-      "ja": "あの女の人は私たちの先生です。",
-      "en": "That woman is our teacher.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "That woman",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          2
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-3",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "あの男の人",
-          "en": "That man"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私たちのコーチ",
-          "en": "our coach"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "That man"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "our coach"
-        ]
-      ],
-      "ja": "あの男の人は私たちのコーチです。",
-      "en": "That man is our coach.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "That man",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          3
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-4",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "この女の人",
-          "en": "This woman"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私のお医者さん",
-          "en": "my doctor"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "This woman"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "my doctor"
-        ]
-      ],
-      "ja": "この女の人は私のお医者さんです。",
-      "en": "This woman is my doctor.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "This woman",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          4
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-5",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "この男の人",
-          "en": "This man"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "パン屋さん",
-          "en": "the baker"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "This man"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "the baker"
-        ]
-      ],
-      "ja": "この男の人はパン屋さんです。",
-      "en": "This man is the baker.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "This man",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          5
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-6",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "運転手さん",
-          "en": "The driver"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私のおばさん",
-          "en": "my aunt"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The driver"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "my aunt"
-        ]
-      ],
-      "ja": "運転手さんは私のおばさんです。",
-      "en": "The driver is my aunt.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The driver",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          6
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pair-identity-7",
-      "theme": "theme-help",
-      "level": 1,
-      "practiceFormat": "slots",
-      "slots": {
-        "S": {
-          "ja": "農家の人",
-          "en": "The farmer"
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        },
-        "predicate": {
-          "ja": "私のおじさん",
-          "en": "my uncle"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        }
-      },
-      "frame": "one-parameter",
-      "group": "comparison",
-      "blocks": [
-        [
-          "S",
-          "The farmer"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "my uncle"
-        ]
-      ],
-      "ja": "農家の人は私のおじさんです。",
-      "en": "The farmer is my uncle.",
-      "meaning": "state",
-      "scene": {
-        "speaker": "吹き出しの外にいる話し手",
-        "subjectReference": "The farmer",
-        "viewpoint": "主語の名詞句が指すものを吹き出しの中心に描く。",
-        "speakerTime": "今",
-        "eventTime": "今の状態",
-        "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
-        "art": [
-          "person",
-          7
-        ]
-      },
-      "japaneseOrder": "S predicate support"
-    },
-    {
       "id": "pair-date-0",
       "theme": "theme-read",
       "level": 1,
@@ -21564,7 +20274,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          10,
+          "ask-date-0",
           2
         ]
       },
@@ -21702,7 +20412,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          11,
+          "ask-date-1",
           10
         ]
       },
@@ -21840,7 +20550,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          12,
+          "ask-date-2",
           8
         ]
       },
@@ -21978,7 +20688,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          13,
+          "ask-date-3",
           4
         ]
       },
@@ -22116,7 +20826,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          14,
+          "ask-date-4",
           3
         ]
       },
@@ -22254,7 +20964,7 @@
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。",
         "art": [
           "clock",
-          15,
+          "ask-date-5",
           6
         ]
       },
@@ -24332,7 +23042,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -24408,7 +23118,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -24480,7 +23190,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -24552,7 +23262,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -26384,7 +25094,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -26464,7 +25174,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -26540,7 +25250,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -26616,7 +25326,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -28492,7 +27202,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -28572,7 +27282,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -28648,7 +27358,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -28724,7 +27434,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -30652,7 +29362,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -30732,7 +29442,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -30808,7 +29518,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -30884,7 +29594,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -32692,7 +31402,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -32768,7 +31478,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -32840,7 +31550,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -32912,7 +31622,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -34684,7 +33394,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -34760,7 +33470,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -34832,7 +33542,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -34904,7 +33614,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -36276,7 +34986,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。"
@@ -38180,7 +36890,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -38260,7 +36970,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -38336,7 +37046,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -38412,7 +37122,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -40340,7 +39050,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -40420,7 +39130,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -40496,7 +39206,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -40572,7 +39282,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -42520,7 +41230,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -42604,7 +41314,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -42684,7 +41394,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -42764,7 +41474,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -44740,7 +43450,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -44820,7 +43530,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -44896,7 +43606,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -44972,7 +43682,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -46900,7 +45610,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -46980,7 +45690,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -47056,7 +45766,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -47132,7 +45842,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -49056,7 +47766,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -49136,7 +47846,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -49212,7 +47922,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -49288,7 +47998,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -51219,7 +49929,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -51299,7 +50009,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -51375,7 +50085,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -51451,7 +50161,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -53379,7 +52089,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -53459,7 +52169,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -53535,7 +52245,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -53611,7 +52321,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -55539,7 +54249,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -55619,7 +54329,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -55695,7 +54405,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -55771,7 +54481,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -57699,7 +56409,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -57779,7 +56489,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -57855,7 +56565,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -57931,7 +56641,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -59903,7 +58613,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -59983,7 +58693,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -60059,7 +58769,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -60135,7 +58845,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -62031,7 +60741,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -62111,7 +60821,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -62187,7 +60897,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -62263,7 +60973,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -64195,7 +62905,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。"
@@ -64916,7 +63626,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -64996,7 +63706,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -65072,7 +63782,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -65148,7 +63858,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -66349,7 +65059,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -66429,7 +65139,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -66505,7 +65215,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -66581,7 +65291,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -66901,8 +65611,8 @@
           "en": ""
         },
         "time": {
-          "ja": "工作が終わったら",
-          "en": "when I finish a project"
+          "ja": "夕食の前に",
+          "en": "before dinner"
         },
         "P1": {
           "ja": "工作の道具箱",
@@ -66917,8 +65627,8 @@
           "en": ""
         }
       },
-      "ja": "私は工作が終わったら工作の道具箱を閉じます。",
-      "en": "I close my craft box when I finish a project.",
+      "ja": "私は夕食の前に工作の道具箱を閉じます。",
+      "en": "I close my craft box before dinner.",
       "frame": "one-parameter",
       "authorship": "original-six-slots-v1",
       "meaning": "routine",
@@ -66939,7 +65649,7 @@
         ],
         [
           "time",
-          "when I finish a project"
+          "before dinner"
         ]
       ],
       "scene": {
@@ -67193,8 +65903,8 @@
           "en": ""
         },
         "time": {
-          "ja": "願いごとをするときに",
-          "en": "when you make a wish"
+          "ja": "夜に",
+          "en": "at night"
         },
         "P1": {
           "ja": "目",
@@ -67209,8 +65919,8 @@
           "en": ""
         }
       },
-      "ja": "あなたは願いごとをするときに目を閉じます。",
-      "en": "You close your eyes when you make a wish.",
+      "ja": "あなたは夜に目を閉じます。",
+      "en": "You close your eyes at night.",
       "frame": "one-parameter",
       "authorship": "original-six-slots-v1",
       "meaning": "routine",
@@ -67231,7 +65941,7 @@
         ],
         [
           "time",
-          "when you make a wish"
+          "at night"
         ]
       ],
       "scene": {
@@ -67347,8 +66057,8 @@
           "en": ""
         },
         "time": {
-          "ja": "願いごとをしたときに",
-          "en": "when you made a wish"
+          "ja": "昨夜",
+          "en": "last night"
         },
         "P1": {
           "ja": "目",
@@ -67363,8 +66073,8 @@
           "en": ""
         }
       },
-      "ja": "あなたは願いごとをしたときに目を閉じました。",
-      "en": "You closed your eyes when you made a wish.",
+      "ja": "あなたは昨夜目を閉じました。",
+      "en": "You closed your eyes last night.",
       "frame": "one-parameter",
       "authorship": "original-six-slots-v1",
       "meaning": "past",
@@ -67385,7 +66095,7 @@
         ],
         [
           "time",
-          "when you made a wish"
+          "last night"
         ]
       ],
       "scene": {
@@ -67394,8 +66104,8 @@
         "viewpoint": "外の男の子が、主役の女の子に話す。吹き出しの中でも、聞き手には同じ目印を使う。",
         "listener": "星の髪飾りを付けた主役の女の子",
         "speakerTime": "今",
-        "eventTime": "願いごとをしたときに",
-        "timeCue": "外の話し手は「今日・今」、中の出来事は「願いごとをしたときに」。時点の違いを目印で示す。"
+        "eventTime": "昨夜",
+        "timeCue": "外の話し手は「今日・今」、中の出来事は「昨夜」。時点の違いを目印で示す。"
       },
       "theme": "theme-open",
       "practiceFormat": "slots",
@@ -68453,7 +67163,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -68533,7 +67243,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -68609,7 +67319,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -68685,7 +67395,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -70585,7 +69295,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -70665,7 +69375,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -70741,7 +69451,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -70817,7 +69527,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -72725,7 +71435,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -72805,7 +71515,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -72881,7 +71591,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -72957,7 +71667,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -74873,7 +73583,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -74957,7 +73667,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -75037,7 +73747,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -75117,7 +73827,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -77069,7 +75779,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -77149,7 +75859,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -77225,7 +75935,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -77301,7 +76011,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -79001,7 +77711,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -79085,7 +77795,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -79165,7 +77875,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -79245,7 +77955,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -81241,7 +79951,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -81321,7 +80031,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -81397,7 +80107,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -81473,7 +80183,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -83381,7 +82091,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -83457,7 +82167,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -83529,7 +82239,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -83601,7 +82311,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -84321,8 +83031,8 @@
           "en": ""
         },
         "time": {
-          "ja": "彼女の両手がふさがっているときに",
-          "en": "when her hands are full"
+          "ja": "放課後に",
+          "en": "after school"
         },
         "P1": {
           "ja": "彼女",
@@ -84337,8 +83047,8 @@
           "en": ""
         }
       },
-      "ja": "彼は彼女の両手がふさがっているときに彼女を手伝います。",
-      "en": "He helps her when her hands are full.",
+      "ja": "彼は放課後に彼女を手伝います。",
+      "en": "He helps her after school.",
       "frame": "one-parameter",
       "authorship": "original-six-slots-v1",
       "meaning": "routine",
@@ -84359,7 +83069,7 @@
         ],
         [
           "time",
-          "when her hands are full"
+          "after school"
         ]
       ],
       "scene": {
@@ -84661,7 +83371,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -84741,7 +83451,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -84817,7 +83527,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -84893,7 +83603,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -85293,7 +84003,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -85373,7 +84083,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -85449,7 +84159,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -85525,7 +84235,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -87441,7 +86151,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -87517,7 +86227,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -87589,7 +86299,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -87661,7 +86371,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -89585,7 +88295,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -89665,7 +88375,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -89741,7 +88451,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -89817,7 +88527,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -91777,7 +90487,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -91857,7 +90567,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -91933,7 +90643,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -92009,7 +90719,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -92486,7 +91196,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。"
@@ -93207,7 +91917,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -93287,7 +91997,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -93363,7 +92073,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -93439,7 +92149,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -95363,7 +94073,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -95447,7 +94157,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -95527,7 +94237,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -95607,7 +94317,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -97531,7 +96241,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -97615,7 +96325,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -97695,7 +96405,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -97775,7 +96485,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -99735,7 +98445,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -99815,7 +98525,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -99891,7 +98601,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -99967,7 +98677,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -101931,7 +100641,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -102015,7 +100725,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -102095,7 +100805,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -102175,7 +100885,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -104087,7 +102797,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。"
@@ -105754,7 +104464,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。"
@@ -105834,7 +104544,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。"
@@ -105910,7 +104620,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -105986,7 +104696,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -107490,7 +106200,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "今の状態",
         "timeCue": "今の気持ち・関係・身分・持続する状態。無理に動作の途中にしない。"
@@ -107566,7 +106276,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "昨日",
         "timeCue": "外の話し手は「今日・今」、中の出来事は「昨日」。時点の違いを目印で示す。"
@@ -107643,7 +106353,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "過去から今まで",
         "timeCue": "左の出来事から、今の話し手へ向けて4本の縦線を順に短く淡くする。"
@@ -109530,498 +108240,6 @@
       "practiceFormat": "slots",
       "foundationId": "intro-carry-my-bag",
       "japaneseOrder": "S time P1 predicate support"
-    },
-    {
-      "id": "pronoun-independent-1",
-      "group": "pronouns-independent",
-      "variant": 1,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "私のもの",
-          "en": "mine"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "mine"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は話し手。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。"
-      },
-      "en": "This bag is mine.",
-      "ja": "このかばんは私のものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "mine"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-2",
-      "group": "pronouns-independent",
-      "variant": 2,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "あなたのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "yours"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は聞き手一人。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。",
-        "listener": "星の髪飾りを付けた主役の女の子"
-      },
-      "en": "This bag is yours.",
-      "ja": "このかばんはあなたのものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-3",
-      "group": "pronouns-independent",
-      "variant": 3,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "彼のもの",
-          "en": "his"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "his"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は第三者の男の子。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。"
-      },
-      "en": "This bag is his.",
-      "ja": "このかばんは彼のものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "his"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-4",
-      "group": "pronouns-independent",
-      "variant": 4,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "彼女のもの",
-          "en": "hers"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "hers"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は第三者の女の子。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。"
-      },
-      "en": "This bag is hers.",
-      "ja": "このかばんは彼女のものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "hers"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-5",
-      "group": "pronouns-independent",
-      "variant": 5,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "私たちのもの",
-          "en": "ours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "ours"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は話し手を含むグループ。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。"
-      },
-      "en": "This bag is ours.",
-      "ja": "このかばんは私たちのものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "ours"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-6",
-      "group": "pronouns-independent",
-      "variant": 6,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "彼らのもの",
-          "en": "theirs"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "theirs"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は話し手とは別のグループ。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。"
-      },
-      "en": "This bag is theirs.",
-      "ja": "このかばんは彼らのものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "theirs"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
-    },
-    {
-      "id": "pronoun-independent-7",
-      "group": "pronouns-independent",
-      "variant": 7,
-      "slots": {
-        "S": {
-          "ja": "このかばん",
-          "en": "This bag"
-        },
-        "predicate": {
-          "ja": "あなたたちのもの",
-          "en": "yours"
-        },
-        "P1": {
-          "ja": "",
-          "en": ""
-        },
-        "P2": {
-          "ja": "",
-          "en": ""
-        },
-        "place": {
-          "ja": "",
-          "en": ""
-        },
-        "time": {
-          "ja": "",
-          "en": ""
-        },
-        "support": {
-          "ja": "である",
-          "en": "is"
-        }
-      },
-      "frame": "no-parameter",
-      "meaning": "state",
-      "authorship": "original-six-slots-v2",
-      "pronounFocus": {
-        "category": "independent",
-        "form": "yours"
-      },
-      "scene": {
-        "speaker": "吹き出しの外の話し手",
-        "speakerTime": "今",
-        "eventTime": "今",
-        "viewpoint": "話し手がかばんを指す。持ち主は聞き手二人。名札と指さしで所有を示す。",
-        "timeCue": "外も中も「今」。服・色・目印で同じ人物やものを対応させる。",
-        "listener": "主役の女の子と紫の服の女の子"
-      },
-      "en": "This bag is yours.",
-      "ja": "このかばんはあなたたちのものです。",
-      "level": 2,
-      "blocks": [
-        [
-          "S",
-          "This bag"
-        ],
-        [
-          "support",
-          "is"
-        ],
-        [
-          "predicate",
-          "yours"
-        ]
-      ],
-      "theme": "theme-clean",
-      "practiceFormat": "slots",
-      "foundationId": "intro-mine",
-      "japaneseOrder": "S predicate support"
     },
     {
       "id": "pronoun-reflexive-1",
@@ -114234,7 +112452,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -114751,7 +112969,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -114928,7 +113146,7 @@
           "en": "read"
         },
         "P1": {
-          "ja": "本",
+          "ja": "何冊かの本",
           "en": "books"
         },
         "P2": {
@@ -114964,7 +113182,7 @@
           "at home"
         ]
       ],
-      "ja": "あなたは家で本を読みます。",
+      "ja": "あなたは家で本を何冊か読みます。",
       "en": "You read books at home.",
       "meaning": "routine",
       "foundationId": "pair-simple-20",
@@ -114977,8 +113195,8 @@
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
         "art": [
-          "home",
-          14
+          "single",
+          "read-books"
         ]
       },
       "japaneseOrder": "S place P1 predicate support"
@@ -115150,7 +113368,7 @@
           "en": "reading"
         },
         "P1": {
-          "ja": "本",
+          "ja": "1冊の本",
           "en": "a book"
         },
         "P2": {
@@ -115186,7 +113404,7 @@
           "a book"
         ]
       ],
-      "ja": "あなたは本を読んでいます。",
+      "ja": "あなたは本を1冊読んでいます。",
       "en": "You are reading a book.",
       "meaning": "ongoing",
       "foundationId": "pair-simple-37",
@@ -115199,8 +113417,8 @@
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。",
         "art": [
-          "home",
-          14
+          "single",
+          "read-one-book"
         ]
       },
       "japaneseOrder": "S P1 predicate support"
@@ -116849,7 +115067,7 @@
       "scene": {
         "speaker": "吹き出しの外にいる話し手",
         "subjectReference": "We",
-        "viewpoint": "吹き出しの中のグループに、外の話し手と同じ人物を含める。",
+        "viewpoint": "吹き出しの外でも「私たち」の仲間を話し手の隣に並べる。話すのは星の髪飾りの女の子一人。",
         "speakerTime": "今",
         "eventTime": "繰り返す日々",
         "timeCue": "複数の日の小コマとカレンダーで、同じ動作を繰り返す。今一度だけの動作と混同しない。",
@@ -117670,8 +115888,8 @@
         "eventTime": "今",
         "timeCue": "吹き出しの外も中も「今」。動作の途中を描く。",
         "art": [
-          "home",
-          1
+          "panel",
+          "intro-cry"
         ]
       },
       "japaneseOrder": "S predicate support"
@@ -133659,7 +131877,7 @@
       "scene": {
         "art": [
           "clock?",
-          10
+          "ask-date-0"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -133706,7 +131924,7 @@
       "scene": {
         "art": [
           "clock?",
-          11
+          "ask-date-1"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -133753,7 +131971,7 @@
       "scene": {
         "art": [
           "clock?",
-          12
+          "ask-date-2"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -133800,7 +132018,7 @@
       "scene": {
         "art": [
           "clock?",
-          13
+          "ask-date-3"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -133847,7 +132065,7 @@
       "scene": {
         "art": [
           "clock?",
-          14
+          "ask-date-4"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -133894,7 +132112,7 @@
       "scene": {
         "art": [
           "clock?",
-          15
+          "ask-date-5"
         ]
       },
       "japaneseOrder": "S 疑問主部＝述語 疑問主部２ be"
@@ -135909,342 +134127,6 @@
       "foundationId": "intro-happy-i",
       "practiceBaseId": "build-be-adjective-1",
       "japaneseOrder": "疑問主部＝S 場所 頻度 述語 be 助動詞"
-    },
-    {
-      "id": "ask-identity-0",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-0",
-      "practiceBaseId": "pair-identity-0",
-      "base": "She is my grandmother.",
-      "focus": "who・だれ（誰）",
-      "ja": "彼女はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "she",
-          "彼女"
-        ]
-      ],
-      "en": "Who is she?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          0
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-1",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-1",
-      "practiceBaseId": "pair-identity-1",
-      "base": "He is my grandfather.",
-      "focus": "who・だれ（誰）",
-      "ja": "彼はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "he",
-          "彼"
-        ]
-      ],
-      "en": "Who is he?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          1
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-2",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-2",
-      "practiceBaseId": "pair-identity-2",
-      "base": "That woman is our teacher.",
-      "focus": "who・だれ（誰）",
-      "ja": "あの女の人はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "that woman",
-          "あの女の人"
-        ]
-      ],
-      "en": "Who is that woman?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          2
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-3",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-3",
-      "practiceBaseId": "pair-identity-3",
-      "base": "That man is our coach.",
-      "focus": "who・だれ（誰）",
-      "ja": "あの男の人はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "that man",
-          "あの男の人"
-        ]
-      ],
-      "en": "Who is that man?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          3
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-4",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-4",
-      "practiceBaseId": "pair-identity-4",
-      "base": "This woman is my doctor.",
-      "focus": "who・だれ（誰）",
-      "ja": "この女の人はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "this woman",
-          "この女の人"
-        ]
-      ],
-      "en": "Who is this woman?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          4
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-5",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-5",
-      "practiceBaseId": "pair-identity-5",
-      "base": "This man is the baker.",
-      "focus": "who・だれ（誰）",
-      "ja": "この男の人はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "this man",
-          "この男の人"
-        ]
-      ],
-      "en": "Who is this man?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          5
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-6",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-6",
-      "practiceBaseId": "pair-identity-6",
-      "base": "The driver is my aunt.",
-      "focus": "who・だれ（誰）",
-      "ja": "運転手さんはだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "the driver",
-          "運転手さん"
-        ]
-      ],
-      "en": "Who is the driver?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          6
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
-    },
-    {
-      "id": "ask-identity-7",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "who",
-      "theme": "theme-help",
-      "foundationId": "pair-identity-7",
-      "practiceBaseId": "pair-identity-7",
-      "base": "The farmer is my uncle.",
-      "focus": "who・だれ（誰）",
-      "ja": "農家の人はだれですか。",
-      "blocks": [
-        [
-          "疑問主部＝述語",
-          "Who",
-          "だれ（誰）"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "S",
-          "the farmer",
-          "農家の人"
-        ]
-      ],
-      "en": "Who is the farmer?",
-      "question": {
-        "token": "who",
-        "target": "predicate",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "person?",
-          7
-        ]
-      },
-      "japaneseOrder": "S 疑問主部＝述語 be"
     },
     {
       "id": "ask-who-call-1",
@@ -141718,476 +139600,6 @@
       "foundationId": "intro-piano",
       "practiceBaseId": "pair-simple-58",
       "japaneseOrder": "疑問主部＝S 疑問主部２ P1 述語 助動詞"
-    },
-    {
-      "id": "ask-choice-ball",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-ball",
-      "practiceBaseId": "pair-choice-ball",
-      "base": "The red ball is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのボールがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "ball",
-          "ボール"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which ball is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          0
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-book",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-book",
-      "practiceBaseId": "pair-choice-book",
-      "base": "The blue book is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どの本があなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "book",
-          "本"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which book is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          3
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-cup",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-cup",
-      "practiceBaseId": "pair-choice-cup",
-      "base": "The red cup is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのカップがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "cup",
-          "カップ"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which cup is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          4
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-umbrella",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-umbrella",
-      "practiceBaseId": "pair-choice-umbrella",
-      "base": "The blue umbrella is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのかさがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "umbrella",
-          "かさ"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which umbrella is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          7
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-bag",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-bag",
-      "practiceBaseId": "pair-choice-bag",
-      "base": "The red bag is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのかばんがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "bag",
-          "かばん"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which bag is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          8
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-cap",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-cap",
-      "practiceBaseId": "pair-choice-cap",
-      "base": "The blue cap is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのぼうしがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "cap",
-          "ぼうし"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which cap is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          11
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-pencil",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-pencil",
-      "practiceBaseId": "pair-choice-pencil",
-      "base": "The yellow pencil is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのえんぴつがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "pencil",
-          "えんぴつ"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which pencil is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          12
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-toy-car",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-toy-car",
-      "practiceBaseId": "pair-choice-toy-car",
-      "base": "The green toy car is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのおもちゃの車があなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "toy car",
-          "おもちゃの車"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which toy car is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          15
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-watch",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-watch",
-      "practiceBaseId": "pair-choice-watch",
-      "base": "The yellow watch is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どの腕時計があなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "watch",
-          "腕時計"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which watch is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          16
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
-    },
-    {
-      "id": "ask-choice-shoe",
-      "level": 4,
-      "practiceFormat": "ordered",
-      "unit": "which",
-      "theme": "theme-clean",
-      "foundationId": "pair-choice-shoe",
-      "practiceBaseId": "pair-choice-shoe",
-      "base": "The green shoe is yours.",
-      "focus": "which・どれ・どの",
-      "ja": "どのくつがあなたのものですか。",
-      "blocks": [
-        [
-          "疑問主部＝S",
-          "Which",
-          "どれ・どの"
-        ],
-        [
-          "疑問主部２",
-          "shoe",
-          "くつ"
-        ],
-        [
-          "be",
-          "is",
-          "である"
-        ],
-        [
-          "述語",
-          "yours",
-          "あなたのもの"
-        ]
-      ],
-      "en": "Which shoe is yours?",
-      "question": {
-        "token": "which",
-        "target": "S",
-        "spoken": true
-      },
-      "scene": {
-        "art": [
-          "choice?",
-          19
-        ]
-      },
-      "japaneseOrder": "疑問主部＝S 疑問主部２ 述語 be"
     },
     {
       "id": "level3-15",

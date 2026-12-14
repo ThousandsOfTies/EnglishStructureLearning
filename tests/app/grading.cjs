@@ -73,7 +73,7 @@ test('cards keep the relation expressed inside each English phrase and drop Japa
     ['build-play-1', 'P1', 'soccer', 'サッカー'], ['build-play-1', 'P2', 'with friends', '友だちと'],
     ['level3-q-ing-play-2-ongoing', 'P1', 'hide-and-seek', 'かくれんぼ'],
     ['level3-q-ing-play-2-ongoing', 'P2', 'with friends', '友だちと'],
-    ['pronoun-independent-1', 'predicate', 'mine', '私のもの'], ['level3-19', 'いるもの', 'two birds', '二羽の鳥'],
+    ['pronoun-possessive-3', 'P1', 'his bag', '自分のかばん'], ['level3-19', 'いるもの', 'two birds', '二羽の鳥'],
   ]) {
     assert.deepEqual(app.cardsFor(get(id)).find(card => card.role === role), { role, en: english, text: label }, id);
   }
@@ -93,47 +93,54 @@ test('cards keep the relation expressed inside each English phrase and drop Japa
   }
 });
 
-test('subject unlocks predicate and both unlock the remaining slots used by the sentence', () => {
+test('subject unlocks predicate, then support, then the remaining slots used by the sentence', () => {
   const q = get('build-go-1');
   assert.deepEqual(app.enabledTargets(q, []), ['S']);
-  const core = ['S', 'support', 'predicate'];
-  assert.deepEqual(app.enabledTargets(q, ['S']), core);
-  assert.deepEqual(app.enabledTargets(q, ['S', 'predicate']), core);
-  assert.deepEqual(app.enabledTargets(q, core), [...core, 'P1', 'time']);
+  assert.deepEqual(app.enabledTargets(q, ['S']), ['S', 'predicate']);
+  assert.deepEqual(app.enabledTargets(q, ['S', 'predicate']), ['S', 'predicate', 'support']);
+  assert.deepEqual(app.enabledTargets(q, ['S', 'predicate', 'support']), ['S', 'support', 'predicate', 'P1', 'time']);
   assert.deepEqual(app.enabledTargets(q, ['predicate']), ['S']);
+  assert.deepEqual(app.enabledTargets(q, ['S', 'support']), ['S', 'predicate']);
   const be = get('build-be-noun-1');
-  assert.deepEqual(app.enabledTargets(be, ['S', 'predicate']), core);
-  assert.deepEqual(app.enabledTargets(be, ['S', 'support']), core);
-  assert.deepEqual(app.enabledTargets(be, core), core);
+  assert.deepEqual(app.enabledTargets(be, ['S']), ['S', 'predicate']);
+  assert.deepEqual(app.enabledTargets(be, ['S', 'predicate']), ['S', 'predicate', 'support']);
+  assert.deepEqual(app.enabledTargets(be, ['S', 'predicate', 'support']), ['S', 'support', 'predicate']);
 });
 
-test('modifier practice unlocks by grammatical role and relocks after clearing a prerequisite', () => {
+test('modifier practice uses the same subject -> predicate -> support -> complements unlock order', () => {
   const cases = [
     ['level2-01', ['3', '4']],
     ['level2-06', ['3']],
   ];
   for (const [id, complements] of cases) {
     const q = get(id);
-    const subject = '0', predicates = ['1', '2'];
-    const core = [subject, ...predicates];
-    assert.deepEqual(app.enabledTargets(q, []), [subject], id);
-    assert.deepEqual(app.enabledTargets(q, [subject]), core, id);
-    assert.deepEqual(app.enabledTargets(q, core.slice(0, -1)), core, id);
-    assert.deepEqual(app.enabledTargets(q, core), [...core, ...complements], id);
-    assert.deepEqual(app.enabledTargets(q, predicates), [subject], id);
+    assert.deepEqual(app.enabledTargets(q, []), ['0'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '2'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0', '2']), ['0', '2', '1'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0', '1', '2']), ['0', '1', '2', ...complements], id);
+    assert.deepEqual(app.enabledTargets(q, ['1', '2']), ['0'], id);
   }
 });
 
-test('ordered practice starts with the first block and unlocks the rest in English order', () => {
+test('ordered practice uses the same question/subject -> predicate -> support -> complements unlock order', () => {
   const q3 = data.examples.filter(q => q.practiceFormat === 'ordered');
+  const mainPredicateRoles = new Set(['述語', '述語の残り', 'いるもの']);
+  const isQuestionRole = role => role === 'question-marker' || role === '疑問主部２' || role.startsWith('疑問主部＝');
   for (const q of q3) {
     const targets = app.targetsFor(q);
     const required = q.blocks.map((_, index) => app.expectedTarget(q, index));
-    for (let i = 0; i < required.length; i++) {
-      assert.deepEqual(app.enabledTargets(q, required.slice(0, i)), required.slice(0, i + 1), q.id);
-      assert.deepEqual(app.enabledTargets(q, targets.filter(id => id !== required[i])), required.slice(0, i + 1), q.id);
+    const roleOf = id => app.targetRole(q, id);
+    const sequence = [
+      ...required.filter(id => isQuestionRole(roleOf(id))),
+      ...required.filter(id => roleOf(id) === 'S' || roleOf(id) === 'there'),
+      ...required.filter(id => mainPredicateRoles.has(roleOf(id))),
+      ...required.filter(id => app.isSupportRole(roleOf(id))),
+    ];
+    for (let i = 0; i < sequence.length; i++) {
+      assert.deepEqual(app.enabledTargets(q, sequence.slice(0, i)), sequence.slice(0, i + 1), q.id);
+      assert.deepEqual(app.enabledTargets(q, targets.filter(id => id !== sequence[i])), sequence.slice(0, i + 1), q.id);
     }
-    assert.deepEqual(app.enabledTargets(q, required), required, q.id);
+    assert.deepEqual(app.enabledTargets(q, sequence), required, q.id);
 
     const roles = targets.map(id => app.targetRole(q, id));
     if (!q.question) {
@@ -201,30 +208,33 @@ test('level four questions with two supports move only the first one', () => {
   assert.ok(twoSupports.some(q => q.en === 'Can she always be happy at home?'));
 });
 
-test('multiple level three supports unlock in order and use the Level 1 label for be', () => {
+test('multiple level three supports unlock in order after predicate and use the Level 1 label for be', () => {
   for (const [id, count] of [['level2-03', 2], ['level2-10', 3]]) {
     const q = get(id);
     const ordered = q.blocks.map((_, index) => String(index));
+    const predicate = String(count + 1);
+    const supports = ordered.slice(1, count + 1);
+    const sequence = ['0', predicate, ...supports];
     assert.deepEqual(app.enabledTargets(q, []), ['0'], id);
-    for (let i = 1; i <= count + 1; i++) {
-      assert.deepEqual(app.enabledTargets(q, ordered.slice(0, i)), ordered.slice(0, i + 1), id);
+    for (let i = 1; i < sequence.length; i++) {
+      assert.deepEqual(app.enabledTargets(q, sequence.slice(0, i)), sequence.slice(0, i + 1), id);
     }
-    assert.deepEqual(app.enabledTargets(q, ['0', ...ordered.slice(2)]), ['0', '1'], id);
-    assert.deepEqual(app.enabledTargets(q, ordered.slice(0, count + 2)), ordered, id);
+    assert.deepEqual(app.enabledTargets(q, ['0', predicate, ...supports.slice(1)]), ['0', predicate, '1'], id);
+    assert.deepEqual(app.enabledTargets(q, sequence), ordered, id);
     assert.deepEqual(app.choicesFor(data, q, String(count)), ['である'], id);
     assert.deepEqual(q.blocks[count], ['be', 'be', 'である'], id);
   }
 });
 
-test('level three simple frequency sentences require silent support before the modifier', () => {
+test('level three simple frequency sentences unlock predicate then silent support before the modifier', () => {
   for (const [id, frequency] of [['level2-07', 'よく'], ['level2-08', 'いつも'], ['level2-09', 'ときどき']]) {
     const q = get(id);
     assert.deepEqual(q.blocks[1], ['support', '', 'する'], id);
     assert.ok(app.choicesFor(data, q, '2').includes(frequency), id);
     assert.deepEqual(new Set(app.choicesFor(data, q, '1')), new Set(['する', 'した', 'です', 'だった']), id);
-    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '1'], id);
-    assert.deepEqual(app.enabledTargets(q, ['0', '1']), ['0', '1', '2'], id);
-    assert.deepEqual(app.enabledTargets(q, ['0', '1', '2']), ['0', '1', '2', '3'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '3'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0', '3']), ['0', '3', '1'], id);
+    assert.deepEqual(app.enabledTargets(q, ['0', '3', '1']), ['0', '3', '1', '2'], id);
     const answer = Object.fromEntries(q.blocks.map(([, , japanese], index) => [String(index), japanese]));
     assert.ok(app.choicesCorrect(q, answer), id);
     for (const alternative of ['', 'した', 'です', 'だった']) {

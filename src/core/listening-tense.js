@@ -74,11 +74,11 @@ const ConstructionListeningTense = (() => {
       register([present, contrast, forms.get('past'), forms.get('experience')], 2, forms.values());
     }
     // Two panels per pronoun category. Singular and plural "you" can sound
-    // identical, so they always belong on separate panels. No independent "its".
+    // identical, so they always belong on separate panels.
     for (const group of pronouns.values()) {
       const [first, you, he, she, ...plural] = group.sort((a, b) => a.variant - b.variant);
       register([first, you, he, she], 2);
-      register(plural.length === 3 ? [first, ...plural] : plural, 2);
+      register(plural, 2);
     }
     registerRows(comparisons, 2);
   }

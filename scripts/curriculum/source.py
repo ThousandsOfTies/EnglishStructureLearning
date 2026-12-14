@@ -246,7 +246,6 @@ def build_source_scenes(data_dir):
         'pronouns-subject': 'theme-play',
         'pronouns-object': 'theme-play',
         'pronouns-possessive': 'theme-clean',
-        'pronouns-independent': 'theme-clean',
         'pronouns-reflexive': 'theme-like',
     })
     scene_themes = {

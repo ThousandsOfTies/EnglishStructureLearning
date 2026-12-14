@@ -103,13 +103,14 @@
   inset: 54% auto 0 0;
   width: 26%;
   background: #fdf9f2;
-  clip-path: polygon(0 0,64% 0,64% 40%,100% 40%,100% 100%,0 100%);
+  /* Mask the old pose and its raised hand without covering the short tail. */
+  clip-path: polygon(0 0,62.5% 0,62.5% 52%,66% 52%,79% 46%,100% 46%,100% 100%,0 100%);
 }
 
 .scene-speaker[data-placement="near-left"]::after {
-  left: -.5%;
+  left: -4.5%;
   bottom: 0;
-  width: 29%;
+  width: 27.5%;
 }
 
 .scene-speaker[data-pose=might] {
@@ -122,6 +123,65 @@
 
 .scene-speaker[data-pose=should] {
   --speaker-pose: 100% 100%;
+}
+
+/* The silent member of "we" or "us" stands on the speaker's side of the balloon tail. */
+.marked-illustration:has(>.scene-companion) {
+  overflow: hidden;
+}
+
+.scene-companion {
+  position: absolute;
+  bottom: 3.5%;
+  left: .7%;
+  width: 20.3%;
+  aspect-ratio: 1;
+  overflow: hidden;
+  transform: scaleX(-1);
+  pointer-events: none;
+}
+
+.scene-companion > img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* The right half of the boy's portrait sheet is the closed-mouth pose. */
+.scene-companion[data-person="boy"] > img {
+  width: 200%;
+  max-width: none;
+  margin-left: -100%;
+}
+
+.scene-companion[data-placement="center"] {
+  left: 25%;
+}
+
+.scene-companion[data-placement$="right"] {
+  left: 81.5%;
+  width: 19.3%;
+  transform: none;
+}
+
+.scene-companion[data-placement="inset-right"] {
+  left: 78.4%;
+}
+
+/* The paper-hat scene has its empty margin on the right. Move the speaker
+   and the entire balloon together so the original tail stays connected. */
+.marked-illustration:has(>.scene-companion[data-placement="near-left"]) {
+  background: #fdf9f2;
+}
+
+.marked-illustration:has(>.scene-companion[data-placement="near-left"]) > :is(img,.scene-speaker) {
+  transform: translateX(20%);
+}
+
+.scene-companion[data-placement="near-left"] {
+  left: -.8%;
+  bottom: 0;
+  width: 25.3%;
 }
 
 .guide-illustration .scene-question-mark {
@@ -235,7 +295,7 @@
   font-size: 8px;
 }
 
-.scene-visual:has(>.day-calendar,>.scene-clock) {
+.scene-visual:has(>.day-calendar) {
   display: grid;
   grid-template-columns: minmax(0,1fr) clamp(38px,12%,86px);
   align-items: start;
@@ -273,17 +333,6 @@
 
 .day-calendar::after {
   right: 24%;
-}
-
-.scene-clock {
-  margin-top: 20%;
-  padding: .25em 0;
-  text-align: center;
-  border: 2px solid #596a68;
-  border-radius: .3em;
-  color: #263735;
-  background: #e8f1e7;
-  font: bold clamp(12px,3vw,24px)/1.2 monospace;
 }
 
 .calendar-symbol {

@@ -11,6 +11,42 @@ test('removed negative questions are absent and their saved progress is safely i
   assert.deepEqual(restored.completed, ['level3-06']);
 });
 
+test('retiring the eight personal introductions and their Who questions preserves other progress', () => {
+  const removed = Array.from({ length: 8 }, (_, i) => ['pair-identity-' + i, 'ask-identity-' + i]).flat();
+  assert.ok(removed.every(id => !get(id)));
+  const saved = app.restore(data, {
+    version: 3, level: 4, current: 'ask-identity-6',
+    completed: ['intro-have', ...removed, 'ask-date-0'],
+    mistakes: ['intro-your-bag', 'pair-identity-7'],
+  });
+  assert.ok(get(saved.current));
+  assert.equal(saved.level, 4);
+  assert.deepEqual(saved.completed, ['intro-have', 'ask-date-0']);
+  assert.deepEqual(saved.mistakes, ['intro-your-bag']);
+});
+
+test('progress follows IDs through renumbering and distinguishes exercises with the same sentence', () => {
+  const one = get('pronoun-subject-2'), several = get('pronoun-subject-8');
+  assert.equal(one.en, several.en);
+  assert.notEqual(one.ja, several.ja);
+  const removed = ['intro-mine', 'pair-choice-book', 'pronoun-independent-3', 'ask-choice-book'];
+  assert.ok(removed.every(id => !get(id)));
+  const before = {
+    version: 3, current: 'pair-simple-20', level: 1,
+    completed: [one.id, ...removed, 'intro-your-bag'],
+    mistakes: ['pair-simple-37', ...removed, several.id],
+  };
+  const reordered = { ...data, examples: [...data.examples].reverse() };
+  const saved = app.restore(reordered, before);
+  assert.equal(saved.current, 'pair-simple-20');
+  assert.deepEqual(saved.completed, [one.id, 'intro-your-bag']);
+  assert.deepEqual(saved.mistakes, ['pair-simple-37', several.id]);
+  const retired = app.restore(data, { ...before, current: 'pair-choice-book' });
+  assert.ok(get(retired.current));
+  assert.deepEqual(retired.completed, saved.completed);
+  assert.deepEqual(retired.mistakes, saved.mistakes);
+});
+
 test('navigation includes all examples from the selected level', () => {
   const filters = { level: 1, group: 'all', search: '' };
   assert.equal(app.visibleExamples(data, filters).length, data.counts.level1);
@@ -143,8 +179,8 @@ test('expanding the foundation resumes the saved exercise by ID and leaves new l
 test('the unfinished list respects the standard and extended Level 2 selections', () => {
   const filters = {level:2, group:'all', search:'', sceneTheme:'all', courseView:'all', extraLevel2:false};
   const course = options => app.practiceCourse(data, {...filters, ...options}).matching;
-  assert.equal(course({}).filter(q => q.level === 2).length, 432);
-  assert.equal(course({extraLevel2:true}).filter(q => q.level === 2).length, 1250);
+  assert.equal(course({}).filter(q => q.level === 2).length, 431);
+  assert.equal(course({extraLevel2:true}).filter(q => q.level === 2).length, 1243);
   const extra = course({extraLevel2:true}).find(q=>q.variant===2);
   const completed = new Set(course({}).map(q => q.id));
   assert.deepEqual(app.listedLessons(course({}), true, completed), []);
@@ -182,7 +218,7 @@ test('each theme has every selected lesson exactly once, with its direct base in
     const { level } = options;
     const targets = data.examples.filter(q => q.level === level &&
       (level !== 2 || options.extraLevel2 || (q.variant ?? 1) === 1));
-    if (level === 2) assert.equal(targets.length, options.extraLevel2 ? 1250 : 432);
+    if (level === 2) assert.equal(targets.length, options.extraLevel2 ? 1243 : 431);
     const all = app.practiceCourse(data, options);
     for (const [sceneTheme, items] of all.byTheme) {
       const filters = { ...options, sceneTheme, courseView: 'mini' };
@@ -208,7 +244,11 @@ test('questions alternate by scene and an eleven-item comparison remains intact'
   const course = app.practiceCourse(data, { level: 4, courseView: 'mini' });
   const questions = course.matching.filter(q => q.level === 4);
   assert.equal(new Set(questions.slice(0, 12).map(q => q.unit)).size, 9);
-  const library = course.sets.find(set => set.some(q => q.en === 'Must we be quiet in the library?'));
+  // A neighbouring scene can share the set, but all eleven library items must stay together in order.
+  const set = course.sets.find(items => items.some(q => q.en === 'Must we be quiet in the library?'));
+  const start = set.findIndex(q => q.id === 'intro-quiet-we');
+  const library = set.slice(start, start + 11);
+  assert.deepEqual(library.slice(2), data.examples.filter(q => q.practiceBaseId === 'build-be-adjective-3'));
   assert.deepEqual(library.map(q => q.level), [1, 2, 3, 3, 3, 4, 4, 4, 4, 4, 4]);
   assert.equal(library[0].en, 'We are quiet.');
   assert.equal(library[1].en, 'We are quiet in the library.');

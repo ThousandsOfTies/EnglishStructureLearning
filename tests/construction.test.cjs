@@ -57,12 +57,28 @@ test('the new be scenes pair present and past forms with the same subject and pr
   }
 });
 
+test('beginner time cards use short phrases without a second clause', () => {
+  for (const q of draft.examples.filter(q => q.level <= 2)) {
+    assert.doesNotMatch(q.slots?.time?.en ?? '', /^when\b/i, q.id);
+  }
+  for (const [id, en, ja] of [
+    ['close-2', 'before dinner', '夕食の前に'],
+    ['close-3', 'at night', '夜に'],
+    ['close-3-past', 'last night', '昨夜'],
+    ['help-3', 'after school', '放課後に'],
+  ]) {
+    const q = get(id);
+    assert.deepEqual(q.slots.time, { en, ja }, id);
+    assert.ok(q.en.endsWith(en + '.') && q.ja.includes(ja), id);
+  }
+});
+
 test('location and invitation targets cannot leak into the time slot', () => {
   assert.equal(get('wait-2').slots.place.en, 'here');
   for (const q of draft.examples.filter(q => q.derivedFrom === 'build-wait-1')) {
     assert.deepEqual(q.blocks.find(([role]) => role === '場所'), ['場所', 'at the bus stop', 'バス停で'], q.id);
   }
-  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|at (?:six|seven|eight)|on Sundays|on sports day|on birthdays|on my birthday|every day|every morning|in summer|on rainy days|at night|before dinner|at breakfast|before lunch|for breakfast|in the morning|before school|once a week|on weekends|after school|at lunchtime|after dinner|in class|on Saturdays|today|now|yesterday|last night|last year|since April|since this morning|once a year|when you (?:make|made) a wish|when her hands are full|when I finish a project|at the end of class|at the start of the school year|on the first day of school)$/);
+  for (const q of basic) assert.match(q.slots.time.en, /^(?:$|at (?:six|seven|eight)|on Sundays|on sports day|on birthdays|on my birthday|every day|every morning|in summer|on rainy days|at night|before dinner|at breakfast|before lunch|for breakfast|in the morning|before school|once a week|on weekends|after school|at lunchtime|after dinner|in class|on Saturdays|today|now|yesterday|last night|last year|since April|since this morning|once a year|at the end of class|at the start of the school year|on the first day of school)$/);
   for (const q of basic.filter(q => q.group === 'invite')) {
     const [person, party] = [
       ['your friend', 'to your birthday party'], ['a friend', 'to the birthday party'],
@@ -126,7 +142,7 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 test('each selectable level has its requested number of examples', () => {
   const foundation = require('../data/foundation-lessons.json');
   assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
-    [foundation.length + 4 + 125, 1250, 188, 400]);
+    [foundation.length + 4 + 107, 1243, 188, 382]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
   assert.equal(new Set(draft.examples.map(q => q.id)).size, draft.examples.length);
 });
@@ -175,7 +191,7 @@ test('every upper lesson points to a present foundation and keeps the structure 
     'build-keep-1': 'intro-keep', 'build-keep-2': 'intro-keep-in',
     'build-stop-1': 'intro-stop', 'level2-26': 'intro-stop-walking',
     'build-practice-3': 'intro-practice', 'build-practice-1': 'intro-practice-piano',
-    'pronoun-reflexive-1': 'intro-draw-myself', 'pronoun-independent-1': 'intro-mine',
+    'pronoun-reflexive-1': 'intro-draw-myself', 'pronoun-possessive-3': 'intro-carry-my-bag',
     'level3-53': 'intro-your-bag', 'level3-65': 'intro-soup-good', 'level3-66': 'intro-game-fun',
     'level3-67': 'intro-school-by-bus', 'level3-68': 'intro-open-with-key', 'level3-69': 'intro-help-you',
     'level3-73': 'intro-age', 'level3-74': 'intro-many-books',
@@ -193,7 +209,8 @@ test('derived practice fills every tense and support combination from the Level 
   for (const unit of ['whether', 'what', 'who', 'where', 'when', 'why']) {
     assert.equal(review.filter(q => q.level === 4 && q.unit === unit).length, unit === 'where' ? 5 : 6, unit);
   }
-  assert.equal(new Set(draft.examples.filter(q => q.level === 4).map(q => q.en.toLowerCase())).size, 400);
+  const questions = draft.examples.filter(q => q.level === 4);
+  assert.equal(new Set(questions.map(q => q.en.toLowerCase())).size, questions.length);
   const cells = {};
   for (const q of derived.filter(q => !twoSupports.includes(q) && !review.includes(q))) {
     const cell = q.id.slice(0, q.id.length - q.derivedFrom.replace(/^build-/, '').length - 1);
@@ -319,7 +336,6 @@ test('personal pronouns cover subject, object, possessive and reflexive forms wi
     subject: ['I','You','He','She','It','We','They'],
     object: ['me','you','him','her','it','us','them'],
     possessive: ['my','your','his','her','its','our','their'],
-    independent: ['mine','yours','his','hers','ours','theirs'],
     reflexive: ['myself','yourself','himself','herself','itself','ourselves','yourselves','themselves'],
   };
   for (const [category, forms] of Object.entries(expected)) {
@@ -331,7 +347,20 @@ test('personal pronouns cover subject, object, possessive and reflexive forms wi
       if (q.scene.listener && q.ja.includes('あなたたち')) assert.match(q.scene.listener, /紫の服/, q.id);
     }
   }
-  assert.equal(basic.filter(q => q.pronounFocus?.category === 'independent' && q.pronounFocus.form === 'its').length, 0);
+  assert.equal(draft.counts.pronounPractice, 32);
+});
+
+test('independent possessives stay out of statements, questions and answer menus', () => {
+  for (const q of draft.examples) {
+    assert.notEqual(q.pronounFocus?.category, 'independent', q.id);
+    assert.doesNotMatch(q.en, /\b(?:mine|yours|hers|ours|theirs)\b|\bhis[.?!]$/i, q.id);
+  }
+  for (const word of ['mine', 'yours', 'his', 'hers', 'ours', 'theirs']) {
+    assert.equal(draft.level2Choices['述語'][word], undefined, word);
+  }
+  for (const id of ['intro-your-bag', 'pronoun-possessive-3', 'pair-owner-book', 'ask-owner-book']) {
+    assert.ok(draft.examples.some(q => q.id === id), id);
+  }
 });
 
 test('advanced blocks reconstruct English with silent question and support blocks omitted', () => {
@@ -407,9 +436,9 @@ test('every advanced exercise has a playable earlier statement', () => {
 test('question families cover both uses of Who, owners and four kinds of measurement', () => {
   const questions = draft.examples.filter(q => q.level === 4);
   const who = questions.filter(q => q.question.token === 'who');
+  assert.equal(who.length, 61);
   assert.equal(who.filter(q => q.question.target === 'P1').length, 21);
   assert.equal(who.filter(q => q.question.target === 'S').length, 40);
-  assert.equal(who.filter(q => q.question.target === 'predicate').length, 8);
   const subject = who.find(q => q.en === 'Who called Grandma yesterday?');
   const object = who.find(q => q.en === 'Who did he call yesterday?');
   assert.equal(subject.practiceBaseId, object.practiceBaseId);

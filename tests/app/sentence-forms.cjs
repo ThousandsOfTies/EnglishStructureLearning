@@ -45,7 +45,7 @@ test('level two present perfect grades have or has plus the participle in both m
 });
 
 test('level one grades be in the support slot and rejects exchanging it with the predicate', () => {
-  for (const id of ['build-be-noun-1', 'build-be-adjective-1-past', 'pronoun-independent-1', 'tense-bicycle-ongoing', 'build-come-1-ongoing']) {
+  for (const id of ['build-be-noun-1', 'build-be-adjective-1-past', 'intro-your-bag', 'tense-bicycle-ongoing', 'build-come-1-ongoing']) {
     const q = get(id);
     const picks = Object.fromEntries(app.roles.filter(role => q.slots[role].ja).map(role => [role, q.slots[role].ja]));
     const cards = app.cardsFor(q);
@@ -137,7 +137,8 @@ test('why, which and how questions place the full question phrase before the sup
     const supportIndex = cards[1].role === '疑問主部２' ? 2 : 1;
     assert.ok(app.isSupportRole(cards[supportIndex].role), id);
     assert.equal(app.targetsFor(q)[1], supportIndex === 2 ? '1' : '疑問主部２', id);
-    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '1'], id);
+    const nextAfterQuestionHead = supportIndex === 2 ? '1' : String(cards.findIndex(card => card.role === 'S'));
+    assert.deepEqual(app.enabledTargets(q, ['0']), ['0', nextAfterQuestionHead], id);
     if (supportIndex === 1) assert.equal(app.choicesCorrect(q, { ...Object.fromEntries(cards.map((card, index) => [String(index), card.text])), 疑問主部２: '本' }), false, id);
     const answer = Object.fromEntries(cards.map((card, index) => [String(index), card.text]));
     assert.equal(app.choicesCorrect(q, { ...answer, 0: answer[1] }), false, id);
@@ -176,7 +177,7 @@ test('foundation begins with action and both complements, then changes viewpoint
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);
-  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, 400);
+  assert.equal(app.visibleExamples(data, { level: 4, group: 'all', search: '' }).length, data.counts.level4);
 });
 
 test('location complements stay in the predicate, and the four flower exchanges can be heard together', () => {

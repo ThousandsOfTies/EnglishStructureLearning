@@ -113,8 +113,7 @@ const ConstructionChoices = (() => {
     return index;
   }
   function advancedPredicateChoices(data, q, target, block) {
-    const [category, english, correct] = block;
-    if (english === 'yours') return foundationChoices.predicate.yours.split(' ');
+    const [category, , correct] = block;
     const form = predicateForm(q, block);
     const nearby = new Set();
     const other = new Set();
@@ -153,10 +152,6 @@ const ConstructionChoices = (() => {
       if (q.group === 'comparison') {
         if (role === 'predicate' && en.startsWith('your ')) {
           return ['私', 'あなた', '彼', '彼女'].map(person => person + 'の' + ja.slice('あなたの'.length));
-        }
-        if (role === 'S' && /^(赤い|青い|黄色い|緑の)/.test(ja)) {
-          const noun = ja.replace(/^(赤い|青い|黄色い|緑の)/, '');
-          return ['赤い', '青い', '黄色い', '緑の'].map(color => color + noun);
         }
         if (role === 'predicate') {
           const peers = vocabularyByAnswer.comparisonPredicate.get(ja);

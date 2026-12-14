@@ -59,8 +59,8 @@ def question_bases(by_id):
          'あなたは今日うれしいです。', time=TODAY, be='are')
     pair('04', ['daily', 0], 'You', ('ride', '乗る'), 'あなたは自転車に乗ります。',
          obj=('a bike', '自転車'), modal='あなたは自転車に乗れます。')
-    pair('20', ['home', 14], 'You', READ, 'あなたは本を読みます。', 'あなたは家で本を読みます。',
-         ('books', '本'), place=HOME)
+    pair('20', ['single', 'read-books'], 'You', READ, 'あなたは本を何冊か読みます。', 'あなたは家で本を何冊か読みます。',
+         ('books', '何冊かの本'), place=HOME)
     pair('21', ['action', 13], 'You', PLAY, 'あなたはサッカーをします。',
          'あなたは放課後にサッカーをします。', SOCCER, time=AFTER)
     pair('22', ['home', 15], 'You', ('clean', 'そうじする'), 'あなたは自分の部屋をそうじします。',
@@ -68,8 +68,8 @@ def question_bases(by_id):
          form=('cleaned', 'そうじする'), meaning='past')
     pair('23', ['action', 15], 'You', MAKE, 'あなたは紙のぼうしを作ります。',
          obj=HAT, modal='あなたは紙のぼうしを作れます。')
-    pair('37', ['home', 14], 'You', READ, 'あなたは本を読みます。', 'あなたは本を読んでいます。',
-         ('a book', '本'), be='are', form=('reading', '読んでいる'), meaning='ongoing')
+    pair('37', ['single', 'read-one-book'], 'You', READ, 'あなたは本を1冊読みます。', 'あなたは本を1冊読んでいます。',
+         ('a book', '1冊の本'), be='are', form=('reading', '読んでいる'), meaning='ongoing')
     pair('q-do-eat-lunch-at-school', ['plain', 'level3-q-do-eat-lunch-at-school'], 'She', ('eats', '食べる'),
          '彼女はお弁当を食べます。', '彼女は毎日学校でお弁当を食べます。', ('her lunch', 'お弁当'), place=SCHOOL, time=DAILY)
     pair('q-do-read-picture-books-at-home', ['daily', 11], 'They', READ, '彼らは絵本を読みます。',
@@ -114,11 +114,12 @@ def question_bases(by_id):
          'あなたは土曜日に自分の部屋をそうじします。', ('your room', '自分の部屋'), time=('on Saturdays', '土曜日に'))
     pair('34', ['daily', 8], 'You', ('water', '水をやる'), 'あなたは花に水をやります。',
          'あなたは朝に花に水をやります。', ('the flowers', '花'), time=('in the morning', '朝に'))
-    for key, tile, color, label in [
-        ('16', 8, 'the blue book', '青い本'), ('33', 9, 'the yellow umbrella', '黄色いかさ'),
-        ('52', 10, 'the blue card', '青いカード'),
+    for key, picture, item, label in [
+        ('16', 'want-blue-book', 'the blue book', '青い本'),
+        ('33', 'want-yellow-umbrella', 'the yellow umbrella', '黄色いかさ'),
+        ('52', 'want-blue-card', 'the blue card', '青いカード'),
     ]:
-        pair(key, ['home', tile], 'You', WANT, f'あなたは{label}がほしいです。', obj=(color, label))
+        pair(key, ['single', picture], 'You', WANT, f'あなたは{label}がほしいです。', obj=(item, label))
     pair('39', ['panel', 'intro-take-bus'], 'You', ('take', '乗る'), 'あなたは青いバスに乗ります。', obj=('the blue bus', '青いバス'))
     pair('54', ['home', 11], 'She', ('chooses', '選ぶ'), '彼女は赤いぼうしを選びます。',
          '彼女はお店で赤いぼうしを選びました。', ('the red hat', '赤いぼうし'), place=('at a shop', 'お店で'),
@@ -158,10 +159,11 @@ def question_bases(by_id):
     pair('76', ['home', 13], 'You', ('see', '見る'), 'あなたは2羽の鳥を見ます。',
          'あなたは木の中に2羽の鳥を見ます。', ('two birds', '2羽の鳥'), place=('in the tree', '木の中に'),
          modal='あなたは木の中に2羽の鳥を見ることができます。')
-    # The answer explains why. Practise the observation before asking for a reason.
-    cry = statement('cry', 'theme-stand', 'あなたは泣きます。', 'You', ('cry', '泣く'), ['home', 1])
+    # Keep the tears identical to "I cry." The speakers and frame cue person and tense.
+    cry_panel = ['panel', 'intro-cry']
+    cry = statement('cry', 'theme-stand', 'あなたは泣きます。', 'You', ('cry', '泣く'), cry_panel)
     crying = statement('crying', 'theme-stand', 'あなたは泣いています。', 'You', ('crying', '泣いている'),
-                       ['home', 1], be='are', meaning='ongoing', foundation=cry['id'])
+                       cry_panel, be='are', meaning='ongoing', foundation=cry['id'])
     added.extend([cry, crying])
     by_id['level3-35']['practiceBaseId'] = crying['id']
     by_id['level3-15']['practiceBaseId'] = 'intro-happy-you'

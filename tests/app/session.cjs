@@ -253,7 +253,7 @@ test('checking an exercise updates mistakes and first-completion feedback once',
   session.checkAnswer();
   assert.deepEqual(session.state.mistakes, [id]);
   assert.deepEqual(session.wrongTargets(), ['S', 'support', 'predicate']);
-  for (const [role, word] of [['S', '私'], ['support', 'する'], ['predicate', '泳ぐ']]) {
+  for (const [role, word] of [['S', '私'], ['predicate', '泳ぐ'], ['support', 'する']]) {
     assert.equal(session.changeChoice(role, word), true);
   }
   assert.equal(session.answerResult, null);
@@ -274,7 +274,7 @@ test('switching modes and pages preserves separate attempts and reset affects on
   session.state.mode = 'cards';
   session.choose(id);
   assert.equal(session.moveCard(1, 'support'), false);
-  for (const [i, role] of ['S', 'support', 'predicate'].entries()) assert.ok(session.moveCard(i, role));
+  for (const [i, role] of [[0, 'S'], [2, 'predicate'], [1, 'support']]) assert.ok(session.moveCard(i, role));
   assert.ok(session.checkAnswer().firstCompletion);
   session.selectCard(1);
   session.choose('intro-flower');

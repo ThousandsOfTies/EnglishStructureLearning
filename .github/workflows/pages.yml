@@ -34,6 +34,8 @@ jobs:
           cp -r assets/tense/examples-10 _site/assets/tense/
           cp -r assets/calendar _site/assets/
           cp --parents assets/character-materials/modal-speakers/girl-modal-poses.png \
+            assets/character-materials/set-01/08-purple-girl-listening.png \
+            assets/character-materials/original-scenes/boyposes.png \
             assets/character-materials/modal-speakers/girl-must-not.webp _site/
       - uses: actions/upload-pages-artifact@v5
         with:

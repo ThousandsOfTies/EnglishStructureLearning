@@ -72,6 +72,39 @@ test('picture sentence practice comes first and changing modes survives a reload
   assert.equal(await active.getAttribute('id'), 'selectMode');
 });
 
+test('the same pair appears for we and us in picture and listening practice on a small screen', async t => {
+  const page = await practice(t);
+  await page.setViewportSize({ width: 360, height: 760 });
+  async function choose(id) {
+    await page.click('#openMenu');
+    await page.uncheck('#miniView');
+    await page.click('[data-lesson="' + id + '"]');
+    await page.waitForSelector('#openMenu[aria-expanded="false"]');
+  }
+  async function checkPair(selector, person) {
+    const scene = page.locator(selector);
+    const friend = scene.locator('.scene-companion[data-person="' + person + '"]');
+    await friend.locator('img').evaluate(img => img.decode());
+    const panel = await scene.locator('.scene-illustration').boundingBox();
+    const box = await friend.boundingBox();
+    assert.ok(box.width > 0 && box.x >= panel.x && box.x + box.width < panel.x + panel.width * .25);
+    assert.ok(box.y > panel.y + panel.height * .6 && box.y + box.height <= panel.y + panel.height);
+  }
+  await choose('intro-rest');
+  await checkPair('#pictureScene', 'girl');
+  await page.click('#listenMode');
+  await checkPair('[data-option="intro-rest"]', 'girl');
+  await page.click('#selectMode');
+  await choose('intro-flower');
+  await checkPair('#pictureScene', 'boy');
+  await page.click('#listenMode');
+  await checkPair('[data-option="intro-flower-she-us"]', 'boy');
+  await checkPair('[data-option="intro-flower-he-us"]', 'girl');
+  await page.click('#selectMode');
+  await choose('intro-bake-with');
+  assert.equal(await page.locator('#pictureScene .scene-companion').count(), 0);
+});
+
 test('picture and speed menus keep keyboard focus, correction and progress across modes', async t => {
   const page = await practice(t);
   const choose = async (role, value) => {
@@ -82,8 +115,8 @@ test('picture and speed menus keep keyboard focus, correction and progress acros
   await page.keyboard.press('Escape');
   assert.ok(await page.isVisible('#choice-S:focus'));
   await choose('S', 'あなた');
-  await choose('support', 'する');
   await choose('predicate', '泳ぐ');
+  await choose('support', 'する');
   await page.click('#check');
   assert.ok(await page.isVisible('#choice-S.wrong'));
   assert.equal(await page.locator('#result [lang=en]').count(), 0);

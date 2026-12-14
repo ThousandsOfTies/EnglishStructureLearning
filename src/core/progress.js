@@ -25,6 +25,8 @@ const ConstructionProgress = (() => {
   function restore(data, raw) {
     const migrated = migrateProgress(data, raw);
     const saved = [2, 3].includes(migrated?.version) ? migrated : {};
+    // Progress uses exercise IDs. Display numbers change as lessons are edited,
+    // and identical English can describe different scenes (e.g. singular and plural you).
     const byId = new Map(data.examples.map(q => [q.id, q]));
     const knownIds = values => Array.isArray(values) ? [...new Set(values.filter(id => byId.has(id)))] : [];
     const levelIds = data.levels.map(level => level.id);

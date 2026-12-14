@@ -22,6 +22,7 @@
     },
     "build-give-1": {
       "file": "assets/construction/build-give-1-rect.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは家で彼にシールをあげます。",
       "clue": "シールを受け取るのは青いしま模様の服の男の子です。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -109,18 +110,23 @@
     },
     "build-come-3": {
       "file": "assets/construction/build-come-3-rect.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度公園に来ます。",
       "clue": "話し手のいる場所へ近づいてきます。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-come-3-past": {
       "file": "assets/construction/build-come-3-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園に来ました。",
       "clue": "話し手のいる場所へ近づいてきます。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-come-3-ongoing": {
       "file": "assets/construction/build-come-3-ongoing-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園に来る途中です。",
       "clue": "時間のヒント：今。話し手のいる場所へ近づいてきます。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -247,18 +253,23 @@
     },
     "build-jump-1": {
       "file": "assets/construction/build-jump-1-rect.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは雨の日に公園で小さな水たまりをとびこえます。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-jump-1-ongoing": {
       "file": "assets/construction/build-jump-1-ongoing-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園で小さな水たまりをとびこえています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-jump-1-past": {
       "file": "assets/construction/build-jump-1-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園で小さな水たまりをとびこえました。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -385,18 +396,23 @@
     },
     "build-fly-2-ongoing": {
       "file": "assets/construction/build-fly-2-ongoing-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園で青いたこを飛ばしています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-fly-2-past": {
       "file": "assets/construction/build-fly-2-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園で青いたこを飛ばしました。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-fly-2": {
       "file": "assets/construction/build-fly-2-rect.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夏に公園で青いたこを飛ばします。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -523,18 +539,23 @@
     },
     "build-climb-3": {
       "file": "assets/construction/build-climb-3-rect.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に公園ではしごに登ります。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-climb-3-ongoing": {
       "file": "assets/construction/build-climb-3-ongoing-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園ではしごに登っています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-climb-3-past": {
       "file": "assets/construction/build-climb-3-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園ではしごに登りました。",
       "clue": "",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -941,18 +962,23 @@
     },
     "build-sleep-1": {
       "file": "assets/construction/build-sleep-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちはベッドでねます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-sleep-1-ongoing": {
       "file": "assets/construction/build-sleep-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今ベッドでねています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-sleep-1-past": {
       "file": "assets/construction/build-sleep-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日ベッドでねました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1079,18 +1105,23 @@
     },
     "build-rest-2": {
       "file": "assets/construction/build-rest-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとにソファで休みます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-rest-2-ongoing": {
       "file": "assets/construction/build-rest-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今ソファで休んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-rest-2-past": {
       "file": "assets/construction/build-rest-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日ソファで休みました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1189,6 +1220,7 @@
     },
     "build-live-3": {
       "file": "assets/construction/standard/build-live-3-park-home.webp",
+      "speakerCompanion": "girl",
       "alt": "星の髪飾りの話し手と紫の服の女の子が、二人の写真とランドセルのある居間にいる。窓のすぐ外に公園のブランコとすべり台が見える。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。",
@@ -1316,18 +1348,23 @@
     },
     "build-start-1": {
       "file": "assets/construction/build-start-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週末に居間でゲームを始めます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-1-ongoing": {
       "file": "assets/construction/build-start-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でゲームを始めています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-start-1-past": {
       "file": "assets/construction/build-start-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でゲームを始めました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1454,18 +1491,23 @@
     },
     "build-eat-2": {
       "file": "assets/construction/build-eat-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに家でバナナを食べます。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-eat-2-ongoing": {
       "file": "assets/construction/build-eat-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でバナナを食べています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-eat-2-past": {
       "file": "assets/construction/build-eat-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でバナナを食べました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1592,18 +1634,23 @@
     },
     "build-cook-3": {
       "file": "assets/construction/build-cook-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週末に台所でお父さんとごはんを作ります。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-cook-3-ongoing": {
       "file": "assets/construction/build-cook-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今台所でお父さんとごはんを作っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-cook-3-past": {
       "file": "assets/construction/build-cook-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日台所でお父さんとごはんを作りました。",
       "clue": "",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1730,18 +1777,23 @@
     },
     "build-cut-1": {
       "file": "assets/construction/build-cut-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは朝食のときにまな板の上でりんごを切ります。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-1-ongoing": {
       "file": "assets/construction/build-cut-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今まな板の上でりんごを切っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-cut-1-past": {
       "file": "assets/construction/build-cut-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日まな板の上でりんごを切りました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -1868,18 +1920,23 @@
     },
     "build-mix-2": {
       "file": "assets/construction/build-mix-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夕食の前に窓のそばでサラダを混ぜます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-mix-2-ongoing": {
       "file": "assets/construction/build-mix-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今窓のそばでサラダを混ぜています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-mix-2-past": {
       "file": "assets/construction/build-mix-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日窓のそばでサラダを混ぜました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2006,18 +2063,23 @@
     },
     "build-wash-3": {
       "file": "assets/construction/build-wash-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに流し台でコップを洗います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wash-3-ongoing": {
       "file": "assets/construction/build-wash-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今流し台でコップを洗っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wash-3-past": {
       "file": "assets/construction/build-wash-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日流し台でコップを洗いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2198,18 +2260,23 @@
     },
     "build-draw-1": {
       "file": "assets/construction/build-draw-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校でうさぎをかきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-draw-1-ongoing": {
       "file": "assets/construction/build-draw-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校でうさぎをかいています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-draw-1-past": {
       "file": "assets/construction/build-draw-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校でうさぎをかきました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2336,18 +2403,23 @@
     },
     "build-count-2": {
       "file": "assets/construction/build-count-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校でビー玉を数えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-count-2-ongoing": {
       "file": "assets/construction/build-count-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校でビー玉を数えています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-count-2-past": {
       "file": "assets/construction/build-count-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校でビー玉を数えました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2513,18 +2585,23 @@
     },
     "build-learn-3": {
       "file": "assets/construction/build-learn-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度学校で新しいダンスを習います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-learn-3-ongoing": {
       "file": "assets/construction/build-learn-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校で新しいダンスを習っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-learn-3-past": {
       "file": "assets/construction/build-learn-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校で新しいダンスを習いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2738,18 +2815,23 @@
     },
     "build-answer-1": {
       "file": "assets/construction/build-answer-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは授業中に学校で先生の質問に答えます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-answer-1-ongoing": {
       "file": "assets/construction/build-answer-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校で先生の質問に答えています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-answer-1-past": {
       "file": "assets/construction/build-answer-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校で先生の質問に答えました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2888,18 +2970,23 @@
     },
     "build-sing-2": {
       "file": "assets/construction/build-sing-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは誕生日に家で誕生日の歌を歌います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-sing-2-ongoing": {
       "file": "assets/construction/build-sing-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で誕生日の歌を歌っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-sing-2-past": {
       "file": "assets/construction/build-sing-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で誕生日の歌を歌いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3026,18 +3113,23 @@
     },
     "build-watch-3": {
       "file": "assets/construction/build-watch-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週末に居間でサッカーの試合を見ます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-watch-3-ongoing": {
       "file": "assets/construction/build-watch-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でサッカーの試合を見ています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-watch-3-past": {
       "file": "assets/construction/build-watch-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でサッカーの試合を見ました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3164,6 +3256,7 @@
     },
     "build-hear-1": {
       "file": "assets/construction/build-hear-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が、聞こえるものや見えるものを右側に示す。私たちは鳥がさえずっているのが聞こえます。",
       "clue": "鳥の声がふと耳に入ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3224,18 +3317,23 @@
     },
     "build-touch-2": {
       "file": "assets/construction/build-touch-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは家で冷たい水にさわります。",
       "clue": " 水の中の氷に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-touch-2-ongoing": {
       "file": "assets/construction/build-touch-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で冷たい水にさわっています。",
       "clue": "時間のヒント：今。 水の中の氷に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-touch-2-past": {
       "file": "assets/construction/build-touch-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で冷たい水にさわりました。",
       "clue": "水の中の氷に注目。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3305,18 +3403,23 @@
     },
     "build-open-3": {
       "file": "assets/construction/build-open-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは毎朝家で窓を開けます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-open-3-ongoing": {
       "file": "assets/construction/build-open-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で窓を開けています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-open-3-past": {
       "file": "assets/construction/build-open-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で窓を開けました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3344,7 +3447,7 @@
     },
     "build-close-2": {
       "file": "assets/construction/build-close-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。私は工作が終わったら工作の道具箱を閉じます。",
+      "alt": "左側の話し手が右の場面を紹介する。私は夕食の前に工作の道具箱を閉じます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3362,7 +3465,7 @@
     },
     "build-close-3": {
       "file": "assets/construction/build-close-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。あなたは毎日家で目を閉じます。",
+      "alt": "左側の話し手が右の場面を紹介する。あなたは夜に目を閉じます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3374,7 +3477,7 @@
     },
     "build-close-3-past": {
       "file": "assets/construction/build-close-3-past.png",
-      "alt": "右の話し手が左の場面を振り返る。あなたは昨日家で目を閉じました。",
+      "alt": "右の話し手が左の場面を振り返る。あなたは昨夜目を閉じました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
@@ -3443,18 +3546,23 @@
     },
     "build-pull-1": {
       "file": "assets/construction/build-pull-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは運動会の日に校庭で綱を引きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pull-1-ongoing": {
       "file": "assets/construction/build-pull-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今校庭で綱を引いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pull-1-past": {
       "file": "assets/construction/build-pull-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日校庭で綱を引きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3584,6 +3692,7 @@
     },
     "build-lift-2": {
       "file": "assets/construction/build-lift-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちはいっしょにかばんを持ち上げます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -3591,6 +3700,8 @@
     },
     "build-lift-2-ongoing": {
       "file": "assets/construction/build-lift-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今いっしょにかばんを持ち上げています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -3598,6 +3709,8 @@
     },
     "build-lift-2-past": {
       "file": "assets/construction/build-lift-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日いっしょにかばんを持ち上げました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -3731,18 +3844,23 @@
     },
     "build-hold-3": {
       "file": "assets/construction/build-hold-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは外で小さな旗を持ちます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-hold-3-ongoing": {
       "file": "assets/construction/build-hold-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今外で小さな旗を持っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-hold-3-past": {
       "file": "assets/construction/build-hold-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日外で小さな旗を持ちました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3888,12 +4006,16 @@
     },
     "build-give-1-ongoing": {
       "file": "assets/construction/build-give-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で彼にシールをあげています。",
       "clue": "時間のヒント：今。 シールを受け取るのは青いしま模様の服の男の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-give-1-past": {
       "file": "assets/construction/build-give-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で彼にシールをあげました。",
       "clue": "シールを受け取るのは青いしま模様の服の男の子です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4020,18 +4142,23 @@
     },
     "build-bring-2": {
       "file": "assets/construction/build-bring-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週に一度学校にお気に入りの本を持ってきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bring-2-ongoing": {
       "file": "assets/construction/build-bring-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今学校にお気に入りの本を持ってきています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bring-2-past": {
       "file": "assets/construction/build-bring-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日学校にお気に入りの本を持ってきました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4137,18 +4264,23 @@
     },
     "build-show-3": {
       "file": "assets/construction/build-show-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに家で彼にロボットを見せます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-show-3-ongoing": {
       "file": "assets/construction/build-show-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で彼にロボットを見せています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-show-3-past": {
       "file": "assets/construction/build-show-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で彼にロボットを見せました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4278,18 +4410,23 @@
     },
     "build-talk-1": {
       "file": "assets/construction/build-talk-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に家で友だちと話します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-talk-1-ongoing": {
       "file": "assets/construction/build-talk-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で友だちと話しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-talk-1-past": {
       "file": "assets/construction/build-talk-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で友だちと話しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4419,18 +4556,23 @@
     },
     "build-call-2": {
       "file": "assets/construction/build-call-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは日曜日におじいちゃんに電話します。",
       "clue": "写真の人がおじいちゃんです。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-call-2-ongoing": {
       "file": "assets/construction/build-call-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今おじいちゃんに電話しています。",
       "clue": "時間のヒント：今。 写真の人がおじいちゃんです。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-call-2-past": {
       "file": "assets/construction/build-call-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日おじいちゃんに電話しました。",
       "clue": "写真の人がおじいちゃんです。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4525,18 +4667,23 @@
     },
     "build-choose-2": {
       "file": "assets/construction/build-choose-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに家で小さなりんごを選びます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-choose-2-ongoing": {
       "file": "assets/construction/build-choose-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で小さなりんごを選んでいます。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-choose-2-past": {
       "file": "assets/construction/build-choose-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で小さなりんごを選びました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4663,6 +4810,7 @@
     },
     "build-make-3": {
       "file": "assets/construction/build-make-3.png",
+      "speakerCompanion": "boy",
       "alt": "左側の話し手が右の場面を紹介する。私たちは家で彼女をうれしい気持ちにします。",
       "clue": "星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -4670,6 +4818,8 @@
     },
     "build-make-3-ongoing": {
       "file": "assets/construction/build-make-3-ongoing.png",
+      "speakerCompanion": "boy",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で彼女をうれしい気持ちにしています。",
       "clue": "時間のヒント：今。 星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -4677,6 +4827,8 @@
     },
     "build-make-3-past": {
       "file": "assets/construction/build-make-3-past.png",
+      "speakerCompanion": "boy",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で彼女をうれしい気持ちにしました。",
       "clue": "星の髪留めの子と男の子が人形を動かすと、紫の服の子が笑顔で手をたたきます。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -4804,18 +4956,23 @@
     },
     "build-fix-1": {
       "file": "assets/construction/build-fix-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週末に家でお父さんとおもちゃの車を直します。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-fix-1-ongoing": {
       "file": "assets/construction/build-fix-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家でお父さんとおもちゃの車を直しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-fix-1-past": {
       "file": "assets/construction/build-fix-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家でお父さんとおもちゃの車を直しました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4942,18 +5099,23 @@
     },
     "build-wear-2": {
       "file": "assets/construction/build-wear-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは日曜日に公園で青いシャツを着ています。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wear-2-ongoing": {
       "file": "assets/construction/build-wear-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園で青いシャツを着ています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-wear-2-past": {
       "file": "assets/construction/build-wear-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園で青いシャツを着ていました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5080,18 +5242,23 @@
     },
     "build-buy-3": {
       "file": "assets/construction/build-buy-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは週末にお店でお母さんと小さなパンを買います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-buy-3-ongoing": {
       "file": "assets/construction/build-buy-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今お店でお母さんと小さなパンを買っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-buy-3-past": {
       "file": "assets/construction/build-buy-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日お店でお母さんと小さなパンを買いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5218,6 +5385,7 @@
     },
     "build-share-1": {
       "file": "assets/construction/build-share-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちはお昼ごはんのときに居間でクッキーを分け合います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5225,6 +5393,8 @@
     },
     "build-share-1-ongoing": {
       "file": "assets/construction/build-share-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今居間でクッキーを分け合っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5232,6 +5402,8 @@
     },
     "build-share-1-past": {
       "file": "assets/construction/build-share-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日居間でクッキーを分け合いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5260,18 +5432,23 @@
     },
     "build-share-3": {
       "file": "assets/construction/build-share-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは放課後に友だちとシールを分け合います。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-share-3-ongoing": {
       "file": "assets/construction/build-share-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今友だちとシールを分け合っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-share-3-past": {
       "file": "assets/construction/build-share-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日友だちとシールを分け合いました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5398,18 +5575,23 @@
     },
     "build-visit-1": {
       "file": "assets/construction/build-visit-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは日曜日におばあちゃんのところに遊びに行きます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-visit-1-ongoing": {
       "file": "assets/construction/build-visit-1-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今おばあちゃんのところに遊びに行っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-visit-1-past": {
       "file": "assets/construction/build-visit-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日おばあちゃんのところに遊びに行きました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5539,6 +5721,7 @@
     },
     "build-join-2": {
       "file": "assets/construction/build-join-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。学校の体育館で、星の髪飾りの女の子と紫の服の女の子が左から並んで入り、一人一着ずつ青いユニフォームを持つ。右側で同じ服のチームの仲間が迎える。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5546,6 +5729,8 @@
     },
     "build-join-2-ongoing": {
       "file": "assets/construction/build-join-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、吹き出しの左外に同じ長さの線が4本並ぶ。体育館では、星の髪飾りの女の子と紫の服の女の子がそれぞれ青いユニフォームを胸に持ち、左から一緒に右のチームに加わっている。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5553,6 +5738,8 @@
     },
     "build-join-2-past": {
       "file": "assets/construction/build-join-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。星の髪飾りの女の子と紫の服の女の子は、青いユニフォームを一着ずつ持って並び、学校の体育館で右側のチームに迎えられた。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5683,18 +5870,23 @@
     },
     "build-follow-3": {
       "file": "assets/construction/build-follow-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは公園で友だちについていきます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-follow-3-ongoing": {
       "file": "assets/construction/build-follow-3-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今公園で友だちについて行っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-follow-3-past": {
       "file": "assets/construction/build-follow-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日公園で友だちについていきました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5741,6 +5933,7 @@
     },
     "build-want-1": {
       "file": "assets/construction/build-want-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは緑の鉛筆がほしいです。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5780,6 +5973,7 @@
     },
     "build-keep-1": {
       "file": "assets/construction/build-keep-1.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは自分の部屋をきれいに保ちます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5886,18 +6080,23 @@
     },
     "build-check-2": {
       "file": "assets/construction/build-check-2.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは夕食のあとに家で答えを確かめます。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-check-2-ongoing": {
       "file": "assets/construction/build-check-2-ongoing.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今家で答えを確かめています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-check-2-past": {
       "file": "assets/construction/build-check-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日家で答えを確かめました。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5993,12 +6192,15 @@
     },
     "build-be-adjective-3": {
       "file": "assets/construction/build-be-adjective-3.png",
+      "speakerCompanion": "girl",
       "alt": "左側の話し手が右の場面を紹介する。私たちは図書館で静かです。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-be-adjective-3-past": {
       "file": "assets/construction/build-be-adjective-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "alt": "右の話し手が左の場面を振り返る。私たちは昨日図書館で静かでした。",
       "clue": "",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -6011,6 +6213,7 @@
     },
     "level2-03": {
       "file": "assets/construction/level2-03-modal.png",
+      "speakerCompanion": "girl",
       "alt": "真剣な顔で人さし指を立て、決まりを伝える女の子。私たちは図書館では静かにしていなければなりません。",
       "clue": "",
       "review": "吹き出し内の絵を保ち、吹き出しの先の話し手の表情と手の仕草を確認。"
@@ -6198,6 +6401,8 @@
     },
     "pronoun-subject-6": {
       "file": "assets/construction/pronoun-subject-6.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今赤いボールを持っています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6309,6 +6514,8 @@
     },
     "pronoun-possessive-6": {
       "file": "assets/construction/pronoun-possessive-6.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今自分たちのかばんを運んでいます。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6325,55 +6532,6 @@
       "file": "assets/construction/pronoun-possessive-8.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたたちは今自分たちのかばんを運んでいます。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
-    },
-    "pronoun-independent-1": {
-      "file": "assets/construction/pronoun-independent-1.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんは私のものです。",
-      "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "bag-pose-1"
-    },
-    "pronoun-independent-2": {
-      "file": "assets/construction/pronoun-independent-2.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんはあなたのものです。",
-      "clue": "吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "bag-pose-1"
-    },
-    "pronoun-independent-3": {
-      "file": "assets/construction/pronoun-independent-3.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんは彼のものです。",
-      "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
-    },
-    "pronoun-independent-4": {
-      "file": "assets/construction/pronoun-independent-4.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんは彼女のものです。",
-      "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
-    },
-    "pronoun-independent-5": {
-      "file": "assets/construction/pronoun-independent-5.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんは私たちのものです。",
-      "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
-    },
-    "pronoun-independent-6": {
-      "file": "assets/construction/pronoun-independent-6.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんは彼らのものです。",
-      "clue": "吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
-      "review": "場面の人物・動作・対象と各時制の構図を確認。",
-      "revision": "listener-2"
-    },
-    "pronoun-independent-7": {
-      "file": "assets/construction/pronoun-independent-7.png",
-      "alt": "左側の話し手が右の場面を紹介する。このかばんはあなたたちのものです。",
-      "clue": "吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
       "revision": "listener-2"
     },
@@ -6413,6 +6571,8 @@
     },
     "pronoun-reflexive-6": {
       "file": "assets/construction/pronoun-reflexive-6.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。私たちは今自分たちを絵にかいています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手の服や髪飾りを、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6434,6 +6594,7 @@
     },
     "level2-09": {
       "file": "assets/construction/level2-09.png",
+      "speakerCompanion": "boy",
       "alt": "左の赤い服の女の子と青い服の男の子が、二人で一本のひまわりを差し出しています。右の紫の服の女の子が、花を受け取ろうと両手を伸ばしています。10マスのうち3つにチェックがあります。",
       "clue": "",
       "review": "ほかの頻度の場面と同じ10マスで回数を比較できる。",
@@ -6598,6 +6759,7 @@
     },
     "level2-12": {
       "file": "assets/construction/standard/level2-02.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家で紙のぼうしを作るかもしれません。",
       "clue": "家で何を作るか、まだ決まっていません。",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
@@ -6607,6 +6769,7 @@
     },
     "level2-13": {
       "file": "assets/construction/standard/level2-02.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家で紙のぼうしを作れます。",
       "clue": "",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
@@ -6616,6 +6779,7 @@
     },
     "level2-14": {
       "file": "assets/construction/level2-03.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは図書館で静かにしたほうがよいです。",
       "clue": "",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
@@ -6623,6 +6787,7 @@
     },
     "level2-15": {
       "file": "assets/construction/standard/level2-02.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家で紙のぼうしを作らなければなりません。",
       "clue": "明日、学校の工作でこのぼうしを使います。",
       "review": "既存の場面を使い、助述部に対応する話し手の姿勢または短い場面ヒントを加えた。",
@@ -6913,6 +7078,7 @@
     },
     "level2-31": {
       "file": "assets/construction/derived/level2-31.webp",
+      "speakerCompanion": "girl",
       "alt": "話し手の女の子がほおに手を当てて考えています。吹き出しの中で、同じ女の子と紫の服の女の子が雪だるまを作っています。",
       "clue": "",
       "review": "他の might の問題と同じ、ほおに手を当てる話し手を使用。",
@@ -7126,6 +7292,7 @@
     },
     "level2-must-eat-2": {
       "file": "assets/construction/derived/level2-must-eat-2.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家でバナナを食べなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7147,6 +7314,7 @@
     },
     "level2-must-learn-3": {
       "file": "assets/construction/derived/level2-must-learn-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは学校で新しいダンスを習わなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7154,6 +7322,7 @@
     },
     "level2-must-open-3": {
       "file": "assets/construction/derived/level2-must-open-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家で窓を開けなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7168,6 +7337,7 @@
     },
     "level2-must-bring-2": {
       "file": "assets/construction/derived/level2-must-bring-2.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは学校にお気に入りの本を持ってこなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7175,6 +7345,7 @@
     },
     "level2-must-call-2": {
       "file": "assets/construction/derived/level2-must-call-2.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはおじいちゃんに電話しなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7182,6 +7353,7 @@
     },
     "level2-must-fix-1": {
       "file": "assets/construction/derived/level2-must-fix-1.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家でお父さんとおもちゃの車を直さなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7408,6 +7580,7 @@
     },
     "level2-not-keep-1": {
       "file": "assets/construction/derived/level2-not-keep-1.webp",
+      "speakerCompanion": "girl",
       "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは自分の部屋をきれいに保ちません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7518,6 +7691,8 @@
     },
     "level2-not-ing-sleep-1-ongoing": {
       "file": "assets/construction/derived/level2-not-ing-sleep-1-ongoing.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは今ベッドでねていません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7595,6 +7770,8 @@
     },
     "level2-be-not-be-adjective-3-past": {
       "file": "assets/construction/derived/level2-be-not-be-adjective-3-past.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "inset-right",
       "alt": "話し手が軽く眉を寄せて首を横に振っています。私たちは昨日図書館で静かではありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7714,6 +7891,7 @@
     },
     "level2-often-come-3": {
       "file": "assets/construction/derived/level2-often-come-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはよく公園に来ます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7765,6 +7943,7 @@
     },
     "level2-often-draw-1": {
       "file": "assets/construction/derived/level2-often-draw-1.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはたいてい授業中に学校でうさぎをかきます。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7800,6 +7979,7 @@
     },
     "level2-be-often-be-adjective-3": {
       "file": "assets/construction/derived/level2-be-often-be-adjective-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはいつも図書館で静かです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8494,6 +8674,7 @@
     },
     "level3-two-whether-must-be-adjective-3": {
       "file": "assets/construction/derived/level3-two-whether-must-be-adjective-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは図書館で静かにしていなければなりませんか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8505,6 +8686,7 @@
     },
     "level3-two-whether-should-be-adjective-3": {
       "file": "assets/construction/derived/level3-two-whether-should-be-adjective-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは図書館で静かにしたほうがいいですか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8516,6 +8698,7 @@
     },
     "level3-two-whether-can-be-adjective-3": {
       "file": "assets/construction/derived/level3-two-whether-can-be-adjective-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは図書館で静かにしていられますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9253,6 +9436,8 @@
     },
     "level3-where-did-share-1-past": {
       "file": "assets/construction/derived/level3-where-did-share-1-past-ground-question.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "inset-right",
       "alt": "女の子二人がクッキーを分け合っています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
       "review": "動作と足元の疑問符を教材の表示サイズで確認。",
@@ -9379,6 +9564,7 @@
     },
     "level3-two-where-must-be-adjective-3": {
       "file": "assets/construction/derived/level3-two-where-must-be-adjective-3-ground-question.webp",
+      "speakerCompanion": "girl",
       "alt": "女の子二人が口元に指を当てて静かにしています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
       "review": "動作と足元の疑問符を教材の表示サイズで確認。",
@@ -9509,6 +9695,7 @@
     },
     "level3-two-why-must-be-adjective-3": {
       "file": "assets/construction/derived/level3-two-why-must-be-adjective-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはなぜ図書館で静かにしていなければならないのですか。 左の「？」の枠から、右の出来事へ矢印が伸びています。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9673,12 +9860,14 @@
     },
     "level2-can-fix-1": {
       "file": "assets/construction/derived/level2-can-fix-1.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家でお父さんとおもちゃの車を直すことができます。",
       "clue": "",
       "source": "assets/construction/build-fix-1.png"
     },
     "level2-should-fix-1": {
       "file": "assets/construction/derived/level2-should-fix-1.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは家でお父さんとおもちゃの車を直したほうがいいです。",
       "clue": "",
       "source": "assets/construction/build-fix-1.png"
@@ -9807,6 +9996,7 @@
     },
     "level3-56": {
       "file": "assets/construction/derived/level3-56.webp",
+      "speakerCompanion": "boy",
       "alt": "家にいる二人と、二種類のゲームの間の疑問符。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10003,6 +10193,7 @@
     },
     "intro-quiet-we": {
       "file": "assets/construction/build-be-adjective-3.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは静かです。",
       "clue": ""
     },
@@ -10054,11 +10245,13 @@
     },
     "intro-flower": {
       "file": "assets/construction/level2-09.png",
+      "speakerCompanion": "boy",
       "alt": "私たちは彼女に花をあげます。",
       "clue": ""
     },
     "intro-make-happy": {
       "file": "assets/construction/build-make-3.png",
+      "speakerCompanion": "boy",
       "alt": "私たちは彼女を喜ばせます。",
       "clue": ""
     },
@@ -10110,6 +10303,7 @@
     },
     "intro-rest": {
       "file": "assets/construction/build-rest-2.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは休みます。",
       "clue": ""
     },
@@ -10175,11 +10369,13 @@
     },
     "intro-watch-soccer": {
       "file": "assets/construction/build-watch-3.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはサッカーの試合を見ます。",
       "clue": ""
     },
     "intro-join": {
       "file": "assets/construction/build-join-2.png",
+      "speakerCompanion": "girl",
       "revision": "join-team-pair-1",
       "alt": "吹き出しの中では、話し手と同じ星の髪飾りの女の子と紫の服の女の子が左に並ぶ。それぞれ青いユニフォームを胸に持ち、右で迎える同じユニフォームの仲間に歩み寄る。",
       "clue": ""
@@ -10221,6 +10417,7 @@
     },
     "intro-sing": {
       "file": "assets/construction/build-sing-2.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは誕生日の歌を歌います。",
       "clue": ""
     },
@@ -10253,6 +10450,7 @@
     },
     "intro-start": {
       "file": "assets/construction/build-start-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはゲームを始めます。",
       "clue": ""
     },
@@ -10263,8 +10461,8 @@
       "clue": ""
     },
     "intro-want": {
-      "file": "assets/construction/build-want-3.png",
-      "alt": "私は新しいノートがほしいです。",
+      "file": "assets/construction/comparisons/intro-want-v2.webp",
+      "alt": "話し手と同じ星の髪飾りの女の子が、胸の前で両手を組み、新しいリングノートをほしそうに見つめている。",
       "clue": ""
     },
     "intro-have": {
@@ -10308,6 +10506,7 @@
     },
     "intro-draw": {
       "file": "assets/construction/build-draw-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはうさぎの絵をかきます。",
       "clue": ""
     },
@@ -10359,6 +10558,7 @@
     },
     "intro-count": {
       "file": "assets/construction/build-count-2.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはビー玉を数えます。",
       "clue": ""
     },
@@ -10375,6 +10575,7 @@
     },
     "intro-answer": {
       "file": "assets/construction/build-answer-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは先生の質問に答えます。",
       "clue": ""
     },
@@ -10425,6 +10626,7 @@
     },
     "intro-share": {
       "file": "assets/construction/build-share-1.png",
+      "speakerCompanion": "girl",
       "revision": "listener-2",
       "alt": "私たちはクッキーを分け合います。",
       "clue": ""
@@ -10471,6 +10673,7 @@
     },
     "intro-open": {
       "file": "assets/construction/build-open-3.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは窓を開けます。",
       "clue": ""
     },
@@ -10524,6 +10727,7 @@
     },
     "intro-fix": {
       "file": "assets/construction/build-fix-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはおもちゃの車を直します。",
       "clue": ""
     },
@@ -10644,6 +10848,7 @@
     },
     "intro-visit": {
       "file": "assets/construction/build-visit-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはおばあちゃんのところに遊びに行きます。",
       "clue": ""
     },
@@ -10699,6 +10904,7 @@
     },
     "intro-keep": {
       "file": "assets/construction/build-keep-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちは自分の部屋をきれいに保ちます。",
       "clue": ""
     },
@@ -10772,9 +10978,8 @@
       "originalFile": "assets/construction/tense-violin.png"
     },
     "intro-many-stickers": {
-      "file": "assets/construction/derived/intro-many-stickers.webp",
-      "source": "assets/character-materials/original-scenes/foundation-complements.webp",
-      "alt": "紫の服の女の子が、売り場に並んだたくさんのシールをほしそうに指さす。",
+      "file": "assets/construction/comparisons/intro-many-stickers-v2.webp",
+      "alt": "話し手とは別の紫の服の女の子が、胸の前で両手を組み、たくさんのシールをほしそうに見つめている。",
       "clue": ""
     },
     "intro-many-books": {
@@ -10783,24 +10988,9 @@
       "alt": "星の髪飾りの女の子が、片腕いっぱいに何冊もの本を抱えている。",
       "clue": ""
     },
-    "intro-mine": {
-      "file": "assets/construction/pronoun-independent-1.png",
-      "revision": "bag-pose-1",
-      "subjectPointer": [
-        310,
-        85
-      ],
-      "alt": "星の髪飾りの女の子と同じ星印のかばん。矢印で、このかばんの持ち主に着目する。",
-      "clue": ""
-    },
     "intro-your-bag": {
-      "file": "assets/construction/pronoun-independent-2.png",
-      "revision": "bag-pose-1",
-      "subjectPointer": [
-        310,
-        85
-      ],
-      "alt": "男の子が星の髪飾りの女の子に話す。姿と星印の対応が分かるよう、かばんを指し示す。",
+      "file": "assets/construction/comparisons/intro-your-bag-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。かばんに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "intro-draw-myself": {
@@ -10920,6 +11110,7 @@
     },
     "intro-fix-with": {
       "file": "assets/construction/build-fix-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちはお父さんとおもちゃの車を直します。",
       "clue": ""
     },
@@ -10931,6 +11122,7 @@
     },
     "intro-lift-together": {
       "file": "assets/construction/build-lift-2.png",
+      "speakerCompanion": "girl",
       "revision": "scene-crop-3",
       "alt": "私たちはいっしょにかばんを持ち上げます。",
       "clue": ""
@@ -10972,6 +11164,7 @@
     },
     "intro-hear-birds": {
       "file": "assets/construction/build-hear-1.png",
+      "speakerCompanion": "girl",
       "alt": "私たちには鳥がさえずっているのが聞こえます。",
       "clue": ""
     },
@@ -11070,6 +11263,8 @@
     },
     "build-come-3-experience": {
       "file": "assets/construction/build-come-3-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-come-3-past",
       "perfectTrail": [
         55,
@@ -11158,6 +11353,8 @@
     },
     "build-jump-1-experience": {
       "file": "assets/construction/build-jump-1-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-jump-1-past",
       "perfectTrail": [
         55,
@@ -11246,6 +11443,8 @@
     },
     "build-fly-2-experience": {
       "file": "assets/construction/build-fly-2-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-fly-2-past",
       "perfectTrail": [
         55,
@@ -11334,6 +11533,8 @@
     },
     "build-climb-3-experience": {
       "file": "assets/construction/build-climb-3-past-rect.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-climb-3-past",
       "perfectTrail": [
         55,
@@ -11422,6 +11623,8 @@
     },
     "build-sleep-1-experience": {
       "file": "assets/construction/build-sleep-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-sleep-1-past",
       "perfectTrail": [
         55,
@@ -11510,6 +11713,8 @@
     },
     "build-rest-2-experience": {
       "file": "assets/construction/build-rest-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-rest-2-past",
       "perfectTrail": [
         55,
@@ -11648,6 +11853,8 @@
     },
     "build-start-1-experience": {
       "file": "assets/construction/build-start-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-start-1-past",
       "perfectTrail": [
         55,
@@ -11736,6 +11943,8 @@
     },
     "build-eat-2-experience": {
       "file": "assets/construction/build-eat-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-eat-2-past",
       "perfectTrail": [
         55,
@@ -11824,6 +12033,8 @@
     },
     "build-cook-3-experience": {
       "file": "assets/construction/build-cook-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-cook-3-past",
       "perfectTrail": [
         55,
@@ -11912,6 +12123,8 @@
     },
     "build-cut-1-experience": {
       "file": "assets/construction/build-cut-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-cut-1-past",
       "perfectTrail": [
         55,
@@ -12000,6 +12213,8 @@
     },
     "build-mix-2-experience": {
       "file": "assets/construction/build-mix-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-mix-2-past",
       "perfectTrail": [
         55,
@@ -12088,6 +12303,8 @@
     },
     "build-wash-3-experience": {
       "file": "assets/construction/build-wash-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-wash-3-past",
       "perfectTrail": [
         55,
@@ -12194,6 +12411,8 @@
     },
     "build-draw-1-experience": {
       "file": "assets/construction/build-draw-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-draw-1-past",
       "perfectTrail": [
         55,
@@ -12282,6 +12501,8 @@
     },
     "build-count-2-experience": {
       "file": "assets/construction/build-count-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-count-2-past",
       "perfectTrail": [
         55,
@@ -12383,6 +12604,8 @@
     },
     "build-learn-3-experience": {
       "file": "assets/construction/build-learn-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-learn-3-past",
       "perfectTrail": [
         55,
@@ -12500,6 +12723,8 @@
     },
     "build-answer-1-experience": {
       "file": "assets/construction/build-answer-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-answer-1-past",
       "perfectTrail": [
         55,
@@ -12592,6 +12817,8 @@
     },
     "build-sing-2-experience": {
       "file": "assets/construction/build-sing-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-sing-2-past",
       "perfectTrail": [
         55,
@@ -12680,6 +12907,8 @@
     },
     "build-watch-3-experience": {
       "file": "assets/construction/build-watch-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-watch-3-past",
       "perfectTrail": [
         55,
@@ -12781,6 +13010,8 @@
     },
     "build-touch-2-experience": {
       "file": "assets/construction/build-touch-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-touch-2-past",
       "perfectTrail": [
         55,
@@ -12832,6 +13063,8 @@
     },
     "build-open-3-experience": {
       "file": "assets/construction/build-open-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-open-3-past",
       "perfectTrail": [
         55,
@@ -12920,6 +13153,8 @@
     },
     "build-pull-1-experience": {
       "file": "assets/construction/build-pull-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-pull-1-past",
       "perfectTrail": [
         55,
@@ -13009,6 +13244,8 @@
     },
     "build-lift-2-experience": {
       "file": "assets/construction/build-lift-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "revision": "scene-crop-3",
       "reusedFrom": "build-lift-2-past",
       "perfectTrail": [
@@ -13100,6 +13337,8 @@
     },
     "build-hold-3-experience": {
       "file": "assets/construction/build-hold-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-hold-3-past",
       "perfectTrail": [
         55,
@@ -13188,6 +13427,8 @@
     },
     "build-give-1-experience": {
       "file": "assets/construction/build-give-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-give-1-past",
       "perfectTrail": [
         55,
@@ -13276,6 +13517,8 @@
     },
     "build-bring-2-experience": {
       "file": "assets/construction/build-bring-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-bring-2-past",
       "perfectTrail": [
         55,
@@ -13351,6 +13594,8 @@
     },
     "build-show-3-experience": {
       "file": "assets/construction/build-show-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-show-3-past",
       "perfectTrail": [
         55,
@@ -13440,6 +13685,8 @@
     },
     "build-talk-1-experience": {
       "file": "assets/construction/build-talk-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-talk-1-past",
       "perfectTrail": [
         55,
@@ -13529,6 +13776,8 @@
     },
     "build-call-2-experience": {
       "file": "assets/construction/build-call-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-call-2-past",
       "perfectTrail": [
         55,
@@ -13579,6 +13828,8 @@
     },
     "build-share-1-experience": {
       "file": "assets/construction/build-share-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "revision": "listener-2",
       "reusedFrom": "build-share-1-past",
       "perfectTrail": [
@@ -13605,6 +13856,8 @@
     },
     "build-share-3-experience": {
       "file": "assets/construction/build-share-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-share-3-past",
       "perfectTrail": [
         55,
@@ -13693,6 +13946,8 @@
     },
     "build-visit-1-experience": {
       "file": "assets/construction/build-visit-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-visit-1-past",
       "perfectTrail": [
         55,
@@ -13782,6 +14037,8 @@
     },
     "build-join-2-experience": {
       "file": "assets/construction/build-join-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "revision": "join-team-pair-1",
       "reusedFrom": "build-join-2-past",
       "perfectTrail": [
@@ -13872,6 +14129,8 @@
     },
     "build-follow-3-experience": {
       "file": "assets/construction/build-follow-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-follow-3-past",
       "perfectTrail": [
         55,
@@ -13897,6 +14156,8 @@
     },
     "build-choose-2-experience": {
       "file": "assets/construction/build-choose-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-choose-2-past",
       "perfectTrail": [
         55,
@@ -13985,6 +14246,8 @@
     },
     "build-make-3-experience": {
       "file": "assets/construction/build-make-3-past.png",
+      "speakerCompanion": "boy",
+      "speakerPlacement": "right",
       "revision": "puppet-show-1",
       "reusedFrom": "build-make-3-past",
       "perfectTrail": [
@@ -14074,6 +14337,8 @@
     },
     "build-fix-1-experience": {
       "file": "assets/construction/build-fix-1-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-fix-1-past",
       "perfectTrail": [
         55,
@@ -14162,6 +14427,8 @@
     },
     "build-wear-2-experience": {
       "file": "assets/construction/build-wear-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-wear-2-past",
       "perfectTrail": [
         55,
@@ -14250,6 +14517,8 @@
     },
     "build-buy-3-experience": {
       "file": "assets/construction/build-buy-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-buy-3-past",
       "perfectTrail": [
         55,
@@ -14414,6 +14683,8 @@
     },
     "build-check-2-experience": {
       "file": "assets/construction/build-check-2-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-check-2-past",
       "perfectTrail": [
         55,
@@ -14503,6 +14774,8 @@
     },
     "build-be-adjective-3-experience": {
       "file": "assets/construction/build-be-adjective-3-past.png",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "right",
       "reusedFrom": "build-be-adjective-3-past",
       "perfectTrail": [
         55,
@@ -14583,13 +14856,15 @@
     },
     "intro-flower-she-us": {
       "file": "assets/construction/standard/intro-flower-she-us.webp",
+      "speakerCompanion": "boy",
       "clue": "",
-      "alt": "彼女は私たちに花をあげます。左の紫の女の子が、右の星の女の子と青い男の子に一輪の花を差し出す。",
+      "alt": "星の髪飾りの女の子が、青い服の男の子と並んで話している。吹き出しの中では、紫の服の女の子がその二人に一輪の花を差し出す。",
       "source": "assets/character-materials/original-scenes/location-and-giving.webp",
       "revision": "hands-2"
     },
     "intro-flower-we-him": {
       "file": "assets/construction/standard/intro-flower-we-him.webp",
+      "speakerCompanion": "girl",
       "clue": "",
       "alt": "私たちは彼に花をあげます。左の星の女の子と紫の女の子が、右の青い男の子に一輪の花を差し出す。",
       "source": "assets/character-materials/original-scenes/location-and-giving.webp",
@@ -14597,8 +14872,9 @@
     },
     "intro-flower-he-us": {
       "file": "assets/construction/standard/intro-flower-he-us.webp",
+      "speakerCompanion": "girl",
       "clue": "",
-      "alt": "彼は私たちに花をあげます。左の青い男の子が、右の星の女の子と紫の女の子に一輪の花を差し出す。",
+      "alt": "星の髪飾りの女の子が、紫の服の女の子と並んで話している。吹き出しの中では、青い服の男の子がその二人に一輪の花を差し出す。",
       "source": "assets/character-materials/original-scenes/location-and-giving.webp",
       "revision": "hands-2"
     },
@@ -14723,6 +14999,8 @@
     },
     "level3-review-whether-give-1-past": {
       "file": "assets/construction/derived/level3-review-whether-give-1-past.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "inset-right",
       "alt": "私たちは昨日、家で彼にシールをあげましたか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -14734,17 +15012,20 @@
     },
     "level3-review-whether-wear-2-ongoing": {
       "file": "assets/construction/derived/level3-review-whether-wear-2-ongoing.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "私たちは今、公園で青いシャツを着ていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
       "questionMark": [
-        42,
+        58,
         69
       ],
       "source": "assets/construction/build-wear-2-ongoing.png"
     },
     "level3-review-whether-wash-3": {
       "file": "assets/construction/derived/level3-review-whether-wash-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは夕食のあとに流し台でコップを洗いますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -14942,6 +15223,8 @@
     },
     "level3-review-when-wash-3-past": {
       "file": "assets/construction/derived/level3-review-when-wash-3-past.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "inset-right",
       "alt": "私たちはいつ流し台でコップを洗いましたか。 時間をたずねる「？」のカレンダーがあります。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -14949,6 +15232,8 @@
     },
     "level3-review-when-wear-2-past": {
       "file": "assets/construction/derived/level3-review-when-wear-2-past.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "inset-right",
       "alt": "私たちはいつ公園で青いシャツを着ていましたか。 時間をたずねる「？」のカレンダーがあります。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -14996,6 +15281,8 @@
     },
     "level3-review-why-cook-3-ongoing": {
       "file": "assets/construction/derived/level3-review-why-cook-3-ongoing.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "center",
       "alt": "私たちはなぜ今、台所でお父さんとごはんを作っていますか。 左の「？」から右の出来事へ矢印が伸びています。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -15004,6 +15291,8 @@
     },
     "pair-basic-12": {
       "file": "assets/construction/standard/level2-02.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "near-left",
       "alt": "私たちは紙のぼうしを作ります。",
       "clue": ""
     },
@@ -15034,6 +15323,7 @@
     },
     "pair-base-31": {
       "file": "assets/construction/comparisons/pair-base-31.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちは雪だるまを作ります。",
       "clue": ""
     },
@@ -15063,8 +15353,8 @@
       "clue": ""
     },
     "pair-simple-20": {
-      "file": "assets/construction/comparisons/pair-simple-20.webp",
-      "alt": "あなたは本を読みます。",
+      "file": "assets/construction/comparisons/pair-simple-20-v2.webp",
+      "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を読んでいる。すぐ横の台に赤、緑、黄色の本が3冊積んである。",
       "clue": ""
     },
     "pair-simple-23": {
@@ -15073,8 +15363,8 @@
       "clue": ""
     },
     "pair-simple-37": {
-      "file": "assets/construction/comparisons/pair-simple-20.webp",
-      "alt": "あなたは本を読みます。",
+      "file": "assets/construction/comparisons/pair-simple-37-v2.webp",
+      "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を1冊だけ読んでいる。横の台は空いている。",
       "clue": ""
     },
     "pair-simple-q-do-eat-lunch-at-school": {
@@ -15173,17 +15463,17 @@
       "clue": ""
     },
     "pair-simple-16": {
-      "file": "assets/construction/comparisons/pair-simple-16.webp",
+      "file": "assets/construction/comparisons/pair-simple-16-v2.webp",
       "alt": "あなたは青い本がほしいです。",
       "clue": ""
     },
     "pair-simple-33": {
-      "file": "assets/construction/comparisons/pair-simple-33.webp",
+      "file": "assets/construction/comparisons/pair-simple-33-v2.webp",
       "alt": "あなたは黄色いかさがほしいです。",
       "clue": ""
     },
     "pair-simple-52": {
-      "file": "assets/construction/comparisons/pair-simple-52.webp",
+      "file": "assets/construction/comparisons/pair-simple-52-v2.webp",
       "alt": "あなたは青いカードがほしいです。",
       "clue": ""
     },
@@ -15204,6 +15494,7 @@
     },
     "pair-simple-56": {
       "file": "assets/construction/comparisons/pair-simple-56.webp",
+      "speakerCompanion": "boy",
       "alt": "私たちはカードゲームで遊びます。",
       "clue": ""
     },
@@ -15243,7 +15534,7 @@
       "clue": ""
     },
     "pair-cry": {
-      "file": "assets/construction/comparisons/pair-cry-v2.webp",
+      "file": "assets/construction/comparisons/pair-cry-v3.webp",
       "alt": "あなたは泣きます。",
       "clue": ""
     },
@@ -15252,14 +15543,9 @@
       "alt": "これはボールです。",
       "clue": ""
     },
-    "pair-choice-ball": {
-      "file": "assets/construction/comparisons/pair-choice-ball.webp",
-      "alt": "赤いボールはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-ball": {
-      "file": "assets/construction/comparisons/pair-owner-ball.webp",
-      "alt": "これはあなたのボールです。",
+      "file": "assets/construction/comparisons/pair-owner-ball-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。ボールに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-ball": {
@@ -15277,14 +15563,9 @@
       "alt": "あれは本です。",
       "clue": ""
     },
-    "pair-choice-book": {
-      "file": "assets/construction/comparisons/pair-choice-book.webp",
-      "alt": "青い本はあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-book": {
-      "file": "assets/construction/comparisons/pair-owner-book.webp",
-      "alt": "これはあなたの本です。",
+      "file": "assets/construction/comparisons/pair-owner-book-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。本に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-book": {
@@ -15302,14 +15583,9 @@
       "alt": "カップは赤です。",
       "clue": ""
     },
-    "pair-choice-cup": {
-      "file": "assets/construction/comparisons/pair-choice-cup.webp",
-      "alt": "赤いカップはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-cup": {
-      "file": "assets/construction/comparisons/pair-owner-cup.webp",
-      "alt": "これはあなたのカップです。",
+      "file": "assets/construction/comparisons/pair-owner-cup-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。カップに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-cup": {
@@ -15327,14 +15603,9 @@
       "alt": "かさは青です。",
       "clue": ""
     },
-    "pair-choice-umbrella": {
-      "file": "assets/construction/comparisons/pair-choice-umbrella.webp",
-      "alt": "青いかさはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-umbrella": {
-      "file": "assets/construction/comparisons/pair-owner-umbrella.webp",
-      "alt": "これはあなたのかさです。",
+      "file": "assets/construction/comparisons/pair-owner-umbrella-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。かさに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-umbrella": {
@@ -15352,11 +15623,6 @@
       "alt": "かばんは赤です。",
       "clue": ""
     },
-    "pair-choice-bag": {
-      "file": "assets/construction/comparisons/pair-choice-bag.webp",
-      "alt": "赤いかばんはあなたのものです。",
-      "clue": ""
-    },
     "pair-price-bag": {
       "file": "assets/construction/comparisons/pair-price-bag.webp",
       "alt": "このかばんは2000円です。",
@@ -15372,14 +15638,9 @@
       "alt": "ぼうしは青です。",
       "clue": ""
     },
-    "pair-choice-cap": {
-      "file": "assets/construction/comparisons/pair-choice-cap.webp",
-      "alt": "青いぼうしはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-cap": {
-      "file": "assets/construction/comparisons/pair-owner-cap.webp",
-      "alt": "これはあなたのぼうしです。",
+      "file": "assets/construction/comparisons/pair-owner-cap-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。ぼうしに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-cap": {
@@ -15397,14 +15658,9 @@
       "alt": "えんぴつは黄色です。",
       "clue": ""
     },
-    "pair-choice-pencil": {
-      "file": "assets/construction/comparisons/pair-choice-pencil.webp",
-      "alt": "黄色いえんぴつはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-pencil": {
-      "file": "assets/construction/comparisons/pair-owner-pencil.webp",
-      "alt": "これはあなたのえんぴつです。",
+      "file": "assets/construction/comparisons/pair-owner-pencil-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。えんぴつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-pencil": {
@@ -15422,14 +15678,9 @@
       "alt": "おもちゃの車は緑です。",
       "clue": ""
     },
-    "pair-choice-toy-car": {
-      "file": "assets/construction/comparisons/pair-choice-toy-car.webp",
-      "alt": "緑のおもちゃの車はあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-toy-car": {
-      "file": "assets/construction/comparisons/pair-owner-toy-car.webp",
-      "alt": "これはあなたのおもちゃの車です。",
+      "file": "assets/construction/comparisons/pair-owner-toy-car-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。おもちゃの車に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-toy-car": {
@@ -15442,14 +15693,9 @@
       "alt": "腕時計は机の下にあります。",
       "clue": ""
     },
-    "pair-choice-watch": {
-      "file": "assets/construction/comparisons/pair-choice-watch.webp",
-      "alt": "黄色い腕時計はあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-watch": {
-      "file": "assets/construction/comparisons/pair-owner-watch.webp",
-      "alt": "これはあなたの腕時計です。",
+      "file": "assets/construction/comparisons/pair-owner-watch-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。腕時計に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-watch": {
@@ -15462,14 +15708,9 @@
       "alt": "くつはいすの上にあります。",
       "clue": ""
     },
-    "pair-choice-shoe": {
-      "file": "assets/construction/comparisons/pair-choice-shoe.webp",
-      "alt": "緑のくつはあなたのものです。",
-      "clue": ""
-    },
     "pair-owner-shoe": {
-      "file": "assets/construction/comparisons/pair-owner-shoe.webp",
-      "alt": "これはあなたのくつです。",
+      "file": "assets/construction/comparisons/pair-owner-shoe-v3.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。くつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-shoe": {
@@ -15497,55 +15738,16 @@
       "alt": "マフラーの長さは90センチです。",
       "clue": ""
     },
-    "pair-identity-0": {
-      "file": "assets/construction/comparisons/pair-identity-0.webp",
-      "alt": "彼女は私のおばあちゃんです。",
-      "clue": ""
-    },
-    "pair-identity-1": {
-      "file": "assets/construction/comparisons/pair-identity-1.webp",
-      "alt": "彼は私のおじいちゃんです。",
-      "clue": ""
-    },
-    "pair-identity-2": {
-      "file": "assets/construction/comparisons/pair-identity-2.webp",
-      "alt": "あの女の人は私たちの先生です。",
-      "clue": ""
-    },
-    "pair-identity-3": {
-      "file": "assets/construction/comparisons/pair-identity-3.webp",
-      "alt": "あの男の人は私たちのコーチです。",
-      "clue": ""
-    },
-    "pair-identity-4": {
-      "file": "assets/construction/comparisons/pair-identity-4.webp",
-      "alt": "この女の人は私のお医者さんです。",
-      "clue": ""
-    },
-    "pair-identity-5": {
-      "file": "assets/construction/comparisons/pair-identity-5.webp",
-      "alt": "この男の人はパン屋さんです。",
-      "clue": ""
-    },
-    "pair-identity-6": {
-      "file": "assets/construction/comparisons/pair-identity-6.webp",
-      "alt": "運転手さんは私のおばさんです。",
-      "clue": ""
-    },
-    "pair-identity-7": {
-      "file": "assets/construction/comparisons/pair-identity-7.webp",
-      "alt": "農家の人は私のおじさんです。",
-      "clue": ""
-    },
     "pair-date-0": {
       "file": "assets/construction/comparisons/pair-date-0.webp",
       "alt": "あなたの誕生日は6月1日です。",
       "clue": ""
     },
     "pair-clock-0": {
-      "file": "assets/construction/comparisons/pair-clock-0.webp",
+      "file": "assets/construction/comparisons/ask-date-0.webp",
       "alt": "あなたの誕生日会は2時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 2
     },
     "pair-date-1": {
       "file": "assets/construction/comparisons/pair-date-1.webp",
@@ -15553,9 +15755,10 @@
       "clue": ""
     },
     "pair-clock-1": {
-      "file": "assets/construction/comparisons/pair-clock-1.webp",
+      "file": "assets/construction/comparisons/ask-date-1.webp",
       "alt": "かけっこは10時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 10
     },
     "pair-date-2": {
       "file": "assets/construction/comparisons/pair-date-2.webp",
@@ -15563,9 +15766,10 @@
       "clue": ""
     },
     "pair-clock-2": {
-      "file": "assets/construction/comparisons/pair-clock-2.webp",
+      "file": "assets/construction/comparisons/ask-date-2.webp",
       "alt": "バスに乗る時間は8時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 8
     },
     "pair-date-3": {
       "file": "assets/construction/comparisons/pair-date-3.webp",
@@ -15573,9 +15777,10 @@
       "clue": ""
     },
     "pair-clock-3": {
-      "file": "assets/construction/comparisons/pair-clock-3.webp",
+      "file": "assets/construction/comparisons/ask-date-3.webp",
       "alt": "音楽会は4時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 4
     },
     "pair-date-4": {
       "file": "assets/construction/comparisons/pair-date-4.webp",
@@ -15583,9 +15788,10 @@
       "clue": ""
     },
     "pair-clock-4": {
-      "file": "assets/construction/comparisons/pair-clock-4.webp",
+      "file": "assets/construction/comparisons/ask-date-4.webp",
       "alt": "サッカーの試合は3時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 3
     },
     "pair-date-5": {
       "file": "assets/construction/comparisons/pair-date-5.webp",
@@ -15593,9 +15799,10 @@
       "clue": ""
     },
     "pair-clock-5": {
-      "file": "assets/construction/comparisons/pair-clock-5.webp",
+      "file": "assets/construction/comparisons/ask-date-5.webp",
       "alt": "お祭りは6時です。",
-      "clue": ""
+      "clue": "",
+      "clockHour": 6
     },
     "pair-distance-school": {
       "file": "assets/construction/comparisons/pair-distance-school.webp",
@@ -15634,6 +15841,8 @@
     },
     "pair-base-12": {
       "file": "assets/construction/standard/level2-02.webp",
+      "speakerCompanion": "girl",
+      "speakerPlacement": "near-left",
       "alt": "私たちは家で紙のぼうしを作ります。",
       "clue": ""
     },
@@ -15669,6 +15878,7 @@
     },
     "pair-base-09": {
       "file": "assets/construction/level2-09.png",
+      "speakerCompanion": "boy",
       "alt": "私たちは家で彼女に花をあげます。",
       "clue": ""
     },
@@ -15683,8 +15893,8 @@
       "clue": ""
     },
     "pair-scene-20": {
-      "file": "assets/construction/comparisons/pair-simple-20.webp",
-      "alt": "あなたは家で本を読みます。",
+      "file": "assets/construction/comparisons/pair-simple-20-v2.webp",
+      "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を読んでいる。すぐ横の台に赤、緑、黄色の本が3冊積んである。",
       "clue": ""
     },
     "pair-scene-21": {
@@ -15698,8 +15908,8 @@
       "clue": ""
     },
     "pair-scene-37": {
-      "file": "assets/construction/comparisons/pair-scene-37.webp",
-      "alt": "あなたは本を読んでいます。",
+      "file": "assets/construction/comparisons/pair-scene-37-v2.webp",
+      "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を1冊だけ読んでいる。横の台は空いている。",
       "clue": ""
     },
     "pair-scene-q-do-eat-lunch-at-school": {
@@ -15809,6 +16019,7 @@
     },
     "pair-scene-56": {
       "file": "assets/construction/comparisons/pair-simple-56.webp",
+      "speakerCompanion": "boy",
       "alt": "私たちは家でカードゲームで遊びます。",
       "clue": ""
     },
@@ -15863,7 +16074,7 @@
       "clue": ""
     },
     "pair-crying": {
-      "file": "assets/construction/comparisons/pair-crying-v2.webp",
+      "file": "assets/construction/comparisons/pair-crying-v3.webp",
       "alt": "あなたは泣いています。",
       "clue": ""
     },
@@ -15889,6 +16100,7 @@
     },
     "pair-can-56": {
       "file": "assets/construction/comparisons/pair-can-56.webp",
+      "speakerCompanion": "boy",
       "alt": "私たちは家でカードゲームで遊べます。",
       "clue": ""
     },
@@ -15956,87 +16168,45 @@
       "questionMarkInArt": true
     },
     "ask-clock-0": {
-      "file": "assets/construction/comparisons/ask-clock-0.webp",
+      "file": "assets/construction/comparisons/ask-date-0.webp",
       "alt": "あなたの誕生日会は何時ですか。",
       "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-1": {
-      "file": "assets/construction/comparisons/ask-clock-1.webp",
+      "file": "assets/construction/comparisons/ask-date-1.webp",
       "alt": "かけっこは何時ですか。",
       "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-2": {
-      "file": "assets/construction/comparisons/ask-clock-2.webp",
+      "file": "assets/construction/comparisons/ask-date-2.webp",
       "alt": "バスに乗る時間は何時ですか。",
       "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-3": {
-      "file": "assets/construction/comparisons/ask-clock-3.webp",
+      "file": "assets/construction/comparisons/ask-date-3.webp",
       "alt": "音楽会は何時ですか。",
       "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-4": {
-      "file": "assets/construction/comparisons/ask-clock-4.webp",
+      "file": "assets/construction/comparisons/ask-date-4.webp",
       "alt": "サッカーの試合は何時ですか。",
       "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-5": {
-      "file": "assets/construction/comparisons/ask-clock-5.webp",
+      "file": "assets/construction/comparisons/ask-date-5.webp",
       "alt": "お祭りは何時ですか。",
       "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-0": {
-      "file": "assets/construction/comparisons/ask-identity-0.webp",
-      "alt": "彼女はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-1": {
-      "file": "assets/construction/comparisons/ask-identity-1.webp",
-      "alt": "彼はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-2": {
-      "file": "assets/construction/comparisons/ask-identity-2.webp",
-      "alt": "あの女の人はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-3": {
-      "file": "assets/construction/comparisons/ask-identity-3.webp",
-      "alt": "あの男の人はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-4": {
-      "file": "assets/construction/comparisons/ask-identity-4.webp",
-      "alt": "この女の人はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-5": {
-      "file": "assets/construction/comparisons/ask-identity-5.webp",
-      "alt": "この男の人はだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-6": {
-      "file": "assets/construction/comparisons/ask-identity-6.webp",
-      "alt": "運転手さんはだれですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-identity-7": {
-      "file": "assets/construction/comparisons/ask-identity-7.webp",
-      "alt": "農家の人はだれですか。",
-      "clue": "",
+      "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-who-call-1": {
@@ -16261,66 +16431,6 @@
       "alt": "お祭りはいつですか。",
       "clue": ""
     },
-    "ask-choice-ball": {
-      "file": "assets/construction/comparisons/ask-choice-ball.webp",
-      "alt": "どのボールがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-book": {
-      "file": "assets/construction/comparisons/ask-choice-book.webp",
-      "alt": "どの本があなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-cup": {
-      "file": "assets/construction/comparisons/ask-choice-cup.webp",
-      "alt": "どのカップがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-umbrella": {
-      "file": "assets/construction/comparisons/ask-choice-umbrella.webp",
-      "alt": "どのかさがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-bag": {
-      "file": "assets/construction/comparisons/ask-choice-bag.webp",
-      "alt": "どのかばんがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-cap": {
-      "file": "assets/construction/comparisons/ask-choice-cap.webp",
-      "alt": "どのぼうしがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-pencil": {
-      "file": "assets/construction/comparisons/ask-choice-pencil.webp",
-      "alt": "どのえんぴつがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-toy-car": {
-      "file": "assets/construction/comparisons/ask-choice-toy-car.webp",
-      "alt": "どのおもちゃの車があなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-watch": {
-      "file": "assets/construction/comparisons/ask-choice-watch.webp",
-      "alt": "どの腕時計があなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
-    "ask-choice-shoe": {
-      "file": "assets/construction/comparisons/ask-choice-shoe.webp",
-      "alt": "どのくつがあなたのものですか。",
-      "clue": "",
-      "questionMarkInArt": true
-    },
     "ask-why-call-1": {
       "file": "assets/construction/comparisons/ask-why-call-1.webp",
       "alt": "彼はなぜ日曜日におばあちゃんに電話しますか。",
@@ -16491,6 +16601,7 @@
     },
     "ask-frequency-come-3": {
       "file": "assets/construction/comparisons/ask-frequency-come-3.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはどのくらいの頻度で公園に来ますか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16509,6 +16620,7 @@
     },
     "ask-frequency-draw-1": {
       "file": "assets/construction/comparisons/ask-frequency-draw-1.webp",
+      "speakerCompanion": "girl",
       "alt": "私たちはどのくらいの頻度で学校でうさぎをかきますか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16526,62 +16638,62 @@
       "questionMarkInArt": true
     },
     "ask-owner-ball": {
-      "file": "assets/construction/comparisons/ask-owner-ball.webp",
-      "alt": "これはだれのボールですか。",
+      "file": "assets/construction/comparisons/ask-owner-ball-v2.webp",
+      "alt": "ボールに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-book": {
-      "file": "assets/construction/comparisons/ask-owner-book.webp",
-      "alt": "これはだれの本ですか。",
+      "file": "assets/construction/comparisons/ask-owner-book-v2.webp",
+      "alt": "本に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-cup": {
-      "file": "assets/construction/comparisons/ask-owner-cup.webp",
-      "alt": "これはだれのカップですか。",
+      "file": "assets/construction/comparisons/ask-owner-cup-v2.webp",
+      "alt": "カップに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-umbrella": {
-      "file": "assets/construction/comparisons/ask-owner-umbrella.webp",
-      "alt": "これはだれのかさですか。",
+      "file": "assets/construction/comparisons/ask-owner-umbrella-v2.webp",
+      "alt": "かさに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-bag": {
-      "file": "assets/construction/comparisons/ask-owner-bag.webp",
-      "alt": "これはだれのかばんですか。",
+      "file": "assets/construction/comparisons/ask-owner-bag-v2.webp",
+      "alt": "かばんに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-cap": {
-      "file": "assets/construction/comparisons/ask-owner-cap.webp",
-      "alt": "これはだれのぼうしですか。",
+      "file": "assets/construction/comparisons/ask-owner-cap-v2.webp",
+      "alt": "ぼうしに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-pencil": {
-      "file": "assets/construction/comparisons/ask-owner-pencil.webp",
-      "alt": "これはだれのえんぴつですか。",
+      "file": "assets/construction/comparisons/ask-owner-pencil-v2.webp",
+      "alt": "えんぴつに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-toy-car": {
-      "file": "assets/construction/comparisons/ask-owner-toy-car.webp",
-      "alt": "これはだれのおもちゃの車ですか。",
+      "file": "assets/construction/comparisons/ask-owner-toy-car-v2.webp",
+      "alt": "おもちゃの車に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-watch": {
-      "file": "assets/construction/comparisons/ask-owner-watch.webp",
-      "alt": "これはだれの腕時計ですか。",
+      "file": "assets/construction/comparisons/ask-owner-watch-v2.webp",
+      "alt": "腕時計に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-shoe": {
-      "file": "assets/construction/comparisons/ask-owner-shoe.webp",
-      "alt": "これはだれのくつですか。",
+      "file": "assets/construction/comparisons/ask-owner-shoe-v2.webp",
+      "alt": "くつに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     }

@@ -23,7 +23,7 @@ const ConstructionListeningFoundation = (() => {
     'intro-run intro-walk intro-sit intro-stop-walking',
     'intro-wake intro-sleep intro-rest intro-stand',
     'intro-cold intro-fine intro-game-fun intro-soup-good',
-    'intro-tall intro-mine intro-big-dog intro-age',
+    'intro-tall intro-big-dog pair-color-pencil pair-color-toy-car',
     'intro-watch-soccer intro-join intro-start intro-fix',
 
     // Music, possessions, school and crafts.
@@ -34,7 +34,9 @@ const ConstructionListeningFoundation = (() => {
     'intro-write intro-spell intro-use intro-scissors',
     'intro-draw-myself intro-paint intro-color pair-simple-57',
     'intro-water pair-simple-34 intro-touch intro-find',
+    // The short and extended paper-hat prompts show the same picture in slot one.
     'intro-make-hat pair-simple-23 intro-build pair-base-31',
+    'intro-make-by-folding pair-simple-23 intro-build pair-base-31',
     'intro-learn pair-simple-q-did-sing-at-school intro-sing-with intro-teach',
 
     // Food, perception and handling objects.
@@ -56,6 +58,8 @@ const ConstructionListeningFoundation = (() => {
     'intro-check pair-basic-08 intro-clean intro-change',
     'intro-stay intro-stay-at intro-live intro-live-near',
     'intro-buy intro-pay intro-save intro-get',
+    // The purpose adds words to the sentence but does not change the picture.
+    'intro-buy intro-pay intro-save-for intro-get',
     'intro-school pair-simple-61 intro-meet intro-visit',
 
     // People, companions, purposes and recipients.
@@ -63,7 +67,7 @@ const ConstructionListeningFoundation = (() => {
     'intro-help intro-help-you intro-have intro-many-books',
     'intro-soccer-with-friends intro-cards-with-friends intro-share-with intro-invite',
     'intro-cook-with intro-bake-with intro-fix-with intro-buy-with',
-    'intro-start-alone intro-try intro-count intro-study',
+    'intro-start-alone intro-try intro-count intro-age',
     'pair-simple-17 pair-simple-36 intro-turn-to intro-lift-to',
     'intro-pour intro-put intro-lift-together intro-bring',
 
@@ -72,17 +76,14 @@ const ConstructionListeningFoundation = (() => {
     'pair-simple-10 pair-simple-06 intro-send intro-show',
     'intro-tell intro-ask intro-answer intro-speak',
     'intro-make-happy intro-keep intro-call-name intro-keep-in',
-    'intro-make-by-folding pair-basic-12 intro-open-with-key intro-save-for',
+    'pair-simple-q-do-read-picture-books-at-home pair-basic-12 intro-open-with-key intro-study',
 
     // Reading, drawing and choosing objects.
-    'pair-basic-18 pair-simple-05 intro-draw pair-base-20',
-    'pair-simple-20 intro-read pair-simple-49 pair-simple-q-do-read-picture-books-at-home',
+    'pair-basic-18 pair-simple-49 intro-draw pair-base-20',
+    'pair-simple-20 pair-simple-37 intro-read pair-simple-05',
     'intro-choose pair-simple-54 intro-many-stickers intro-want',
 
     // Colors, ownership, prices, lengths and positions.
-    'pair-choice-ball pair-choice-book pair-choice-cup pair-choice-umbrella',
-    'pair-choice-bag pair-choice-cap pair-choice-pencil pair-choice-toy-car',
-    'pair-choice-watch pair-choice-shoe pair-color-pencil pair-color-toy-car',
     'pair-owner-ball pair-owner-book pair-owner-cup pair-owner-pencil',
     'pair-owner-cap pair-location-cap pair-owner-toy-car pair-location-toy-car',
     'pair-price-ball pair-price-book pair-price-cup pair-price-umbrella',
@@ -93,9 +94,7 @@ const ConstructionListeningFoundation = (() => {
     'pair-location-umbrella pair-location-shoe pair-owner-umbrella pair-owner-shoe',
     'pair-color-cup pair-color-umbrella pair-color-bag pair-color-cap',
 
-    // Relationships, dates, times and distances.
-    'pair-identity-0 pair-identity-1 pair-identity-6 pair-identity-7',
-    'pair-identity-2 pair-identity-3 pair-identity-4 pair-identity-5',
+    // Dates, times and distances.
     'pair-date-0 pair-clock-0 pair-date-1 pair-clock-1',
     'pair-date-2 pair-clock-2 pair-date-3 pair-clock-3',
     'pair-date-4 pair-clock-4 pair-date-5 pair-clock-5',
@@ -104,13 +103,8 @@ const ConstructionListeningFoundation = (() => {
     'level3-18 level3-19 level3-77 level3-78',
   ];
 
-  function foundationGroups({ registerRows, register, boards, byId }) {
+  function foundationGroups({ registerRows }) {
     registerRows(rows, 1);
-
-    // “You read a book.” and “You read books.” have the same illustration.
-    // Keep it in the same position and use the matching caption for each prompt.
-    const reading = boards.get('pair-simple-20');
-    if (reading) register(reading.map(q => q.id === 'pair-simple-20' ? byId.get('pair-simple-37') : q), 1);
   }
 
   return { foundationGroups };

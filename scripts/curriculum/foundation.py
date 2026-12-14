@@ -44,6 +44,8 @@ def foundation_lessons(rows, data_dir):
         if 'japanesePattern' in spec:
             q['japanesePattern'] = spec['japanesePattern']
         annotate_scene(q)
+        if 'art' in spec:
+            q['scene']['art'] = spec['art']
         if has_second_person(q['en']):
             q['scene']['speaker'] = '青い服の男の子'
             q['scene']['listener'] = ('星の髪飾りの女の子と紫の服の女の子' if slots['S']['ja'] == 'あなたたち'
