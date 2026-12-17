@@ -5,6 +5,58 @@ const ConstructionChoices = (() => {
   const { targetRole, isSupportRole, predicateSupportRoles } =
     typeof module !== 'undefined' && module.exports ? require('./grading.js') : ConstructionGrading;
   const basicSupportChoices = ['する', 'した', 'である', 'であった'];
+  const supportChoiceGroups = {
+    do: ['する', 'した'],
+    be: ['である', 'であった'],
+    have: ['もっている'],
+    'do-polarity': ['する', 'した', '〜しない', '〜しなかった'],
+    'be-polarity': ['である', 'であった', '〜ではない', '〜ではなかった'],
+    'have-polarity': ['もっている', 'もっていない'],
+  };
+  const supportLabels = {
+    する: '（→）する',
+    した: '（→）した',
+    である: '（＝）である',
+    であった: '（＝）であった',
+    もっている: '（〜）もっている',
+    '〜しない': '（→）〜しない',
+    '〜しなかった': '（→）〜しなかった',
+    '〜ではない': '（＝）〜ではない',
+    '〜ではなかった': '（＝）〜ではなかった',
+    もっていない: '（〜）もっていない',
+  };
+  function supportLabel(role, value) {
+    return isSupportRole(role) && Object.hasOwn(supportLabels, value) ? supportLabels[value] : value;
+  }
+  function supportChoices(data, q, category, correct) {
+    if (category === '助動詞＋否定') {
+      const modals = data.level2Choices['助動詞'];
+      const negativeModals = data.level2Choices['助動詞＋否定'];
+      return [...new Set([
+        correct,
+        modals.can, negativeModals.cannot,
+        modals.might, negativeModals['might not'],
+      ])];
+    }
+    if (category === '否定') {
+      if (correct === '〜しない' || correct === '〜しなかった') return [...supportChoiceGroups['do-polarity']];
+      if (correct === '〜ではない' || correct === '〜ではなかった') return [...supportChoiceGroups['be-polarity']];
+      if (correct === 'もっていない') return [...supportChoiceGroups['have-polarity']];
+    }
+    const hasModal = q.practiceFormat !== 'slots' &&
+      q.blocks.some(([role]) => role === '助動詞' || role === '助動詞＋否定');
+    const withPolarity = q.practiceFormat === 'modifiers' && !hasModal;
+    if (correct === 'する' || correct === 'した') {
+      if (q.level === 1) return ['する'];
+      return [...supportChoiceGroups[withPolarity ? 'do-polarity' : 'do']];
+    }
+    if (correct === 'である' || correct === 'であった') {
+      if (q.level === 1 || hasModal) return ['である'];
+      return [...supportChoiceGroups[withPolarity ? 'be-polarity' : 'be']];
+    }
+    if (correct === 'もっている') return [...supportChoiceGroups.have];
+    return null;
+  }
   function rotateChoices(options, seed) {
     // Rotation uses a character sum to preserve the published menu order.
     const offset = [...seed].reduce((sum, char) => sum + char.charCodeAt(0), 0) % options.length;
@@ -18,7 +70,10 @@ const ConstructionChoices = (() => {
   const frequencyChoiceOrder = new Map(['いつも', 'たいてい', 'よく', 'ときどき'].map((label, rank) => [label, rank]));
   const timeChoiceRanks = timeChoiceOrders.map(labels => new Map(labels.map((label, rank) => [label, rank])));
   const preferredChoiceOrder = new Map([
-    ...basicSupportChoices, 'もっている', ...Object.values(questionChoices),
+    ...Object.values(supportLabels),
+    '〜できる（可能だと言える）', '〜できない（可能だとは言えない）',
+    '〜するかもしれない（言い切れないが、ありえる）', '〜しないかもしれない（言い切れないが、ありえる）',
+    ...Object.values(questionChoices),
     ...subjectChoices, '彼女たち',
   ].map((label, index) => [label, index]));
   const japaneseOrder = new Intl.Collator('ja');
@@ -65,7 +120,7 @@ const ConstructionChoices = (() => {
       if (value === 'させている') return '〜な気持ちにしている';
       if (value === 'させた') return '〜な気持ちにした';
     }
-    return value;
+    return supportLabel(targetRole(q, target), value);
   }
   function predicateForm(q, [category, english]) {
     if (q.practiceFormat === 'slots') {
@@ -86,10 +141,9 @@ const ConstructionChoices = (() => {
   function choiceIndex(examples) {
     if (indexes.has(examples)) return indexes.get(examples);
     const byId = new Map(), slotsByLevel = new Map(), orderedLabels = new Map();
-    const perfectFamilies = new Set(), predicatesByForm = new Map();
+    const predicatesByForm = new Map();
     for (const item of examples) {
       byId.set(item.id, item);
-      if (item.meaning === 'experience') perfectFamilies.add(item.contrastFamily);
       if (item.practiceFormat === 'slots') {
         if (!slotsByLevel.has(item.level)) slotsByLevel.set(item.level, []);
         slotsByLevel.get(item.level).push(item);
@@ -108,7 +162,7 @@ const ConstructionChoices = (() => {
         }
       }
     }
-    const index = { byId, slotsByLevel, orderedLabels, perfectFamilies, predicatesByForm };
+    const index = { byId, slotsByLevel, orderedLabels, predicatesByForm };
     indexes.set(examples, index);
     return index;
   }
@@ -237,7 +291,7 @@ const ConstructionChoices = (() => {
       return Object.values({ ...questionChoices, [token]: correct });
     }
     if (category === 'support' || category === '疑問の支え' || category === 'be') {
-      return [...new Set([...basicSupportChoices, correct])];
+      return supportChoices(data, q, category, correct) ?? [...new Set([...basicSupportChoices, correct])];
     }
     if (isSupportRole(category)) return advancedChoices(data, category, english, correct, q.id + role);
     const candidates = choiceIndex(data.examples).orderedLabels.get(category) ?? [];
@@ -247,9 +301,7 @@ const ConstructionChoices = (() => {
   }
   function slotCandidates(data, q, role) {
     if (role === 'support') {
-      if (q.level === 1) return ['する', 'である'];
-      const hasPerfect = choiceIndex(data.examples).perfectFamilies.has(q.contrastFamily);
-      return hasPerfect ? [...basicSupportChoices, 'もっている'] : [...basicSupportChoices];
+      return supportChoices(data, q, 'support', q.slots.support.ja) ?? [...basicSupportChoices];
     }
     const form = role === 'predicate'
       ? predicateForm(q, ['predicate', q.slots.predicate.en]) : null;
@@ -294,6 +346,8 @@ const ConstructionChoices = (() => {
     if (q.practiceFormat === 'ordered') return orderedCandidates(data, q, role, block);
     if (q.practiceFormat === 'modifiers') {
       const [category, english, correct] = block ?? [role];
+      const support = isSupportRole(category) ? supportChoices(data, q, category, correct) : null;
+      if (support) return support;
       return advancedChoices(data, category, english, correct, q.id + role);
     }
     return slotCandidates(data, q, role);
@@ -323,6 +377,6 @@ const ConstructionChoices = (() => {
       return rank || japaneseOrder.compare(left, right) || (left < right ? -1 : Number(left > right));
     });
   }
-  return { choicesFor, choiceLabel };
+  return { choicesFor, choiceLabel, supportLabel };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = ConstructionChoices;

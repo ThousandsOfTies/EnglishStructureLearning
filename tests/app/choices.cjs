@@ -15,9 +15,15 @@ test('each used picture menu has one correct answer and distinct visible alterna
       assert.ok(labels.every(label => label.trim()), context);
       assert.equal(new Set(labels).size, labels.length, context);
       assert.equal(options.filter(value => app.choiceMatches(q, { [target]: value }, target)).length, 1, context);
-      // Existential There and level-three be are fixed cues for the construction.
+      // Existential There, level-one supports, modal-governed be, and present perfect are fixed by the predicate rail.
+      const hasModal = q.practiceFormat !== 'slots' &&
+        q.blocks.some(([partRole]) => partRole === '助動詞' || partRole === '助動詞＋否定');
+      const answer = q.practiceFormat === 'slots' ? q.slots[target].ja : q.blocks[Number(target)][2];
       if (role === 'there' && q.unit === 'there') assert.deepEqual(labels, ['ほら、いる・あるのは'], context);
-      else if (role === 'be' && q.practiceFormat === 'modifiers') assert.deepEqual(labels, ['である'], context);
+      else if (q.level === 1 && (role === 'support' || role === 'be')) {
+        assert.deepEqual(labels, [answer === 'する' ? '（→）する' : '（＝）である'], context);
+      } else if (role === 'be' && hasModal) assert.deepEqual(labels, ['（＝）である'], context);
+      else if (answer === 'もっている') assert.deepEqual(labels, ['（〜）もっている'], context);
       else assert.ok(labels.length >= 2, context);
     }
   }
@@ -216,9 +222,12 @@ test('advanced picture choices and cards use Japanese with an English counterpar
       assert.ok(options.includes(answer[target]), q.id);
       if (q.practiceFormat === 'modifiers') {
         const [role] = q.blocks[index];
+        const polaritySupports = ['する', 'した', 'である', 'であった', 'もっている', ...Object.values(data.level2Choices['否定'])];
         const roleChoices = ['述語', '述語の残り'].includes(role)
           ? data.examples.filter(item => item.practiceFormat === 'modifiers').flatMap(item =>
             item.blocks.filter(([category]) => role === category).map(([, , text]) => text))
+          : ['support', 'be', '否定'].includes(role) ? polaritySupports
+          : role === '助動詞＋否定' ? [...Object.values(data.level2Choices['助動詞']), ...Object.values(data.level2Choices['助動詞＋否定'])]
           : Object.values(data.level2Choices[role]);
         const allowed = role === 'S' ? basicSubjects : roleChoices;
         assert.ok(options.every(text => text === answer[target] || allowed.includes(text)), q.id);
@@ -234,8 +243,12 @@ test('advanced picture choices and cards use Japanese with an English counterpar
       } else {
         const [role] = q.blocks[index];
         if (role === 'support' || role === '疑問の支え' || role === 'be') {
-          const basic = ['する', 'した', 'である', 'であった'];
-          assert.deepEqual(options, [...new Set([...basic, answer[target]])], q.id);
+          const hasModal = q.blocks.some(([partRole]) => partRole === '助動詞' || partRole === '助動詞＋否定');
+          const expected = answer[target] === 'もっている' ? ['もっている']
+            : (answer[target] === 'する' || answer[target] === 'した')
+              ? (q.level === 1 ? ['する'] : ['する', 'した'])
+              : (q.level === 1 || hasModal ? ['である'] : ['である', 'であった']);
+          assert.deepEqual(options, expected, q.id);
         } else {
           const predicate = ['述語', '述語の残り'].includes(role);
           const sameRole = data.examples.filter(item => item.practiceFormat === 'ordered' || (predicate && item.practiceFormat === 'modifiers')).flatMap(item =>
@@ -344,4 +357,41 @@ test('level four picture choices keep likes distinct from wanting something', ()
     assert.ok(options.includes(correct), id);
     assert.equal(options.includes('好き'), correct === '好き', id);
   }
+});
+
+test('support choices narrow by predicate rail and display visual symbols across all levels', () => {
+  const cases = [
+    ['intro-swim-i', 'support', ['する'], ['（→）する']],
+    ['intro-like-i', 'support', ['する'], ['（→）する']],
+    ['intro-student', 'support', ['である'], ['（＝）である']],
+    ['intro-here', 'support', ['である'], ['（＝）である']],
+    ['level3-18', '1', ['である'], ['（＝）である']],
+    ['level3-79', '1', ['である', 'であった'], ['（＝）である', '（＝）であった']],
+    ['build-go-1', 'support', ['する', 'した'], ['（→）する', '（→）した']],
+    ['build-be-noun-1-past', 'support', ['である', 'であった'], ['（＝）である', '（＝）であった']],
+    ['build-eat-1-ongoing', 'support', ['である', 'であった'], ['（＝）である', '（＝）であった']],
+    ['tense-bicycle-experience', 'support', ['もっている'], ['（〜）もっている']],
+    ['level2-not-stand-3', '1', ['する', 'した', '〜しない', '〜しなかった'], ['（→）する', '（→）した', '（→）〜しない', '（→）〜しなかった']],
+    ['level2-be-not-be-noun-2-past', '1', ['である', 'であった', '〜ではない', '〜ではなかった'], ['（＝）である', '（＝）であった', '（＝）〜ではない', '（＝）〜ではなかった']],
+    ['level2-have-not-tense-bicycle-experience', '1', ['もっている', 'もっていない'], ['（〜）もっている', '（〜）もっていない']],
+    ['level2-be-often-be-adjective-1', '1', ['である', 'であった', '〜ではない', '〜ではなかった'], ['（＝）である', '（＝）であった', '（＝）〜ではない', '（＝）〜ではなかった']],
+    ['level2-10', '1',
+      ['〜できる（可能だと言える）', '〜できない（可能だとは言えない）', '〜するかもしれない（言い切れないが、ありえる）', '〜しないかもしれない（言い切れないが、ありえる）'],
+      ['〜できる（可能だと言える）', '〜できない（可能だとは言えない）', '〜するかもしれない（言い切れないが、ありえる）', '〜しないかもしれない（言い切れないが、ありえる）']],
+    ['level2-14', '2', ['である'], ['（＝）である']],
+    ['level3-01', '1', ['する', 'した'], ['（→）する', '（→）した']],
+    ['level3-03', '1', ['である', 'であった'], ['（＝）である', '（＝）であった']],
+    ['level3-two-whether-can-be-adjective-3', '3', ['である'], ['（＝）である']],
+    ['level3-q-have-tense-bicycle-experience', '1', ['もっている'], ['（〜）もっている']],
+  ];
+  for (const [id, target, expectedValues, expectedLabels] of cases) {
+    const q = get(id);
+    const options = app.choicesFor(data, q, target);
+    assert.deepEqual(options, expectedValues, id);
+    assert.deepEqual(options.map(value => app.choiceLabel(q, target, value)), expectedLabels, id);
+  }
+  assert.equal(app.supportLabel('predicate', 'する'), 'する');
+  assert.equal(app.supportLabel('頻度', 'いつも'), 'いつも');
+  assert.equal(app.supportLabel('support', 'する'), '（→）する');
+  assert.equal(app.supportLabel('be', 'である'), '（＝）である');
 });

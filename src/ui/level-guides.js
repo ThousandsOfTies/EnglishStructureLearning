@@ -3,36 +3,36 @@
 const levelGuides = {
   1: {
     summary: '「だれが」「どうする・どんな人・どんなようす」を組み立てます。',
-    introduction: '泳ぐ人と、泳いでいる人について話す人を見てみよう。まず主語をえらび、真ん中の助述部を飛ばして先に述語をえらびます。述語が決まったら、動きの文は「する」、人やようすの文は「である」を助述部に入れましょう。',
-    examples: [{ id: 'intro-swim-i', heading: 'する', picture: 'scene' },
-      { id: 'intro-student', heading: 'である', picture: 'scene' }],
-    note: '先頭の There は「ほら、いる・あるのは」の合図です。is・are は「である」、was は「であった」です。There is a cat. なら、あとに続く a cat で猫を紹介します。日本語では「猫がいます」と言います。',
+    introduction: '泳ぐ人と、泳いでいる人について話す人を見てみよう。まず主語をえらび、真ん中の助述部を飛ばして先に述語をえらびます。述語が決まると、その述語に合う助述部（動き・働きかけの「（→）する」や、人やようすの「（＝）である」）が出てくるので、えらんで入れましょう。',
+    examples: [{ id: 'intro-swim-i', heading: '（→）する', picture: 'scene' },
+      { id: 'intro-student', heading: '（＝）である', picture: 'scene' }],
+    note: '先頭の There は「ほら、いる・あるのは」の合図です。is・are は「（＝）である」、was は「（＝）であった」です。There is a cat. なら、あとに続く a cat で猫を紹介します。日本語では「猫がいます」と言います。',
   },
   2: {
     summary: '英語の文には、大きく分けて、働きかけを表す文と、状態を表す文があります。',
-    introduction: '主語→述語の順に決めてから、助述部（する・した・である・であった・もっている）をえらび、そのあとに対象や場所・時を入れます。「私は木の葉にさわります」なら、主語は「私」、対象は「木の葉」、英語が with Mom なら with の意味も入れて「お母さんと」にします。',
+    introduction: '主語→述語の順に決めてから、その述語に合う助述部（（→）する・（→）した／（＝）である・（＝）であった／（〜）もっている）をえらび、そのあとに対象や場所・時を入れます。「私は木の葉にさわります」なら、主語は「私」、対象は「木の葉」、英語が with Mom なら with の意味も入れて「お母さんと」にします。',
     examples: [{
       id: 'tense-bicycle',
-      heading: '働きかけを表す文',
+      heading: '働きかけを表す文（→）',
       explanation: '「何をするか」を伝える文です。述語には「乗る（ride）」のような一般動詞を使います。',
-      practice: 'ふだんは「する」＋「乗る」で “I ride a bike.” 今まさに乗っていれば “I am riding a bike.” です。',
+      practice: 'ふだんは「（→）する」＋「乗る」で “I ride a bike.” 今まさに乗っていれば「（＝）である」＋「乗っている」で “I am riding a bike.” です。',
     }, {
       id: 'tense-bicycle-past',
-      heading: '過去形　そのときにしたこと',
+      heading: '過去形　そのときにしたこと（→）',
       picture: 'scene',
-      explanation: '「した」＋「乗る」で “I rode a bike.” 左の絵は、自転車に乗ったときの場面です。',
+      explanation: '「（→）した」＋「乗る」で “I rode a bike.” 左の絵は、自転車に乗ったときの場面です。',
     }, {
       id: 'tense-bicycle-experience',
-      heading: '現在完了　したことが今につながる',
+      heading: '現在完了　したことが今につながる（〜）',
       picture: 'scene',
-      explanation: '「もっている」＋「乗った」で “I have ridden a bike.” 自転車に乗った経験を、今ももっています。4本の線が、左の出来事から今の話し手へ続きます。',
+      explanation: '「（〜）もっている」＋「乗った」で “I have ridden a bike.” 自転車に乗った経験を、今ももっています。4本の線が、左の出来事から今の話し手へ続きます。',
     }, {
       id: 'build-be-noun-1',
-      heading: '状態を表す文',
+      heading: '状態を表す文（＝）',
       explanation: '「何者か」や「どんなようすか」を伝えるときに、am・is・are などの be 動詞を使います。',
-      practice: '今は「である」＋「生徒」で “I am a student.” 去年なら「であった」＋「生徒」で “I was a student last year.” 英語では am が was に変わります。',
+      practice: '今は「（＝）である」＋「生徒」で “I am a student.” 去年なら「（＝）であった」＋「生徒」で “I was a student last year.” 英語では am が was に変わります。',
     }],
-    note: '現在完了の助述部は「もっている」です。英語では I や We に have、He や She に has が続き、その後ろに過去分詞を置きます。「花に水をやって、今はもう水やりが済んでいる」という結果も、この形で伝えられます。',
+    note: '現在完了の助述部は「（〜）もっている」です。英語では I や We に have、He や She に has が続き、その後ろに過去分詞を置きます。「花に水をやって、今はもう水やりが済んでいる」という結果も、この形で伝えられます。',
   },
   3: {
     summary: '話し手の気持ちや判断、打ち消し、回数を助述部に加えます。',
@@ -76,7 +76,7 @@ const levelGuides = {
       ],
     }, {
       heading: '首を横に振る → 打ち消し（not）',
-      explanation: 'レベル２で声に出さなかった「した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。「〜していない」の is not や「〜したことがない」の have not も、同じ助述部の欄に入ります。',
+      explanation: 'レベル２で声に出さなかった「（→）した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。助述部の選択肢には肯定と否定の両方が出るので、話し手が首を横に振っているかを見てえらびましょう。「（＝）〜ではない」の is not や「（〜）もっていない」の have not も、同じ助述部の欄に入ります。',
       en: 'He did not eat a rice ball.',
       ja: '彼はおにぎりを食べませんでした。',
       parts: [
@@ -86,14 +86,14 @@ const levelGuides = {
         { role: 'P1', en: 'a rice ball', text: 'おにぎり' },
       ],
     }],
-    note: 'このレベルでも、主語→述語を先に決めてから助述部をえらびます。「よく読む」などの文では、助述部１に「する」、その下の助述部修飾に「よく」を入れます。この「する」は英文では声に出しません。助述部が２つあるときは、述語のあとに助述部１、修飾、助述部２の順にえらびます。must be のような文では、助述部２の be は「である」です。',
+    note: 'このレベルでも、主語→述語を先に決めてから助述部をえらびます。「よく読む」などの文では、助述部１に「（→）する」、その下の助述部修飾に「よく」を入れます。この「（→）する」は英文では声に出しません。助述部が２つあるときは、述語のあとに助述部１、修飾、助述部２の順にえらびます。must be のような文では、助述部２の be は「（＝）である」です。',
   },
   4: {
     summary: '知っている文を使って、相手にたずねます。',
-    introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物、ようすなどをたずねます。疑問主部１で聞き方を選び、一緒に前へ出ることば（どんな＋くだもの、どの＋本、どう＋大きい など）があるときだけ疑問主部２に入れます。疑問文では助述部１が主語の前へ出て、元の席は「空席」として残ります。えらぶ順番は、疑問主部 → 主語 → 述語 → 助述部 → 残りの欄です。使わない欄は空けておきましょう。',
+    introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物、ようすなどをたずねます。疑問主部１で聞き方を選び、一緒に前へ出ることば（どんな＋くだもの、どの＋本、どう＋大きい など）があるときだけ疑問主部２に入れます。疑問文では助述部１が主語の前へ出て、元の席は「空席」として残ります。えらぶ順番は、疑問主部 → 主語 → 述語 → 助述部 → 残りの欄です。述語が決まると、その述語に合う助述部（（→）／（＝）／（〜））が選択肢に出ます。使わない欄は空けておきましょう。',
     examples: [{
       heading: '「何を？」と聞く文の作り方',
-      explanation: '「何を？」を表す what を疑問主部１へ。1語だけで聞く文では疑問主部２は使わず、主語（I）と述語（buy）を決めてから助述部（この文では can）をえらびます。do・does（「する」）や did（「した」）も助述部に入ります。',
+      explanation: '「何を？」を表す what を疑問主部１へ。1語だけで聞く文では疑問主部２は使わず、主語（I）と述語（buy）を決めてから助述部（この文では can）をえらびます。do・does（「（→）する」）や did（「（→）した」）も助述部に入ります。',
       startingOrder: 'I can buy [what]',
       en: 'What can I buy?',
       ja: '私は何を買えますか？',
@@ -158,7 +158,7 @@ const levelGuides = {
       ['which', 'どれ・どの', 'Which book do you want?', 'あなたはどの本がほしいですか？'],
       ['how', 'どう', 'How do you make a paper hat?', 'あなたは紙のぼうしをどうやって作りますか？'],
     ],
-    note: '「だれが」と聞くときは Who が主語です。Who gives … では、練習で黙助述部の「する」を入れます。英文では Who の次に gives が来ます。Who can ride a bike? の can は声に出します。Who が主語の文では助述部が前へ出ないので、空席はできません。',
+    note: '「だれが」と聞くときは Who が主語です。Who gives … では、練習で黙助述部の「（→）する」を入れます。英文では Who の次に gives が来ます。Who can ride a bike? の can は声に出します。Who が主語の文では助述部が前へ出ないので、空席はできません。',
   },
 };
 
@@ -209,7 +209,7 @@ function createLevelGuide({ $, esc, levels, examplesById, state, getQ, usingList
           <div class="answer-part guide-part guide-seat" title="${seatTitle}"><span class="answer-label">空席</span></div>` : `
           <div class="answer-part guide-part" data-role="${esc(role)}">
             <span class="answer-label">${esc(label)}</span>
-            <span class="answer-ja">${esc(text)}</span>
+            <span class="answer-ja">${esc(Construction.supportLabel(role, text))}</span>
             ${en ? `<span lang="en">${esc(en)}</span>` : ''}
           </div>`)}</div>
         ${example.practice ? `<p class="guide-practice">${esc(example.practice)}</p>` : ''}

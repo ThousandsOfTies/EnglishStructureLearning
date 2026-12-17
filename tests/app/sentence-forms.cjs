@@ -8,9 +8,7 @@ test('level two past actions keep their Japanese predicate and use the natural E
     assert.deepEqual(q.slots.support, { ja: 'した', en: '' }, q.id);
     const expectedPredicate = get(q.contrastFamily ?? q.foundationId).slots.predicate.ja;
     assert.equal(q.slots.predicate.ja, expectedPredicate, q.id);
-    const choices = ['する', 'した', 'である', 'であった'];
-    if (q.contrastFamily) choices.push('もっている');
-    assert.deepEqual(app.choicesFor(data, q, 'support'), choices, q.id);
+    assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した'], q.id);
   }
   const q = get('build-eat-1-past');
   assert.deepEqual(q.slots.predicate, { ja: '食べる', en: 'ate' });
@@ -36,7 +34,8 @@ test('level two present perfect grades have or has plus the participle in both m
   }
   const q = get('tense-bicycle-experience');
   assert.deepEqual(q.slots.predicate, { ja: '乗った', en: 'ridden' });
-  assert.deepEqual(app.choicesFor(data, get('build-go-1'), 'support'), app.choicesFor(data, q, 'support'));
+  assert.deepEqual(app.choicesFor(data, get('build-go-1'), 'support'), ['する', 'した']);
+  assert.deepEqual(app.choicesFor(data, q, 'support'), ['もっている']);
   assert.ok(!app.choicesFor(data, get('build-like-1'), 'support').includes('もっている'));
   for (const [id, ambiguous] of [['build-go-1', '歩いた'], ['build-walk-3', '行った'], ['build-write-2', '勉強した'],
     ['build-be-noun-4', 'お手伝い係だった']]) {
@@ -67,7 +66,7 @@ test('level one progressive predicates keep the full Japanese expression with be
   }
   const q = get('build-eat-1-ongoing');
   assert.deepEqual(q.slots.predicate, { ja: '食べている', en: 'eating' });
-  assert.ok(app.choicesFor(data, q, 'support').includes('する'));
+  assert.deepEqual(app.choicesFor(data, q, 'support'), ['である', 'であった']);
   assert.ok(!app.choicesFor(data, q, 'support').some(text => /[てで]いる$|途中/u.test(text) && text !== 'もっている'));
   assert.equal(get('build-come-1-ongoing').slots.predicate.ja, '来ている');
 });
@@ -76,7 +75,7 @@ test('the strawberry question starts with a silent question block followed by do
   const q = get('level3-01');
   assert.deepEqual(app.cardsFor(q).map(card => card.text), ['かどうか', 'する', 'あなた', '好き', 'いちご']);
   assert.deepEqual(app.targetsFor(q), ['0', '疑問主部２', '1', '2', '3', '4', 'P2', '場所', '時']);
-  assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', 'である', 'であった']);
+  assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した']);
 });
 
 test('level three begins with the four degree modals before negative and frequency exercises', () => {
@@ -173,7 +172,7 @@ test('foundation begins with action and both complements, then changes viewpoint
     ['I swim.', 'I am a student.', 'I am happy.', 'You swim.', 'She swims.']);
   for (const q of intro.filter(q => q.slots)) {
     assert.equal(q.slots.time.en, '');
-    assert.deepEqual(new Set(app.choicesFor(data, q, 'support')), new Set(['する', 'である']));
+    assert.deepEqual(app.choicesFor(data, q, 'support'), [q.slots.support.ja], q.id);
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);

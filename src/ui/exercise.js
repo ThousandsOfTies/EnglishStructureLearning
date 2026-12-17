@@ -14,7 +14,7 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
   const seatSlot = `<div class="slot seat" title="${seatTitle}">空席</div>`;
 
   function poolCardHTML(card, i) {
-    return `<button class="card ${session.selected === i ? 'selected' : ''}" data-card="${i}" aria-pressed="${session.selected === i}">${esc(card.text)}</button>`;
+    return `<button class="card ${session.selected === i ? 'selected' : ''}" data-card="${i}" aria-pressed="${session.selected === i}">${esc(Construction.supportLabel(card.role, card.text))}</button>`;
   }
   function renderActivity(q) {
     const options = Construction.listeningChoices(q, DATA.examples, visualKey);
@@ -138,7 +138,7 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
       const used = Construction.usesTarget(active, target);
       const slotName = active.practiceFormat === 'modifiers' && role !== 'support' ? `${index + 1}. ${label}` : label;
       const card = cards[i];
-      const contents = card?.text;
+      const contents = card ? Construction.supportLabel(card.role, card.text) : undefined;
       const accessibleLabel = contents ? `${slotName}：${contents}` : `${slotName}に置く`;
       const cardState = contents ? ` data-card="${i}" aria-pressed="${session.selected === i}"` : '';
       return `<button type="button" class="slot card-slot${used ? '' : ' unused-choice'}${contents ? ' card' : ''}${session.selected === i ? ' selected' : ''}"

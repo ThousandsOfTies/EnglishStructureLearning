@@ -231,7 +231,7 @@ test('level three simple frequency sentences unlock predicate then silent suppor
     const q = get(id);
     assert.deepEqual(q.blocks[1], ['support', '', 'する'], id);
     assert.ok(app.choicesFor(data, q, '2').includes(frequency), id);
-    assert.deepEqual(new Set(app.choicesFor(data, q, '1')), new Set(['する', 'した', 'です', 'だった']), id);
+    assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', '〜しない', '〜しなかった'], id);
     assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '3'], id);
     assert.deepEqual(app.enabledTargets(q, ['0', '3']), ['0', '3', '1'], id);
     assert.deepEqual(app.enabledTargets(q, ['0', '3', '1']), ['0', '3', '1', '2'], id);

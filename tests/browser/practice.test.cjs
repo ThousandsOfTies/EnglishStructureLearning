@@ -116,12 +116,16 @@ test('picture and speed menus keep keyboard focus, correction and progress acros
   assert.ok(await page.isVisible('#choice-S:focus'));
   await choose('S', 'あなた');
   await choose('predicate', '泳ぐ');
-  await choose('support', 'する');
+  await page.click('#choice-support');
+  assert.deepEqual(await page.locator('#choiceMenu [role=option]').allTextContents(), ['助述部', '（→）する']);
+  await page.click('[data-choice-value="する"]');
+  assert.equal(await page.textContent('#choice-support .list-choice-label'), '（→）する');
   await page.click('#check');
   assert.ok(await page.isVisible('#choice-S.wrong'));
   assert.equal(await page.locator('#result [lang=en]').count(), 0);
   await choose('S', '私');
   await page.click('#check');
+  assert.equal(await page.textContent('#result [data-role="support"] .answer-ja'), '（→）する');
   await page.click('#speechSpeedToggle');
   await page.keyboard.press('End');
   await page.keyboard.press('Enter');

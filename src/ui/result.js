@@ -74,7 +74,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
         <div class="spoken" role="group" aria-label="英文の対訳カード">${parts.map(({ role, en, text, index, label }) => {
           const content = `
             <span class="answer-label">${esc(label)}</span>
-            <span class="answer-ja">${esc(text)}</span>`;
+            <span class="answer-ja">${esc(Construction.supportLabel(role, text))}</span>`;
           const english = en?.trim();
           return english
             ? `<button type="button" class="answer-part" data-role="${esc(role)}" data-speak-part="${index}" ${hasSpeech ? '' : 'disabled'}>${content}<span lang="en">${esc(english)}</span></button>`
