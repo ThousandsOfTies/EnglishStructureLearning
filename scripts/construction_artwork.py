@@ -12,6 +12,7 @@ import tempfile
 import time
 
 from curriculum_text import has_second_person
+from curriculum.question_families import EVENT_OVERVIEWS
 
 ROOT = Path(__file__).resolve().parents[1]
 MANIFEST = ROOT / 'data/construction-illustrations.json'
@@ -90,15 +91,39 @@ def register_perfect_comparisons(examples, manifest):
 
 def prompt_for(q):
     scene = q.get('scene', {})
+    art = scene.get('art', [])
+    event_id = art[1] if art and art[0] in ('date', 'clock', 'clock?') else q.get('id')
+    if event_id in EVENT_OVERVIEWS:
+        people = 'Show people only as small anonymous groups in the distance'
+        if EVENT_OVERVIEWS[event_id] == 'event-school-trip':
+            people = ('Show schoolchildren from behind boarding a yellow coach in single file. '
+                      'Keep them at a natural scale, about two-thirds of the door opening height')
+        return (
+            'Wordless watercolor picture book illustration on cream paper. A small girl with a chestnut bob, '
+            'yellow star hairclip and coral cardigan speaks on the left, outside a rectangular balloon on the right. '
+            'Inside, show a wide view of the event. Keep the venue or vehicle prominent. '
+            f'{people}, with no featured faces, narrator or recognizable friends. '
+            'No writing, dates or clocks. The app supplies the calendar separately. '
+            'Scene reference: ' + EVENT_OVERVIEWS[event_id] + '. Sentence for context only: ' + q['en'])
     subject = q.get('slots', {}).get('S', {}).get('en') or next((text for role, text, *_ in q.get('blocks', []) if role == 'S'), '')
-    addressed = has_second_person(q['en'])
+    addressed = has_second_person(q['en']) or q.get('id') == 'level3-27'
+    distant = subject.lower().split()[:1] == ['that'] and scene.get('art', [''])[0].rstrip('?') in ('name', 'owner', 'price')
+    shared = subject.lower().startswith('the ') and scene.get('listener')
     narrator = 'Exactly one person OUTSIDE the balloon: the star-clip girl in coral speaks and gestures toward the scene. '
     if addressed:
         narrator = ('Outside the balloon the boy in the blue hoodie is the speaker, and the star-clip girl in coral is the listener. '
+                    'The boy and the girl face each other. '
                     'The tail points to the speaking boy. The same listener is recognizable by her outfit and star clip '
                     'whenever the listener is shown in the event. ')
         if 'あなたたち' in q['ja']:
-            narrator += 'The lavender ponytail girl is the second listener. Match both listeners in the event when it depicts them. '
+            narrator += 'The lavender ponytail girl is the second listener and also faces the boy. Match both listeners in the event when it depicts them. '
+    elif shared or distant:
+        narrator = ('Outside the balloon the star-clip girl speaks to the listening boy in a blue hoodie. '
+                    'Only the girl is at the tip of the tail. ')
+    if shared:
+        narrator += 'Inside, put the known object BETWEEN the girl on the left and the boy on the right. '
+    elif distant and art[0] != 'name?':
+        narrator += 'Inside, group both children on the left, with the speaker pointing to the distant object on the far right. '
     viewpoint = {
         'i': 'Inside the balloon, the actor is the same star-clip girl with matching clothes and hairclip. ',
         'you': 'Inside the balloon, the actor is the same listener. Include people required by the event. ',
@@ -112,11 +137,13 @@ def prompt_for(q):
     }.get(subject.casefold(), 'Use the exact subject and participants in the brief. ' + scene.get('viewpoint', ''))
     meaning = q.get('meaning', '')
     if meaning == 'past':
-        layout = ('Place the NOW narrator(s) at the RIGHT, with body facing right and head looking back LEFT. '
+        pose = 'with the listener to the left of the boy' if addressed else 'with body facing right and head looking back LEFT'
+        layout = (f'Place the NOW narrator(s) at the RIGHT, {pose}. '
                   'Large balloon on LEFT contains the past event. No bars or timeline. ')
     elif meaning == 'ongoing':
+        pose = 'looking at the listener' if addressed else 'head and eyes lifted slightly UP toward the event'
         layout = ('Current action inside the balloon; place the outside speaker directly under its horizontal center, '
-                  'head and eyes lifted slightly UP toward the event. Triangle tail points down to this speaker. '
+                  f'{pose}. Triangle tail points down to this speaker. '
                   'Immediately outside the LEFT edge place exactly four equally tall, equally dark vertical narrow bars. '
                   'No timeline or arrows. ')
     elif meaning == 'experience':
@@ -127,6 +154,26 @@ def prompt_for(q):
         layout = ('Small outside present-day speaker on LEFT; one large balloon on RIGHT illustrates the action concept or state. '
                   'Tail points to the outside speaker. Use ONE event scene, no repeated mini-panels, no timeline. '
                   'The app displays the calendar outside the illustration. ')
+    if art and art[0] == 'name?' and subject.lower() == 'this':
+        layout = ('Place the speaking girl below a wide balloon. Inside, the same girl points to a single large '
+                  'upright navy question mark just beyond her fingertip. Leave the tabletop empty. '
+                  'Keep the identity of the nearby object hidden. Omit any object, silhouette or outline. ')
+    elif art and art[0] == 'name?' and distant:
+        layout = ('Place the speaking girl and listening boy below a wide balloon. Inside, group both children '
+                  'on the left. The girl points across a wide gap to a single upright navy question mark on the '
+                  'far right. Leave the tabletop empty. Omit any object, silhouette or outline. ')
+    elif art and art[0] == 'frequency':
+        layout = ('Fill the balloon on the right with the action. Outside its left edge, above the speaker, '
+                  'stack two seven-day calendar strips. Check one day on top and four days below in green. '
+                  'Group both weeks with a brace and a single navy question mark on their right. ')
+        if subject.lower() == 'we':
+            narrator = ('Below the calendars, the star-clip girl speaks with the lavender ponytail girl beside her. '
+                        'The tail points to the star-clip girl. ')
+    elif art and art[0] == 'where':
+        layout = ('Place the speaking girl and listening boy below a wide balloon. Inside, the girl shades her eyes '
+                  'with her hand as she searches. Lay a large warm gray-brown question mark flat in perspective '
+                  'beneath the object, with the curve behind it and the dot clearly visible in front. '
+                  'Keep the mark distinct from the pale background. Omit map pins. ')
     if q.get('group') == 'come':
         layout += ('COMING, not going away: show actor(s) APPROACHING the viewer/narrator location, '
                    'entering the room or arriving through the park gate TOWARD the foreground. '

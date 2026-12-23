@@ -20,6 +20,14 @@ const ConstructionGrading = (() => {
       ? roles.filter(r => q.slots[r].ja).map(r => ({ text: q.slots[r].ja, role: r, en: q.slots[r].en }))
       : q.blocks.map(([role, en, text]) => ({ text, role, en }));
   }
+  function answerCardsFor(q) {
+    const cards = cardsFor(q);
+    if (q.participleJa) {
+      const predicate = cards.find(card => card.role === 'predicate' || card.role === '述語');
+      predicate.text = q.participleJa;
+    }
+    return cards;
+  }
   function targetsFor(q) {
     if (q.practiceFormat === 'slots') return roles;
     const targets = q.blocks.map((_, i) => String(i));
@@ -110,7 +118,7 @@ const ConstructionGrading = (() => {
     if (indices.length > 1 && indices.every((value, i) => value === i)) indices.push(indices.shift());
     return indices;
   }
-  return { roles, cardsFor, cardPoolIndices, targetsFor, targetRole, usesTarget, isSupportRole, seatAfter,
+  return { roles, cardsFor, answerCardsFor, cardPoolIndices, targetsFor, targetRole, usesTarget, isSupportRole, seatAfter,
     expectedTarget, wrongCardTargets, isCorrect, choicesCorrect, choiceMatches, enabledTargets, place,
     englishReview, shuffledIndices, predicateSupportRoles, choiceSeed };
 })();

@@ -28,7 +28,7 @@ test('Japanese cards follow the wording of each prompt across the four levels', 
     ['intro-put', '私 コップ 机の上に 置く する'],
     ['build-put-2', '私 机の上に コップ 置く する'],
     ['build-play-1', 'あなた 放課後に 公園で 友だちと サッカー 遊ぶ する'],
-    ['tense-flowers-experience', '私 花 水やりした もっている'],
+    ['tense-flowers-experience', '私 花 水をやる もっている'],
     ['level2-can-cook-2', '彼 台所で お父さんと スープ 作る 〜できる（可能だと言える）'],
     ['level2-09', '私たち 家で ときどき 彼女 花 あげる する'],
     ['level2-10', '私 いつも うれしい である 〜できない（可能だとは言えない）'],
@@ -231,7 +231,7 @@ test('level three simple frequency sentences unlock predicate then silent suppor
     const q = get(id);
     assert.deepEqual(q.blocks[1], ['support', '', 'する'], id);
     assert.ok(app.choicesFor(data, q, '2').includes(frequency), id);
-    assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', '〜しない', '〜しなかった'], id);
+    assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', 'である', 'であった', 'もっている', '〜しない', '〜しなかった', '〜ではない', '〜ではなかった', 'もっていない'], id);
     assert.deepEqual(app.enabledTargets(q, ['0']), ['0', '3'], id);
     assert.deepEqual(app.enabledTargets(q, ['0', '3']), ['0', '3', '1'], id);
     assert.deepEqual(app.enabledTargets(q, ['0', '3', '1']), ['0', '3', '1', '2'], id);

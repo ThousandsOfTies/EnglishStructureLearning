@@ -89,10 +89,24 @@ def japanese_card_order(q, frame):
 def prepare_card_labels(rows, block_exercises):
     # Derivation uses the particles in the full Japanese sentence. Convert to
     # stand-alone cards only after every exercise and its translation exist.
+    by_id = {q['id']: q for q in rows}
     for q in rows:
         for role, part in q['slots'].items():
             if role == 'predicate' and q['meaning'] == 'experience':
-                continue  # The participle has its own Japanese card, including forms like 歩いて通った.
+                continue
             part['ja'] = japanese_card_label(role, part['en'], part['ja'])
+
+    # During practice use the same action as in the present and past. Save the
+    # authored participle (including irregular forms) for bilingual feedback.
+    for q in rows:
+        if q['meaning'] == 'experience':
+            predicate = q['slots']['predicate']
+            q['participleJa'] = predicate['ja']
+            predicate['ja'] = by_id[q['contrastFamily']]['slots']['predicate']['ja']
     for q in block_exercises:
         q['blocks'] = [[role, en, japanese_card_label(role, en, ja)] for role, en, ja in q['blocks']]
+        source = by_id.get(q.get('derivedFrom'))
+        if source and source['meaning'] == 'experience':
+            predicate = next(block for block in q['blocks'] if block[0] == '述語')
+            q['participleJa'] = source['participleJa']
+            predicate[2] = source['slots']['predicate']['ja']

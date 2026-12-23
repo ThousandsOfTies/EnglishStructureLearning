@@ -11,7 +11,13 @@ function attachIllustrations(examples, { images, details }) {
       const revision = illustration.revision ? `?v=${encodeURIComponent(illustration.revision)}` : '';
       q.image = illustration.file + revision;
       q.imageAlt = illustration.alt;
+      // Both the statement and its question share the same post-answer pictures.
+      const base = images[q.practiceBaseId ?? q.id];
+      if (base?.compareWith) {
+        q.comparisonPictures = [base, ...base.compareWith.map(key => details[key])];
+      }
       q.clockHour = illustration.clockHour;
+      q.eventDate = illustration.eventDate;
       q.imageQuestionMark = illustration.questionMark;
       q.imageSpeakerPose = illustration.speakerPose;
       q.imageSpeakerPlacement = illustration.speakerPlacement;
@@ -107,7 +113,19 @@ function createSceneArtwork(esc = escapeHtml) {
       <circle cx="32" cy="32" r="30" fill="none" stroke="#163745" stroke-width="1.6"/>
     </svg>`;
   }
+  const sunrise = `
+          <rect x="14" y="16" width="36" height="32" rx="5" fill="#93D0E0"/>
+          <circle cx="32" cy="35" r="8" fill="#ffda43"/>
+          <path d="M32 20v4m-12 1 3 3m21-3-3 3" fill="none" stroke="#ffea81" stroke-width="2" stroke-linecap="round"/>
+          <path d="M14 34l6-6 13 13 12-14 5 5v11q0 5-5 5H19q-5 0-5-5Z" fill="#38774e"/>
+          <path d="m14 40 8-6 10 8 14-10 4 4v7q0 5-5 5H19q-5 0-5-5Z" fill="#214b3b"/>`;
+  const sunriseLabel = '明るい青空の下、山の谷間から昇る朝日';
   function calendarFor(q) {
+    if (q.eventDate) {
+      const date = esc(q.eventDate);
+      const monthDay = date.replace(/^(\d+)月(\d+)日$/, '$1/$2');
+      return routineCalendar(`<span class="event-date">${monthDay}</span>`, `${date}のカレンダー`);
+    }
     const time = sceneTime(q);
     const hour = q.clockHour ?? hours.get(time);
     if (hour !== undefined) return hourClock(hour);
@@ -140,20 +158,18 @@ function createSceneArtwork(esc = escapeHtml) {
       'at breakfast': [eventClock('breakfast', 14), '時計の針がトーストを描いた朝食の時間帯の中を指している'],
       'for breakfast': [eventClock('breakfast', 14), '朝食のトーストと時計'],
       'before lunch': [eventClock('lunch', -16), '時計の針がお弁当の手前を指している'],
-      'in the morning': ['🌅', '朝の太陽'],
+      'in the morning': [
+        `<svg class="morning-sun" viewBox="14 14 36 36" aria-hidden="true">${sunrise}</svg>`,
+        sunriseLabel,
+      ],
       'before school': [eventClock('school', 45), '時計の針が学校の時間帯の少し手前を指している'],
       'at lunchtime': [eventClock('lunch', 180), 'お弁当と12時を指す時計'],
       'every morning': [
-        `<svg class="morning-cycle" viewBox="0 0 64 64" aria-hidden="true">
-          <rect x="14" y="16" width="36" height="32" rx="5" fill="#93D0E0"/>
-          <circle cx="32" cy="35" r="8" fill="#ffda43"/>
-          <path d="M32 20v4m-12 1 3 3m21-3-3 3" fill="none" stroke="#ffea81" stroke-width="2" stroke-linecap="round"/>
-          <path d="M14 34l6-6 13 13 12-14 5 5v11q0 5-5 5H19q-5 0-5-5Z" fill="#38774e"/>
-          <path d="m14 40 8-6 10 8 14-10 4 4v7q0 5-5 5H19q-5 0-5-5Z" fill="#214b3b"/>
+        `<svg class="morning-cycle" viewBox="0 0 64 64" aria-hidden="true">${sunrise}
           <path d="M50 14a25 25 0 1 0 7 17" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
           <path d="m54 20-14-6 10-7z" fill="currentColor"/>
         </svg>`,
-        '明るい青空の下、山の谷間から昇る朝日をぐるりと囲む矢印',
+        sunriseLabel + 'をぐるりと囲む矢印',
       ],
       'on weekends': [`<span class="weekend-symbols">🪐${sundaySun}</span>`, '土曜と日曜を表す土星と明るい黄色の太陽'],
       'after school': [eventClock('school', -65), '時計の針が学校の時間帯を過ぎている'],

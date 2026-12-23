@@ -37,6 +37,8 @@ async function practice(t, hash = '') {
   });
   const page = await context.newPage();
   await page.goto(url + hash);
+  assert.ok(await page.isVisible('#guideFramework'));
+  assert.match(await page.textContent('#guideFramework'), /学校で習う英文法/);
   await page.click('#guideContinue');
   // The guide's close handler restores focus before the first keyboard input.
   await page.waitForSelector('#openGuide[aria-expanded="false"]');
@@ -116,8 +118,9 @@ test('picture and speed menus keep keyboard focus, correction and progress acros
   assert.ok(await page.isVisible('#choice-S:focus'));
   await choose('S', 'あなた');
   await choose('predicate', '泳ぐ');
+  assert.equal(await page.textContent('#choice-predicate .list-choice-label'), '（→）泳ぐ');
   await page.click('#choice-support');
-  assert.deepEqual(await page.locator('#choiceMenu [role=option]').allTextContents(), ['助述部', '（→）する']);
+  assert.deepEqual(await page.locator('#choiceMenu [role=option]').allTextContents(), ['助述部', '（→）する', '（＝）である']);
   await page.click('[data-choice-value="する"]');
   assert.equal(await page.textContent('#choice-support .list-choice-label'), '（→）する');
   await page.click('#check');
@@ -126,6 +129,8 @@ test('picture and speed menus keep keyboard focus, correction and progress acros
   await choose('S', '私');
   await page.click('#check');
   assert.equal(await page.textContent('#result [data-role="support"] .answer-ja'), '（→）する');
+  assert.equal(await page.textContent('#result .support-hint'), '（do）');
+  assert.equal(await page.locator('#result [data-role=support][data-speak-part]').count(), 0);
   await page.click('#speechSpeedToggle');
   await page.keyboard.press('End');
   await page.keyboard.press('Enter');
@@ -141,6 +146,151 @@ test('picture and speed menus keep keyboard focus, correction and progress acros
   assert.ok(await page.isVisible('[data-hear="normal"]'));
   await page.click('#openMenu');
   assert.match(await page.textContent('[data-lesson="intro-swim-i"]'), /✓/);
+});
+
+test('support hints follow person and tense without changing spoken verbs', async t => {
+  const page = await practice(t);
+  await page.click('#openGuide');
+  await page.waitForSelector('#guideFramework');
+  assert.deepEqual(await page.locator('#guideExamples .support-hint').allTextContents(), ['（do）']);
+  await page.click('#guideContinue');
+  await page.click('#listenMode');
+  await page.click('#openMenu');
+  await page.uncheck('#miniView');
+  await page.click('[data-lesson="intro-swim-she"]');
+  await answer(page, 'intro-swim-she');
+  assert.equal(await page.textContent('#result .support-hint'), '（does）');
+  await page.click('#speakSentence');
+  assert.equal(await page.evaluate(() => window.lastSpeech[0]), 'She swims.');
+
+  await page.goto(url + '#tense-pictures');
+  await page.click('#guideContinue');
+  await page.click('#listenMode');
+  await page.click('#next');
+  await answer(page, 'tense-bicycle-ongoing');
+  assert.equal(await page.locator('#result .support-hint').count(), 0);
+  await page.click('#next');
+  await answer(page, 'tense-bicycle-past');
+  assert.equal(await page.textContent('#result .support-hint'), '（did）');
+  await page.click('#speakSentence');
+  assert.equal(await page.evaluate(() => window.lastSpeech[0]), 'I rode a bike.');
+});
+
+async function choosePictureWord(page, target, value) {
+  await page.click('#choice-' + target);
+  await page.click('[data-choice-value="' + value + '"]');
+}
+
+test('the bicycle tense comes from the picture and the participle appears only after success', async t => {
+  const page = await practice(t, '#tense-pictures');
+  const menu = () => page.locator('#choiceMenu [role=option]:not(.choice-option-clear)').allTextContents();
+  let predicates, hint;
+  for (const time of ['する', 'した', 'もっている']) {
+    if (time === 'した') {
+      await page.click('#next'); // Skip the progressive.
+      await page.click('#next');
+    }
+    if (time === 'もっている') await page.click('#next');
+    await choosePictureWord(page, 'S', '私');
+    await page.click('#choice-predicate');
+    const labels = await menu();
+    hint = labels[0].startsWith('（→）') ? '（→）' : '';
+    predicates ??= labels.map(label => label.slice(hint.length));
+    assert.deepEqual(labels, predicates.map(text => hint + text));
+    assert.ok(predicates.includes('乗る') && !predicates.includes('乗った'));
+    await page.click('[data-choice-value="乗る"]');
+    assert.equal(await page.locator('#choice-time.unused-choice').count(), 0);
+    await page.click('#choice-support');
+    assert.deepEqual(await menu(), ['（→）する', '（→）した', '（＝）である', '（＝）であった', '（〜）もっている']);
+    await page.click('[data-choice-value="' + (time === 'もっている' ? 'した' : time) + '"]');
+    await choosePictureWord(page, 'P1', '自転車');
+    if (time === 'もっている') {
+      await page.click('#check');
+      assert.ok(await page.isVisible('#choice-support.wrong'));
+      assert.equal(await page.locator('#result .answer-part').count(), 0);
+      await choosePictureWord(page, 'support', time);
+    }
+    await page.click('#check');
+    await page.waitForSelector('#result .answer-part');
+  }
+  assert.equal(await page.textContent('#result [data-role=predicate] .answer-ja'), hint + '乗った');
+  assert.equal(await page.textContent('#result [data-role=predicate] [lang=en]'), 'ridden');
+  assert.equal(await page.textContent('#choice-predicate .list-choice-label'), hint + '乗る');
+});
+
+test('the ever modifier is revealed after choosing question support', async t => {
+  const page = await practice(t);
+  await page.click('#openMenu');
+  await page.click('#levelMenu');
+  await page.check('input[name=level][value="4"]');
+  await page.keyboard.press('Escape');
+  await page.uncheck('#miniView');
+  await page.click('[data-lesson="level3-q-have-tense-bicycle-experience"]');
+  await page.click('#guideContinue');
+  await choosePictureWord(page, 0, 'かどうか');
+  await choosePictureWord(page, 2, 'あなた');
+  await choosePictureWord(page, 4, '乗る');
+  assert.equal(await page.locator('#choice-3').count(), 0);
+  assert.equal(await page.textContent('#choice-1 .list-choice-label'), '助述部');
+  await choosePictureWord(page, 1, 'もっている');
+  await choosePictureWord(page, 3, '今まで');
+  await choosePictureWord(page, 5, '自転車');
+  await page.click('#check');
+  const predicate = await page.textContent('#choice-4 .list-choice-label');
+  assert.match(predicate, /^(?:（→）)?乗る$/);
+  assert.equal(await page.textContent('#result [data-role="述語"] .answer-ja'), predicate.replace('乗る', '乗った'));
+});
+
+test('whether is a silent cue in the guide and the completed question', async t => {
+  const page = await practice(t);
+  await page.click('#openMenu');
+  await page.click('#levelMenu');
+  await page.check('input[name=level][value="4"]');
+  await page.keyboard.press('Escape');
+  await page.uncheck('#miniView');
+  await page.click('[data-lesson="level3-01"]');
+  const cue = '[data-role="question-marker"] .support-hint';
+  await page.waitForSelector('#guideExamples ' + cue);
+  const hints = await page.locator('#guideExamples ' + cue).allTextContents();
+  assert.ok(hints.length >= 2 && hints.every(text => text === '（whether）'));
+  await page.click('#guideContinue');
+  await page.click('#listenMode');
+  await answer(page, 'level3-01');
+  assert.equal(await page.textContent('#result ' + cue), '（whether）');
+  assert.equal(await page.locator('#result [data-role="question-marker"][data-speak-part]').count(), 0);
+  await page.click('#speakSentence');
+  assert.equal(await page.evaluate(() => window.lastSpeech[0]), 'Do you like strawberries?');
+});
+
+test('selected support labels keep tense and negation visible on narrow screens', async t => {
+  const page = await practice(t);
+  await page.click('#openMenu');
+  await page.click('#levelMenu');
+  await page.check('input[name=level][value="3"]');
+  await page.keyboard.press('Escape');
+  await page.uncheck('#miniView');
+  await page.click('[data-lesson="level2-be-not-be-noun-2-past"]');
+  await page.click('#guideContinue');
+  async function choose(target, value) {
+    await page.click('#choice-' + target);
+    await page.click('[data-choice-value="' + value + '"]');
+  }
+  await choose(0, 'あなた');
+  await choose(2, 'お手伝い係');
+  const label = page.locator('#choice-1 .list-choice-label');
+  for (const value of ['である', 'であった', '〜ではない', '〜ではなかった']) {
+    await choose(1, value);
+    assert.equal(await label.textContent(), '（＝）' + value);
+    for (const width of [320, 390, 430, 768, 1280]) {
+      await page.setViewportSize({ width, height: 844 });
+      const fits = await label.evaluate(el => {
+        const button = el.closest('button');
+        return el.scrollWidth <= el.clientWidth && el.scrollHeight <= el.clientHeight &&
+          button.scrollHeight <= button.clientHeight && button.scrollWidth <= button.clientWidth;
+      });
+      assert.ok(fits, value + ' at ' + width);
+    }
+  }
 });
 
 test('listening reports failures before grading and brings play controls back after next', async t => {
@@ -210,6 +360,41 @@ test('the 40 tense pictures and the main course resume independently, with a sha
   assert.deepEqual(await page.evaluate(() => window.lastSpeech), ['I am riding a bike.', 1]);
   await page.click('#openMenu');
   assert.match(await page.textContent('[data-lesson="tense-bicycle-ongoing"]'), /✓/);
+});
+
+test('ball pictures appear in the comparison only after answering, alongside level four audio', async t => {
+  const page = await practice(t);
+  for (const id of ['pair-price-ball', 'ask-price-ball']) {
+    const question = id === 'ask-price-ball';
+    await page.click('#openMenu');
+    if (question) {
+      await page.click('#levelMenu');
+      await page.check('input[name=level][value="4"]');
+      await page.keyboard.press('Escape');
+    }
+    await page.uncheck('#miniView');
+    await page.click('[data-lesson="' + id + '"]');
+    if (question) await page.click('#guideContinue');
+    await page.click('#listenMode');
+    const art = page.locator('[data-option="' + id + '"] .scene-illustration');
+    assert.match(await art.getAttribute('alt'), question ? /¥？/ : /300円/);
+    assert.equal(await page.locator('#openCompare,.picture-comparison').count(), 0);
+    await answer(page, id);
+    await page.click('#openCompare');
+    const pictures = page.locator('.picture-comparison');
+    assert.deepEqual(await pictures.locator('strong').allTextContents(), ['このボール', 'それ', 'あれ']);
+    await pictures.locator('img').evaluateAll(images => Promise.all(images.map(img => img.decode())));
+    assert.equal(await page.locator('#compareRows [data-compare]').count(), question ? 2 : 0);
+    for (const width of [1280, 360]) {
+      await page.setViewportSize({ width, height: 800 });
+      const bounds = await pictures.locator('img').evaluateAll(images =>
+        images.map(img => img.getBoundingClientRect()));
+      assert.equal(bounds.length, 3);
+      assert.ok(bounds.every(b => b.left >= 0 && b.right <= width && b.width > 220));
+      assert.equal(bounds[0].y === bounds[1].y, width === 1280);
+    }
+    await page.keyboard.press('Escape');
+  }
 });
 
 test('comparison fits the speech row and reads a different tense without changing the exercise', async t => {

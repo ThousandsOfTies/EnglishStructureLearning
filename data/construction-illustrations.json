@@ -41,7 +41,7 @@
       "revision": "listener-2"
     },
     "build-go-2-ongoing": {
-      "file": "assets/construction/build-go-2-ongoing-rect.png",
+      "file": "assets/construction/build-go-2-ongoing-rect-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今図書館に向かっています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -177,7 +177,7 @@
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-walk-3-ongoing": {
-      "file": "assets/construction/build-walk-3-ongoing-rect.png",
+      "file": "assets/construction/build-walk-3-ongoing-rect-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今森の中を歩いています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -320,7 +320,7 @@
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-swim-1-ongoing": {
-      "file": "assets/construction/build-swim-1-ongoing-rect.png",
+      "file": "assets/construction/build-swim-1-ongoing-rect-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今プールで泳いでいます。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -457,7 +457,7 @@
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-ride-2-ongoing": {
-      "file": "assets/construction/build-ride-2-ongoing-rect.png",
+      "file": "assets/construction/build-ride-2-ongoing-rect-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今公園で小さな馬に乗っています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -600,7 +600,7 @@
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
     },
     "build-sit-3-ongoing": {
-      "file": "assets/construction/build-sit-3-ongoing-rect.png",
+      "file": "assets/construction/build-sit-3-ongoing-rect-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今芝生に座っています。",
       "clue": "時間のヒント：今。",
       "review": "元の文と照合し、人物・場所・動作・時制の配置を確認。"
@@ -1029,7 +1029,7 @@
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wake-1-ongoing": {
-      "file": "assets/construction/build-wake-1-ongoing.png",
+      "file": "assets/construction/build-wake-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今目を覚ましかけています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1172,7 +1172,7 @@
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-stay-2-ongoing": {
-      "file": "assets/construction/build-stay-2-ongoing.png",
+      "file": "assets/construction/build-stay-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今テントにとまっています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1272,7 +1272,7 @@
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-move-3-ongoing": {
-      "file": "assets/construction/build-move-3-ongoing.png",
+      "file": "assets/construction/build-move-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で小さな机を動かしています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1415,7 +1415,7 @@
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-wait-1-ongoing": {
-      "file": "assets/construction/build-wait-1-ongoing.png",
+      "file": "assets/construction/build-wait-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今バス停でバスを待っています。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1558,7 +1558,7 @@
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
     },
     "build-drink-2-ongoing": {
-      "file": "assets/construction/build-drink-2-ongoing.png",
+      "file": "assets/construction/build-drink-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今牛乳を飲んでいます。",
       "clue": "時間のヒント：今。",
       "review": "登場人物・動作・対象・場所を元の文と照合し、時制別の構図を画像一覧で確認。"
@@ -1701,7 +1701,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-bake-3-ongoing": {
-      "file": "assets/construction/build-bake-3-ongoing.png",
+      "file": "assets/construction/build-bake-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今台所でお母さんとパンを焼いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -1844,7 +1844,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-peel-1-ongoing": {
-      "file": "assets/construction/build-peel-1-ongoing.png",
+      "file": "assets/construction/build-peel-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でバナナの皮をむいています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -1987,7 +1987,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pour-2-ongoing": {
-      "file": "assets/construction/build-pour-2-ongoing.png",
+      "file": "assets/construction/build-pour-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今コップに牛乳をそそいでいます。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2130,7 +2130,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-read-3-ongoing": {
-      "file": "assets/construction/build-read-3-ongoing.png",
+      "file": "assets/construction/build-read-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でまんがを読んでいます。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2327,7 +2327,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-color-1-ongoing": {
-      "file": "assets/construction/build-color-1-ongoing.png",
+      "file": "assets/construction/build-color-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今学校で花の絵に色をぬっています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2482,7 +2482,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-study-2-ongoing": {
-      "file": "assets/construction/build-study-2-ongoing.png",
+      "file": "assets/construction/build-study-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今学校で算数を勉強しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2664,7 +2664,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-practice-3-ongoing": {
-      "file": "assets/construction/build-practice-3-ongoing.png",
+      "file": "assets/construction/build-practice-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今居間でダンスを練習しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -2882,7 +2882,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-play-1-ongoing": {
-      "file": "assets/construction/build-play-1-ongoing.png",
+      "file": "assets/construction/build-play-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今公園で友だちとサッカーをしています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3037,7 +3037,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-dance-2-ongoing": {
-      "file": "assets/construction/build-dance-2-ongoing.png",
+      "file": "assets/construction/build-dance-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今ステージでおどっています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3180,7 +3180,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-listen-3-ongoing": {
-      "file": "assets/construction/build-listen-3-ongoing.png",
+      "file": "assets/construction/build-listen-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で鳥がさえずっているのを聞いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3470,7 +3470,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-close-3-ongoing": {
-      "file": "assets/construction/build-close-3-ongoing.png",
+      "file": "assets/construction/build-close-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で目を閉じています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -3614,7 +3614,7 @@
       "revision": "scene-crop-3"
     },
     "build-turn-1-ongoing": {
-      "file": "assets/construction/build-turn-1-ongoing.png",
+      "file": "assets/construction/build-turn-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でハンドルを回しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -3766,7 +3766,7 @@
       "revision": "scene-crop-3"
     },
     "build-carry-2-ongoing": {
-      "file": "assets/construction/build-carry-2-ongoing.png",
+      "file": "assets/construction/build-carry-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でかごを運んでいます。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -3911,7 +3911,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-put-3-ongoing": {
-      "file": "assets/construction/build-put-3-ongoing.png",
+      "file": "assets/construction/build-put-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今机の上に鉛筆を置いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4066,7 +4066,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-get-1-ongoing": {
-      "file": "assets/construction/build-get-1-ongoing.png",
+      "file": "assets/construction/build-get-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で新しい鉛筆をもらっています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4188,7 +4188,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-send-2-ongoing": {
-      "file": "assets/construction/build-send-2-ongoing.png",
+      "file": "assets/construction/build-send-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で友だちに手紙を送っています。",
       "clue": "時間のヒント：今。 写真に写っている友だちに送ります。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4334,7 +4334,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-tell-3-ongoing": {
-      "file": "assets/construction/build-tell-3-ongoing.png",
+      "file": "assets/construction/build-tell-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家でお父さんに時刻を伝えています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4478,7 +4478,7 @@
       "revision": "spoken-scenes-2"
     },
     "build-speak-1-ongoing": {
-      "file": "assets/construction/build-speak-1-ongoing.png",
+      "file": "assets/construction/build-speak-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で英語を話しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -4610,7 +4610,7 @@
       "revision": "help-pencil-case-1"
     },
     "build-help-2-ongoing": {
-      "file": "assets/construction/build-help-2-ongoing.png",
+      "file": "assets/construction/build-help-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で友だちを手伝っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -4734,7 +4734,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-try-2-ongoing": {
-      "file": "assets/construction/build-try-2-ongoing.png",
+      "file": "assets/construction/build-try-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今学校でパズルを試しています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -4880,7 +4880,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-build-3-ongoing": {
-      "file": "assets/construction/build-build-3-ongoing.png",
+      "file": "assets/construction/build-build-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で高いタワーを作っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5023,7 +5023,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-clean-1-ongoing": {
-      "file": "assets/construction/build-clean-1-ongoing.png",
+      "file": "assets/construction/build-clean-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で自分の部屋をそうじしています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5166,7 +5166,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-change-2-ongoing": {
-      "file": "assets/construction/build-change-2-ongoing.png",
+      "file": "assets/construction/build-change-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で靴下をはきかえています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5309,7 +5309,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-pay-3-ongoing": {
-      "file": "assets/construction/build-pay-3-ongoing.png",
+      "file": "assets/construction/build-pay-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今お店でノートのお金を払っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5499,7 +5499,7 @@
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
     },
     "build-thank-3-ongoing": {
-      "file": "assets/construction/build-thank-3-ongoing.png",
+      "file": "assets/construction/build-thank-3-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今学校で友だちにお礼を言っています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -5643,7 +5643,7 @@
       "revision": "spoken-scenes-2"
     },
     "build-invite-1-ongoing": {
-      "file": "assets/construction/build-invite-1-ongoing.png",
+      "file": "assets/construction/build-invite-1-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で誕生日会に友だちを招いています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -5792,7 +5792,7 @@
       "revision": "song-lesson-2"
     },
     "build-teach-2-ongoing": {
-      "file": "assets/construction/build-teach-2-ongoing.png",
+      "file": "assets/construction/build-teach-2-ongoing-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今家で友だちに歌を教えています。",
       "clue": "時間のヒント：今。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6311,7 +6311,7 @@
       "originalFile": "assets/construction/level3-05-book-question.png"
     },
     "level3-06": {
-      "file": "assets/construction/standard/level3-06-giver-question.webp",
+      "file": "assets/construction/standard/level3-06-giver-question-facing.webp",
       "alt": "教室で女の子が手を差し出しています。「？」の顔をした人影がシールを渡しています。",
       "clue": "",
       "review": "学校でシールを渡す人物だけを、顔に疑問符がある人影にした。",
@@ -6325,7 +6325,7 @@
       ]
     },
     "level3-07": {
-      "file": "assets/construction/standard/level3-07-ground-question.webp",
+      "file": "assets/construction/standard/level3-07-ground-question-facing.webp",
       "alt": "通学かばんを置いた女の子がサッカーボールをけっています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
       "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
@@ -6335,7 +6335,7 @@
       "source": "assets/character-materials/original-scenes/where-ground-questions.webp"
     },
     "level3-08": {
-      "file": "assets/construction/standard/level3-08-cleaning-time-question.webp",
+      "file": "assets/construction/standard/level3-08-cleaning-time-question-facing.webp",
       "alt": "女の子が部屋をそうじしています。そばのカレンダーには日付の代わりに「？」が描かれています。",
       "clue": "",
       "review": "そうじする様子を残し、いつかをカレンダーの疑問符で示した。",
@@ -6348,7 +6348,7 @@
       ]
     },
     "level3-09": {
-      "file": "assets/construction/standard/level3-09-silhouette.webp",
+      "file": "assets/construction/standard/level3-09-silhouette-facing.webp",
       "alt": "女の子が電話をかけ、電話を受ける人影が小さな吹き出しに描かれています。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
       "review": "問われている人の全身を青灰色にし、動作と相手が読み取れることを確認。",
@@ -6373,7 +6373,7 @@
       "revision": "listener-2"
     },
     "pronoun-subject-2": {
-      "file": "assets/construction/pronoun-subject-2.png",
+      "file": "assets/construction/pronoun-subject-2-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今赤いボールを持っています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -6416,7 +6416,7 @@
       "revision": "listener-2"
     },
     "pronoun-subject-8": {
-      "file": "assets/construction/pronoun-subject-8.png",
+      "file": "assets/construction/pronoun-subject-8-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたたちは今赤いボールを持っています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6430,7 +6430,7 @@
       "revision": "gaze-arrow-1"
     },
     "pronoun-object-2": {
-      "file": "assets/construction/pronoun-object-2.png",
+      "file": "assets/construction/pronoun-object-2-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今あなたを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6472,7 +6472,7 @@
       "revision": "gaze-arrow-1"
     },
     "pronoun-object-8": {
-      "file": "assets/construction/pronoun-object-8.png",
+      "file": "assets/construction/pronoun-object-8-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。彼女は今あなたたちを見ています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6486,7 +6486,7 @@
       "revision": "listener-2"
     },
     "pronoun-possessive-2": {
-      "file": "assets/construction/pronoun-possessive-2.png",
+      "file": "assets/construction/pronoun-possessive-2-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今自分のかばんを運んでいます。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -6529,7 +6529,7 @@
       "revision": "listener-2"
     },
     "pronoun-possessive-8": {
-      "file": "assets/construction/pronoun-possessive-8.png",
+      "file": "assets/construction/pronoun-possessive-8-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたたちは今自分たちのかばんを運んでいます。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6543,7 +6543,7 @@
       "revision": "listener-2"
     },
     "pronoun-reflexive-2": {
-      "file": "assets/construction/pronoun-reflexive-2.png",
+      "file": "assets/construction/pronoun-reflexive-2-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたは今自分を絵にかいています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。"
@@ -6586,7 +6586,7 @@
       "revision": "listener-2"
     },
     "pronoun-reflexive-8": {
-      "file": "assets/construction/pronoun-reflexive-8.png",
+      "file": "assets/construction/pronoun-reflexive-8-facing.png",
       "alt": "話し手が真下から見上げ、四角い吹き出しの左側に同じ長さの線が4本並ぶ。あなたたちは今自分たちを絵にかいています。",
       "clue": "時間のヒント：今。 吹き出しの先が話し手です。話し手と聞き手の服を、中の人物と見比べよう。 星の髪飾りの女の子と紫の服の女の子が聞き手です。",
       "review": "場面の人物・動作・対象と各時制の構図を確認。",
@@ -6683,7 +6683,7 @@
       ]
     },
     "level3-15": {
-      "file": "assets/construction/standard/level3-15-cause.webp",
+      "file": "assets/construction/standard/level3-15-cause-facing.webp",
       "questionMarkInArt": true,
       "alt": "男の子が女の子に質問しています。吹き出しの中で、左の疑問符の箱から右の喜ぶ女の子の絵へ、矢印が伸びています。",
       "clue": "",
@@ -6697,7 +6697,7 @@
       ]
     },
     "level3-16": {
-      "file": "assets/construction/standard/level3-16-book-choice-question.webp",
+      "file": "assets/construction/standard/level3-16-book-choice-question-facing.webp",
       "alt": "女の子の前に青い本と緑の本が並び、そのどちらを選ぶか示す「？」があります。",
       "clue": "",
       "review": "二冊を見せ、どちらかを選ぶ箇所に疑問符を置いた。",
@@ -6711,7 +6711,7 @@
       ]
     },
     "level3-17": {
-      "file": "assets/construction/standard/level3-17-process-outline.webp",
+      "file": "assets/construction/standard/level3-17-process-outline-facing.webp",
       "questionMarkInArt": true,
       "alt": "男の子が女の子に質問しています。吹き出しの中で、女の子が紙のぼうしを作っています。左に紙、右にぼうしがあり、間をつなぐぐるぐるの矢印の真ん中に白い縁取りの「？」が重なっています。",
       "clue": "",
@@ -6876,7 +6876,7 @@
       "originalFile": "assets/construction/level3-22-cleaning-past.png"
     },
     "level3-23": {
-      "file": "assets/construction/standard/level3-23-can-relaxed-wrist.webp",
+      "file": "assets/construction/standard/level3-23-can-relaxed-wrist-facing.webp",
       "alt": "親指を立てた男の子が女の子に話しかけ、吹き出しの中で同じ女の子が紙のぼうしを持っています。",
       "clue": "",
       "review": "紙のぼうしを見せ、話し手の親指で「できる」を示し、話し手のそばに疑問符を表示する。",
@@ -6893,7 +6893,7 @@
       ]
     },
     "level3-24": {
-      "file": "assets/construction/standard/level3-24-paper-relaxed-wrist.webp",
+      "file": "assets/construction/standard/level3-24-paper-relaxed-wrist-facing.webp",
       "alt": "親指を立てた男の子がたずねています。吹き出しの中で、女の子が持つ紙から「？」だけの枠へ矢印が伸びています。",
       "clue": "",
       "review": "話し手の親指で「できる」を示し、吹き出しの中の完成品に疑問符を置いた。",
@@ -6907,7 +6907,7 @@
       ]
     },
     "level3-25": {
-      "file": "assets/construction/standard/level3-25-ground-question.webp",
+      "file": "assets/construction/standard/level3-25-ground-question-facing.webp",
       "alt": "女の子が足を組んで座り、開いた本を読んでいます。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
       "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
@@ -6925,7 +6925,7 @@
       "originalFile": "assets/construction/level3-26-after-school-play.png"
     },
     "level3-27": {
-      "file": "assets/construction/standard/level3-27-silhouette.webp",
+      "file": "assets/construction/standard/level3-27-silhouette-facing.webp",
       "questionMarkInArt": true,
       "alt": "人影が公園で青い自転車をこいでいます。 人影の顔には白い丸に紺色の「？」があります。",
       "clue": "",
@@ -6974,7 +6974,7 @@
       ]
     },
     "level3-33": {
-      "file": "assets/construction/standard/level3-33.webp",
+      "file": "assets/construction/standard/level3-33-facing.webp",
       "alt": "女の子が黄色と青のかさを見比べています。二本のかさの間に「？」があります。",
       "clue": "",
       "review": "どちらも見える大きさで二本のかさを並べ、選ぶ対象を疑問符で示した。",
@@ -7023,7 +7023,7 @@
       "originalFile": "assets/construction/level3-34.png"
     },
     "level3-35": {
-      "file": "assets/construction/level3-35-centered.webp",
+      "file": "assets/construction/level3-35-centered-facing.webp",
       "alt": "左の「？」の枠から、右の泣いている女の子の絵へ矢印が伸びています。",
       "clue": "",
       "review": "結果の絵を見せ、泣いている理由を疑問符で隠した。",
@@ -7031,7 +7031,7 @@
       "revision": "centered-1"
     },
     "level3-36": {
-      "file": "assets/construction/standard/level3-36.webp",
+      "file": "assets/construction/standard/level3-36-facing.webp",
       "alt": "紙と紙ひこうきの間を、中央に「？」が重なる曲がりくねった矢印が結んでいます。その上で女の子が工作をしています。",
       "clue": "",
       "review": "材料と完成品を見せ、作り方をたずねる疑問符を工程の線に重ねた。",
@@ -7045,7 +7045,7 @@
       ]
     },
     "level3-37": {
-      "file": "assets/construction/level3-37-centered.webp",
+      "file": "assets/construction/level3-37-centered-facing.webp",
       "alt": "男の子が女の子に話しかけています。吹き出しの中では、同じ女の子が開いた本を読んでいます。",
       "clue": "",
       "review": "読んでいる姿に進行形の4本線を添え、話し手のそばに「かどうか」の疑問符を表示する。",
@@ -7093,7 +7093,7 @@
       "revision": "centered-1"
     },
     "level3-39": {
-      "file": "assets/construction/standard/level3-39.webp",
+      "file": "assets/construction/standard/level3-39-facing.webp",
       "alt": "女の子が黄色と青のバスを見比べています。二台のバスの間に「？」があります。",
       "clue": "",
       "review": "どちらのバスに乗るかを、二つの選択肢と疑問符で示した。",
@@ -7107,7 +7107,7 @@
       ]
     },
     "level3-40": {
-      "file": "assets/construction/standard/level3-40-ground-question.webp",
+      "file": "assets/construction/standard/level3-40-ground-question-facing.webp",
       "alt": "女の子が糸巻きを持ち、空にたこをあげています。 足元を中心に地面に沿って淡い「？」が広がり、点が手前に見えます。",
       "clue": "",
       "review": "吹き出しの人物素材に合わせて顔・髪・服を描き、接地点と疑問符の重なりを確認。",
@@ -7117,7 +7117,7 @@
       "source": "assets/character-materials/original-scenes/where-ground-questions.webp"
     },
     "level3-41": {
-      "file": "assets/construction/standard/level3-41.webp",
+      "file": "assets/construction/standard/level3-41-facing.webp",
       "alt": "男の子が女の子に話しかけています。吹き出しの中では、同じ女の子が白い息をはき、腕を抱えてふるえています。",
       "clue": "",
       "review": "寒さを白い息と身ぶりで描き、話し手のそばに「かどうか」の疑問符を表示する。",
@@ -7284,7 +7284,7 @@
       "source": "assets/construction/build-buy-2.png"
     },
     "level2-must-wait-1": {
-      "file": "assets/construction/derived/level2-must-wait-1.webp",
+      "file": "assets/construction/derived/level2-must-wait-1-facing.webp",
       "alt": "あなたはバス停でバスを待たなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7299,14 +7299,14 @@
       "source": "assets/construction/build-eat-2.png"
     },
     "level2-must-bake-3": {
-      "file": "assets/construction/derived/level2-must-bake-3.webp",
+      "file": "assets/construction/derived/level2-must-bake-3-facing.webp",
       "alt": "あなたは台所でお母さんとパンを焼かなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-bake-3.png"
     },
     "level2-must-pour-2": {
-      "file": "assets/construction/derived/level2-must-pour-2.webp",
+      "file": "assets/construction/derived/level2-must-pour-2-facing.webp",
       "alt": "あなたはコップに牛乳をそそがなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7329,7 +7329,7 @@
       "source": "assets/construction/build-open-3.png"
     },
     "level2-must-put-3": {
-      "file": "assets/construction/derived/level2-must-put-3.webp",
+      "file": "assets/construction/derived/level2-must-put-3-facing.webp",
       "alt": "あなたは机の上に鉛筆を置かなければなりません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7360,49 +7360,49 @@
       "source": "assets/construction/build-fix-1.png"
     },
     "level2-should-walk-3": {
-      "file": "assets/construction/derived/level2-should-walk-3.webp",
+      "file": "assets/construction/derived/level2-should-walk-3-facing.webp",
       "alt": "あなたは森の中を歩いたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-walk-3-rect.png"
     },
     "level2-should-move-3": {
-      "file": "assets/construction/derived/level2-should-move-3.webp",
+      "file": "assets/construction/derived/level2-should-move-3-facing.webp",
       "alt": "あなたは家で小さな机を動かしたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-move-3.png"
     },
     "level2-should-drink-2": {
-      "file": "assets/construction/derived/level2-should-drink-2.webp",
+      "file": "assets/construction/derived/level2-should-drink-2-facing.webp",
       "alt": "あなたは牛乳を飲んだほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-drink-2.png"
     },
     "level2-should-peel-1": {
-      "file": "assets/construction/derived/level2-should-peel-1.webp",
+      "file": "assets/construction/derived/level2-should-peel-1-facing.webp",
       "alt": "あなたは家でバナナの皮をむいたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-peel-1.png"
     },
     "level2-should-read-3": {
-      "file": "assets/construction/derived/level2-should-read-3.webp",
+      "file": "assets/construction/derived/level2-should-read-3-facing.webp",
       "alt": "あなたは家でまんがを読んだほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-read-3.png"
     },
     "level2-should-listen-3": {
-      "file": "assets/construction/derived/level2-should-listen-3.webp",
+      "file": "assets/construction/derived/level2-should-listen-3-facing.webp",
       "alt": "あなたは家で鳥がさえずっているのを聞いたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-listen-3.png"
     },
     "level2-should-carry-2": {
-      "file": "assets/construction/derived/level2-should-carry-2.webp",
+      "file": "assets/construction/derived/level2-should-carry-2-facing.webp",
       "alt": "あなたは家でかごを運んだほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7410,14 +7410,14 @@
       "revision": "scene-crop-3"
     },
     "level2-should-tell-3": {
-      "file": "assets/construction/derived/level2-should-tell-3.webp",
+      "file": "assets/construction/derived/level2-should-tell-3-facing.webp",
       "alt": "あなたは家でお父さんに時刻を伝えたほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-tell-3.png"
     },
     "level2-should-help-2": {
-      "file": "assets/construction/derived/level2-should-help-2.webp",
+      "file": "assets/construction/derived/level2-should-help-2-facing.webp",
       "alt": "あなたは家で友だちを手伝ったほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7425,7 +7425,7 @@
       "revision": "help-pencil-case-1"
     },
     "level2-should-build-3": {
-      "file": "assets/construction/derived/level2-should-build-3.webp",
+      "file": "assets/construction/derived/level2-should-build-3-facing.webp",
       "alt": "あなたは家で高いタワーを作ったほうがいいです。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7537,7 +7537,7 @@
       ]
     },
     "level2-not-see-1": {
-      "file": "assets/construction/derived/level2-not-see-1.webp",
+      "file": "assets/construction/derived/level2-not-see-1-facing.webp",
       "alt": "話し手が軽く眉を寄せて首を横に振っています。あなたは赤いバスを見かけません。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -7748,7 +7748,7 @@
       "revision": "student-class-1"
     },
     "level2-be-not-be-noun-2-past": {
-      "file": "assets/construction/derived/level2-be-not-be-noun-2-past.webp",
+      "file": "assets/construction/derived/level2-be-not-be-noun-2-past-facing.webp",
       "alt": "話し手が軽く眉を寄せて首を横に振っています。あなたは昨日図書館でお手伝い係ではありませんでした。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8022,7 +8022,7 @@
       "source": "assets/construction/build-practice-1.png"
     },
     "level3-q-do-feel-2": {
-      "file": "assets/construction/derived/level3-q-do-feel-2.webp",
+      "file": "assets/construction/derived/level3-q-do-feel-2-facing.webp",
       "alt": "あなたは雨のしずくを感じますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8199,7 +8199,7 @@
       "source": "assets/construction/build-hold-1-past.png"
     },
     "level3-q-did-put-3-past": {
-      "file": "assets/construction/derived/level3-q-did-put-3-past.webp",
+      "file": "assets/construction/derived/level3-q-did-put-3-past-facing.webp",
       "alt": "あなたは昨日机の上に鉛筆を置きましたか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8222,7 +8222,7 @@
       "revision": "spoken-scenes-2"
     },
     "level3-q-ing-swim-1-ongoing": {
-      "file": "assets/construction/derived/level3-q-ing-swim-1-ongoing.webp",
+      "file": "assets/construction/derived/level3-q-ing-swim-1-ongoing-facing.webp",
       "alt": "あなたは今プールで泳いでいますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8270,7 +8270,7 @@
       "revision": "centered-1"
     },
     "level3-q-ing-dance-2-ongoing": {
-      "file": "assets/construction/derived/level3-q-ing-dance-2-ongoing.webp",
+      "file": "assets/construction/derived/level3-q-ing-dance-2-ongoing-facing.webp",
       "alt": "あなたは今ステージでおどっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8342,7 +8342,7 @@
       "revision": "centered-1"
     },
     "level3-q-be-be-noun-2": {
-      "file": "assets/construction/derived/level3-q-be-be-noun-2.webp",
+      "file": "assets/construction/derived/level3-q-be-be-noun-2-facing.webp",
       "alt": "あなたは図書館でお手伝い係ですか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8353,7 +8353,7 @@
       "source": "assets/construction/build-be-noun-2.png"
     },
     "level3-q-be-be-noun-2-past": {
-      "file": "assets/construction/derived/level3-q-be-be-noun-2-past.webp",
+      "file": "assets/construction/derived/level3-q-be-be-noun-2-past-facing.webp",
       "alt": "あなたは昨日図書館でお手伝い係でしたか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8452,7 +8452,7 @@
       "source": "assets/construction/build-be-adjective-5-past.png"
     },
     "level3-q-can-ride-2": {
-      "file": "assets/construction/derived/level3-q-can-ride-2.webp",
+      "file": "assets/construction/derived/level3-q-can-ride-2-facing.webp",
       "alt": "あなたは公園で小さな馬に乗ることができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8463,7 +8463,7 @@
       "source": "assets/construction/build-ride-2-rect.png"
     },
     "level3-q-can-wait-1": {
-      "file": "assets/construction/derived/level3-q-can-wait-1.webp",
+      "file": "assets/construction/derived/level3-q-can-wait-1-facing.webp",
       "alt": "あなたはバス停でバスを待つことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8474,7 +8474,7 @@
       "source": "assets/construction/build-wait-1.png"
     },
     "level3-q-can-drink-2": {
-      "file": "assets/construction/derived/level3-q-can-drink-2.webp",
+      "file": "assets/construction/derived/level3-q-can-drink-2-facing.webp",
       "alt": "あなたは牛乳を飲むことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8485,7 +8485,7 @@
       "source": "assets/construction/build-drink-2.png"
     },
     "level3-q-can-bake-3": {
-      "file": "assets/construction/derived/level3-q-can-bake-3.webp",
+      "file": "assets/construction/derived/level3-q-can-bake-3-facing.webp",
       "alt": "あなたは台所でお母さんとパンを焼くことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8496,7 +8496,7 @@
       "source": "assets/construction/build-bake-3.png"
     },
     "level3-q-can-carry-2": {
-      "file": "assets/construction/derived/level3-q-can-carry-2.webp",
+      "file": "assets/construction/derived/level3-q-can-carry-2-facing.webp",
       "alt": "あなたは家でかごを運ぶことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8508,7 +8508,7 @@
       "revision": "scene-crop-3"
     },
     "level3-q-can-send-2": {
-      "file": "assets/construction/derived/level3-q-can-send-2.webp",
+      "file": "assets/construction/derived/level3-q-can-send-2-facing.webp",
       "alt": "あなたは家で友だちに手紙を送ることができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8519,7 +8519,7 @@
       "source": "assets/construction/build-send-2.png"
     },
     "level3-q-can-sing-with-a-friend": {
-      "file": "assets/construction/derived/level3-q-can-teach-2.webp",
+      "file": "assets/construction/derived/level3-q-can-teach-2-facing.webp",
       "alt": "家で二人の女の子が楽譜を前に歌っています。話し手のそばに「？」があります。",
       "clue": "",
       "review": "二人が歌う絵に合わせ、友だちを一緒に歌う相手として対象２に置く。",
@@ -8530,7 +8530,7 @@
       "source": "assets/construction/build-teach-2.png"
     },
     "level3-q-can-change-2": {
-      "file": "assets/construction/derived/level3-q-can-change-2.webp",
+      "file": "assets/construction/derived/level3-q-can-change-2-facing.webp",
       "alt": "あなたは家で靴下をはきかえることができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8541,7 +8541,7 @@
       "source": "assets/construction/build-change-2.png"
     },
     "level3-q-can-pay-3": {
-      "file": "assets/construction/derived/level3-q-can-pay-3.webp",
+      "file": "assets/construction/derived/level3-q-can-pay-3-facing.webp",
       "alt": "あなたはお店でノートのお金を払うことができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8552,7 +8552,7 @@
       "source": "assets/construction/build-pay-3.png"
     },
     "level3-q-can-find-1": {
-      "file": "assets/construction/derived/level3-q-can-find-1.webp",
+      "file": "assets/construction/derived/level3-q-can-find-1-facing.webp",
       "alt": "あなたは公園で赤い葉っぱを見つけることができますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8563,7 +8563,7 @@
       "source": "assets/construction/build-find-1.png"
     },
     "level3-q-have-tense-bicycle-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-bicycle-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-bicycle-experience-facing.webp",
       "alt": "あなたは今までに自転車に乗ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8574,7 +8574,7 @@
       "source": "assets/construction/tense-bicycle-experience.png"
     },
     "level3-q-have-tense-pony-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-pony-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-pony-experience-facing.webp",
       "alt": "あなたは今までにポニーに乗ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8585,7 +8585,7 @@
       "source": "assets/construction/tense-pony-experience.png"
     },
     "level3-q-have-tense-kite-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-kite-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-kite-experience-facing.webp",
       "alt": "あなたは今までにたこをあげたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8596,7 +8596,7 @@
       "source": "assets/construction/tense-kite-experience.png"
     },
     "level3-q-have-tense-rope-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-rope-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-rope-experience-facing.webp",
       "alt": "あなたは今までになわとびをしたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8607,7 +8607,7 @@
       "source": "assets/construction/tense-rope-experience.png"
     },
     "level3-q-have-tense-violin-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-violin-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-violin-experience-facing.webp",
       "alt": "あなたは今までにバイオリンを弾いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8618,7 +8618,7 @@
       "source": "assets/construction/tense-violin-experience.png"
     },
     "level3-q-have-tense-ball-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-ball-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-ball-experience-facing.webp",
       "alt": "あなたは今までにボールをけったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8629,7 +8629,7 @@
       "source": "assets/construction/tense-ball-experience.png"
     },
     "level3-q-have-tense-piano-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-piano-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-piano-experience-facing.webp",
       "alt": "あなたは今までにピアノを弾いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8640,7 +8640,7 @@
       "source": "assets/construction/tense-piano-experience.png"
     },
     "level3-q-have-tense-flowers-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-flowers-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-flowers-experience-facing.webp",
       "alt": "あなたは今までに花に水をやったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8651,7 +8651,7 @@
       "source": "assets/construction/tense-flowers-experience.png"
     },
     "level3-q-have-tense-paint-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-paint-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-paint-experience-facing.webp",
       "alt": "あなたは今までに絵を描いたことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8662,7 +8662,7 @@
       "source": "assets/construction/tense-paint-experience.png"
     },
     "level3-q-have-tense-sushi-experience": {
-      "file": "assets/construction/derived/level3-q-have-tense-sushi-experience.webp",
+      "file": "assets/construction/derived/level3-q-have-tense-sushi-experience-facing.webp",
       "alt": "あなたは今までにのり巻きを作ったことがありますか。つまり、今、その経験をもっていますか。 話し手のそばに「？」があります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8790,7 +8790,7 @@
       "revision": "action-3"
     },
     "level3-what-do-build-3": {
-      "file": "assets/construction/level3-what-do-build-3-stacking-blocks.webp",
+      "file": "assets/construction/level3-what-do-build-3-stacking-blocks-facing.webp",
       "alt": "家で女の子が片手で下の積み木を支え、もう片方の手で青い積み木を上に重ねています。積み木の途中に「？」があります。",
       "clue": "",
       "review": "積み木を載せる手と下で支える手を見せ、疑問符のマスクは積み木の途中だけに絞った。",
@@ -8935,7 +8935,7 @@
       "revision": "centered-1"
     },
     "level3-what-ing-read-3-ongoing": {
-      "file": "assets/construction/derived/level3-what-ing-read-3-ongoing.webp",
+      "file": "assets/construction/derived/level3-what-ing-read-3-ongoing-facing.webp",
       "alt": "女の子が両手で開いた本を読んでいます。見開きの中央に「？」があります。",
       "clue": "",
       "review": "承認済みの見開き・両手の場面を、この問題の時制・助動詞の枠へ配置した。",
@@ -8980,7 +8980,7 @@
       "revision": "action-3"
     },
     "level3-what-ing-clean-1-ongoing": {
-      "file": "assets/construction/derived/level3-what-ing-clean-1-ongoing-centered.webp",
+      "file": "assets/construction/derived/level3-what-ing-clean-1-ongoing-centered-facing.webp",
       "alt": "あなたは今家で何をそうじしていますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8989,7 +8989,7 @@
       "revision": "centered-1"
     },
     "level3-what-can-drink-2": {
-      "file": "assets/construction/derived/level3-what-can-drink-2.webp",
+      "file": "assets/construction/derived/level3-what-can-drink-2-facing.webp",
       "alt": "あなたは何を飲むことができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -8997,7 +8997,7 @@
       "source": "assets/construction/build-drink-2.png"
     },
     "level3-what-can-read-3": {
-      "file": "assets/construction/derived/level3-what-can-read-3.webp",
+      "file": "assets/construction/derived/level3-what-can-read-3-facing.webp",
       "alt": "女の子が両手で開いた本を読んでいます。見開きの中央に「？」があります。",
       "clue": "",
       "review": "承認済みの見開き・両手の場面を、この問題の時制・助動詞の枠へ配置した。",
@@ -9006,7 +9006,7 @@
       "revision": "action-3"
     },
     "level3-what-can-study-2": {
-      "file": "assets/construction/derived/level3-what-can-study-2.webp",
+      "file": "assets/construction/derived/level3-what-can-study-2-facing.webp",
       "alt": "女の子が教室の机で教材に取り組んでいます。教具とノートのある机で、開いているページに「？」があります。",
       "clue": "",
       "review": "勉強の手掛かりになる手・教具を残し、学習内容に疑問符を置いた。",
@@ -9015,7 +9015,7 @@
       "revision": "action-3"
     },
     "level3-what-can-practice-3": {
-      "file": "assets/construction/derived/level3-what-can-practice-3.webp",
+      "file": "assets/construction/derived/level3-what-can-practice-3-facing.webp",
       "alt": "あなたは居間で何を練習することができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9023,7 +9023,7 @@
       "source": "assets/construction/build-practice-3.png"
     },
     "level3-what-can-carry-2": {
-      "file": "assets/construction/derived/level3-what-can-carry-2.webp",
+      "file": "assets/construction/derived/level3-what-can-carry-2-facing.webp",
       "alt": "あなたは家で何を運ぶことができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9032,7 +9032,7 @@
       "revision": "scene-crop-3"
     },
     "level3-what-can-build-3": {
-      "file": "assets/construction/derived/level3-what-can-build-3.webp",
+      "file": "assets/construction/derived/level3-what-can-build-3-facing.webp",
       "alt": "女の子が片手で積み木を支えて、もう片方の手で青い積み木を重ねています。積み木の中央に「？」があります。",
       "clue": "",
       "review": "両手と上下の積み木を見せ、列の途中だけに疑問符を置いた。",
@@ -9041,7 +9041,7 @@
       "revision": "action-3"
     },
     "level3-what-can-clean-1": {
-      "file": "assets/construction/derived/level3-what-can-clean-1.webp",
+      "file": "assets/construction/derived/level3-what-can-clean-1-facing.webp",
       "alt": "あなたは家で何をそうじすることができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9049,7 +9049,7 @@
       "source": "assets/construction/build-clean-1-ongoing.png"
     },
     "level3-what-can-find-1": {
-      "file": "assets/construction/derived/level3-what-can-find-1.webp",
+      "file": "assets/construction/derived/level3-what-can-find-1-facing.webp",
       "alt": "あなたは公園で何を見つけることができますか。 「？」が付いた場所に、たずねている物の手がかりがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9399,7 +9399,7 @@
       "revision": "ground-question-1"
     },
     "level3-where-do-help-2": {
-      "file": "assets/construction/derived/level3-where-do-help-2-ground-question.webp",
+      "file": "assets/construction/derived/level3-where-do-help-2-ground-question-facing.webp",
       "alt": "二人の女の子が協力して色鉛筆を片づけています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
       "review": "動作と足元の疑問符を教材の表示サイズで確認。",
@@ -9491,7 +9491,7 @@
       "revision": "ground-question-5"
     },
     "level3-where-ing-color-1-ongoing": {
-      "file": "assets/construction/derived/level3-where-ing-color-1-ongoing-ground-question.webp",
+      "file": "assets/construction/derived/level3-where-ing-color-1-ongoing-ground-question-facing.webp",
       "alt": "女の子が花の絵に色をぬっています。 足元の地面に淡い「？」が描かれています。",
       "clue": "",
       "review": "動作と足元の疑問符を教材の表示サイズで確認。",
@@ -9580,14 +9580,14 @@
       "source": "assets/construction/build-go-3-rect.png"
     },
     "level3-when-do-ride-2": {
-      "file": "assets/construction/derived/level3-when-do-ride-2.webp",
+      "file": "assets/construction/derived/level3-when-do-ride-2-facing.webp",
       "alt": "あなたはいつ公園で小さな馬に乗りますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
       "source": "assets/construction/build-ride-2-rect.png"
     },
     "level3-when-do-stay-2": {
-      "file": "assets/construction/derived/level3-when-do-stay-2.webp",
+      "file": "assets/construction/derived/level3-when-do-stay-2-facing.webp",
       "alt": "あなたはいつテントにとまりますか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9629,7 +9629,7 @@
       "source": "assets/construction/build-come-1-past-rect.png"
     },
     "level3-when-did-walk-3-past": {
-      "file": "assets/construction/derived/level3-when-did-walk-3-past.webp",
+      "file": "assets/construction/derived/level3-when-did-walk-3-past-facing.webp",
       "alt": "あなたはいつ森の中を歩きましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9644,7 +9644,7 @@
       "revision": "class-textbooks"
     },
     "level3-when-did-get-1-past": {
-      "file": "assets/construction/derived/level3-when-did-get-1-past.webp",
+      "file": "assets/construction/derived/level3-when-did-get-1-past-facing.webp",
       "alt": "あなたはいつ家で新しい鉛筆をもらいましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9666,7 +9666,7 @@
       "revision": "join-game-team-1"
     },
     "level3-when-did-try-2-past": {
-      "file": "assets/construction/derived/level3-when-did-try-2-past.webp",
+      "file": "assets/construction/derived/level3-when-did-try-2-past-facing.webp",
       "alt": "あなたはいつ学校でパズルをやってみましたか。 時をたずねる「？」付きのカレンダーがあります。",
       "clue": "",
       "review": "レベル1の場面を使用し、助述部・頻度・否定・疑問の手がかりを構図に反映。",
@@ -9847,13 +9847,13 @@
       "source": "assets/construction/build-buy-2.png"
     },
     "level2-can-bake-3": {
-      "file": "assets/construction/derived/level2-can-bake-3.webp",
+      "file": "assets/construction/derived/level2-can-bake-3-facing.webp",
       "alt": "あなたは台所でお母さんとパンを焼くことができます。",
       "clue": "",
       "source": "assets/construction/build-bake-3.png"
     },
     "level2-should-bake-3": {
-      "file": "assets/construction/derived/level2-should-bake-3.webp",
+      "file": "assets/construction/derived/level2-should-bake-3-facing.webp",
       "alt": "あなたは台所でお母さんとパンを焼いたほうがいいです。",
       "clue": "",
       "source": "assets/construction/build-bake-3.png"
@@ -9873,52 +9873,52 @@
       "source": "assets/construction/build-fix-1.png"
     },
     "level2-can-carry-2": {
-      "file": "assets/construction/derived/level2-can-carry-2.webp",
+      "file": "assets/construction/derived/level2-can-carry-2-facing.webp",
       "alt": "あなたは家でかごを運ぶことができます。",
       "clue": "",
       "source": "assets/construction/build-carry-2.png"
     },
     "level2-must-carry-2": {
-      "file": "assets/construction/derived/level2-must-carry-2.webp",
+      "file": "assets/construction/derived/level2-must-carry-2-facing.webp",
       "alt": "あなたは家でかごを運ばなければなりません。",
       "clue": "",
       "source": "assets/construction/build-carry-2.png"
     },
     "level2-can-help-2": {
-      "file": "assets/construction/derived/level2-can-help-2.webp",
+      "file": "assets/construction/derived/level2-can-help-2-facing.webp",
       "alt": "あなたは家で友だちを手伝うことができます。",
       "clue": "",
       "source": "assets/construction/build-help-2.png"
     },
     "level2-must-help-2": {
-      "file": "assets/construction/derived/level2-must-help-2.webp",
+      "file": "assets/construction/derived/level2-must-help-2-facing.webp",
       "alt": "あなたは家で友だちを手伝わなければなりません。",
       "clue": "",
       "source": "assets/construction/build-help-2.png"
     },
     "level3-42": {
-      "file": "assets/construction/derived/level3-42.webp",
+      "file": "assets/construction/derived/level3-42-facing.webp",
       "alt": "好きなくだものを思い浮かべる女の子。くだものの例の中に疑問符がある。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-43": {
-      "file": "assets/construction/derived/level3-43.webp",
+      "file": "assets/construction/derived/level3-43-facing.webp",
       "alt": "女の子が思い浮かべる色見本の中で、好きな色のところが疑問符になっている。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-44": {
-      "file": "assets/construction/derived/level3-44.webp",
+      "file": "assets/construction/derived/level3-44-facing.webp",
       "alt": "校庭の女の子が思い浮かべる複数のスポーツに疑問符が付いている。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-45": {
-      "file": "assets/construction/derived/level3-45.webp",
+      "file": "assets/construction/derived/level3-45-facing.webp",
       "alt": "公園を見渡す女の子と、そこで見える動物をたずねる疑問符。",
       "clue": "",
       "questionMarkInArt": true,
@@ -9932,14 +9932,14 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-47": {
-      "file": "assets/construction/derived/level3-47.webp",
+      "file": "assets/construction/derived/level3-47-facing.webp",
       "alt": "目を覚ます女の子のそばに目覚まし時計があり、文字盤の時刻が疑問符になっている。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-48": {
-      "file": "assets/construction/derived/level3-48.webp",
+      "file": "assets/construction/derived/level3-48-facing.webp",
       "alt": "動物をいくつかの仲間に分け、そのどの種類が好きかを疑問符で示す。",
       "clue": "",
       "questionMarkInArt": true,
@@ -9960,21 +9960,21 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-51": {
-      "file": "assets/construction/derived/level3-51.webp",
+      "file": "assets/construction/derived/level3-51-facing.webp",
       "alt": "台所でケーキを作る女の子。どんな種類のケーキかを疑問符で示す。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-52": {
-      "file": "assets/construction/derived/level3-52.webp",
+      "file": "assets/construction/derived/level3-52-facing.webp",
       "alt": "女の子の前にぬいぐるみとおもちゃの列車。どちらがほしいかを示す疑問符。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-53": {
-      "file": "assets/construction/derived/level3-53.webp",
+      "file": "assets/construction/derived/level3-53-facing.webp",
       "alt": "女の子と二つのかばん。どちらが自分のものかを示す疑問符。",
       "clue": "",
       "questionMarkInArt": true,
@@ -9988,7 +9988,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-55": {
-      "file": "assets/construction/derived/level3-55.webp",
+      "file": "assets/construction/derived/level3-55-facing.webp",
       "alt": "家のテーブルの異なるカップの間に疑問符がある。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10017,7 +10017,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-59": {
-      "file": "assets/construction/derived/level3-59.webp",
+      "file": "assets/construction/derived/level3-59-facing.webp",
       "alt": "左の理由を隠した箱から、右の手を洗う女の子へ矢印が伸びる。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10052,7 +10052,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-64": {
-      "file": "assets/construction/derived/level3-64.webp",
+      "file": "assets/construction/derived/level3-64-facing.webp",
       "alt": "女の子の顔のそばに疑問符があり、今の調子をたずねている。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10073,7 +10073,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-67": {
-      "file": "assets/construction/derived/level3-67.webp",
+      "file": "assets/construction/derived/level3-67-facing.webp",
       "alt": "家と学校の間を結ぶ曲がった矢印に疑問符が重なる。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10087,7 +10087,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-69": {
-      "file": "assets/construction/derived/level3-69.webp",
+      "file": "assets/construction/derived/level3-69-facing.webp",
       "alt": "青い服の話し手が、荷物に困る女の子に手伝いを申し出る。方法を示す矢印に疑問符がある。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10108,21 +10108,21 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-72": {
-      "file": "assets/construction/derived/level3-72.webp",
+      "file": "assets/construction/derived/level3-72-facing.webp",
       "alt": "かばんを載せたはかりの表示が疑問符になっている。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-73": {
-      "file": "assets/construction/derived/level3-73.webp",
+      "file": "assets/construction/derived/level3-73-facing.webp",
       "alt": "誕生日ケーキのろうそくと、女の子の年齢をたずねる疑問符。",
       "clue": "",
       "questionMarkInArt": true,
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-74": {
-      "file": "assets/construction/derived/level3-74.webp",
+      "file": "assets/construction/derived/level3-74-facing.webp",
       "alt": "複数の本をひとまとまりに囲み、合計の冊数をたずねる疑問符を添えている。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10136,7 +10136,7 @@
       "source": "assets/character-materials/original-scenes/question-scenes.webp"
     },
     "level3-76": {
-      "file": "assets/construction/derived/level3-76.webp",
+      "file": "assets/construction/derived/level3-76-facing.webp",
       "alt": "木にいる鳥をひとまとまりに囲み、合計の羽数をたずねる疑問符を添えている。",
       "clue": "",
       "questionMarkInArt": true,
@@ -10219,7 +10219,7 @@
       "clue": ""
     },
     "intro-school": {
-      "file": "assets/construction/derived/intro-school.webp",
+      "file": "assets/construction/derived/intro-school-facing.webp",
       "alt": "あなたは学校に行きます。",
       "clue": ""
     },
@@ -10320,7 +10320,7 @@
       "clue": ""
     },
     "intro-cold": {
-      "file": "assets/construction/standard/level3-41.webp",
+      "file": "assets/construction/standard/level3-41-facing.webp",
       "alt": "あなたは寒いです。",
       "clue": "",
       "originalFile": "assets/construction/level3-41.png"
@@ -10356,7 +10356,7 @@
       "clue": ""
     },
     "intro-heavy": {
-      "file": "assets/construction/derived/intro-heavy.webp",
+      "file": "assets/construction/derived/intro-heavy-facing.webp",
       "source": "assets/character-materials/original-scenes/question-scenes.webp",
       "alt": "青い服の男の子が聞き手に話しかけ、吹き出しの中で同じ女の子が重いかばんを持ち上げようと力を入れている。",
       "clue": ""
@@ -10748,19 +10748,19 @@
       "clue": ""
     },
     "intro-helmet": {
-      "file": "assets/construction/derived/intro-helmet.webp",
+      "file": "assets/construction/derived/intro-helmet-facing.webp",
       "source": "assets/construction/level2-30.png",
       "alt": "聞き手の女の子が自転車のそばでヘルメットをかぶる。",
       "clue": ""
     },
     "intro-fasten": {
-      "file": "assets/construction/derived/intro-fasten.webp",
+      "file": "assets/construction/derived/intro-fasten-facing.webp",
       "source": "assets/construction/level2-23.png",
       "alt": "聞き手の女の子が車の座席でシートベルトを留める。",
       "clue": ""
     },
     "intro-umbrella": {
-      "file": "assets/construction/derived/intro-umbrella.webp",
+      "file": "assets/construction/derived/intro-umbrella-facing.webp",
       "source": "assets/construction/level2-25.png",
       "alt": "聞き手の女の子が、出かけるときに雨を見て傘を手に取る。",
       "clue": ""
@@ -10925,7 +10925,7 @@
       "clue": ""
     },
     "intro-fine": {
-      "file": "assets/construction/derived/intro-fine.webp",
+      "file": "assets/construction/derived/intro-fine-facing.webp",
       "source": "assets/character-materials/original-scenes/foundation-complements.webp",
       "alt": "星の髪飾りの女の子が元気な顔で親指を立てている。",
       "clue": ""
@@ -10937,7 +10937,7 @@
       "clue": ""
     },
     "intro-age": {
-      "file": "assets/construction/derived/intro-age.webp",
+      "file": "assets/construction/derived/intro-age-facing.webp",
       "source": "assets/character-materials/original-scenes/foundation-complements.webp",
       "alt": "女の子の誕生日ケーキに、5本ずつ2列で計10本のろうそくが立つ。",
       "clue": ""
@@ -10983,14 +10983,14 @@
       "clue": ""
     },
     "intro-many-books": {
-      "file": "assets/construction/derived/intro-many-books.webp",
+      "file": "assets/construction/derived/intro-many-books-facing.webp",
       "source": "assets/character-materials/original-scenes/question-scenes.webp",
       "alt": "星の髪飾りの女の子が、片腕いっぱいに何冊もの本を抱えている。",
       "clue": ""
     },
     "intro-your-bag": {
-      "file": "assets/construction/comparisons/intro-your-bag-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。かばんに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/intro-your-bag-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。男の子が指さすかばんに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "intro-draw-myself": {
@@ -11022,13 +11022,13 @@
       "clue": ""
     },
     "intro-see-birds": {
-      "file": "assets/construction/derived/intro-see-birds.webp",
+      "file": "assets/construction/derived/intro-see-birds-facing.webp",
       "source": "assets/character-materials/original-scenes/question-scenes.webp",
       "alt": "星の髪飾りの女の子の視線の先の枝に5羽の鳥がいる。",
       "clue": ""
     },
     "intro-stop-walking": {
-      "file": "assets/construction/derived/intro-stop-walking.webp",
+      "file": "assets/construction/derived/intro-stop-walking-facing.webp",
       "source": "assets/construction/level2-26.png",
       "alt": "星の髪飾りの女の子が、赤信号の横断歩道の手前で立ち止まっている。",
       "clue": ""
@@ -11046,13 +11046,13 @@
       "clue": ""
     },
     "intro-hold-ball-plural": {
-      "file": "assets/construction/derived/intro-hold-ball-plural.webp",
+      "file": "assets/construction/derived/intro-hold-ball-plural-facing.webp",
       "source": "assets/construction/pronoun-subject-8.png",
       "alt": "男の子の前に二人の聞き手がいる。枠の中ではその二人が一緒に赤いボールを持つ。",
       "clue": ""
     },
     "intro-take-bus": {
-      "file": "assets/construction/derived/intro-take-bus.webp",
+      "file": "assets/construction/derived/intro-take-bus-facing.webp",
       "source": "assets/character-materials/original-scenes/foundation-complements.webp",
       "alt": "星の髪飾りの女の子が停留所で青いバスに乗り込む。",
       "clue": ""
@@ -11086,7 +11086,7 @@
       "clue": ""
     },
     "intro-sing-with": {
-      "file": "assets/construction/derived/intro-sing-with.webp",
+      "file": "assets/construction/derived/intro-sing-with-facing.webp",
       "source": "assets/construction/derived/level3-q-can-teach-2.webp",
       "alt": "星の髪飾りの女の子と紫の服の友だちが、楽譜を見て一緒に歌っている。",
       "clue": ""
@@ -11133,7 +11133,7 @@
       "clue": ""
     },
     "intro-school-by-bus": {
-      "file": "assets/construction/derived/intro-school-by-bus.webp",
+      "file": "assets/construction/derived/intro-school-by-bus-facing.webp",
       "source": "assets/character-materials/original-scenes/bus-approaching-school.webp",
       "revision": "toward-school-1",
       "alt": "星の髪飾りの女の子が青いバスに座っている。バスは左手前から右奥の開いた校門へ向かい、その先に校舎の玄関が見える。",
@@ -11193,7 +11193,7 @@
       "originalFile": "assets/construction/level3-01-strawberry-hearts.png"
     },
     "intro-help-you": {
-      "file": "assets/construction/derived/intro-help-you.webp",
+      "file": "assets/construction/derived/intro-help-you-facing.webp",
       "source": "assets/character-materials/original-scenes/question-scenes.webp",
       "alt": "青い服の話し手が、何冊も本を抱えた聞き手の女の子に手を差し出す。",
       "clue": ""
@@ -14849,10 +14849,9 @@
       "revision": "hands-2"
     },
     "intro-ball-chair": {
-      "file": "assets/construction/standard/intro-ball-chair.webp",
-      "clue": "",
-      "alt": "ボールはいすの上にあります。木のいすの座面に赤いボールがひとつある。",
-      "source": "assets/character-materials/original-scenes/location-and-giving.webp"
+      "file": "assets/construction/comparisons/intro-ball-chair-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子がいすの上にあるボールを指さし、向かいの男の子もそれを見ている。",
+      "clue": ""
     },
     "intro-flower-she-us": {
       "file": "assets/construction/standard/intro-flower-she-us.webp",
@@ -14933,7 +14932,7 @@
       "source": "assets/character-materials/original-scenes/location-and-giving.webp"
     },
     "location-here-question": {
-      "file": "assets/construction/standard/location-here-question.webp",
+      "file": "assets/construction/standard/location-here-question-facing.webp",
       "clue": "",
       "alt": "あなたはここにいますか。星の髪飾りの女の子が自分の立っている場所を指す。",
       "questionMark": [
@@ -15256,7 +15255,7 @@
       "source": "assets/construction/build-call-1-past.png"
     },
     "level3-review-why-clean-1-ongoing": {
-      "file": "assets/construction/derived/level3-review-why-clean-1-ongoing.webp",
+      "file": "assets/construction/derived/level3-review-why-clean-1-ongoing-facing.webp",
       "alt": "あなたはなぜ今、家で自分の部屋をそうじしていますか。 左の「？」から右の出来事へ矢印が伸びています。",
       "clue": "",
       "review": "元の場面の絵を使い、疑問文の手がかりを加えた構図を確認済み。",
@@ -15307,7 +15306,7 @@
       "clue": ""
     },
     "pair-basic-04": {
-      "file": "assets/construction/comparisons/pair-basic-04.webp",
+      "file": "assets/construction/comparisons/pair-basic-04-facing.webp",
       "alt": "あなたは手を洗います。",
       "clue": ""
     },
@@ -15328,12 +15327,12 @@
       "clue": ""
     },
     "pair-base-21": {
-      "file": "assets/construction/comparisons/pair-base-21.webp",
+      "file": "assets/construction/comparisons/pair-base-21-facing.webp",
       "alt": "あなたはぼうしをかぶります。",
       "clue": ""
     },
     "pair-base-29": {
-      "file": "assets/construction/comparisons/pair-base-29.webp",
+      "file": "assets/construction/comparisons/pair-base-29-facing.webp",
       "alt": "あなたはコートを着ます。",
       "clue": ""
     },
@@ -15348,22 +15347,22 @@
       "clue": ""
     },
     "pair-simple-04": {
-      "file": "assets/construction/comparisons/pair-simple-04.webp",
+      "file": "assets/construction/comparisons/pair-simple-04-facing.webp",
       "alt": "あなたは自転車に乗ります。",
       "clue": ""
     },
     "pair-simple-20": {
-      "file": "assets/construction/comparisons/pair-simple-20-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-20-facing.webp",
       "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を読んでいる。すぐ横の台に赤、緑、黄色の本が3冊積んである。",
       "clue": ""
     },
     "pair-simple-23": {
-      "file": "assets/construction/comparisons/pair-simple-23.webp",
+      "file": "assets/construction/comparisons/pair-simple-23-facing.webp",
       "alt": "あなたは紙のぼうしを作ります。",
       "clue": ""
     },
     "pair-simple-37": {
-      "file": "assets/construction/comparisons/pair-simple-37-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-37-facing.webp",
       "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を1冊だけ読んでいる。横の台は空いている。",
       "clue": ""
     },
@@ -15383,17 +15382,17 @@
       "clue": ""
     },
     "pair-simple-05": {
-      "file": "assets/construction/comparisons/pair-simple-05.webp",
+      "file": "assets/construction/comparisons/pair-simple-05-facing.webp",
       "alt": "あなたは動物の本を読みます。",
       "clue": ""
     },
     "pair-simple-10": {
-      "file": "assets/construction/comparisons/pair-simple-10.webp",
+      "file": "assets/construction/comparisons/pair-simple-10-facing.webp",
       "alt": "あなたは彼女に花をあげます。",
       "clue": ""
     },
     "pair-simple-30": {
-      "file": "assets/construction/comparisons/pair-simple-30.webp",
+      "file": "assets/construction/comparisons/pair-simple-30-facing.webp",
       "alt": "あなたはトーストを食べます。",
       "clue": ""
     },
@@ -15403,12 +15402,12 @@
       "clue": ""
     },
     "pair-simple-43": {
-      "file": "assets/construction/comparisons/pair-simple-43.webp",
+      "file": "assets/construction/comparisons/pair-simple-43-facing.webp",
       "alt": "あなたは青が好きです。",
       "clue": ""
     },
     "pair-simple-45": {
-      "file": "assets/construction/comparisons/pair-simple-45.webp",
+      "file": "assets/construction/comparisons/pair-simple-45-facing.webp",
       "alt": "あなたは白い猫を見ます。",
       "clue": ""
     },
@@ -15418,7 +15417,7 @@
       "clue": ""
     },
     "pair-simple-48": {
-      "file": "assets/construction/comparisons/pair-simple-48.webp",
+      "file": "assets/construction/comparisons/pair-simple-48-facing.webp",
       "alt": "あなたはうさぎが好きです。",
       "clue": ""
     },
@@ -15428,7 +15427,7 @@
       "clue": ""
     },
     "pair-simple-51": {
-      "file": "assets/construction/comparisons/pair-simple-51.webp",
+      "file": "assets/construction/comparisons/pair-simple-51-facing.webp",
       "alt": "あなたはバナナケーキを焼きます。",
       "clue": ""
     },
@@ -15438,12 +15437,12 @@
       "clue": ""
     },
     "pair-simple-06": {
-      "file": "assets/construction/comparisons/pair-simple-06.webp",
+      "file": "assets/construction/comparisons/pair-simple-06-facing.webp",
       "alt": "彼女はあなたにシールをくれます。",
       "clue": ""
     },
     "pair-simple-09": {
-      "file": "assets/construction/comparisons/pair-simple-09.webp",
+      "file": "assets/construction/comparisons/pair-simple-09-facing.webp",
       "alt": "あなたはおばあちゃんに電話します。",
       "clue": ""
     },
@@ -15453,32 +15452,32 @@
       "clue": ""
     },
     "pair-simple-40": {
-      "file": "assets/construction/comparisons/pair-simple-40.webp",
+      "file": "assets/construction/comparisons/pair-simple-40-facing.webp",
       "alt": "あなたはたこを飛ばします。",
       "clue": ""
     },
     "pair-simple-34": {
-      "file": "assets/construction/comparisons/pair-simple-34.webp",
+      "file": "assets/construction/comparisons/pair-simple-34-facing.webp",
       "alt": "あなたは花に水をやります。",
       "clue": ""
     },
     "pair-simple-16": {
-      "file": "assets/construction/comparisons/pair-simple-16-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-16-facing.webp",
       "alt": "あなたは青い本がほしいです。",
       "clue": ""
     },
     "pair-simple-33": {
-      "file": "assets/construction/comparisons/pair-simple-33-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-33-facing.webp",
       "alt": "あなたは黄色いかさがほしいです。",
       "clue": ""
     },
     "pair-simple-52": {
-      "file": "assets/construction/comparisons/pair-simple-52-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-52-facing.webp",
       "alt": "あなたは青いカードがほしいです。",
       "clue": ""
     },
     "pair-simple-39": {
-      "file": "assets/construction/comparisons/pair-simple-39.webp",
+      "file": "assets/construction/comparisons/pair-simple-39-facing.webp",
       "alt": "あなたは青いバスに乗ります。",
       "clue": ""
     },
@@ -15488,7 +15487,7 @@
       "clue": ""
     },
     "pair-simple-55": {
-      "file": "assets/construction/comparisons/pair-simple-55.webp",
+      "file": "assets/construction/comparisons/pair-simple-55-facing.webp",
       "alt": "あなたは青いカップを使います。",
       "clue": ""
     },
@@ -15519,240 +15518,249 @@
       "clue": ""
     },
     "pair-simple-17": {
-      "file": "assets/construction/comparisons/pair-simple-23.webp",
+      "file": "assets/construction/comparisons/pair-simple-23-facing.webp",
       "alt": "あなたは紙を折って紙のぼうしを作ります。",
       "clue": ""
     },
     "pair-simple-36": {
-      "file": "assets/construction/comparisons/pair-simple-36.webp",
+      "file": "assets/construction/comparisons/pair-simple-36-facing.webp",
       "alt": "あなたは紙を折って紙ひこうきを作ります。",
       "clue": ""
     },
     "pair-simple-76": {
-      "file": "assets/construction/comparisons/pair-simple-76.webp",
+      "file": "assets/construction/comparisons/pair-simple-76-facing.webp",
       "alt": "あなたは2羽の鳥を見ます。",
       "clue": ""
     },
     "pair-cry": {
-      "file": "assets/construction/comparisons/pair-cry-v3.webp",
+      "file": "assets/construction/comparisons/pair-cry-facing.webp",
       "alt": "あなたは泣きます。",
       "clue": ""
     },
     "pair-name-ball": {
-      "file": "assets/construction/comparisons/pair-name-ball.webp",
-      "alt": "これはボールです。",
+      "file": "assets/construction/comparisons/pair-name-ball-pointing.webp",
+      "alt": "女の子が指のすぐ先にある赤いボールを指さしている。",
       "clue": ""
     },
     "pair-owner-ball": {
-      "file": "assets/construction/comparisons/pair-owner-ball-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。ボールに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-ball-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。男の子が指さすボールに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-ball": {
-      "file": "assets/construction/comparisons/pair-price-ball.webp",
-      "alt": "このボールは300円です。",
+      "file": "assets/construction/comparisons/pair-price-ball-v2.webp",
+      "fullScene": true,
+      "alt": "女の子がすぐそばの赤いボールを指さしています。値札は300円です。",
+      "label": "このボール",
+      "caption": "話している女の子のすぐそば",
+      "compareWith": [
+        "sore-ball",
+        "are-ball"
+      ],
       "clue": ""
     },
     "pair-location-book": {
-      "file": "assets/construction/comparisons/pair-location-book.webp",
-      "alt": "本は机の上にあります。",
+      "file": "assets/construction/comparisons/pair-location-book-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の上にある本を指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-name-book": {
-      "file": "assets/construction/comparisons/pair-name-book.webp",
-      "alt": "あれは本です。",
+      "file": "assets/construction/comparisons/pair-name-book-pointing.webp",
+      "alt": "女の子が隣の男の子と一緒に、右の遠くにある青い本を見て指さしている。",
       "clue": ""
     },
     "pair-owner-book": {
-      "file": "assets/construction/comparisons/pair-owner-book-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。本に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-book-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。男の子が指さす本に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-book": {
-      "file": "assets/construction/comparisons/pair-price-book.webp",
-      "alt": "この本は500円です。",
+      "file": "assets/construction/comparisons/pair-price-book-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにある本を指さしている。値札には「¥500」とある。",
       "clue": ""
     },
     "pair-location-cup": {
-      "file": "assets/construction/comparisons/pair-location-cup.webp",
-      "alt": "カップは机の下にあります。",
+      "file": "assets/construction/comparisons/pair-location-cup-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の下にあるカップを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-cup": {
-      "file": "assets/construction/comparisons/pair-color-cup.webp",
-      "alt": "カップは赤です。",
+      "file": "assets/construction/comparisons/pair-color-cup-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるカップを指さしている。4色の丸のうち、赤の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-owner-cup": {
-      "file": "assets/construction/comparisons/pair-owner-cup-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。カップに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-cup-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。二人は左に並び、男の子が右の遠くを指さしている。その先のカップに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-cup": {
-      "file": "assets/construction/comparisons/pair-price-cup.webp",
-      "alt": "このカップは200円です。",
+      "file": "assets/construction/comparisons/pair-price-cup-pointing.webp",
+      "alt": "女の子がすぐそばのカップを指さしている。値札には「¥200」とある。",
       "clue": ""
     },
     "pair-location-umbrella": {
-      "file": "assets/construction/comparisons/pair-location-umbrella.webp",
-      "alt": "かさはいすの上にあります。",
+      "file": "assets/construction/comparisons/pair-location-umbrella-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子がいすの上にあるかさを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-umbrella": {
-      "file": "assets/construction/comparisons/pair-color-umbrella.webp",
-      "alt": "かさは青です。",
+      "file": "assets/construction/comparisons/pair-color-umbrella-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるかさを指さしている。4色の丸のうち、青の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-owner-umbrella": {
-      "file": "assets/construction/comparisons/pair-owner-umbrella-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。かさに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-umbrella-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。二人は左に並び、男の子が右の遠くを指さしている。その先のかさに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-umbrella": {
-      "file": "assets/construction/comparisons/pair-price-umbrella.webp",
-      "alt": "このかさは800円です。",
+      "file": "assets/construction/comparisons/pair-price-umbrella-pointing.webp",
+      "alt": "女の子がすぐそばのかさを指さしている。値札には「¥800」とある。",
       "clue": ""
     },
     "pair-location-bag": {
-      "file": "assets/construction/comparisons/pair-location-bag.webp",
-      "alt": "かばんは机の上にあります。",
+      "file": "assets/construction/comparisons/pair-location-bag-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の上にあるかばんを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-bag": {
-      "file": "assets/construction/comparisons/pair-color-bag.webp",
-      "alt": "かばんは赤です。",
+      "file": "assets/construction/comparisons/pair-color-bag-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるかばんを指さしている。4色の丸のうち、赤の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-price-bag": {
-      "file": "assets/construction/comparisons/pair-price-bag.webp",
-      "alt": "このかばんは2000円です。",
+      "file": "assets/construction/comparisons/pair-price-bag-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにあるかばんを指さしている。値札には「¥2000」とある。",
       "clue": ""
     },
     "pair-location-cap": {
-      "file": "assets/construction/comparisons/pair-location-cap.webp",
-      "alt": "ぼうしは机の下にあります。",
+      "file": "assets/construction/comparisons/pair-location-cap-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の下にあるぼうしを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-cap": {
-      "file": "assets/construction/comparisons/pair-color-cap.webp",
-      "alt": "ぼうしは青です。",
+      "file": "assets/construction/comparisons/pair-color-cap-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるぼうしを指さしている。4色の丸のうち、青の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-owner-cap": {
-      "file": "assets/construction/comparisons/pair-owner-cap-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。ぼうしに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-cap-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。二人は左に並び、男の子が右の遠くを指さしている。その先のぼうしに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-price-cap": {
-      "file": "assets/construction/comparisons/pair-price-cap.webp",
-      "alt": "このぼうしは600円です。",
+      "file": "assets/construction/comparisons/pair-price-cap-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにあるぼうしを指さしている。値札には「¥600」とある。",
       "clue": ""
     },
     "pair-location-pencil": {
-      "file": "assets/construction/comparisons/pair-location-pencil.webp",
-      "alt": "えんぴつはいすの上にあります。",
+      "file": "assets/construction/comparisons/pair-location-pencil-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子がいすの上にあるえんぴつを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-pencil": {
-      "file": "assets/construction/comparisons/pair-color-pencil.webp",
-      "alt": "えんぴつは黄色です。",
+      "file": "assets/construction/comparisons/pair-color-pencil-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるえんぴつを指さしている。4色の丸のうち、黄色の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-owner-pencil": {
-      "file": "assets/construction/comparisons/pair-owner-pencil-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。えんぴつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-pencil-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。男の子が指さすえんぴつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-pencil": {
-      "file": "assets/construction/comparisons/pair-length-pencil.webp",
-      "alt": "えんぴつの長さは15センチです。",
+      "file": "assets/construction/comparisons/pair-length-pencil-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるえんぴつを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「15 cm」とある。",
       "clue": ""
     },
     "pair-location-toy-car": {
-      "file": "assets/construction/comparisons/pair-location-toy-car.webp",
-      "alt": "おもちゃの車は机の上にあります。",
+      "file": "assets/construction/comparisons/pair-location-toy-car-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の上にあるおもちゃの車を指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-color-toy-car": {
-      "file": "assets/construction/comparisons/pair-color-toy-car.webp",
-      "alt": "おもちゃの車は緑です。",
+      "file": "assets/construction/comparisons/pair-color-toy-car-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるおもちゃの車を指さしている。4色の丸のうち、緑の丸にチェックが付いている。",
       "clue": ""
     },
     "pair-owner-toy-car": {
-      "file": "assets/construction/comparisons/pair-owner-toy-car-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。おもちゃの車に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-toy-car-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。二人は左に並び、男の子が右の遠くを指さしている。その先のおもちゃの車に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-toy-car": {
-      "file": "assets/construction/comparisons/pair-length-toy-car.webp",
-      "alt": "おもちゃの車の長さは10センチです。",
+      "file": "assets/construction/comparisons/pair-length-toy-car-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるおもちゃの車を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「10 cm」とある。",
       "clue": ""
     },
     "pair-location-watch": {
-      "file": "assets/construction/comparisons/pair-location-watch.webp",
-      "alt": "腕時計は机の下にあります。",
+      "file": "assets/construction/comparisons/pair-location-watch-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の下にある腕時計を指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-owner-watch": {
-      "file": "assets/construction/comparisons/pair-owner-watch-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。腕時計に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-watch-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。男の子が指さす腕時計に、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-watch": {
-      "file": "assets/construction/comparisons/pair-length-watch.webp",
-      "alt": "腕時計の長さは20センチです。",
+      "file": "assets/construction/comparisons/pair-length-watch-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にある腕時計を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「20 cm」とある。",
       "clue": ""
     },
     "pair-location-shoe": {
-      "file": "assets/construction/comparisons/pair-location-shoe.webp",
-      "alt": "くつはいすの上にあります。",
+      "file": "assets/construction/comparisons/pair-location-shoe-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子がいすの上にあるくつを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-owner-shoe": {
-      "file": "assets/construction/comparisons/pair-owner-shoe-v3.webp",
-      "alt": "男の子が星の髪飾りの女の子に話しかけている。くつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/pair-owner-shoe-pointing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。二人は左に並び、男の子が右の遠くを指さしている。その先のくつに、その女の子の似顔絵入りの名札がひもで結び付けてある。",
       "clue": ""
     },
     "pair-length-shoe": {
-      "file": "assets/construction/comparisons/pair-length-shoe.webp",
-      "alt": "くつの長さは18センチです。",
+      "file": "assets/construction/comparisons/pair-length-shoe-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるくつを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「18 cm」とある。",
       "clue": ""
     },
     "pair-location-ruler": {
-      "file": "assets/construction/comparisons/pair-location-ruler.webp",
-      "alt": "定規は机の上にあります。",
+      "file": "assets/construction/comparisons/pair-location-ruler-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の上にある定規を指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-length-ruler": {
-      "file": "assets/construction/comparisons/pair-length-ruler.webp",
-      "alt": "定規の長さは30センチです。",
+      "file": "assets/construction/comparisons/pair-length-ruler-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にある定規を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「30 cm」とある。",
       "clue": ""
     },
     "pair-location-scarf": {
-      "file": "assets/construction/comparisons/pair-location-scarf.webp",
-      "alt": "マフラーは机の下にあります。",
+      "file": "assets/construction/comparisons/pair-location-scarf-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が机の下にあるマフラーを指さし、向かいの男の子もそれを見ている。",
       "clue": ""
     },
     "pair-length-scarf": {
-      "file": "assets/construction/comparisons/pair-length-scarf.webp",
-      "alt": "マフラーの長さは90センチです。",
+      "file": "assets/construction/comparisons/pair-length-scarf-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるマフラーを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「90 cm」とある。",
       "clue": ""
     },
     "pair-date-0": {
-      "file": "assets/construction/comparisons/pair-date-0.webp",
-      "alt": "あなたの誕生日は6月1日です。",
-      "clue": ""
+      "file": "assets/construction/comparisons/ask-date-0-facing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。いちごのケーキには、聞き手の女の子の似顔絵を描いた丸い札が立っている。",
+      "clue": "",
+      "eventDate": "6月1日"
     },
     "pair-clock-0": {
-      "file": "assets/construction/comparisons/ask-date-0.webp",
-      "alt": "あなたの誕生日会は2時です。",
+      "file": "assets/construction/comparisons/ask-date-0-facing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。いちごのケーキには、聞き手の女の子の似顔絵を描いた丸い札が立っている。",
       "clue": "",
       "clockHour": 2
     },
     "pair-date-1": {
-      "file": "assets/construction/comparisons/pair-date-1.webp",
+      "file": "assets/construction/comparisons/ask-date-1.webp",
       "alt": "運動会は5月5日です。",
-      "clue": ""
+      "clue": "",
+      "eventDate": "5月5日"
     },
     "pair-clock-1": {
       "file": "assets/construction/comparisons/ask-date-1.webp",
@@ -15761,46 +15769,50 @@
       "clockHour": 10
     },
     "pair-date-2": {
-      "file": "assets/construction/comparisons/pair-date-2.webp",
-      "alt": "遠足は4月10日です。",
-      "clue": ""
+      "file": "assets/construction/comparisons/ask-date-2-v3.webp",
+      "alt": "山を背景に遠足の黄色いバスが止まっている。乗り口にリュックを背負った子どもたちの後ろ姿が並ぶ。",
+      "clue": "",
+      "eventDate": "4月10日"
     },
     "pair-clock-2": {
-      "file": "assets/construction/comparisons/ask-date-2.webp",
-      "alt": "バスに乗る時間は8時です。",
+      "file": "assets/construction/comparisons/ask-date-2-v3.webp",
+      "alt": "山を背景に遠足の黄色いバスが止まっている。乗り口にリュックを背負った子どもたちの後ろ姿が並ぶ。",
       "clue": "",
       "clockHour": 8
     },
     "pair-date-3": {
-      "file": "assets/construction/comparisons/pair-date-3.webp",
-      "alt": "音楽会は7月3日です。",
-      "clue": ""
+      "file": "assets/construction/comparisons/ask-date-3-v2.webp",
+      "alt": "赤い幕の音楽会の舞台にグランドピアノがあり、白いシャツの合唱団が二列に並んでいる。",
+      "clue": "",
+      "eventDate": "7月3日"
     },
     "pair-clock-3": {
-      "file": "assets/construction/comparisons/ask-date-3.webp",
-      "alt": "音楽会は4時です。",
+      "file": "assets/construction/comparisons/ask-date-3-v2.webp",
+      "alt": "赤い幕の音楽会の舞台にグランドピアノがあり、白いシャツの合唱団が二列に並んでいる。",
       "clue": "",
       "clockHour": 4
     },
     "pair-date-4": {
-      "file": "assets/construction/comparisons/pair-date-4.webp",
-      "alt": "サッカーの試合は10月2日です。",
-      "clue": ""
+      "file": "assets/construction/comparisons/ask-date-4-v2.webp",
+      "alt": "サッカーの試合を観客席から見渡している。白いゴールのある芝生のコートに赤と青の両チームが広がっている。",
+      "clue": "",
+      "eventDate": "10月2日"
     },
     "pair-clock-4": {
-      "file": "assets/construction/comparisons/ask-date-4.webp",
-      "alt": "サッカーの試合は3時です。",
+      "file": "assets/construction/comparisons/ask-date-4-v2.webp",
+      "alt": "サッカーの試合を観客席から見渡している。白いゴールのある芝生のコートに赤と青の両チームが広がっている。",
       "clue": "",
       "clockHour": 3
     },
     "pair-date-5": {
-      "file": "assets/construction/comparisons/pair-date-5.webp",
-      "alt": "お祭りは8月8日です。",
-      "clue": ""
+      "file": "assets/construction/comparisons/ask-date-5-v2.webp",
+      "alt": "お祭りのちょうちんが灯り、屋台の間に人々が集まっている。やぐらの上には花火が上がっている。",
+      "clue": "",
+      "eventDate": "8月8日"
     },
     "pair-clock-5": {
-      "file": "assets/construction/comparisons/ask-date-5.webp",
-      "alt": "お祭りは6時です。",
+      "file": "assets/construction/comparisons/ask-date-5-v2.webp",
+      "alt": "お祭りのちょうちんが灯り、屋台の間に人々が集まっている。やぐらの上には花火が上がっている。",
       "clue": "",
       "clockHour": 6
     },
@@ -15852,7 +15864,7 @@
       "clue": ""
     },
     "pair-base-04": {
-      "file": "assets/construction/comparisons/pair-basic-04.webp",
+      "file": "assets/construction/comparisons/pair-basic-04-facing.webp",
       "alt": "あなたは昼食の前に手を洗います。",
       "clue": ""
     },
@@ -15862,7 +15874,7 @@
       "clue": ""
     },
     "pair-base-26": {
-      "file": "assets/construction/comparisons/pair-base-26.webp",
+      "file": "assets/construction/comparisons/pair-base-26-facing.webp",
       "alt": "あなたは赤信号で止まります。",
       "clue": ""
     },
@@ -15893,22 +15905,22 @@
       "clue": ""
     },
     "pair-scene-20": {
-      "file": "assets/construction/comparisons/pair-simple-20-v2.webp",
+      "file": "assets/construction/comparisons/pair-simple-20-facing.webp",
       "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を読んでいる。すぐ横の台に赤、緑、黄色の本が3冊積んである。",
       "clue": ""
     },
     "pair-scene-21": {
-      "file": "assets/construction/comparisons/pair-scene-21.webp",
+      "file": "assets/construction/comparisons/pair-scene-21-facing.webp",
       "alt": "あなたは放課後にサッカーをします。",
       "clue": ""
     },
     "pair-scene-22": {
-      "file": "assets/construction/comparisons/pair-scene-22.webp",
+      "file": "assets/construction/comparisons/pair-scene-22-facing.webp",
       "alt": "あなたは昨日自分の部屋をそうじしました。",
       "clue": ""
     },
     "pair-scene-37": {
-      "file": "assets/construction/comparisons/pair-scene-37-v2.webp",
+      "file": "assets/construction/comparisons/pair-scene-37-facing.webp",
       "alt": "男の子が話しかけた星の髪飾りの女の子が、ソファで青い本を1冊だけ読んでいる。横の台は空いている。",
       "clue": ""
     },
@@ -15928,22 +15940,22 @@
       "clue": ""
     },
     "pair-scene-q-can-sing-with-a-friend": {
-      "file": "assets/construction/comparisons/pair-scene-q-can-sing-with-a-friend.webp",
+      "file": "assets/construction/comparisons/pair-scene-q-can-sing-with-a-friend-facing.webp",
       "alt": "あなたは家で友だちと歌を歌います。",
       "clue": ""
     },
     "pair-scene-05": {
-      "file": "assets/construction/comparisons/pair-simple-05.webp",
+      "file": "assets/construction/comparisons/pair-simple-05-facing.webp",
       "alt": "あなたは家で動物の本を読みます。",
       "clue": ""
     },
     "pair-scene-10": {
-      "file": "assets/construction/comparisons/pair-simple-10.webp",
+      "file": "assets/construction/comparisons/pair-simple-10-facing.webp",
       "alt": "あなたは家で彼女に花をあげます。",
       "clue": ""
     },
     "pair-scene-30": {
-      "file": "assets/construction/comparisons/pair-simple-30.webp",
+      "file": "assets/construction/comparisons/pair-simple-30-facing.webp",
       "alt": "あなたは朝食にトーストを食べます。",
       "clue": ""
     },
@@ -15953,7 +15965,7 @@
       "clue": ""
     },
     "pair-scene-45": {
-      "file": "assets/construction/comparisons/pair-simple-45.webp",
+      "file": "assets/construction/comparisons/pair-simple-45-facing.webp",
       "alt": "あなたは公園で白い猫を見ます。",
       "clue": ""
     },
@@ -15968,7 +15980,7 @@
       "clue": ""
     },
     "pair-scene-51": {
-      "file": "assets/construction/comparisons/pair-scene-51.webp",
+      "file": "assets/construction/comparisons/pair-scene-51-v2.webp",
       "alt": "あなたは台所でバナナケーキを焼いています。",
       "clue": ""
     },
@@ -15978,32 +15990,32 @@
       "clue": ""
     },
     "pair-scene-06": {
-      "file": "assets/construction/comparisons/pair-simple-06.webp",
+      "file": "assets/construction/comparisons/pair-simple-06-facing.webp",
       "alt": "彼女は学校であなたにシールをくれます。",
       "clue": ""
     },
     "pair-scene-09": {
-      "file": "assets/construction/comparisons/pair-simple-09.webp",
+      "file": "assets/construction/comparisons/pair-simple-09-facing.webp",
       "alt": "あなたは日曜日におばあちゃんに電話します。",
       "clue": ""
     },
     "pair-scene-07": {
-      "file": "assets/construction/comparisons/pair-scene-21.webp",
+      "file": "assets/construction/comparisons/pair-scene-21-facing.webp",
       "alt": "あなたは放課後に公園でサッカーをします。",
       "clue": ""
     },
     "pair-scene-40": {
-      "file": "assets/construction/comparisons/pair-simple-40.webp",
+      "file": "assets/construction/comparisons/pair-simple-40-facing.webp",
       "alt": "あなたは公園でたこを飛ばします。",
       "clue": ""
     },
     "pair-scene-08": {
-      "file": "assets/construction/comparisons/pair-scene-08.webp",
+      "file": "assets/construction/comparisons/pair-scene-08-facing.webp",
       "alt": "あなたは土曜日に自分の部屋をそうじします。",
       "clue": ""
     },
     "pair-scene-34": {
-      "file": "assets/construction/comparisons/pair-simple-34.webp",
+      "file": "assets/construction/comparisons/pair-simple-34-facing.webp",
       "alt": "あなたは朝に花に水をやります。",
       "clue": ""
     },
@@ -16013,7 +16025,7 @@
       "clue": ""
     },
     "pair-scene-55": {
-      "file": "assets/construction/comparisons/pair-simple-55.webp",
+      "file": "assets/construction/comparisons/pair-simple-55-facing.webp",
       "alt": "あなたは家で青いカップを使います。",
       "clue": ""
     },
@@ -16044,7 +16056,7 @@
       "clue": ""
     },
     "pair-scene-64": {
-      "file": "assets/construction/comparisons/pair-scene-64.webp",
+      "file": "assets/construction/comparisons/pair-scene-64-facing.webp",
       "alt": "あなたは今日元気です。",
       "clue": ""
     },
@@ -16054,7 +16066,7 @@
       "clue": ""
     },
     "pair-scene-67": {
-      "file": "assets/construction/comparisons/pair-scene-67.webp",
+      "file": "assets/construction/comparisons/pair-scene-67-facing.webp",
       "alt": "あなたは毎朝バスで学校へ行きます。",
       "clue": ""
     },
@@ -16064,37 +16076,37 @@
       "clue": ""
     },
     "pair-scene-74": {
-      "file": "assets/construction/comparisons/pair-scene-74.webp",
+      "file": "assets/construction/comparisons/pair-scene-74-facing.webp",
       "alt": "あなたは家にたくさんの本を持っています。",
       "clue": ""
     },
     "pair-scene-76": {
-      "file": "assets/construction/comparisons/pair-simple-76.webp",
+      "file": "assets/construction/comparisons/pair-simple-76-facing.webp",
       "alt": "あなたは木の中に2羽の鳥を見ます。",
       "clue": ""
     },
     "pair-crying": {
-      "file": "assets/construction/comparisons/pair-crying-v3.webp",
+      "file": "assets/construction/comparisons/pair-crying-facing.webp",
       "alt": "あなたは泣いています。",
       "clue": ""
     },
     "pair-can-04": {
-      "file": "assets/construction/comparisons/pair-can-04.webp",
+      "file": "assets/construction/comparisons/pair-can-04-facing.webp",
       "alt": "あなたは自転車に乗れます。",
       "clue": ""
     },
     "pair-can-23": {
-      "file": "assets/construction/comparisons/pair-can-23.webp",
+      "file": "assets/construction/comparisons/pair-can-23-facing.webp",
       "alt": "あなたは紙のぼうしを作れます。",
       "clue": ""
     },
     "pair-can-q-can-sing-with-a-friend": {
-      "file": "assets/construction/comparisons/pair-can-q-can-sing-with-a-friend.webp",
+      "file": "assets/construction/comparisons/pair-can-q-can-sing-with-a-friend-facing.webp",
       "alt": "あなたは家で友だちと歌を歌えます。",
       "clue": ""
     },
     "pair-can-45": {
-      "file": "assets/construction/comparisons/pair-can-45.webp",
+      "file": "assets/construction/comparisons/pair-can-45-facing.webp",
       "alt": "あなたは公園で白い猫を見ることができます。",
       "clue": ""
     },
@@ -16110,66 +16122,66 @@
       "clue": ""
     },
     "pair-can-69": {
-      "file": "assets/construction/comparisons/pair-can-69.webp",
+      "file": "assets/construction/comparisons/pair-can-69-facing.webp",
       "alt": "私はあなたを手伝えます。",
       "clue": ""
     },
     "pair-can-76": {
-      "file": "assets/construction/comparisons/pair-can-76.webp",
+      "file": "assets/construction/comparisons/pair-can-76-facing.webp",
       "alt": "あなたは木の中に2羽の鳥を見ることができます。",
       "clue": ""
     },
     "ask-name-ball": {
-      "file": "assets/construction/comparisons/ask-name-ball.webp",
-      "alt": "これは何ですか。",
+      "file": "assets/construction/comparisons/ask-name-ball-question-only.webp",
+      "alt": "女の子が指をさしている。指のすぐ先には大きな「？」だけがある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-name-book": {
-      "file": "assets/construction/comparisons/ask-name-book.webp",
-      "alt": "あれは何ですか。",
+      "file": "assets/construction/comparisons/ask-name-book-question-only.webp",
+      "alt": "左に並んだ女の子と男の子が右の遠くを見ている。女の子が指さす先には「？」だけがある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-cup": {
-      "file": "assets/construction/comparisons/ask-color-cup.webp",
-      "alt": "カップは何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-cup-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるカップを指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-umbrella": {
-      "file": "assets/construction/comparisons/ask-color-umbrella.webp",
-      "alt": "かさは何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-umbrella-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるかさを指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-bag": {
-      "file": "assets/construction/comparisons/ask-color-bag.webp",
-      "alt": "かばんは何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-bag-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるかばんを指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-cap": {
-      "file": "assets/construction/comparisons/ask-color-cap.webp",
-      "alt": "ぼうしは何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-cap-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるぼうしを指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-pencil": {
-      "file": "assets/construction/comparisons/ask-color-pencil.webp",
-      "alt": "えんぴつは何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-pencil-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるえんぴつを指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-color-toy-car": {
-      "file": "assets/construction/comparisons/ask-color-toy-car.webp",
-      "alt": "おもちゃの車は何色ですか。",
+      "file": "assets/construction/comparisons/ask-color-toy-car-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるおもちゃの車を指さしている。4色の丸の間に「？」がある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-clock-0": {
-      "file": "assets/construction/comparisons/ask-date-0.webp",
-      "alt": "あなたの誕生日会は何時ですか。",
+      "file": "assets/construction/comparisons/ask-date-0-facing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。いちごのケーキには、聞き手の女の子の似顔絵を描いた丸い札が立っている。",
       "clue": "",
       "clockHour": "?",
       "questionMarkInArt": true
@@ -16182,29 +16194,29 @@
       "questionMarkInArt": true
     },
     "ask-clock-2": {
-      "file": "assets/construction/comparisons/ask-date-2.webp",
-      "alt": "バスに乗る時間は何時ですか。",
+      "file": "assets/construction/comparisons/ask-date-2-v3.webp",
+      "alt": "山を背景に遠足の黄色いバスが止まっている。乗り口にリュックを背負った子どもたちの後ろ姿が並ぶ。",
       "clue": "",
       "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-3": {
-      "file": "assets/construction/comparisons/ask-date-3.webp",
-      "alt": "音楽会は何時ですか。",
+      "file": "assets/construction/comparisons/ask-date-3-v2.webp",
+      "alt": "赤い幕の音楽会の舞台にグランドピアノがあり、白いシャツの合唱団が二列に並んでいる。",
       "clue": "",
       "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-4": {
-      "file": "assets/construction/comparisons/ask-date-4.webp",
-      "alt": "サッカーの試合は何時ですか。",
+      "file": "assets/construction/comparisons/ask-date-4-v2.webp",
+      "alt": "サッカーの試合を観客席から見渡している。白いゴールのある芝生のコートに赤と青の両チームが広がっている。",
       "clue": "",
       "clockHour": "?",
       "questionMarkInArt": true
     },
     "ask-clock-5": {
-      "file": "assets/construction/comparisons/ask-date-5.webp",
-      "alt": "お祭りは何時ですか。",
+      "file": "assets/construction/comparisons/ask-date-5-v2.webp",
+      "alt": "お祭りのちょうちんが灯り、屋台の間に人々が集まっている。やぐらの上には花火が上がっている。",
       "clue": "",
       "clockHour": "?",
       "questionMarkInArt": true
@@ -16222,13 +16234,13 @@
       "questionMarkInArt": true
     },
     "ask-who-help-2": {
-      "file": "assets/construction/comparisons/ask-who-help-2.webp",
+      "file": "assets/construction/comparisons/ask-who-help-2-facing.webp",
       "alt": "あなたは放課後に家でだれを手伝いますか。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-who-help-2-past": {
-      "file": "assets/construction/comparisons/ask-who-help-2-past.webp",
+      "file": "assets/construction/comparisons/ask-who-help-2-past-facing.webp",
       "alt": "あなたは昨日家でだれを手伝いましたか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16246,13 +16258,13 @@
       "questionMarkInArt": true
     },
     "ask-who-thank-3": {
-      "file": "assets/construction/comparisons/ask-who-thank-3.webp",
+      "file": "assets/construction/comparisons/ask-who-thank-3-facing.webp",
       "alt": "あなたは学校でだれにお礼を言いますか。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-who-thank-3-past": {
-      "file": "assets/construction/comparisons/ask-who-thank-3-past.webp",
+      "file": "assets/construction/comparisons/ask-who-thank-3-past-facing.webp",
       "alt": "あなたは昨日学校でだれにお礼を言いましたか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16330,80 +16342,80 @@
       "questionMarkInArt": true
     },
     "ask-where-ball": {
-      "file": "assets/construction/comparisons/ask-where-ball.webp",
-      "alt": "ボールはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-ball-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるボールの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-book": {
-      "file": "assets/construction/comparisons/ask-where-book.webp",
-      "alt": "本はどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-book-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にある本の下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-cup": {
-      "file": "assets/construction/comparisons/ask-where-cup.webp",
-      "alt": "カップはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-cup-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるカップの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-umbrella": {
-      "file": "assets/construction/comparisons/ask-where-umbrella.webp",
-      "alt": "かさはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-umbrella-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるかさの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-bag": {
-      "file": "assets/construction/comparisons/ask-where-bag.webp",
-      "alt": "かばんはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-bag-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるかばんの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-cap": {
-      "file": "assets/construction/comparisons/ask-where-cap.webp",
-      "alt": "ぼうしはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-cap-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるぼうしの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-pencil": {
-      "file": "assets/construction/comparisons/ask-where-pencil.webp",
-      "alt": "えんぴつはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-pencil-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるえんぴつの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-toy-car": {
-      "file": "assets/construction/comparisons/ask-where-toy-car.webp",
-      "alt": "おもちゃの車はどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-toy-car-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるおもちゃの車の下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-watch": {
-      "file": "assets/construction/comparisons/ask-where-watch.webp",
-      "alt": "腕時計はどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-watch-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にある腕時計の下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-shoe": {
-      "file": "assets/construction/comparisons/ask-where-shoe.webp",
-      "alt": "くつはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-shoe-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるくつの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-ruler": {
-      "file": "assets/construction/comparisons/ask-where-ruler.webp",
-      "alt": "定規はどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-ruler-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にある定規の下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-where-scarf": {
-      "file": "assets/construction/comparisons/ask-where-scarf.webp",
-      "alt": "マフラーはどこにありますか。",
+      "file": "assets/construction/comparisons/ask-where-scarf-ground-question.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が手をかざして探している。二人の間にあるマフラーの下に、地面に沿って大きな「？」が広がり、点が手前に見える。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-date-0": {
-      "file": "assets/construction/comparisons/ask-date-0.webp",
-      "alt": "あなたの誕生日はいつですか。",
+      "file": "assets/construction/comparisons/ask-date-0-facing.webp",
+      "alt": "男の子が星の髪飾りの女の子に話しかけている。いちごのケーキには、聞き手の女の子の似顔絵を描いた丸い札が立っている。",
       "clue": ""
     },
     "ask-date-1": {
@@ -16412,23 +16424,23 @@
       "clue": ""
     },
     "ask-date-2": {
-      "file": "assets/construction/comparisons/ask-date-2.webp",
-      "alt": "遠足はいつですか。",
+      "file": "assets/construction/comparisons/ask-date-2-v3.webp",
+      "alt": "山を背景に遠足の黄色いバスが止まっている。乗り口にリュックを背負った子どもたちの後ろ姿が並ぶ。",
       "clue": ""
     },
     "ask-date-3": {
-      "file": "assets/construction/comparisons/ask-date-3.webp",
-      "alt": "音楽会はいつですか。",
+      "file": "assets/construction/comparisons/ask-date-3-v2.webp",
+      "alt": "赤い幕の音楽会の舞台にグランドピアノがあり、白いシャツの合唱団が二列に並んでいる。",
       "clue": ""
     },
     "ask-date-4": {
-      "file": "assets/construction/comparisons/ask-date-4.webp",
-      "alt": "サッカーの試合はいつですか。",
+      "file": "assets/construction/comparisons/ask-date-4-v2.webp",
+      "alt": "サッカーの試合を観客席から見渡している。白いゴールのある芝生のコートに赤と青の両チームが広がっている。",
       "clue": ""
     },
     "ask-date-5": {
-      "file": "assets/construction/comparisons/ask-date-5.webp",
-      "alt": "お祭りはいつですか。",
+      "file": "assets/construction/comparisons/ask-date-5-v2.webp",
+      "alt": "お祭りのちょうちんが灯り、屋台の間に人々が集まっている。やぐらの上には花火が上がっている。",
       "clue": ""
     },
     "ask-why-call-1": {
@@ -16438,7 +16450,7 @@
       "questionMarkInArt": true
     },
     "ask-why-help-2": {
-      "file": "assets/construction/comparisons/ask-why-help-2.webp",
+      "file": "assets/construction/comparisons/ask-why-help-2-facing.webp",
       "alt": "あなたはなぜ放課後に家で友だちを手伝いますか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16450,7 +16462,7 @@
       "questionMarkInArt": true
     },
     "ask-why-thank-3": {
-      "file": "assets/construction/comparisons/ask-why-thank-3.webp",
+      "file": "assets/construction/comparisons/ask-why-thank-3-facing.webp",
       "alt": "あなたはなぜ学校で友だちにお礼を言いますか。",
       "clue": "",
       "questionMarkInArt": true
@@ -16492,74 +16504,75 @@
       "questionMarkInArt": true
     },
     "ask-price-ball": {
-      "file": "assets/construction/comparisons/ask-price-ball.webp",
-      "alt": "このボールはいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-ball-v2.webp",
+      "fullScene": true,
+      "alt": "女の子がすぐそばの赤いボールを指さしています。値札には「¥？」とあります。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-price-book": {
-      "file": "assets/construction/comparisons/ask-price-book.webp",
-      "alt": "この本はいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-book-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにある本を指さしている。値札には「¥？」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-price-cup": {
-      "file": "assets/construction/comparisons/ask-price-cup.webp",
-      "alt": "このカップはいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-cup-pointing.webp",
+      "alt": "女の子がすぐそばのカップを指さしている。値札には「¥？」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-price-umbrella": {
-      "file": "assets/construction/comparisons/ask-price-umbrella.webp",
-      "alt": "このかさはいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-umbrella-pointing.webp",
+      "alt": "女の子がすぐそばのかさを指さしている。値札には「¥？」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-price-bag": {
-      "file": "assets/construction/comparisons/ask-price-bag.webp",
-      "alt": "このかばんはいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-bag-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにあるかばんを指さしている。値札には「¥？」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-price-cap": {
-      "file": "assets/construction/comparisons/ask-price-cap.webp",
-      "alt": "このぼうしはいくらですか。",
+      "file": "assets/construction/comparisons/ask-price-cap-pointing.webp",
+      "alt": "女の子が男の子と左に並び、右の遠くにあるぼうしを指さしている。値札には「¥？」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-pencil": {
-      "file": "assets/construction/comparisons/ask-length-pencil.webp",
-      "alt": "えんぴつの長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-pencil-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるえんぴつを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-toy-car": {
-      "file": "assets/construction/comparisons/ask-length-toy-car.webp",
-      "alt": "おもちゃの車の長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-toy-car-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるおもちゃの車を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-watch": {
-      "file": "assets/construction/comparisons/ask-length-watch.webp",
-      "alt": "腕時計の長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-watch-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にある腕時計を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-shoe": {
-      "file": "assets/construction/comparisons/ask-length-shoe.webp",
-      "alt": "くつの長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-shoe-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるくつを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-ruler": {
-      "file": "assets/construction/comparisons/ask-length-ruler.webp",
-      "alt": "定規の長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-ruler-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にある定規を指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-length-scarf": {
-      "file": "assets/construction/comparisons/ask-length-scarf.webp",
-      "alt": "マフラーの長さはどれくらいですか。",
+      "file": "assets/construction/comparisons/ask-length-scarf-pointing.webp",
+      "alt": "吹き出しの下で女の子が男の子に話しかけている。中では女の子が二人の間にあるマフラーを指さしている。左右の端から伸びる補助線を両矢印で結び、中央に「？ cm」とある。",
       "clue": "",
       "questionMarkInArt": true
     },
@@ -16600,105 +16613,277 @@
       "questionMarkInArt": true
     },
     "ask-frequency-come-3": {
-      "file": "assets/construction/comparisons/ask-frequency-come-3.webp",
-      "speakerCompanion": "girl",
-      "alt": "私たちはどのくらいの頻度で公園に来ますか。",
+      "file": "assets/construction/comparisons/ask-frequency-come-3-weeks.webp",
+      "alt": "私たちはどのくらいの頻度で公園に来ますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
+      "speakerCompanion": "girl",
       "questionMarkInArt": true
     },
     "ask-frequency-fly-1": {
-      "file": "assets/construction/comparisons/ask-frequency-fly-1.webp",
-      "alt": "彼はどのくらいの頻度で公園で赤いたこを飛ばしますか。",
+      "file": "assets/construction/comparisons/ask-frequency-fly-1-weeks.webp",
+      "alt": "彼はどのくらいの頻度で公園で赤いたこを飛ばしますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-frequency-rest-3": {
-      "file": "assets/construction/comparisons/ask-frequency-rest-3.webp",
-      "alt": "彼らはどのくらいの頻度でベンチで休みますか。",
+      "file": "assets/construction/comparisons/ask-frequency-rest-3-weeks.webp",
+      "alt": "彼らはどのくらいの頻度でベンチで休みますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-frequency-draw-1": {
-      "file": "assets/construction/comparisons/ask-frequency-draw-1.webp",
-      "speakerCompanion": "girl",
-      "alt": "私たちはどのくらいの頻度で学校でうさぎをかきますか。",
+      "file": "assets/construction/comparisons/ask-frequency-draw-1-weeks.webp",
+      "alt": "私たちはどのくらいの頻度で学校でうさぎをかきますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
+      "speakerCompanion": "girl",
       "questionMarkInArt": true
     },
     "ask-frequency-dance-3": {
-      "file": "assets/construction/comparisons/ask-frequency-dance-3.webp",
-      "alt": "彼はどのくらいの頻度で部屋でおどりますか。",
+      "file": "assets/construction/comparisons/ask-frequency-dance-3-weeks.webp",
+      "alt": "彼はどのくらいの頻度で部屋でおどりますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-frequency-clean-3": {
-      "file": "assets/construction/comparisons/ask-frequency-clean-3.webp",
-      "alt": "彼女はどのくらいの頻度で学校で黒板をそうじしますか。",
+      "file": "assets/construction/comparisons/ask-frequency-clean-3-weeks.webp",
+      "alt": "彼女はどのくらいの頻度で学校で黒板をそうじしますか。吹き出しの左に1週間分のカレンダーが上下に並び、上に1個、下に4個のチェックがある。二つをまとめるかっこの右に「？」が一つある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-ball": {
-      "file": "assets/construction/comparisons/ask-owner-ball-v2.webp",
+      "file": "assets/construction/comparisons/ask-owner-ball-pointing.webp",
       "alt": "ボールに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-book": {
-      "file": "assets/construction/comparisons/ask-owner-book-v2.webp",
+      "file": "assets/construction/comparisons/ask-owner-book-pointing.webp",
       "alt": "本に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-cup": {
-      "file": "assets/construction/comparisons/ask-owner-cup-v2.webp",
-      "alt": "カップに「？」の名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/ask-owner-cup-pointing.webp",
+      "alt": "左に並ぶ二人から遠く離れた右側のカップに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-umbrella": {
-      "file": "assets/construction/comparisons/ask-owner-umbrella-v2.webp",
-      "alt": "かさに「？」の名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/ask-owner-umbrella-pointing.webp",
+      "alt": "左に並ぶ二人から遠く離れた右側のかさに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-bag": {
-      "file": "assets/construction/comparisons/ask-owner-bag-v2.webp",
+      "file": "assets/construction/comparisons/ask-owner-bag-pointing.webp",
       "alt": "かばんに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-cap": {
-      "file": "assets/construction/comparisons/ask-owner-cap-v2.webp",
-      "alt": "ぼうしに「？」の名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/ask-owner-cap-pointing.webp",
+      "alt": "左に並ぶ二人から遠く離れた右側のぼうしに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-pencil": {
-      "file": "assets/construction/comparisons/ask-owner-pencil-v2.webp",
+      "file": "assets/construction/comparisons/ask-owner-pencil-pointing.webp",
       "alt": "えんぴつに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-toy-car": {
-      "file": "assets/construction/comparisons/ask-owner-toy-car-v2.webp",
-      "alt": "おもちゃの車に「？」の名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/ask-owner-toy-car-pointing.webp",
+      "alt": "左に並ぶ二人から遠く離れた右側のおもちゃの車に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-watch": {
-      "file": "assets/construction/comparisons/ask-owner-watch-v2.webp",
+      "file": "assets/construction/comparisons/ask-owner-watch-pointing.webp",
       "alt": "腕時計に「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
     },
     "ask-owner-shoe": {
-      "file": "assets/construction/comparisons/ask-owner-shoe-v2.webp",
-      "alt": "くつに「？」の名札がひもで結び付けてある。",
+      "file": "assets/construction/comparisons/ask-owner-shoe-pointing.webp",
+      "alt": "左に並ぶ二人から遠く離れた右側のくつに「？」の名札がひもで結び付けてある。",
       "clue": "",
       "questionMarkInArt": true
+    },
+    "level2-has-not-ride-3-experience": {
+      "file": "assets/construction/derived/level2-has-not-ride-3-experience.webp",
+      "alt": "話し手が首を横に振っています。彼はこれまでに公園でスクーターに乗ったことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-ride-3-past-rect.png"
+    },
+    "level2-has-not-swim-3-experience": {
+      "file": "assets/construction/derived/level2-has-not-swim-3-experience.webp",
+      "alt": "話し手が首を横に振っています。彼女はこれまでに湖で泳いだことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-swim-3-past-rect.png"
+    },
+    "level2-has-not-fly-1-experience": {
+      "file": "assets/construction/derived/level2-has-not-fly-1-experience.webp",
+      "alt": "話し手が首を横に振っています。彼はこれまでに公園で赤いたこを飛ばしたことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-fly-1-past-rect.png"
+    },
+    "level2-has-not-climb-1-experience": {
+      "file": "assets/construction/derived/level2-has-not-climb-1-experience.webp",
+      "alt": "話し手が首を横に振っています。彼女はこれまでに公園で小さな丘に登ったことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-climb-1-past-rect.png"
+    },
+    "level2-has-not-dance-3-experience": {
+      "file": "assets/construction/derived/level2-has-not-dance-3-experience.webp",
+      "alt": "話し手が首を横に振っています。彼はこれまでに部屋でおどったことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-dance-3-past.png"
+    },
+    "level2-has-not-speak-3-experience": {
+      "file": "assets/construction/derived/level2-has-not-speak-3-experience.webp",
+      "alt": "話し手が首を横に振っています。彼女はこれまでに家で英語を話したことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-speak-3-past.png"
+    },
+    "level2-has-not-play-2-experience": {
+      "file": "assets/construction/derived/level2-has-not-play-2-experience.webp",
+      "alt": "話し手が首を横に振っています。彼はこれまでに公園で友だちとかくれんぼをしたことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-play-2-past.png"
+    },
+    "level2-has-not-learn-1-experience": {
+      "file": "assets/construction/derived/level2-has-not-learn-1-experience.webp",
+      "alt": "話し手が首を横に振っています。彼女はこれまでに学校で新しい歌を習ったことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-learn-1-past.png"
+    },
+    "level2-has-not-swim-2-experience": {
+      "file": "assets/construction/derived/level2-has-not-swim-2-experience.webp",
+      "alt": "話し手が首を横に振っています。彼はこれまでに海で泳いだことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-swim-2-past-rect.png"
+    },
+    "level2-has-not-taste-2-experience": {
+      "file": "assets/construction/derived/level2-has-not-taste-2-experience.webp",
+      "alt": "話し手が首を横に振っています。彼女はこれまでにテーブルでカレーを味見したことが一度もありません。",
+      "clue": "",
+      "source": "assets/construction/build-taste-2-past.png"
+    },
+    "level3-q-has-ride-3-experience": {
+      "file": "assets/construction/derived/level3-q-has-ride-3-experience.webp",
+      "alt": "彼はこれまでに公園でスクーターに乗ったことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-ride-3-past-rect.png"
+    },
+    "level3-q-has-swim-3-experience": {
+      "file": "assets/construction/derived/level3-q-has-swim-3-experience.webp",
+      "alt": "彼女はこれまでに湖で泳いだことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-swim-3-past-rect.png"
+    },
+    "level3-q-has-fly-1-experience": {
+      "file": "assets/construction/derived/level3-q-has-fly-1-experience.webp",
+      "alt": "彼はこれまでに公園で赤いたこを飛ばしたことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-fly-1-past-rect.png"
+    },
+    "level3-q-has-climb-1-experience": {
+      "file": "assets/construction/derived/level3-q-has-climb-1-experience.webp",
+      "alt": "彼女はこれまでに公園で小さな丘に登ったことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-climb-1-past-rect.png"
+    },
+    "level3-q-has-dance-3-experience": {
+      "file": "assets/construction/derived/level3-q-has-dance-3-experience.webp",
+      "alt": "彼はこれまでに部屋でおどったことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-dance-3-past.png"
+    },
+    "level3-q-has-speak-3-experience": {
+      "file": "assets/construction/derived/level3-q-has-speak-3-experience.webp",
+      "alt": "彼女はこれまでに家で英語を話したことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-speak-3-past.png"
+    },
+    "level3-q-has-play-2-experience": {
+      "file": "assets/construction/derived/level3-q-has-play-2-experience.webp",
+      "alt": "彼はこれまでに公園で友だちとかくれんぼをしたことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-play-2-past.png"
+    },
+    "level3-q-has-learn-1-experience": {
+      "file": "assets/construction/derived/level3-q-has-learn-1-experience.webp",
+      "alt": "彼女はこれまでに学校で新しい歌を習ったことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-learn-1-past.png"
+    },
+    "level3-q-has-swim-2-experience": {
+      "file": "assets/construction/derived/level3-q-has-swim-2-experience.webp",
+      "alt": "彼はこれまでに海で泳いだことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-swim-2-past-rect.png"
+    },
+    "level3-q-has-taste-2-experience": {
+      "file": "assets/construction/derived/level3-q-has-taste-2-experience.webp",
+      "alt": "彼女はこれまでにテーブルでカレーを味見したことがありますか。 話し手のそばに「？」があります。",
+      "clue": "",
+      "questionMark": [
+        76,
+        64
+      ],
+      "source": "assets/construction/build-taste-2-past.png"
     }
   },
   "details": {
+    "sore-ball": {
+      "file": "assets/construction/comparisons/sore-ball-v2.webp",
+      "label": "それ",
+      "caption": "聞いている男の子のすぐそば",
+      "alt": "女の子が二人の間にある赤いボールを指さしています。ボールは男の子の目の前にあります。"
+    },
+    "are-ball": {
+      "file": "assets/construction/comparisons/are-ball-v2.webp",
+      "label": "あれ",
+      "caption": "二人から離れたところ",
+      "alt": "女の子と男の子が左に並び、女の子が右の遠くにある赤いボールを指さしています。"
+    },
     "term": {
       "kind": "term",
       "label": "学校のカレンダー",

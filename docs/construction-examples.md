@@ -238,35 +238,35 @@
 - The book is on the desk. — 本は机の上にあります。
 - That is a book. — あれは本です。
 - This is your book. — これはあなたの本です。
-- This book is five hundred yen. — この本は500円です。
+- That book is five hundred yen. — あの本は500円です。
 - The cup is under the desk. — カップは机の下にあります。
 - The cup is red. — カップは赤です。
-- This is your cup. — これはあなたのカップです。
+- That is your cup. — あれはあなたのカップです。
 - This cup is two hundred yen. — このカップは200円です。
 - The umbrella is on the chair. — かさはいすの上にあります。
 - The umbrella is blue. — かさは青です。
-- This is your umbrella. — これはあなたのかさです。
+- That is your umbrella. — あれはあなたのかさです。
 - This umbrella is eight hundred yen. — このかさは800円です。
 - The bag is on the desk. — かばんは机の上にあります。
 - The bag is red. — かばんは赤です。
-- This bag is two thousand yen. — このかばんは2000円です。
+- That bag is two thousand yen. — あのかばんは2000円です。
 - The cap is under the desk. — ぼうしは机の下にあります。
 - The cap is blue. — ぼうしは青です。
-- This is your cap. — これはあなたのぼうしです。
-- This cap is six hundred yen. — このぼうしは600円です。
+- That is your cap. — あれはあなたのぼうしです。
+- That cap is six hundred yen. — あのぼうしは600円です。
 - The pencil is on the chair. — えんぴつはいすの上にあります。
 - The pencil is yellow. — えんぴつは黄色です。
 - This is your pencil. — これはあなたのえんぴつです。
 - The pencil is fifteen centimeters long. — えんぴつの長さは15センチです。
 - The toy car is on the desk. — おもちゃの車は机の上にあります。
 - The toy car is green. — おもちゃの車は緑です。
-- This is your toy car. — これはあなたのおもちゃの車です。
+- That is your toy car. — あれはあなたのおもちゃの車です。
 - The toy car is ten centimeters long. — おもちゃの車の長さは10センチです。
 - The watch is under the desk. — 腕時計は机の下にあります。
 - This is your watch. — これはあなたの腕時計です。
 - The watch is twenty centimeters long. — 腕時計の長さは20センチです。
 - The shoe is on the chair. — くつはいすの上にあります。
-- This is your shoe. — これはあなたのくつです。
+- That is your shoe. — あれはあなたのくつです。
 - The shoe is eighteen centimeters long. — くつの長さは18センチです。
 - The ruler is on the desk. — 定規は机の上にあります。
 - The ruler is thirty centimeters long. — 定規の長さは30センチです。
@@ -305,7 +305,7 @@
 
 S → 助述部 → 述語 → P1 → P2 → 場所 → 時。使わない欄は「—」。これは英文を作るための教材上の区切りです。
 
-一般動詞の文は、助述部で現在の「する」か過去の「した」を選びます。どちらも日本語の述語は「食べる」のような辞書形で、英文では eat / ate と変わります。現在進行形の述語は「食べている」、現在完了の経験は「乗った」の形です。状態や進行形の be は「である」、過去の状態は「であった」を助述部で選びます。
+時を比べるときは同じ述語「乗る」を選び、絵から現在の「する」、過去の「した」、現在完了の「もっている」を選び分けます。英文では ride / rode / have ridden となり、現在完了の答えでは「乗った（ridden）」を確認できます。現在進行形は「である」と「乗っている」を組み合わせます。状態を表す文は「である」「であった」、今まで続く状態は「もっている」を使います。
 
 PはParameter（引数）の教材独自の呼び名です。go to の to は述語側、school はP1側。give は「だれに→何を」、keep は「何を→どんな状態に」をP1・P2に入れます。be＋名詞・形容詞の文ではP1・P2を空欄にします。
 
@@ -319,7 +319,7 @@ PはParameter（引数）の教材独自の呼び名です。go to の to は述
 
 「かどうか」は疑問文の先頭に置く教材上の目印（黙疑問主部）です。英文では書かず、発音もしません。S以外をたずねる直接疑問文では助動詞・be・doを主語の前に出します。SをたずねるwhoはSの位置に入ります。
 
-追加例文：[レベル3・188文](level2-examples.md) / [レベル4・382文](level3-examples.md)
+追加例文：[レベル3・198文](level2-examples.md) / [レベル4・392文](level3-examples.md)
 
 ## 10の動作：時制の絵くらべ
 

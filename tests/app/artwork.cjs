@@ -89,6 +89,88 @@ test('your bag keeps the portrait tag and its speaker artwork after retiring the
   assert.equal(tagged.subjectPointer, undefined);
 });
 
+test('the object scenes pair each statement with a distinct picture marking what is being asked', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  const questions = data.examples.filter(q => /^ask-(name|owner|price|where|color|length)-/.test(q.id));
+  const pictures = new Set();
+  for (const q of questions) {
+    const statement = images[q.practiceBaseId];
+    const question = images[q.id];
+    assert.equal(get(q.practiceBaseId).scene.art[1], q.scene.art[1], q.id);
+    assert.doesNotMatch(statement.alt, /？/, q.id);
+    assert.match(question.alt, /？/, q.id);
+    pictures.add(statement.file);
+    pictures.add(question.file);
+  }
+  assert.equal(pictures.size, 2 * questions.length);
+  assert.match(images['pair-name-ball'].alt, /すぐ先.*ボール/);
+  assert.match(images['ask-name-ball'].alt, /指のすぐ先.*「？」/);
+  assert.doesNotMatch(images['ask-name-ball'].alt, /ボール/);
+  assert.match(images['pair-name-book'].alt, /男の子.*遠く.*本/);
+  assert.match(images['ask-name-book'].alt, /男の子.*遠く.*「？」だけ/);
+  assert.doesNotMatch(images['ask-name-book'].alt, /本/);
+  assert.match(images['pair-location-book'].alt, /机の上.*本/);
+});
+
+test('Where marks the ground beneath the person or the object being sought', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  const questions = data.examples.filter(q => q.question?.token === 'where');
+  for (const q of questions) {
+    const art = images[q.id];
+    assert.equal(art.questionMarkInArt, true, q.id);
+    assert.doesNotMatch(art.alt, /地図ピン/, q.id);
+    if (q.scene?.art?.[0] === 'where') {
+      const item = get(q.practiceBaseId).slots.S.ja;
+      assert.ok(art.alt.includes(item + 'の下に'), q.id);
+      assert.match(art.alt, /「？」.*点が手前/, q.id);
+    } else {
+      assert.match(art.alt, /足元.*地面.*「？」/, q.id);
+    }
+  }
+});
+
+test('the ball price question hides the amount and shares the three distance pictures after answering', () => {
+  const manifest = require('../../data/construction-illustrations.json');
+  const rows = ['pair-price-ball', 'ask-price-ball', 'ask-price-book'].map(id => ({ ...get(id) }));
+  attachIllustrations(rows, manifest);
+  const [statement, question, book] = rows;
+  assert.notEqual(question.image, statement.image);
+  assert.match(statement.imageAlt, /300円/);
+  assert.match(question.imageAlt, /¥？/);
+  assert.doesNotMatch(question.imageAlt, /300/);
+  assert.deepEqual(question.comparisonPictures, statement.comparisonPictures);
+  assert.equal(book.comparisonPictures, undefined);
+  const pictures = statement.comparisonPictures;
+  assert.deepEqual(pictures.map(p => p.label), ['このボール', 'それ', 'あれ']);
+  assert.equal(pictures[0].file, statement.image);
+  assert.equal(new Set([...pictures.map(p => p.file), question.image]).size, 4);
+  for (const p of pictures) assert.ok(p.alt && p.caption);
+});
+
+test('object pairs keep the same subject and the shared, near and distant picture counts', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  const counts = { the: 0, this: 0, that: 0 };
+  for (const q of data.examples.filter(q => /^ask-(name|owner|price|where|color|length)-/.test(q.id))) {
+    const base = get(q.practiceBaseId);
+    const [, english, japanese] = q.blocks.find(([role]) => role === 'S');
+    assert.equal(english, base.slots.S.en.toLowerCase(), q.id);
+    assert.equal(japanese, base.slots.S.ja, q.id);
+    const word = english.split(' ')[0];
+    for (const row of [base, q]) {
+      counts[word]++;
+      if (word === 'the') {
+        assert.match(row.scene.listener, /男の子/, row.id);
+        assert.match(images[row.id].alt, /女の子.*男の子/, row.id);
+      } else {
+        assert.match(row.ja, word === 'that' ? /^あ[れの]/ : /^こ[れの]/, row.id);
+        if (word === 'that') assert.match(images[row.id].alt, /遠く/, row.id);
+      }
+    }
+  }
+  assert.deepEqual(counts, { the: 48, this: 18, that: 18 });
+  assert.equal(get('pair-location-book').en, 'The book is on the desk.');
+});
+
 test('whose questions keep the owner unknown even when the statement has a face on its tag', () => {
   const { images } = require('../../data/construction-illustrations.json');
   for (const q of data.examples.filter(q => q.question?.token === 'whose')) {
@@ -119,6 +201,44 @@ test('yes-or-no questions mark the speaker and other questions mark the unknown 
       assert.equal(mark, undefined, q.id);
       assert.equal(questionMarkInArt, undefined, q.id);
     }
+  }
+});
+
+test('the birthday cake identifies the listener on a portrait pick for all four birthday cards', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  for (const id of ['pair-date-0', 'pair-clock-0', 'ask-date-0', 'ask-clock-0']) {
+    assert.equal(images[id].file, images['ask-date-0'].file, id);
+    assert.match(images[id].alt, /星の髪飾り.*ケーキ.*聞き手.*似顔絵.*札/, id);
+    assert.doesNotMatch(images[id].alt, /ろうそく|炎|\d+時|\d+月/, id);
+  }
+});
+
+test('event cards describe the setting and teams without identifying the speaker or friends inside', () => {
+  const { images } = require('../../data/construction-illustrations.json');
+  const scenes = new Set();
+  for (const [i, setting] of [[2, /遠足.*バス/], [3, /舞台.*合唱団/], [4, /ゴール.*両チーム/], [5, /屋台.*花火/]]) {
+    const source = images['ask-date-' + i];
+    scenes.add(source.file);
+    assert.match(source.alt, setting);
+    assert.doesNotMatch(source.alt, /髪飾り|友だち|男の子|女の子|\d+時|\d+月/);
+    for (const prefix of ['pair-date-', 'pair-clock-', 'ask-clock-']) {
+      assert.equal(images[prefix + i].alt, source.alt, prefix + i);
+    }
+  }
+  assert.equal(scenes.size, 4);
+});
+
+test('morning and every morning share a sunrise with a repeat arrow only for every morning', () => {
+  const { illustratedScene } = createSceneArtwork();
+  const daily = illustratedScene(get('build-walk-1'));
+  assert.match(daily, /class="morning-cycle"/);
+  assert.match(daily, /朝日をぐるりと囲む矢印/);
+  for (const id of ['pair-base-08', 'pair-scene-34', 'level2-08']) {
+    const scene = illustratedScene(get(id));
+    const sunrise = scene.match(/<svg class="morning-sun"[^>]*>([\s\S]+?)<\/svg>/)?.[1];
+    assert.ok(sunrise && daily.includes(sunrise), id);
+    assert.match(scene, /青空.*朝日/);
+    assert.doesNotMatch(scene, /🌅|morning-cycle|矢印/, id);
   }
 });
 
@@ -154,9 +274,19 @@ test('wake-up and event hours share the in-class calendar with a correctly set a
     const unknown = calendar('ask-clock-' + i);
     assert.match(unknown, />\?<\/text>/);
     assert.doesNotMatch(unknown, /hour-hand|minute-hand|\d+時/);
-    const family = ['pair-clock-', 'ask-clock-', 'ask-date-'].map(prefix => byId.get(prefix + i));
+    const date = byId.get('pair-date-' + i);
+    const day = date.slots.predicate.ja;
+    const dated = illustratedScene(date);
+    assert.ok(dated.includes('aria-label="' + day + 'のカレンダー"'), date.id);
+    const monthDay = ['6/1', '5/5', '4/10', '7/3', '10/2', '8/8'][i];
+    assert.ok(dated.includes('<span class="event-date">' + monthDay + '</span>'), date.id);
+    assert.doesNotMatch(dated, /hour-clock/);
+    const when = illustratedScene(byId.get('ask-date-' + i));
+    assert.match(when, /いつのカレンダー/);
+    assert.doesNotMatch(when, /event-date|\d+月/);
+    const family = ['pair-date-', 'pair-clock-', 'ask-clock-', 'ask-date-'].map(prefix => byId.get(prefix + i));
     assert.equal(new Set(family.map(q => q.image)).size, 1);
-    assert.equal(new Set(family.map(visualKey)).size, 3);
+    assert.equal(new Set(family.map(visualKey)).size, 4);
   }
 });
 
@@ -177,6 +307,20 @@ test('scene aids keep spelling, writing and calendar clues without extra action 
     assert.equal(images[id].frequencyPattern.length, total);
     assert.match(images[id].frequencyPattern, /^[01]+$/);
     assert.equal([...images[id].frequencyPattern].filter(cell => cell === '1').length, count);
+  }
+});
+
+test('How often uses one comparison of two weeks outside the action and keeps the original speakers', () => {
+  const manifest = require('../../data/construction-illustrations.json');
+  const rows = data.examples.filter(q => q.question?.target === 'frequency').map(q => ({ ...q }));
+  assert.equal(rows.length, 6);
+  attachIllustrations(rows, manifest);
+  const { illustratedScene } = createSceneArtwork();
+  for (const q of rows) {
+    assert.equal(q.imageSpeakerCompanion, manifest.images[q.practiceBaseId].speakerCompanion, q.id);
+    assert.match(q.imageAlt, /吹き出しの左.*カレンダー.*上に1個.*下に4個.*「？」/, q.id);
+    assert.equal(q.imageAlt.match(/？/g).length, 1, q.id);
+    assert.doesNotMatch(illustratedScene(q), /day-calendar|picture-frequency|question-mark/, q.id);
   }
 });
 

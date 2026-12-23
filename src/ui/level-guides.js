@@ -3,18 +3,18 @@
 const levelGuides = {
   1: {
     summary: '「だれが」「どうする・どんな人・どんなようす」を組み立てます。',
-    introduction: '泳ぐ人と、泳いでいる人について話す人を見てみよう。まず主語をえらび、真ん中の助述部を飛ばして先に述語をえらびます。述語が決まると、その述語に合う助述部（動き・働きかけの「（→）する」や、人やようすの「（＝）である」）が出てくるので、えらんで入れましょう。',
+    introduction: 'まず主語をえらび、真ん中を飛ばして述語をえらびます。次に、述語と同じ記号の助述部をえらびましょう。「（→）泳ぐ」なら「（→）する」、「（＝）生徒」なら「（＝）である」です。「泳ぐ」「ねる」「座る」や「好き」「ほしい」には「（→）する」を使います。「生徒です」「元気です」「ここにいます」のように、どんな人か、どんなようすか、どこにいるかを伝えるときは「（＝）である」を使います。',
     examples: [{ id: 'intro-swim-i', heading: '（→）する', picture: 'scene' },
       { id: 'intro-student', heading: '（＝）である', picture: 'scene' }],
-    note: '先頭の There は「ほら、いる・あるのは」の合図です。is・are は「（＝）である」、was は「（＝）であった」です。There is a cat. なら、あとに続く a cat で猫を紹介します。日本語では「猫がいます」と言います。',
+    note: '灰色の（do）（does）（did）は、文のしくみを示す目印です。英文には書かず、声にも出しません。先頭の There は「ほら、いる・あるのは」の合図です。is・are は「（＝）である」、was は「（＝）であった」です。There is a cat. なら、あとに続く a cat で猫を紹介します。日本語では「猫がいます」と言います。',
   },
   2: {
-    summary: '英語の文には、大きく分けて、働きかけを表す文と、状態を表す文があります。',
-    introduction: '主語→述語の順に決めてから、その述語に合う助述部（（→）する・（→）した／（＝）である・（＝）であった／（〜）もっている）をえらび、そのあとに対象や場所・時を入れます。「私は木の葉にさわります」なら、主語は「私」、対象は「木の葉」、英語が with Mom なら with の意味も入れて「お母さんと」にします。',
+    summary: '同じ「乗る」でも、ふだんのこと、過去のこと、今につながる経験で助述部が変わります。',
+    introduction: 'レベル２からは、述語の（→）や（＝）が出ない問題もあります。記号がないときは、どちらだったか思い出してみましょう。自転車に乗る習慣、過去の出来事、今につながる経験の3つは、どれも述語が「乗る」です。絵の中の出来事と話し手の「今」を見くらべて、助述部を「する」「した」「もっている」からえらびましょう。最後に対象や場所・時を入れます。',
     examples: [{
       id: 'tense-bicycle',
-      heading: '働きかけを表す文（→）',
-      explanation: '「何をするか」を伝える文です。述語には「乗る（ride）」のような一般動詞を使います。',
+      heading: '現在形　ふだんすること（→）',
+      explanation: '「乗る（ride）」は一般動詞です。「好き（like）」「ほしい（want）」のように気持ちを表す一般動詞にも（→）を使います。',
       practice: 'ふだんは「（→）する」＋「乗る」で “I ride a bike.” 今まさに乗っていれば「（＝）である」＋「乗っている」で “I am riding a bike.” です。',
     }, {
       id: 'tense-bicycle-past',
@@ -25,14 +25,14 @@ const levelGuides = {
       id: 'tense-bicycle-experience',
       heading: '現在完了　したことが今につながる（〜）',
       picture: 'scene',
-      explanation: '「（〜）もっている」＋「乗った」で “I have ridden a bike.” 自転車に乗った経験を、今ももっています。4本の線が、左の出来事から今の話し手へ続きます。',
+      explanation: '左の出来事から今の話し手へ、4本の線が続いています。乗った経験を今ももっているので「（〜）もっている」をえらびます。答えの “I have ridden a bike.” では「乗る」が「乗った（ridden）」に変わります。',
     }, {
       id: 'build-be-noun-1',
       heading: '状態を表す文（＝）',
       explanation: '「何者か」や「どんなようすか」を伝えるときに、am・is・are などの be 動詞を使います。',
       practice: '今は「（＝）である」＋「生徒」で “I am a student.” 去年なら「（＝）であった」＋「生徒」で “I was a student last year.” 英語では am が was に変わります。',
     }],
-    note: '現在完了の助述部は「（〜）もっている」です。英語では I や We に have、He や She に has が続き、その後ろに過去分詞を置きます。「花に水をやって、今はもう水やりが済んでいる」という結果も、この形で伝えられます。',
+    note: '灰色の（do）（does）は現在、（did）は過去の目印です。英文には書かず、声にも出しません。現在完了の助述部は「（〜）もっている」です。英語では I や We に have、He や She に has が続き、その後ろに過去分詞を置きます。「花に水をやって、今はもう水やりが済んでいる」という結果も、この形で伝えられます。',
   },
   3: {
     summary: '話し手の気持ちや判断、打ち消し、回数を助述部に加えます。',
@@ -76,7 +76,7 @@ const levelGuides = {
       ],
     }, {
       heading: '首を横に振る → 打ち消し（not）',
-      explanation: 'レベル２で声に出さなかった「（→）した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。助述部の選択肢には肯定と否定の両方が出るので、話し手が首を横に振っているかを見てえらびましょう。「（＝）〜ではない」の is not や「（〜）もっていない」の have not も、同じ助述部の欄に入ります。',
+      explanation: 'レベル２で声に出さなかった「（→）した」が、not と組んで did として現れます。そのため述語は ate ではなく eat の形にもどります。助述部の選択肢には肯定と否定の両方が出るので、話し手が首を横に振っているかを見てえらびましょう。「（＝）〜ではない」の is not や「（〜）もっていない」の have not・has not も、同じ助述部の欄に入ります。',
       en: 'He did not eat a rice ball.',
       ja: '彼はおにぎりを食べませんでした。',
       parts: [
@@ -90,7 +90,7 @@ const levelGuides = {
   },
   4: {
     summary: '知っている文を使って、相手にたずねます。',
-    introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物、ようすなどをたずねます。疑問主部１で聞き方を選び、一緒に前へ出ることば（どんな＋くだもの、どの＋本、どう＋大きい など）があるときだけ疑問主部２に入れます。疑問文では助述部１が主語の前へ出て、元の席は「空席」として残ります。えらぶ順番は、疑問主部 → 主語 → 述語 → 助述部 → 残りの欄です。述語が決まると、その述語に合う助述部（（→）／（＝）／（〜））が選択肢に出ます。使わない欄は空けておきましょう。',
+    introduction: '話し手のそばの「？」は「かどうか」の合図です。吹き出しの中に「？」があれば、その場所や人、物、ようすなどをたずねます。疑問主部１で聞き方を選び、一緒に前へ出ることば（どんな＋くだもの、どの＋本、どう＋大きい など）があるときだけ疑問主部２に入れます。疑問文では助述部１が主語の前へ出て、元の席は「空席」として残ります。えらぶ順番は、疑問主部 → 主語 → 述語 → 助述部 → 残りの欄です。述語の記号がないときは、どの助述部が合うか考えましょう。使わない欄は空けておきましょう。',
     examples: [{
       heading: '「何を？」と聞く文の作り方',
       explanation: '「何を？」を表す what を疑問主部１へ。1語だけで聞く文では疑問主部２は使わず、主語（I）と述語（buy）を決めてから助述部（この文では can）をえらびます。do・does（「（→）する」）や did（「（→）した」）も助述部に入ります。',
@@ -118,11 +118,11 @@ const levelGuides = {
       ],
     }, {
       heading: '「はい・いいえ」で答えられる文',
-      explanation: 'はい・いいえで答える質問は、先頭で「かどうか」を選びます。このカードは練習用の目印です。英文では次の助述部 Are から書き、Are から読みます。',
+      explanation: 'はい・いいえで答える質問は、先頭で「かどうか」を選びます。灰色の（whether）は「かどうか」を表す練習用の目印です。英文には書かず、声にも出しません。この文は Are から読みます。',
       en: 'Are you a student?',
       ja: 'あなたは生徒ですか？',
       parts: [
-        { role: 'question-marker', en: '(whether)', text: 'かどうか' },
+        { role: 'question-marker', en: '', text: 'かどうか' },
         { role: 'support', en: 'Are', text: 'である' },
         { role: 'S', en: 'you', text: 'あなた' },
         { role: '述語', en: 'a student', text: '生徒' },
@@ -134,7 +134,7 @@ const levelGuides = {
       en: 'Can you always be happy?',
       ja: 'あなたはいつもうれしい気持ちでいられますか？',
       parts: [
-        { role: 'question-marker', en: '(whether)', text: 'かどうか' },
+        { role: 'question-marker', en: '', text: 'かどうか' },
         { role: '助動詞', en: 'Can', text: '〜できる' },
         { role: 'S', en: 'you', text: 'あなた' },
         { role: '頻度', en: 'always', text: 'いつも' },
@@ -190,7 +190,7 @@ function createLevelGuide({ $, esc, levels, examplesById, state, getQ, usingList
       </div>`).join('');
     $('guideExamples').innerHTML = guide.examples.map(example => {
       const q = example.id ? examplesById.get(example.id) : example;
-      const source = q.parts ?? Construction.cardsFor(q);
+      const source = q.parts ?? Construction.answerCardsFor(q);
       const parts = practiceParts(source, q);
       const pictureClass = example.picture === 'speaker' ? ' guide-illustration-speaker' : '';
       return `<figure class="guide-example">
@@ -209,8 +209,8 @@ function createLevelGuide({ $, esc, levels, examplesById, state, getQ, usingList
           <div class="answer-part guide-part guide-seat" title="${seatTitle}"><span class="answer-label">空席</span></div>` : `
           <div class="answer-part guide-part" data-role="${esc(role)}">
             <span class="answer-label">${esc(label)}</span>
-            <span class="answer-ja">${esc(Construction.supportLabel(role, text))}</span>
-            ${en ? `<span lang="en">${esc(en)}</span>` : ''}
+            <span class="answer-ja">${esc(Construction.partLabel(q, role, text))}</span>
+            ${en ? `<span lang="en">${esc(en)}</span>` : renderSilentHint(q, parts, role, text)}
           </div>`)}</div>
         ${example.practice ? `<p class="guide-practice">${esc(example.practice)}</p>` : ''}
       </figure>`;

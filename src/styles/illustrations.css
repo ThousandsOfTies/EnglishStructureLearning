@@ -359,7 +359,12 @@
   color: #613c25;
 }
 
-.morning-cycle {
+.event-date {
+  display: block;
+  font: bold 36cqi/1.08 Arial, sans-serif;
+}
+
+.morning-sun,.morning-cycle {
   width: 70cqi;
   height: 70cqi;
   vertical-align: middle;

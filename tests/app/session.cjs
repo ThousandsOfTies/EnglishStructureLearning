@@ -323,3 +323,24 @@ test('a random round resumes on an earlier lesson without changing levels or los
   assert.deepEqual([...resumed.completed], saved.completed);
   assert.deepEqual(resumed.state.mistakes, saved.mistakes);
 });
+
+test('predicate hints are drawn once per question per round after level one', t => {
+  const session = start(null);
+  const random = t.mock.method(Math, 'random', () => 0.49);
+  assert.equal(session.showPredicateHint(get('intro-like-i')), true);
+  assert.equal(random.mock.callCount(), 0);
+  for (const level of [2, 3, 4]) {
+    const [a, b] = data.examples.filter(q => q.level === level);
+    random.mock.mockImplementation(() => 0.49);
+    session.choose(a.id);
+    assert.equal(session.showPredicateHint(), true);
+    random.mock.mockImplementation(() => 0.5);
+    session.choose(b.id);
+    assert.equal(session.showPredicateHint(), false);
+    session.choose(a.id);
+    session.reset();
+    assert.equal(session.showPredicateHint(), true);
+    session.clearAnswers();
+    assert.equal(session.showPredicateHint(), false);
+  }
+});

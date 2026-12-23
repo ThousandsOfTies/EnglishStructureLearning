@@ -84,14 +84,14 @@ const ConstructionListeningFoundation = (() => {
     'intro-choose pair-simple-54 intro-many-stickers intro-want',
 
     // Colors, ownership, prices, lengths and positions.
-    'pair-owner-ball pair-owner-book pair-owner-cup pair-owner-pencil',
+    'pair-owner-ball pair-owner-book pair-owner-cup pair-owner-shoe',
     'pair-owner-cap pair-location-cap pair-owner-toy-car pair-location-toy-car',
-    'pair-price-ball pair-price-book pair-price-cup pair-price-umbrella',
-    'pair-price-bag pair-price-cap pair-simple-16 pair-simple-33',
+    'pair-price-ball pair-price-book pair-price-cup pair-price-bag',
+    'pair-price-umbrella pair-price-cap pair-simple-16 pair-simple-33',
     'pair-length-pencil pair-length-toy-car pair-length-watch pair-length-shoe',
     'pair-location-book pair-location-cup pair-location-bag pair-location-pencil',
     'pair-owner-watch pair-location-watch intro-your-bag intro-heavy',
-    'pair-location-umbrella pair-location-shoe pair-owner-umbrella pair-owner-shoe',
+    'pair-location-umbrella pair-location-shoe pair-owner-umbrella pair-owner-pencil',
     'pair-color-cup pair-color-umbrella pair-color-bag pair-color-cap',
 
     // Dates, times and distances.

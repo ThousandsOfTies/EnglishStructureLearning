@@ -27,7 +27,15 @@ function createPracticeSession(data, { state, completed }) {
     clearAnswers();
   }
 
+  const predicateHints = new Map();
+  function showPredicateHint(q = getQ()) {
+    if (q.level === 1) return true;
+    if (!predicateHints.has(q.id)) predicateHints.set(q.id, Math.random() < 0.5);
+    return predicateHints.get(q.id);
+  }
+
   function clearAnswers() {
+    predicateHints.clear();
     attempts.clear();
     selections.clear();
     listeningPicks.clear();
@@ -93,7 +101,7 @@ function createPracticeSession(data, { state, completed }) {
   }
 
   return { data, state, completed, examplesById, getQ, usingLists, listening, getCourse, navigation,
-    firstUnfinished, refreshCourse, startRound, clearAnswers, choose, reset, picks, attempt, listeningPick, enabledTargets,
+    firstUnfinished, showPredicateHint, refreshCourse, startRound, clearAnswers, choose, reset, picks, attempt, listeningPick, enabledTargets,
     targetAllowed, changeChoice, pickPicture, selectCard, moveCard, wrongTargets, checkAnswer,
     get selected() { return selected; }, get answerResult() { return answerResult; } };
 }

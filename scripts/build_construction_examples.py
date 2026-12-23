@@ -7,11 +7,12 @@ import json
 from pathlib import Path
 
 from construction_settings import UNITS
-from curriculum.advanced import derive_advanced_scenes, prepare_advanced_exercises, prepare_modifiers
+from curriculum.advanced import add_has_exercises, derive_advanced_scenes, prepare_advanced_exercises, prepare_modifiers
 from curriculum.cards import japanese_card_order, prepare_card_labels
 from curriculum.comparisons import add_comparisons
 from curriculum.foundation import foundation_lessons, link_foundations, location_forms
 from curriculum.guides import write_lesson_guides
+from curriculum.question_families import PRICE_SUBJECTS
 from curriculum.source import build_source_scenes
 from curriculum.tense import add_tense_comparisons
 from curriculum.validation import validate_curriculum_examples
@@ -57,6 +58,8 @@ def build_examples():
     rows, advanced = derive_advanced_scenes(rows, data_dir)
     scenes_by_id = {q['id']: q for q in rows}
     rows = add_tense_comparisons(rows, scenes_by_id)
+    scenes_by_id.update((q['id'], q) for q in rows if q['meaning'] == 'experience')
+    add_has_exercises(scenes_by_id, advanced)
     prepare_card_labels(rows, advanced.modifiers + advanced.ordered)
     modifier_choices = prepare_modifiers(
         rows, advanced.modifiers, advanced.modal_meanings, advanced.extra_modifier_choices,
@@ -70,6 +73,10 @@ def build_examples():
         elif q['level'] == 3:
             for role, word, label in q['blocks']:
                 modifier_choices.setdefault(role, {}).setdefault(word, label)
+    # Each price menu offers both distances for the same item, even when only
+    # one of those phrases occurs in an exercise.
+    for subjects in PRICE_SUBJECTS.values():
+        modifier_choices['S'].update(subjects.values())
     validate_curriculum_examples(all_examples, themes)
     for q in all_examples:
         source = scenes_by_id[q['derivedFrom']] if 'derivedFrom' in q else q
@@ -86,8 +93,8 @@ def build_examples():
         'rules': [
             '使わない欄は空欄にする。',
             'go to / look at / listen to などは、つなぎ方まで述語に含める。',
-            '一般動詞の助述部は現在の「する」と過去の「した」。過去の肯定文では ate など、述語に過去形を使う。',
-            '全レベルの日本語の動詞カードは現在・過去とも辞書形。進行形は「食べている」、現在完了は「もっている（have / has）」＋「食べた（過去分詞）」の形にする。',
+            '一般動詞の時を比べる絵では、現在の「する」、過去の「した」、現在完了の「もっている」を同じ選択肢から選ぶ。',
+            '練習中は現在・過去・現在完了で同じ述語「食べる」を使う。進行形は「食べている」。答えの対訳では現在完了を「もっている（have / has）」＋「食べた（過去分詞）」で示す。',
             '主語と対象のカードでは日本語の文をつなぐ助詞を外す。with Mom の「お母さんと」のように、同じカードの英語が表す関係は残す。',
             '状態や進行形の be は「である」、過去の状態は「であった」を助述部に置く。「食べている」などは述語に入れる。',
             'PはParameter。P1・P2の役割は述語の部品ごとに決まる。',

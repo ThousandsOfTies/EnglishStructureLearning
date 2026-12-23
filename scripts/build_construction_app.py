@@ -60,6 +60,9 @@ def main():
         check_image(key, illustration['file'])
         if 'detail' in illustration and illustration['detail'] not in details:
             raise ValueError(f'Unknown illustration detail for {key}: {illustration["detail"]}')
+        for other in illustration.get('compareWith', []):
+            if not details.get(other, {}).get('file'):
+                raise ValueError(f'Unknown comparison picture for {key}: {other}')
         illustration.pop('clue', None)
     src = ROOT / 'src'
     template = (src / 'construction-template.html').read_text(encoding='utf-8')

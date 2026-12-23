@@ -1,6 +1,8 @@
 // Compose separate practice images from the approved Level 1 art and portraits.
 // Run after the app build. Pass --ongoing to recompose the current-progressive scenes.
 // Pass example IDs to recompose only those scenes, even if already registered.
+// Use --dialogue=present|past|center|offset with IDs to reuse an approved 860x644
+// panel and recompose just the cast below it. Keep the original question cues.
 const fs = require('node:fs');
 const path = require('node:path');
 const { spawn } = require('node:child_process');
@@ -8,7 +10,6 @@ const { setTimeout: delay } = require('node:timers/promises');
 const { pathToFileURL } = require('node:url');
 
 const root = path.resolve(__dirname, '..');
-const output = path.join(root, '.review-tmp', 'advanced-composed');
 const read = file => JSON.parse(fs.readFileSync(path.join(root, file), 'utf8'));
 const curriculum = read('data/construction-examples.json');
 const manifest = read('data/construction-illustrations.json').images;
@@ -180,7 +181,12 @@ const mightPanels = {
 };
 const doorArtwork = 'assets/construction/level3-32-door-knob.png';
 const ongoingOnly = process.argv.includes('--ongoing');
-const selectedIds = new Set(process.argv.slice(2).filter(arg => arg !== '--ongoing'));
+const dialogue = process.argv.find(arg => arg.startsWith('--dialogue='))?.slice('--dialogue='.length);
+const selectedIds = new Set(process.argv.slice(2).filter(arg => arg !== '--ongoing' && !arg.startsWith('--dialogue=')));
+if (dialogue !== undefined && (!selectedIds.size || !['present', 'past', 'center', 'offset'].includes(dialogue))) {
+  throw Error('Specify a dialogue layout and its exercise IDs.');
+}
+const output = path.join(root, '.review-tmp', dialogue ? 'dialogue-' + dialogue : 'advanced-composed');
 function standardPanel(q) {
   const art = manifest[q.id];
   if (q.group === 'tense-pictures') {
@@ -189,13 +195,14 @@ function standardPanel(q) {
   if (art?.originalPanel && !art.reusedFrom) return [art.originalFile, art.originalPanel];
 }
 const pending = curriculum.examples.filter(q => {
+  if (dialogue) return selectedIds.has(q.id) && manifest[q.id];
   if (selectedIds.size) return selectedIds.has(q.id) && (standardPanel(q) || newSceneIndex(q) >= 0 || q.derivedFrom || reviewedPanels[q.id] || foundationPanels[q.id] || questionScenes.has(q.id) || ongoingPanels[q.id] || mightPanels[q.id] || originalNegatives[q.id] || q.id === doorExample);
   return ongoingOnly
     ? ongoingPanels[q.id] || byId.get(q.derivedFrom)?.meaning === 'ongoing'
     : (newSceneIndex(q) >= 0 || q.derivedFrom || reviewedPanels[q.id] || foundationPanels[q.id] || questionScenes.has(q.id)) && !manifest[q.id];
 });
 
-async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, standardFrame }, portraits) {
+async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, standardFrame, dialogue }, portraits) {
   const W = 860, H = 644, paper = standardFrame ? '#fff9ee' : '#fcf9f2', inset = '#fff3df', ink = '#a83c2b';
   const canvas = document.createElement('canvas');
   canvas.width = W;
@@ -265,16 +272,37 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
       if (value === '1') line([[bx + 5, by + 13], [bx + 10, by + 17], [bx + 20, by + 7]], '#30654a', 3);
     }
   }
-  async function portrait(name, center, top, maxHeight, face, anchor = .5) {
+  async function portrait(name, center, top, maxHeight, mirror, anchor = .5) {
     const source = await asset(portraits[name][0]);
     const [sx, sy, sw, sh] = portraits[name][1] ?? [0, 0, source.naturalWidth, source.naturalHeight];
     const height = Math.min(maxHeight, 182 * sh / sw);
     const width = height * sw / sh;
     ctx.save();
     ctx.translate(center, top);
-    if (face === 'left') ctx.scale(-1, 1);
+    if (mirror) ctx.scale(-1, 1);
     ctx.drawImage(source, sx, sy, sw, sh, -width * anchor, maxHeight - height, width, height);
     ctx.restore();
+  }
+  // The boy's original portrait faces right and the listener's faces left.
+  const drawListener = (x, speaker) => portrait('listener', x, 456, 158, x < speaker);
+  if (dialogue) {
+    const frame = await asset(file);
+    if (frame.naturalWidth !== W || frame.naturalHeight !== H) throw Error('Unexpected dialogue frame: ' + file);
+    const past = dialogue === 'past';
+    const centered = dialogue === 'center' || dialogue === 'offset';
+    const speaker = past ? 652 : dialogue === 'center' ? 428 : 224;
+    // Keep the entire balloon, including its tail, and the existing modal gestures
+    // or plural listeners. The narrow gap between the characters separates their layers.
+    const [left, right, top] = centered ? [speaker - 100, speaker + 96, 436]
+      : past ? [449, 565, 455] : [313, 426, 451];
+    ctx.drawImage(frame, 0, 0, W, top, 0, 0, W, top);
+    for (const [x, width] of [[0, left], [right, W - right]]) {
+      ctx.drawImage(frame, x, top, width, H - top, x, top, width, H - top);
+    }
+    ctx.drawImage(frame, 0, top, 1, H - top, left, top, right - left, H - top);
+    if (centered) await portrait('boy', speaker, 435, 188, false);
+    else await drawListener(speaker + (past ? -146 : 146), speaker);
+    return { url: canvas.toDataURL(file.endsWith('.png') ? 'image/png' : 'image/webp', .95), image: {} };
   }
   async function getScene() {
     const src = await asset(file);
@@ -329,19 +357,18 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
   const modal = q.blocks.find(([role]) => role === '助動詞')?.[1].toLowerCase();
   const frequency = q.blocks.find(([role]) => role === '頻度')?.[1];
   const negative = q.blocks.find(([role]) => role === '否定' || role === '助動詞＋否定');
-  const addressed = q.id === 'level3-27' || /\b(?:you|your)\b/i.test(q.en);
+  const addressed = q.id === 'level3-27' || /\b(?:you|your|yours|yourself|yourselves)\b/i.test(q.en);
   const mode = base.meaning;
   const past = mode === 'past' || mode === 'experience';
   const ongoing = mode === 'ongoing';
   const speakerName = negative ? (addressed ? 'boy-' : 'girl-') + (negative[0] === '助動詞＋否定' ? negative[1].replace(' ', '-') : 'not')
-    : addressed ? (modal && portraits['boy-' + modal] ? 'boy-' + modal : ongoing ? 'boy-up' : 'boy')
+    : addressed ? (modal && portraits['boy-' + modal] ? 'boy-' + modal : 'boy')
     : modal && portraits['girl-' + modal] ? 'girl-' + modal : ongoing ? 'girl-up' : 'girl';
   const x = past ? 58 : ongoing ? 235 : 388;
   const y = 20, size = 386, bottom = y + size;
   const pairedOngoing = ongoing && addressed && file.endsWith('/question-scenes.webp');
   const speaker = past ? 652 : pairedOngoing ? 224 : ongoing ? x + size / 2 : 224;
   const listener = speaker + (past ? -146 : ongoing ? 170 : 146);
-  const face = past ? 'left' : 'right';
   const tip = past ? speaker - 9 : ongoing ? speaker : speaker + 8;
   const heel = pairedOngoing ? x + 50 : ongoing ? speaker : past ? x + size - 42 : x + 50;
   const outline = [[x, y], [x + size, y], [x + size, bottom], [heel + (ongoing ? 24 : 35), bottom],
@@ -475,9 +502,9 @@ async function drawArtwork({ q, base, sourceBase, file, layout, panelCrop, stand
   const cueX = mode === 'experience' ? 591 : past ? 503 : ongoing ? x + size + 39 : 316;
   if (frequency) frequencies(frequency, past || ongoing ? cueX : cueX - 102, 148);
   poly(outline, null, ink);
-  await portrait(speakerName, speaker, ongoing ? 435 : 442, ongoing ? 188 : 177, face, ongoing ? .5 : .44);
-  if (addressed) await portrait('listener', listener, 456, 158, past || ongoing ? 'right' : 'left');
-  if (q.id === 'intro-hold-ball-plural') await portrait('second-listener', listener + 121, 457, 156, 'right');
+  await portrait(speakerName, speaker, ongoing ? 435 : 442, ongoing ? 188 : 177, past, ongoing ? .5 : .44);
+  if (addressed) await drawListener(listener, speaker);
+  if (q.id === 'intro-hold-ball-plural') await portrait('second-listener', listener + 121, 457, 156, false);
   const image = { questionMarkInArt: !!token && !['whether', 'when'].includes(token) };
   if (token === 'whether') {
     const we = q.blocks.some(([role, word]) => role === 'S' && word.toLowerCase() === 'we');
@@ -498,6 +525,7 @@ async function main() {
     if (!referenceScenes.has(key)) referenceScenes.set(key, base);
   }
   const layoutsByQuestion = pending.map(q => {
+    if (dialogue) return { q, dialogue, file: manifest[q.id].file.replace(/-facing(?=\.(png|webp)$)/, '') };
     const standard = standardPanel(q);
     if (standard) {
       const [file, panelCrop] = standard;
@@ -541,7 +569,8 @@ async function main() {
     const layout = layouts[token]?.[q.id] ?? layouts[token]?.[key];
     if (['what', 'where'].includes(token) && !layout) throw Error('Missing visual focus for ' + q.id);
     // Every tense of a masked scene refers to the same image the coordinates were drawn against.
-    const sourceBase = referenceScenes.get(token + ':' + base.contrastFamily) ?? base;
+    const sourceBase = referenceScenes.get(token + ':' + base.contrastFamily) ??
+      (base.meaning === 'experience' ? byId.get(manifest[base.id]?.reusedFrom) : null) ?? base;
     const sourceArt = manifest[sourceBase.id];
     const file = sourceArt?.originalFile || sourceArt?.file;
     if (!file) throw Error('Missing source art for ' + q.id);
@@ -560,7 +589,6 @@ async function main() {
     listener: [material + 'set-01/05-girl-listening.png'],
     'second-listener': [material + 'set-01/08-purple-girl-listening.png'],
     boy: [material + 'set-01/04-boy-speaking.png'],
-    'boy-up': [material + 'original-scenes/boyposes.png', [0, 0, 887, 887]],
     'boy-should': [pose + 'boy-should.png'],
     'boy-must': [pose + 'boy-must.png'],
     'boy-can': [pose + 'boy-can.png'],
@@ -622,9 +650,9 @@ async function main() {
       const result = await send('Runtime.evaluate', { expression, awaitPromise: true, returnByValue: true });
       if (result.exceptionDetails) throw Error(q.id + ': ' + result.exceptionDetails.exception?.description);
       const { url, image } = result.result.value;
-      const data = url.match(/^data:image\/webp;base64,(.+)$/);
-      if (!data) throw Error('Invalid WebP for ' + q.id);
-      fs.writeFileSync(path.join(output, q.id + '.webp'), Buffer.from(data[1], 'base64'));
+      const data = url.match(/^data:image\/(webp|png);base64,(.+)$/);
+      if (!data) throw Error('Invalid illustration for ' + q.id);
+      fs.writeFileSync(path.join(output, q.id + '.' + data[1]), Buffer.from(data[2], 'base64'));
       if (!image.questionMarkInArt) delete image.questionMarkInArt;
       entries[q.id] = { ...image, source: file };
       if ((i + 1) % 50 === 0 || i + 1 === pending.length) console.log(`Composed ${i + 1}/${pending.length}`);

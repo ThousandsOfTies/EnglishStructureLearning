@@ -5,14 +5,9 @@ const ConstructionChoices = (() => {
   const { targetRole, isSupportRole, predicateSupportRoles } =
     typeof module !== 'undefined' && module.exports ? require('./grading.js') : ConstructionGrading;
   const basicSupportChoices = ['する', 'した', 'である', 'であった'];
-  const supportChoiceGroups = {
-    do: ['する', 'した'],
-    be: ['である', 'であった'],
-    have: ['もっている'],
-    'do-polarity': ['する', 'した', '〜しない', '〜しなかった'],
-    'be-polarity': ['である', 'であった', '〜ではない', '〜ではなかった'],
-    'have-polarity': ['もっている', 'もっていない'],
-  };
+  const presentSupports = ['する', 'である'];
+  const perfectSupports = [...basicSupportChoices, 'もっている'];
+  const polaritySupports = [...perfectSupports, '〜しない', '〜しなかった', '〜ではない', '〜ではなかった', 'もっていない'];
   const supportLabels = {
     する: '（→）する',
     した: '（→）した',
@@ -38,24 +33,16 @@ const ConstructionChoices = (() => {
         modals.might, negativeModals['might not'],
       ])];
     }
-    if (category === '否定') {
-      if (correct === '〜しない' || correct === '〜しなかった') return [...supportChoiceGroups['do-polarity']];
-      if (correct === '〜ではない' || correct === '〜ではなかった') return [...supportChoiceGroups['be-polarity']];
-      if (correct === 'もっていない') return [...supportChoiceGroups['have-polarity']];
-    }
+    if (!Object.hasOwn(supportLabels, correct)) return null;
+    if (q.level === 1) return [...presentSupports];
     const hasModal = q.practiceFormat !== 'slots' &&
       q.blocks.some(([role]) => role === '助動詞' || role === '助動詞＋否定');
-    const withPolarity = q.practiceFormat === 'modifiers' && !hasModal;
-    if (correct === 'する' || correct === 'した') {
-      if (q.level === 1) return ['する'];
-      return [...supportChoiceGroups[withPolarity ? 'do-polarity' : 'do']];
-    }
-    if (correct === 'である' || correct === 'であった') {
-      if (q.level === 1 || hasModal) return ['である'];
-      return [...supportChoiceGroups[withPolarity ? 'be-polarity' : 'be']];
-    }
-    if (correct === 'もっている') return [...supportChoiceGroups.have];
-    return null;
+    if (hasModal && category === 'be') return ['である'];
+    if (category === '否定' || (q.practiceFormat === 'modifiers' && !hasModal)) return [...polaritySupports];
+    const hasExperience = q.level === 2 && q.contrastFamily && q.meaning !== 'ongoing' &&
+      choiceIndex(data.examples).byId.has(q.contrastFamily + '-experience');
+    if (hasExperience || q.question?.token === 'whether' || correct === 'もっている') return [...perfectSupports];
+    return [...basicSupportChoices];
   }
   function rotateChoices(options, seed) {
     // Rotation uses a character sum to preserve the published menu order.
@@ -85,13 +72,6 @@ const ConstructionChoices = (() => {
     const conflicts = new Map();
     for (const group of groups) {
       const labels = new Set(group.split(' '));
-      // A picture that fits both actions in the progressive also fits both participles.
-      if (role === 'predicate') {
-        for (const label of group.split(' ')) {
-          if (label.endsWith('ている')) labels.add(label.slice(0, -3) + 'た');
-          if (label.endsWith('でいる')) labels.add(label.slice(0, -3) + 'だ');
-        }
-      }
       for (const label of labels) {
         if (!conflicts.has(label)) conflicts.set(label, new Set());
         for (const other of labels) conflicts.get(label).add(other);
@@ -114,13 +94,27 @@ const ConstructionChoices = (() => {
     }
     return selected;
   }
-  function choiceLabel(q, target, value) {
-    if (target === 'predicate' && q.group === 'make' && q.frame === 'object-description') {
-      if (value === 'させる') return '〜な気持ちにする';
-      if (value === 'させている') return '〜な気持ちにしている';
-      if (value === 'させた') return '〜な気持ちにした';
+  function partLabel(q, role, value, showHint = q.level === 1) {
+    if (!showHint || !['predicate', '述語', '述語の残り', 'いるもの'].includes(role)) return supportLabel(role, value);
+    // The symbol describes the predicate, even with have + been or a modal.
+    const be = q.practiceFormat === 'slots'
+      ? ['である', 'であった'].includes(q.slots.support.ja) || (q.meaning === 'experience' && q.group.startsWith('be-'))
+      : role === 'いるもの' || role === '述語の残り' ||
+        q.blocks.some(([r, en]) => (predicateSupportRoles.includes(r) && /^(am|is|are|was|were|be)( not)?$/i.test(en)) ||
+          (r === '述語' && /^been\b/i.test(en)));
+    return (be ? '（＝）' : '（→）') + value;
+  }
+  function choiceLabel(q, target, value, showHint) {
+    // With a following be, use the same wording whether or not might is correct.
+    if (q.blocks?.[target]?.[0] === '助動詞' && q.blocks.some(([role]) => role === 'be')) {
+      return value.replace(/^〜するかもしれない/, '〜かもしれない');
     }
-    return supportLabel(targetRole(q, target), value);
+    if (target === 'predicate' && q.group === 'make' && q.frame === 'object-description') {
+      if (value === 'させる') value = '〜な気持ちにする';
+      if (value === 'させている') value = '〜な気持ちにしている';
+      if (value === 'させた') value = '〜な気持ちにした';
+    }
+    return partLabel(q, targetRole(q, target), value, showHint);
   }
   function predicateForm(q, [category, english]) {
     if (q.practiceFormat === 'slots') {
@@ -129,7 +123,6 @@ const ConstructionChoices = (() => {
     } else {
       if (category === '述語の残り') return 'complement';
       const supports = q.blocks.filter(([role]) => predicateSupportRoles.includes(role));
-      if (supports.some(([, en]) => /^(?:have|has)(?: not)?$/i.test(en))) return 'experience';
       if (supports.some(([, en]) => /^(?:am|is|are|was|were|be)(?: not)?$/i.test(en))) {
         return /^\w+ing(?: |$)/i.test(english) ? 'ongoing' : 'complement';
       }
@@ -241,7 +234,6 @@ const ConstructionChoices = (() => {
   }
   function pictureCandidates(data, q, menuRole, answer, scene) {
     if (menuRole === 'S') {
-      if (q.practiceFormat === 'modifiers') return;
       const peers = vocabularyByAnswer.S.get(answer);
       if (peers) return [answer, ...distinctAlternatives(answer, peers).slice(0, 3)];
       return;
@@ -249,6 +241,11 @@ const ConstructionChoices = (() => {
     if (scene?.group === 'pronouns-object' && menuRole === 'P1') return [...subjectChoices];
     if (scene?.group === 'pronouns-reflexive' && menuRole === 'P1') {
       return [answer, 'お父さん', 'お母さん', '先生'];
+    }
+    if (q.question && menuRole === '頻度') {
+      // Keep ever available on the other questions too, without pairing
+      // the visually similar よく and たいてい.
+      return ['いつも', answer === 'たいてい' ? 'たいてい' : 'よく', 'ときどき', '今まで'];
     }
     if (!answer && (menuRole === 'P1' || menuRole === 'P2')) {
       return menuRole === 'P1' ? ['鉛筆', '定規', '消しゴム', '色鉛筆'] : ['本', 'ボール', '花', 'くまのぬいぐるみ'];
@@ -267,14 +264,14 @@ const ConstructionChoices = (() => {
       const preferred = menuRole === 'P1' ? preferredObjects(verb, q.level, answer) : null;
       const labels = preferred ? [...preferred.split(' '), ...related] : related;
       const alternatives = distinctAlternatives(answer, labels.filter(label => q.practiceFormat === 'slots' || available.has(label)));
-      const selected = pictureAlternatives(menuRole, answer, alternatives, 3);
-      if (menuRole === 'place' && !selected.length) {
-        // A table can also look like a desk or be in a kitchen. Try other
-        // settings from the lesson dictionary, keeping the same conflict checks.
-        const settings = ['公園で', '図書館で', '駅で', '庭で', 'お店で'].filter(label => available.has(label));
-        return [answer, ...pictureAlternatives(menuRole, answer, distinctAlternatives(answer, settings), 3)];
+      if (menuRole === 'place') {
+        // A table can also look like a desk or be in a kitchen. Keep fallback
+        // settings subject to the same conflict checks as the closest peers.
+        for (const label of ['公園で', '駅で', '庭で', 'お店で', '図書館で']) {
+          if (label !== answer && available.has(label) && !alternatives.includes(label)) alternatives.push(label);
+        }
       }
-      return [answer, ...selected];
+      return [answer, ...pictureAlternatives(menuRole, answer, alternatives, 3)];
     }
   }
   function preferredObjects(verb, level, answer) {
@@ -302,6 +299,10 @@ const ConstructionChoices = (() => {
   function slotCandidates(data, q, role) {
     if (role === 'support') {
       return supportChoices(data, q, 'support', q.slots.support.ja) ?? [...basicSupportChoices];
+    }
+    // Reuse all four choices, so even the distractors do not reveal the tense.
+    if (role === 'predicate' && q.contrastFamily && (q.meaning === 'past' || q.meaning === 'experience')) {
+      q = choiceIndex(data.examples).byId.get(q.contrastFamily);
     }
     const form = role === 'predicate'
       ? predicateForm(q, ['predicate', q.slots.predicate.en]) : null;
@@ -377,6 +378,6 @@ const ConstructionChoices = (() => {
       return rank || japaneseOrder.compare(left, right) || (left < right ? -1 : Number(left > right));
     });
   }
-  return { choicesFor, choiceLabel, supportLabel };
+  return { choicesFor, choiceLabel, supportLabel, partLabel };
 })();
 if (typeof module !== 'undefined' && module.exports) module.exports = ConstructionChoices;

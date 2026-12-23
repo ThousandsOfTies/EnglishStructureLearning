@@ -14,7 +14,7 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
   const seatSlot = `<div class="slot seat" title="${seatTitle}">空席</div>`;
 
   function poolCardHTML(card, i) {
-    return `<button class="card ${session.selected === i ? 'selected' : ''}" data-card="${i}" aria-pressed="${session.selected === i}">${esc(Construction.supportLabel(card.role, card.text))}</button>`;
+    return `<button class="card ${session.selected === i ? 'selected' : ''}" data-card="${i}" aria-pressed="${session.selected === i}">${esc(Construction.partLabel(getQ(), card.role, card.text, session.showPredicateHint()))}</button>`;
   }
   function renderActivity(q) {
     const options = Construction.listeningChoices(q, DATA.examples, visualKey);
@@ -52,23 +52,29 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
       renderResult(q);
       return;
     }
-    const targets = Construction.targetsFor(q).map((id, index) => ({
-      id, index, role: Construction.targetRole(q, id),
-      en: q.practiceFormat === 'slots' ? q.slots[id].en : q.blocks[id]?.[1],
-    }));
-    const visibleTargets = targets.filter(({ role, id }) => role !== '疑問主部２' || Construction.usesTarget(q, id));
-    const parts = practiceParts(visibleTargets, q);
-    const enabled = new Set(enabledTargets());
     if (pictureMode) {
-      renderPictureChoices(q, parts, enabled);
+      renderPictureChoices(q);
     } else {
+      const enabled = new Set(enabledTargets());
       const cards = Construction.cardsFor(q), placements = attempt();
       renderCardPool(q, cards, placements);
-      renderCardSlots(q, cards, placements, parts, enabled);
+      renderCardSlots(q, cards, placements, visibleParts(q, enabled), enabled);
     }
     if (!$('pictureScene').hidden) renderPicture(q);
     if (updateResult) renderResult(q);
     else renderSlotFeedback();
+  }
+  function visibleParts(q, enabled) {
+    const targets = Construction.targetsFor(q).map((id, index) => ({
+      id, index, role: Construction.targetRole(q, id),
+      en: q.practiceFormat === 'slots' ? q.slots[id].en : q.blocks[id]?.[1],
+    }));
+    return practiceParts(targets.filter(({ role, id }) => {
+      if (role === '疑問主部２') return Construction.usesTarget(q, id);
+      // An extra modifier box (ever) would give away Have before it is chosen.
+      if (usingLists() && role === '頻度') return enabled.has(id) || Object.hasOwn(picks(), id);
+      return true;
+    }), q);
   }
   function renderCardPool(q, cards, placements) {
     const remaining = Construction.cardPoolIndices(q, cards).filter(i => !placements[i]);
@@ -79,15 +85,19 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
     const prompt = role === 'question-marker' || role.startsWith('疑問主部＝') ? '疑問主部１' : label;
     return { prompt };
   }
-  function renderPictureChoices(q, targets, enabled) {
+  function renderPictureChoices(q) {
+    const enabled = new Set(enabledTargets());
+    const targets = visibleParts(q, enabled);
     const values = picks();
     $('slots').innerHTML = renderPartGroups(targets, ({ id, role, label, seat }) => {
       if (seat) return seatSlot;
       const { prompt } = choiceMeta(q, id, role, label);
       const selectable = enabled.has(id);
-      const used = Construction.usesTarget(q, id);
+      // Yesterday and a blank time slot must look alike until the tense is chosen.
+      const hideTimeHint = q.level === 2 && role === 'time' && !values.support;
+      const used = hideTimeHint || Construction.usesTarget(q, id);
       const selectedValue = values[id];
-      const display = selectedValue !== undefined ? Construction.choiceLabel(q, id, selectedValue) : prompt;
+      const display = selectedValue !== undefined ? Construction.choiceLabel(q, id, selectedValue, session.showPredicateHint(q)) : prompt;
       const accessibleLabel = selectedValue !== undefined ? `${prompt}：${display}` : prompt;
       return `
       <button type="button" class="slot list-choice${used ? '' : ' unused-choice'}${selectedValue ? '' : ' placeholder'}" id="choice-${esc(id)}"
@@ -108,7 +118,7 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
       <button type="button" class="choice-option choice-option-clear" role="option"
         data-choice-value="__unanswered__" aria-selected="${selectedValue === undefined}">${esc(prompt)}</button>
       ${choices.map(text => `<button type="button" class="choice-option" role="option"
-        data-choice-value="${esc(text)}" aria-selected="${selectedValue === text}">${esc(Construction.choiceLabel(q, id, text))}</button>`).join('')}`;
+        data-choice-value="${esc(text)}" aria-selected="${selectedValue === text}">${esc(Construction.choiceLabel(q, id, text, session.showPredicateHint(q)))}</button>`).join('')}`;
   }
   function selectChoiceValue(trigger, option) {
     const role = trigger.dataset.choice;
@@ -118,18 +128,9 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
     const nextValue = value === '__unanswered__' ? undefined : value;
     if (!session.changeChoice(role, nextValue)) return;
     stopSpeech();
-    const values = picks();
-    const enabled = enabledTargets();
-    const prompt = trigger.dataset.prompt || '';
-    const display = nextValue !== undefined ? Construction.choiceLabel(q, role, nextValue) : prompt;
-    trigger.querySelector('.list-choice-label').textContent = display;
-    trigger.setAttribute('aria-label', nextValue !== undefined ? `${prompt}：${display}` : prompt);
-    for (const button of $('slots').querySelectorAll('[data-choice]')) {
-      const id = button.dataset.choice;
-      button.disabled = !enabled.includes(id);
-      button.classList.toggle('placeholder', !values[id]);
-    }
-    if (hadFeedback) renderResult(getQ());
+    renderPictureChoices(q);
+    if (hadFeedback) renderResult(q);
+    return $('choice-' + role);
   }
   function renderCardSlots(active, cards, placements, targets, enabled) {
     $('slots').innerHTML = renderPartGroups(targets, ({ id: target, role, label, index, seat }) => {
@@ -138,7 +139,7 @@ function createExerciseView({ $, esc, session, layout, artwork, speech, result, 
       const used = Construction.usesTarget(active, target);
       const slotName = active.practiceFormat === 'modifiers' && role !== 'support' ? `${index + 1}. ${label}` : label;
       const card = cards[i];
-      const contents = card ? Construction.supportLabel(card.role, card.text) : undefined;
+      const contents = card ? Construction.partLabel(getQ(), card.role, card.text, session.showPredicateHint()) : undefined;
       const accessibleLabel = contents ? `${slotName}：${contents}` : `${slotName}に置く`;
       const cardState = contents ? ` data-card="${i}" aria-pressed="${session.selected === i}"` : '';
       return `<button type="button" class="slot card-slot${used ? '' : ' unused-choice'}${contents ? ' card' : ''}${session.selected === i ? ' selected' : ''}"

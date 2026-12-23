@@ -60,21 +60,21 @@
 }
 
 /* Keep all four scenes at the same scale and use the paper margin beside the frame. */
-.listen-grid:has(.hour-clock) {
-  --clock-size: max(32px, 18%);
+.listen-grid:has(.hour-clock, .event-date) {
+  --calendar-size: max(32px, 18%);
 }
 
-.listen-grid:has(.hour-clock) .scene-visual > :is(.scene-illustration, .marked-illustration) {
-  width: calc(105% - var(--clock-size));
+.listen-grid:has(.hour-clock, .event-date) .scene-visual > :is(.scene-illustration, .marked-illustration) {
+  width: calc(105% - var(--calendar-size));
   margin-inline: auto;
 }
 
-.listen-grid .scene-visual:has(.hour-clock) > .scene-illustration {
+.listen-grid .scene-visual:has(.hour-clock, .event-date) > .scene-illustration {
   margin-left: 0;
 }
 
-.listen-grid:has(.hour-clock) .day-calendar {
-  width: var(--clock-size);
+.listen-grid:has(.hour-clock, .event-date) .day-calendar {
+  width: var(--calendar-size);
   top: 3%;
 }
 

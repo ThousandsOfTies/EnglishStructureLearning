@@ -1,4 +1,4 @@
-# レベル3：助動詞・否定・頻度・188文
+# レベル3：助動詞・否定・頻度・198文
 
 日本語のカードを、できあがる英文の順に並べます。
 
@@ -2099,7 +2099,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 乗った | 自転車 |
+| 私 | もっていない | 乗る | 自転車 |
 | I | have not | ridden | a bike |
 
 ### 161　have not：したことがない
@@ -2112,7 +2112,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 乗った | ポニー |
+| 私 | もっていない | 乗る | ポニー |
 | I | have not | ridden | a pony |
 
 ### 162　have not：したことがない
@@ -2125,7 +2125,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | あげた | たこ |
+| 私 | もっていない | あげる | たこ |
 | I | have not | flown | a kite |
 
 ### 163　have not：したことがない
@@ -2138,7 +2138,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 跳んだ | ロープ |
+| 私 | もっていない | 跳ぶ | ロープ |
 | I | have not | jumped | rope |
 
 ### 164　have not：したことがない
@@ -2151,7 +2151,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 弾いた | バイオリン |
+| 私 | もっていない | 弾く | バイオリン |
 | I | have not | played | the violin |
 
 ### 165　have not：したことがない
@@ -2164,7 +2164,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | けった | ボール |
+| 私 | もっていない | ける | ボール |
 | I | have not | kicked | a ball |
 
 ### 166　have not：したことがない
@@ -2177,7 +2177,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 弾いた | ピアノ |
+| 私 | もっていない | 弾く | ピアノ |
 | I | have not | played | the piano |
 
 ### 167　have not：したことがない
@@ -2190,7 +2190,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 水やりした | 花 |
+| 私 | もっていない | 水をやる | 花 |
 | I | have not | watered | the flowers |
 
 ### 168　have not：したことがない
@@ -2203,7 +2203,7 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 描いた | 絵 |
+| 私 | もっていない | 描く | 絵 |
 | I | have not | painted | a picture |
 
 ### 169　have not：したことがない
@@ -2216,12 +2216,142 @@ doesが付くと、drinksはdrinkになります。
 
 | S | 否定 | 述語 | P1 |
 | --- | --- | --- | --- |
-| 私 | もっていない | 作った | のり巻き |
+| 私 | もっていない | 作る | のり巻き |
 | I | have not | made | sushi rolls |
+
+### 170　has not：したことがない
+
+彼はこれまでに公園でスクーターに乗ったことが一度もありません。
+
+**He has not ridden a scooter in the park.**
+
+元の文：He has ridden a scooter in the park.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼 | もっていない | 乗る | スクーター | 公園で |
+| He | has not | ridden | a scooter | in the park |
+
+### 171　has not：したことがない
+
+彼女はこれまでに湖で泳いだことが一度もありません。
+
+**She has not swum in the lake.**
+
+元の文：She has swum in the lake.
+
+| S | 否定 | 述語 | 場所 |
+| --- | --- | --- | --- |
+| 彼女 | もっていない | 泳ぐ | 湖で |
+| She | has not | swum | in the lake |
+
+### 172　has not：したことがない
+
+彼はこれまでに公園で赤いたこを飛ばしたことが一度もありません。
+
+**He has not flown a red kite in the park.**
+
+元の文：He has flown a red kite in the park.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼 | もっていない | 飛ばす | 赤いたこ | 公園で |
+| He | has not | flown | a red kite | in the park |
+
+### 173　has not：したことがない
+
+彼女はこれまでに公園で小さな丘に登ったことが一度もありません。
+
+**She has not climbed a small hill in the park.**
+
+元の文：She has climbed a small hill in the park.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼女 | もっていない | 登る | 小さな丘 | 公園で |
+| She | has not | climbed | a small hill | in the park |
+
+### 174　has not：したことがない
+
+彼はこれまでに部屋でおどったことが一度もありません。
+
+**He has not danced in his room.**
+
+元の文：He has danced in his room.
+
+| S | 否定 | 述語 | 場所 |
+| --- | --- | --- | --- |
+| 彼 | もっていない | おどる | 部屋で |
+| He | has not | danced | in his room |
+
+### 175　has not：したことがない
+
+彼女はこれまでに家で英語を話したことが一度もありません。
+
+**She has not spoken English at home.**
+
+元の文：She has spoken English at home.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼女 | もっていない | 話す | 英語 | 家で |
+| She | has not | spoken | English | at home |
+
+### 176　has not：したことがない
+
+彼はこれまでに公園で友だちとかくれんぼをしたことが一度もありません。
+
+**He has not played hide-and-seek with friends in the park.**
+
+元の文：He has played hide-and-seek with friends in the park.
+
+| S | 否定 | 述語 | P1 | P2 | 場所 |
+| --- | --- | --- | --- | --- | --- |
+| 彼 | もっていない | 遊ぶ | かくれんぼ | 友だちと | 公園で |
+| He | has not | played | hide-and-seek | with friends | in the park |
+
+### 177　has not：したことがない
+
+彼女はこれまでに学校で新しい歌を習ったことが一度もありません。
+
+**She has not learned a new song at school.**
+
+元の文：She has learned a new song at school.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼女 | もっていない | 習う | 新しい歌 | 学校で |
+| She | has not | learned | a new song | at school |
+
+### 178　has not：したことがない
+
+彼はこれまでに海で泳いだことが一度もありません。
+
+**He has not swum in the sea.**
+
+元の文：He has swum in the sea.
+
+| S | 否定 | 述語 | 場所 |
+| --- | --- | --- | --- |
+| 彼 | もっていない | 泳ぐ | 海で |
+| He | has not | swum | in the sea |
+
+### 179　has not：したことがない
+
+彼女はこれまでにテーブルでカレーを味見したことが一度もありません。
+
+**She has not tasted the curry at the table.**
+
+元の文：She has tasted the curry at the table.
+
+| S | 否定 | 述語 | P1 | 場所 |
+| --- | --- | --- | --- | --- |
+| 彼女 | もっていない | 味見する | カレー | テーブルで |
+| She | has not | tasted | the curry | at the table |
 
 ## いつも・よく・ときどき・たいてい
 
-### 170　often：よくする
+### 180　often：よくする
 
 私は放課後、家でよく動物の本を読みます。
 
@@ -2234,7 +2364,7 @@ doesが付くと、drinksはdrinkになります。
 | 私 | する | よく | 読む | 動物の本 | 家で | 放課後に |
 | I | （発音なし） | often | read | an animal book | at home | after school |
 
-### 171　always：いつもする
+### 181　always：いつもする
 
 彼女は朝、いつも自分のかばんを確かめます。
 
@@ -2247,7 +2377,7 @@ doesが付くと、drinksはdrinkになります。
 | 彼女 | する | いつも | 確かめる | 自分のかばん | 朝に |
 | She | （発音なし） | always | checks | her bag | in the morning |
 
-### 172　sometimes＋P1・P2：ときどきする
+### 182　sometimes＋P1・P2：ときどきする
 
 私たちは家で、ときどき彼女に花をあげます。
 
@@ -2260,7 +2390,7 @@ doesが付くと、drinksはdrinkになります。
 | 私たち | する | ときどき | あげる | 彼女 | 花 | 家で |
 | We | （発音なし） | sometimes | give | her | a flower | at home |
 
-### 173　can＋not＋always＋be：いつもできるとは限らない
+### 183　can＋not＋always＋be：いつもできるとは限らない
 
 私はいつもうれしい気持ちでいられるわけではありません。
 
@@ -2275,7 +2405,7 @@ doesが付くと、drinksはdrinkになります。
 
 can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜とは限らない」で、never「一度も〜ない」とは違います。
 
-### 174　often：よくする
+### 184　often：よくする
 
 私はよく日曜日に公園に行きます。
 
@@ -2288,7 +2418,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私 | する | よく | 行く | 公園 | 日曜日に |
 | I | （発音なし） | often | go to | the park | on Sundays |
 
-### 175　often：よくする
+### 185　often：よくする
 
 私たちはよく公園に来ます。
 
@@ -2301,7 +2431,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | よく | 来る | 公園 |
 | We | （発音なし） | often | come to | the park |
 
-### 176　sometimes：ときどきする
+### 186　sometimes：ときどきする
 
 彼はときどき週末に公園で赤いたこを飛ばします。
 
@@ -2314,7 +2444,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | 飛ばす | 赤いたこ | 公園で | 週末に |
 | He | （発音なし） | sometimes | flies | a red kite | in the park | on weekends |
 
-### 177　often：よくする
+### 187　often：よくする
 
 彼らはよくベンチで休みます。
 
@@ -2327,7 +2457,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | よく | 休む | ベンチで |
 | They | （発音なし） | often | rest | on a bench |
 
-### 178　usually：たいていする
+### 188　usually：たいていする
 
 彼らはたいてい授業中にテーブルで紙を切ります。
 
@@ -2340,7 +2470,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼ら | する | たいてい | 切る | 紙 | テーブルで | 授業中に |
 | They | （発音なし） | usually | cut | paper | at the table | in class |
 
-### 179　sometimes：ときどきする
+### 189　sometimes：ときどきする
 
 彼はときどきお昼ごはんのときにコップにジュースをそそぎます。
 
@@ -2353,7 +2483,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | ときどき | そそぐ | ジュース | コップに | お昼ごはんのときに |
 | He | （発音なし） | sometimes | pours | juice | into a cup | at lunchtime |
 
-### 180　always：いつもする
+### 190　always：いつもする
 
 それはいつも授業中に学校で英語の単語を書きます。
 
@@ -2366,7 +2496,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | それ | する | いつも | 書く | 英語の単語 | 学校で | 授業中に |
 | It | （発音なし） | always | writes | an English word | at school | in class |
 
-### 181　usually：たいていする
+### 191　usually：たいていする
 
 私たちはたいてい授業中に学校でうさぎをかきます。
 
@@ -2379,7 +2509,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | する | たいてい | かく | うさぎ | 学校で | 授業中に |
 | We | （発音なし） | usually | draw | a rabbit | at school | in class |
 
-### 182　always：いつもする
+### 192　always：いつもする
 
 彼はいつも放課後に部屋でおどります。
 
@@ -2392,7 +2522,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | する | いつも | おどる | 部屋で | 放課後に |
 | He | （発音なし） | always | dances | in his room | after school |
 
-### 183　always：いつもする
+### 193　always：いつもする
 
 彼女はいつも放課後に学校で黒板をそうじします。
 
@@ -2405,7 +2535,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | する | いつも | そうじする | 黒板 | 学校で | 放課後に |
 | She | （発音なし） | always | cleans | the board | at school | after school |
 
-### 184　be＋always：いつも〜である
+### 194　be＋always：いつも〜である
 
 彼女はいつも家でうれしいです。
 
@@ -2418,7 +2548,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | いつも | うれしい | 家で |
 | She | is | always | happy | at home |
 
-### 185　be＋often：よく〜である
+### 195　be＋often：よく〜である
 
 彼はよく学校でいそがしいです。
 
@@ -2431,7 +2561,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼 | である | よく | いそがしい | 学校で |
 | He | is | often | busy | at school |
 
-### 186　be＋always：いつも〜である
+### 196　be＋always：いつも〜である
 
 私たちはいつも図書館で静かです。
 
@@ -2444,7 +2574,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 私たち | である | いつも | 静か | 図書館で |
 | We | are | always | quiet | in the library |
 
-### 187　be＋sometimes：ときどき〜である
+### 197　be＋sometimes：ときどき〜である
 
 彼女はときどき眠いです。
 
@@ -2457,7 +2587,7 @@ can＋notは普通cannotと続けて書きます。not alwaysは「いつも〜�
 | 彼女 | である | ときどき | 眠い |
 | She | is | sometimes | sleepy |
 
-### 188　be＋usually：たいてい〜である
+### 198　be＋usually：たいてい〜である
 
 彼らはたいてい準備万端です。
 

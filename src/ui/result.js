@@ -5,12 +5,24 @@ function createResultView({ $, esc, session, labelParts, speech }) {
   const { speak, hasSpeech, clearSpeechRange } = speech;
   const { comparisonRows, comparisonParts } = ConstructionComparison;
   const compareDialog = $('compareDialog');
+  const sentenceTitle = $('compareTitle').textContent;
   let comparisons = [];
 
+  function pictureComparison(pictures) {
+    if (!pictures) return '';
+    return `<div class="picture-comparison">${pictures.map(({ file, alt, label, caption }) =>
+      `<figure>
+        <img src="${esc(file)}" alt="${esc(alt)}" width="860" height="644">
+        <figcaption><strong>${esc(label)}</strong>${esc(caption)}</figcaption>
+      </figure>`).join('')}</div>`;
+  }
+
   function openComparison() {
-    if (!session.answerResult || !comparisons.length) return;
+    const pictures = getQ().comparisonPictures;
+    if (!session.answerResult || !(comparisons.length || pictures)) return;
     speech.stopSpeech();
-    $('compareStatus').textContent = hasSpeech ? '' : 'このブラウザーでは音声を再生できません。';
+    $('compareTitle').textContent = pictures ? 'この・それ・あれをくらべる' : sentenceTitle;
+    $('compareStatus').textContent = hasSpeech || !comparisons.length ? '' : 'このブラウザーでは音声を再生できません。';
     $('compareRows').innerHTML = comparisons.map((row, index) => {
       const english = comparisonParts(comparisons, row).map(({ text, changed }) =>
         changed ? `<mark>${esc(text)}</mark>` : esc(text)).join('');
@@ -18,8 +30,9 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       return `<button type="button" data-compare="${index}" aria-current="${current}" ${hasSpeech ? '' : 'disabled'}>
         <span class="muted">${current ? 'この問題　' : ''}${esc(row.ja)}</span>
         <span lang="en">${english}</span></button>`;
-    }).join('');
+    }).join('') + pictureComparison(pictures);
     compareDialog.showModal();
+    compareDialog.querySelector('.guide-content').scrollTop = 0;
     $('compareRows').querySelector('[aria-current="true"]')?.scrollIntoView({ block: 'nearest' });
   }
   $('compareRows').addEventListener('click', event => {
@@ -66,7 +79,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
       $('result').replaceChildren();
       return;
     }
-    const parts = labelParts(Construction.cardsFor(q).map((card, index) => ({ ...card, index })), q);
+    const parts = labelParts(Construction.answerCardsFor(q).map((card, index) => ({ ...card, index })), q);
     comparisons = comparisonRows(session.data.examples, q);
     const speedLabel = speedLabels[speech.speed] || speedLabels.normal;
     $('result').innerHTML = `
@@ -74,11 +87,13 @@ function createResultView({ $, esc, session, labelParts, speech }) {
         <div class="spoken" role="group" aria-label="英文の対訳カード">${parts.map(({ role, en, text, index, label }) => {
           const content = `
             <span class="answer-label">${esc(label)}</span>
-            <span class="answer-ja">${esc(Construction.supportLabel(role, text))}</span>`;
+            <span class="answer-ja">${esc(Construction.partLabel(q, role, text, session.showPredicateHint(q)))}</span>`;
           const english = en?.trim();
-          return english
-            ? `<button type="button" class="answer-part" data-role="${esc(role)}" data-speak-part="${index}" ${hasSpeech ? '' : 'disabled'}>${content}<span lang="en">${esc(english)}</span></button>`
-            : `<div class="answer-part japanese-only" data-role="${esc(role)}">${content}</div>`;
+          if (english) {
+            return `<button type="button" class="answer-part" data-role="${esc(role)}" data-speak-part="${index}" ${hasSpeech ? '' : 'disabled'}>${content}<span lang="en">${esc(english)}</span></button>`;
+          }
+          const cue = renderSilentHint(q, parts, role, text);
+          return `<div class="answer-part japanese-only" data-role="${esc(role)}">${content}${cue}</div>`;
         }).join('')}<span class="sentence-ending" lang="en">${q.question ? '?' : '.'}</span></div>
         <div class="result-actions">
           <div class="speech-controls">
@@ -86,7 +101,7 @@ function createResultView({ $, esc, session, labelParts, speech }) {
               <button type="button" id="speakSentence" class="speech-main" ${hasSpeech ? '' : 'disabled'}>${esc(speedLabel)}</button>
               <button type="button" id="speechSpeedToggle" class="speech-speed-toggle" aria-haspopup="listbox" aria-expanded="false" aria-controls="speechSpeedMenu" aria-label="読み上げの速さをえらぶ" ${hasSpeech ? '' : 'disabled'}></button>
             </div>
-            ${comparisons.length ? '<button type="button" id="openCompare" aria-haspopup="dialog" aria-controls="compareDialog">くらべる</button>' : ''}
+            ${comparisons.length || q.comparisonPictures ? '<button type="button" id="openCompare" aria-haspopup="dialog" aria-controls="compareDialog">くらべる</button>' : ''}
             <span class="speech-status" id="speechStatus" role="status">${hasSpeech ? esc(speech.status) : '音声非対応'}</span>
           </div>
         </div>

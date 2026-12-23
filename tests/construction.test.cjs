@@ -142,7 +142,7 @@ test('P1 and P2 distinguish recipient/thing from object/description', () => {
 test('each selectable level has its requested number of examples', () => {
   const foundation = require('../data/foundation-lessons.json');
   assert.deepEqual([1,2,3,4].map(level => draft.examples.filter(q => q.level === level).length),
-    [foundation.length + 4 + 107, 1243, 188, 382]);
+    [foundation.length + 4 + 107, 1243, 198, 392]);
   assert.deepEqual(draft.levels.map(q => q.id), [1,2,3,4]);
   assert.equal(new Set(draft.examples.map(q => q.id)).size, draft.examples.length);
 });
@@ -240,9 +240,9 @@ test('derived practice fills every tense and support combination from the Level 
   assert.ok(!draft.examples.some(q => q.id === 'level3-what-do-taste-2'));
   cells['level3-what-do'].push(eatingQuestion);
   assert.deepEqual(Object.keys(cells).sort(), [
-    'level2-be-not', 'level2-be-often', 'level2-can', 'level2-did-not', 'level2-have-not', 'level2-might',
+    'level2-be-not', 'level2-be-often', 'level2-can', 'level2-did-not', 'level2-has-not', 'level2-have-not', 'level2-might',
     'level2-might-ing', 'level2-must', 'level2-not', 'level2-not-ing', 'level2-often', 'level2-should',
-    'level3-q-be', 'level3-q-can', 'level3-q-did', 'level3-q-do', 'level3-q-have', 'level3-q-ing',
+    'level3-q-be', 'level3-q-can', 'level3-q-did', 'level3-q-do', 'level3-q-has', 'level3-q-have', 'level3-q-ing',
     'level3-what-can', 'level3-what-did', 'level3-what-do', 'level3-what-ing', 'level3-when-did', 'level3-when-do',
     'level3-where-did', 'level3-where-do', 'level3-where-ing', 'level3-who-did', 'level3-who-do', 'level3-who-ing',
   ].sort());
@@ -409,7 +409,8 @@ test('each picture activity has four complete forms using the same participants 
     assert.match(variants[3].en, /^I have /);
     if (family === 'tense-flowers') {
       assert.equal(variants[3].ja, '私は花に水をやって、今も水やりが済んだ状態が続いている。');
-      assert.deepEqual(variants[3].slots.predicate, {ja: '水やりした', en: 'watered'});
+      assert.deepEqual(variants[3].slots.predicate, {ja: '水をやる', en: 'watered'});
+      assert.equal(variants[3].participleJa, '水やりした');
     } else assert.match(variants[3].ja, /今もその経験をもっている。$/u);
     for (const q of variants) {
       assert.deepEqual(q.slots.P1, variants[0].slots.P1);
@@ -420,7 +421,8 @@ test('each picture activity has four complete forms using the same participants 
   assert.deepEqual(rope.map(q => q.slots.predicate.en), ['jump', 'jumping', 'jumped', 'jumped']);
   assert.deepEqual(rope[3].slots.P1, {ja: 'ロープ', en: 'rope'});
   const question = draft.examples.find(q => q.id === 'level3-q-have-tense-rope-experience');
-  assert.deepEqual(question.blocks.slice(-2), [['述語', 'jumped', '跳んだ'], ['P1', 'rope', 'ロープ']]);
+  assert.deepEqual(question.blocks.slice(-2), [['述語', 'jumped', '跳ぶ'], ['P1', 'rope', 'ロープ']]);
+  assert.equal(question.participleJa, '跳んだ');
   assert.equal(question.ja, 'あなたは今までになわとびをしたことがありますか。つまり、今、その経験をもっていますか。');
 });
 

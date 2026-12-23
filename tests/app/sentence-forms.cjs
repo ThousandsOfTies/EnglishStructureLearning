@@ -8,12 +8,32 @@ test('level two past actions keep their Japanese predicate and use the natural E
     assert.deepEqual(q.slots.support, { ja: 'した', en: '' }, q.id);
     const expectedPredicate = get(q.contrastFamily ?? q.foundationId).slots.predicate.ja;
     assert.equal(q.slots.predicate.ja, expectedPredicate, q.id);
-    assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した'], q.id);
+    assert.deepEqual(app.choicesFor(data, q, 'support'), q.contrastFamily ? ['する', 'した', 'である', 'であった', 'もっている'] : ['する', 'した', 'である', 'であった'], q.id);
   }
   const q = get('build-eat-1-past');
   assert.deepEqual(q.slots.predicate, { ja: '食べる', en: 'ate' });
   assert.equal(q.en, 'He ate a rice ball at home yesterday.');
   assert.equal(get('build-be-noun-1-past').slots.support.en, 'was');
+});
+
+test('all three pictures use identical visible predicate and support menus and each tense must be chosen', () => {
+  const labels = (q, role) => app.choicesFor(data, q, role).map(v => app.choiceLabel(q, role, v));
+  for (const perfect of data.examples.filter(q => q.meaning === 'experience')) {
+    const present = get(perfect.contrastFamily);
+    const past = get(perfect.contrastFamily + '-past');
+    const series = [present, past, perfect];
+    const answers = series.map(q => q.slots.support.ja);
+    assert.equal(new Set(answers).size, 3, perfect.id);
+    for (const q of series) {
+      assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した', 'である', 'であった', 'もっている'], q.id);
+      assert.deepEqual(labels(q, 'support'), labels(present, 'support'), q.id);
+      assert.deepEqual(labels(q, 'predicate'), labels(present, 'predicate'), q.id);
+      assert.equal(q.slots.predicate.ja, present.slots.predicate.ja, q.id);
+      for (const support of answers) {
+        assert.equal(app.choiceMatches(q, { support }, 'support'), support === q.slots.support.ja, q.id);
+      }
+    }
+  }
 });
 
 test('level two present perfect grades have or has plus the participle in both modes', () => {
@@ -33,13 +53,29 @@ test('level two present perfect grades have or has plus the participle in both m
     assert.equal(app.choicesCorrect(q, { ...picks, support: 'した' }), false, q.id);
   }
   const q = get('tense-bicycle-experience');
-  assert.deepEqual(q.slots.predicate, { ja: '乗った', en: 'ridden' });
-  assert.deepEqual(app.choicesFor(data, get('build-go-1'), 'support'), ['する', 'した']);
-  assert.deepEqual(app.choicesFor(data, q, 'support'), ['もっている']);
+  assert.deepEqual(q.slots.predicate, { ja: '乗る', en: 'ridden' });
+  assert.deepEqual(app.answerCardsFor(q).find(card => card.role === 'predicate'), { text: '乗った', role: 'predicate', en: 'ridden' });
   assert.ok(!app.choicesFor(data, get('build-like-1'), 'support').includes('もっている'));
-  for (const [id, ambiguous] of [['build-go-1', '歩いた'], ['build-walk-3', '行った'], ['build-write-2', '勉強した'],
-    ['build-be-noun-4', 'お手伝い係だった']]) {
+  for (const [id, ambiguous] of [['build-go-1', '歩く'], ['build-walk-3', '行く'], ['build-write-2', '勉強する'],
+    ['build-be-noun-4', 'お手伝い係']]) {
     assert.ok(!app.choicesFor(data, get(id + '-experience'), 'predicate').includes(ambiguous), id);
+  }
+});
+
+test('participles are reserved for answer cards in affirmative, negative and question forms', () => {
+  const perfect = data.examples.filter(q => q.participleJa);
+  assert.equal(perfect.length, 286 + 20 + 20);
+  for (const q of perfect) {
+    const source = q.derivedFrom ? get(q.derivedFrom) : q;
+    const practice = app.cardsFor(q);
+    const answer = app.answerCardsFor(q);
+    const index = practice.findIndex(c => ['predicate', '述語'].includes(c.role));
+    assert.equal(practice[index].text, get(source.contrastFamily).slots.predicate.ja, q.id);
+    assert.equal(answer[index].text, source.participleJa, q.id);
+    assert.match(answer[index].text, /[ただ]$/u, q.id);
+    assert.deepEqual(answer.map(c => c.en), practice.map(c => c.en), q.id);
+    assert.deepEqual(app.cardsFor(q), practice, q.id);
+    assert.ok(!app.choicesFor(data, q, app.expectedTarget(q, index)).includes(answer[index].text), q.id);
   }
 });
 
@@ -66,7 +102,7 @@ test('level one progressive predicates keep the full Japanese expression with be
   }
   const q = get('build-eat-1-ongoing');
   assert.deepEqual(q.slots.predicate, { ja: '食べている', en: 'eating' });
-  assert.deepEqual(app.choicesFor(data, q, 'support'), ['である', 'であった']);
+  assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'した', 'である', 'であった']);
   assert.ok(!app.choicesFor(data, q, 'support').some(text => /[てで]いる$|途中/u.test(text) && text !== 'もっている'));
   assert.equal(get('build-come-1-ongoing').slots.predicate.ja, '来ている');
 });
@@ -75,7 +111,27 @@ test('the strawberry question starts with a silent question block followed by do
   const q = get('level3-01');
   assert.deepEqual(app.cardsFor(q).map(card => card.text), ['かどうか', 'する', 'あなた', '好き', 'いちご']);
   assert.deepEqual(app.targetsFor(q), ['0', '疑問主部２', '1', '2', '3', '4', 'P2', '場所', '時']);
-  assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した']);
+  assert.deepEqual(app.choicesFor(data, q, '1'), ['する', 'した', 'である', 'であった', 'もっている']);
+});
+
+test('third-person experience pairs keep the subject, participle and scene across all three forms', () => {
+  const negatives = data.examples.filter(q => q.unit === 'not-experience' && q.blocks[1][1] === 'has not');
+  const questions = data.examples.filter(q => q.en.startsWith('Has '));
+  assert.equal(questions.length, 10);
+  for (const subject of ['He', 'She']) {
+    const group = negatives.filter(q => q.blocks[0][1] === subject);
+    assert.equal(group.length, 5);
+    for (const negative of group) {
+      const base = get(negative.practiceBaseId);
+      const question = questions.find(q => q.practiceBaseId === base.id);
+      assert.equal(negative.en, base.en.replace(' has ', ' has not '));
+      assert.equal(question.en, 'Has ' + subject.toLowerCase() + ' ever ' + base.en.split(' has ')[1].slice(0, -1) + '?');
+      assert.deepEqual(question.blocks.slice(4), negative.blocks.slice(2));
+      assert.deepEqual(app.choicesFor(data, negative, '1'), ['する', 'した', 'である', 'であった', 'もっている', '〜しない', '〜しなかった', '〜ではない', '〜ではなかった', 'もっていない']);
+      assert.deepEqual(app.choicesFor(data, question, '1'), ['する', 'した', 'である', 'であった', 'もっている']);
+      assert.equal(app.seatAfter(question.blocks.map(([role]) => role)), 2);
+    }
+  }
 });
 
 test('level three begins with the four degree modals before negative and frequency exercises', () => {
@@ -172,7 +228,13 @@ test('foundation begins with action and both complements, then changes viewpoint
     ['I swim.', 'I am a student.', 'I am happy.', 'You swim.', 'She swims.']);
   for (const q of intro.filter(q => q.slots)) {
     assert.equal(q.slots.time.en, '');
-    assert.deepEqual(app.choicesFor(data, q, 'support'), [q.slots.support.ja], q.id);
+    assert.deepEqual(app.choicesFor(data, q, 'support'), ['する', 'である'], q.id);
+    const symbol = q.slots.support.en ? '（＝）' : '（→）';
+    for (const value of app.choicesFor(data, q, 'predicate')) {
+      assert.ok(app.choiceLabel(q, 'predicate', value).startsWith(symbol), q.id);
+    }
+    const wrong = q.slots.support.en ? 'する' : 'である';
+    assert.equal(app.choiceMatches(q, { support: wrong }, 'support'), false, q.id);
   }
   assert.deepEqual(intro.slice(-4).map(q => q.unit), Array(4).fill('there'));
   assert.equal(get('level3-79').level, 2);

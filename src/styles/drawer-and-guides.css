@@ -150,6 +150,15 @@
   margin: 0;
 }
 
+#guideFramework {
+  margin: 12px 0;
+  border-left: 3px solid var(--blue);
+  padding: 8px 12px;
+  background: #eef5fc;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
 .guide-example {
   margin: 10px 0 0;
   padding: 10px 12px;

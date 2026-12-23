@@ -3,7 +3,7 @@ import json
 from collections import defaultdict
 from dataclasses import dataclass
 
-from advanced_variants import derive
+from advanced_variants import complements, derive
 from construction_settings import UNITS
 
 from .cards import japanese_card_label
@@ -48,6 +48,34 @@ def derive_advanced_scenes(rows, data_dir):
     return rows, AdvancedExercises(modifiers, ordered, modal_meanings, authored['level2ExtraChoices'])
 
 
+def add_has_exercises(scenes, advanced):
+    # Use only experiential readings, not results such as "has gone".
+    for key in ('ride-3', 'swim-3', 'fly-1', 'climb-1', 'dance-3',
+                'speak-3', 'play-2', 'learn-1', 'swim-2', 'taste-2'):
+        q = scenes[f'build-{key}-experience']
+        slots = q['slots']
+        subject, predicate = slots['S'], slots['predicate']
+        assert slots['support']['en'] == 'has' and subject['en'] in ('He', 'She')
+        start, suffix, _ = q['ja'].partition('ことがあり、今もその経験をもっています。')
+        assert suffix, q['id']
+        common = dict(theme=q['theme'], derivedFrom=q['id'], base=q['en'])
+        tail = [['述語', predicate['en'], predicate['ja']], *complements(q)]
+        for ask in (False, True):
+            if ask:
+                blocks = [['support', 'Has', 'もっている'], ['S', subject['en'].lower(), subject['ja']],
+                          ['頻度', 'ever', '今までに'], *tail]
+                item = dict(id=f'level3-q-has-{key}-experience', level=3, unit='whether',
+                            focus='かどうか＋Has', ja=start + 'ことがありますか。',
+                            question=dict(token='whether', spoken=False, target='truth'))
+            else:
+                blocks = [['S', subject['en'], subject['ja']], ['否定', 'has not', 'もっていない'], *tail]
+                item = dict(id=f'level2-has-not-{key}-experience', level=2, unit='not-experience',
+                            focus='has not：したことがない', ja=start + 'ことが一度もありません。')
+            en = ' '.join(word for _, word, _ in blocks) + ('?' if ask else '.')
+            target = advanced.ordered if ask else advanced.modifiers
+            target.append(dict(**common, **item, blocks=blocks, en=en))
+
+
 def modifier_unit(q):
     roles = {role: en for role, en, _ in q['blocks']}
     if '頻度' in roles:
@@ -59,7 +87,7 @@ def modifier_unit(q):
         return 'not-routine'
     if negation == 'did not':
         return 'not-past'
-    if negation == 'have not':
+    if negation in {'have not', 'has not'}:
         return 'not-experience'
     return 'not-ongoing' if roles.get('述語', '').endswith('ing') else 'not-state'
 

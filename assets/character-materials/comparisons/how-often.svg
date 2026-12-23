@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="760" height="200" viewBox="0 0 380 100">
+  <title>週に1回と週に4回を比べる「？」</title>
+  <defs>
+    <g id="week">
+      <rect x="0" y="3" width="238" height="39" rx="7" fill="#fff5de" stroke="#915133" stroke-width="3"/>
+      <path fill="#d3503d" d="M1.5 13V10Q1.5 4.5 7 4.5H231Q236.5 4.5 236.5 10V13Z"/>
+      <path d="M34 14v26M68 14v26M102 14v26M136 14v26M170 14v26M204 14v26" stroke="#d7b28b" stroke-width="2"/>
+      <g fill="#fff2d5" stroke="#704b32" stroke-width="2.4">
+        <rect x="54" y="-1" width="8" height="12" rx="4"/>
+        <rect x="176" y="-1" width="8" height="12" rx="4"/>
+      </g>
+    </g>
+    <path id="tick" fill="none" stroke="#378064" stroke-width="5.6" stroke-linejoin="round" stroke-linecap="round"
+          d="M-9 0L-3 6 9-7"/>
+  </defs>
+  <g transform="translate(13 4)">
+    <use xlink:href="#week"/>
+    <use xlink:href="#tick" x="85" y="27"/>
+    <use xlink:href="#week" y="50"/>
+    <use xlink:href="#tick" x="17" y="77"/>
+    <use xlink:href="#tick" x="85" y="77"/>
+    <use xlink:href="#tick" x="153" y="77"/>
+    <use xlink:href="#tick" x="221" y="77"/>
+  </g>
+  <path d="M267 9Q281 9 281 27V34Q281 50 295 50Q281 50 281 66V73Q281 91 267 91"
+        fill="none" stroke="#284867" stroke-linecap="round" stroke-width="5"/>
+  <g transform="translate(337 51) scale(.92)" fill="#284867">
+    <path d="M-25-18C-25-33-14-41 1-41C17-41 26-32 26-20C26-9 20-4 11 3C6 7 6 9 6 15H-8C-8 4-6 0 2-7C9-13 11-15 11-20C11-26 7-29 0-29C-7-29-11-24-11-18Z"/>
+    <circle cx="-1" cy="31" r="8.6"/>
+  </g>
+</svg>

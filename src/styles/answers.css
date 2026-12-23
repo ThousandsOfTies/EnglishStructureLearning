@@ -91,6 +91,12 @@
   -webkit-touch-callout: none;
 }
 
+.answer-part .support-hint {
+  display: block;
+  color: #858585;
+  white-space: nowrap;
+}
+
 .spoken .range-selected {
   outline: 3px solid var(--blue);
   outline-offset: -2px;
@@ -161,6 +167,17 @@
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
+}
+
+/* The ending distinguishes tense and negation even when the prefix is identical. */
+.slots .list-choice[data-role=support] {
+  height: auto;
+  line-height: 1.25;
+}
+
+.list-choice[data-role=support] .list-choice-label {
+  white-space: normal;
+  text-wrap: balance;
 }
 
 .slots .list-choice:not(.unused-choice)::after {
@@ -414,6 +431,38 @@
   color: #753b08;
   background: #ffebad;
   font-weight: 600;
+}
+
+#compareDialog:has(.picture-comparison) {
+  width: min(1120px,calc(100% - 24px));
+}
+
+.picture-comparison {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: 16px;
+}
+
+.picture-comparison figure {
+  margin: 0;
+}
+
+.picture-comparison img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.picture-comparison strong {
+  display: block;
+  color: var(--blue);
+  margin-top: 4px;
+}
+
+@media(max-width:740px) {
+  .picture-comparison {
+    grid-template-columns: 1fr;
+  }
 }
 
 .answer-part:enabled [lang=en]::after {

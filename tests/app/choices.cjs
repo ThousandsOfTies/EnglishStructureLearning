@@ -3,6 +3,7 @@ const test = require('node:test');
 const assert = require('node:assert/strict');
 const { app, data, get } = require('./fixtures.cjs');
 const basicSubjects = ['私', 'あなた', '彼', '彼女', '私たち', 'あなたたち', '彼ら', 'それ'];
+const nounSubjects = require('../../src/construction-vocab.js').pictureVocabulary.S.flatMap(row => row.split(' '));
 
 test('each used picture menu has one correct answer and distinct visible alternatives except fixed grammar markers', () => {
   for (const q of data.examples) {
@@ -15,17 +16,35 @@ test('each used picture menu has one correct answer and distinct visible alterna
       assert.ok(labels.every(label => label.trim()), context);
       assert.equal(new Set(labels).size, labels.length, context);
       assert.equal(options.filter(value => app.choiceMatches(q, { [target]: value }, target)).length, 1, context);
-      // Existential There, level-one supports, modal-governed be, and present perfect are fixed by the predicate rail.
+      // Only There and modal-governed be are fixed.
       const hasModal = q.practiceFormat !== 'slots' &&
         q.blocks.some(([partRole]) => partRole === '助動詞' || partRole === '助動詞＋否定');
       const answer = q.practiceFormat === 'slots' ? q.slots[target].ja : q.blocks[Number(target)][2];
       if (role === 'there' && q.unit === 'there') assert.deepEqual(labels, ['ほら、いる・あるのは'], context);
       else if (q.level === 1 && (role === 'support' || role === 'be')) {
-        assert.deepEqual(labels, [answer === 'する' ? '（→）する' : '（＝）である'], context);
+        assert.deepEqual(labels, ['（→）する', '（＝）である'], context);
       } else if (role === 'be' && hasModal) assert.deepEqual(labels, ['（＝）である'], context);
-      else if (answer === 'もっている') assert.deepEqual(labels, ['（〜）もっている'], context);
       else assert.ok(labels.length >= 2, context);
     }
+  }
+});
+
+test('recurring support and modifier menus have more than one possible correct label', () => {
+  const menus = new Map();
+  for (const q of data.examples) {
+    for (const target of app.targetsFor(q)) {
+      if (!app.usesTarget(q, target) || !app.isSupportRole(app.targetRole(q, target))) continue;
+      const options = app.choicesFor(data, q, target);
+      if (options.length < 2) continue;
+      const labels = options.map(value => app.choiceLabel(q, target, value));
+      const key = labels.join(' / ');
+      const answer = options.findIndex(value => app.choiceMatches(q, { [target]: value }, target));
+      if (!menus.has(key)) menus.set(key, []);
+      menus.get(key).push(labels[answer]);
+    }
+  }
+  for (const [labels, answers] of menus) {
+    if (answers.length > 1) assert.ok(new Set(answers).size > 1, labels);
   }
 });
 
@@ -38,11 +57,9 @@ test('pronouns keep their order and illustrated nouns are chosen from comparable
         assert.deepEqual(new Set(offered), new Set(['サッカーの試合', '野球の試合', 'バスケットボールの試合', 'テニスの試合']));
       } else if (basicSubjects.includes(correct)) {
         assert.deepEqual(offered, basicSubjects, q.id);
-      } else if (q.group === 'comparison' || q.id.startsWith('ask-')) {
+      } else {
         assert.ok(offered.includes(correct) && offered.length >= 2, q.id);
         assert.ok(offered.every(label => !basicSubjects.includes(label)), q.id);
-      } else {
-        assert.ok(offered.includes(correct), q.id);
       }
       for (const subject of offered) {
         assert.equal(app.choiceMatches(q, { [target]: subject }, target), subject === correct, q.id);
@@ -98,11 +115,13 @@ test('picture time menus follow the day or calendar from top to bottom', () => {
 });
 
 test('place menus retain the correct location and avoid visually overlapping choices', () => {
+  const commonPlaces = ['家で', '学校で', '公園で', '図書館で'];
   for (const q of data.examples) {
     const target = app.targetsFor(q).find(id => ['place', '場所'].includes(app.targetRole(q, id)));
     const options = app.choicesFor(data, q, target);
     const correct = app.cardsFor(q).find(card => ['place', '場所'].includes(card.role));
     if (correct) assert.ok(options.includes(correct.text), q.id);
+    if (commonPlaces.includes(correct?.text)) assert.deepEqual(options, commonPlaces, q.id);
     assert.ok(!(options.includes('家で') && options.includes('部屋で')), q.id);
     assert.ok(!(options.includes('バス停で') && options.includes('ここ')), q.id);
   }
@@ -195,7 +214,6 @@ test('all slot-based predicate options use the form for that lesson, including t
     for (const text of options) {
       assert.doesNotMatch(text, /(?:ます|です|ました|でした|ません|途中|ことがある|[。．.])$/u, q.id);
       if (q.meaning === 'ongoing') assert.match(text, /[てで]いる$/u, q.id);
-      else if (q.meaning === 'experience') assert.match(text, /[ただ]$/u, q.id);
       else {
         assert.doesNotMatch(text, /(?:[てで]いる|[ただ])$/u, q.id);
         if (!q.slots.support.en) assert.match(text, /(?:[うくぐすつぬぶむる]|好き|ほしい)$/u, q.id);
@@ -207,7 +225,7 @@ test('all slot-based predicate options use the form for that lesson, including t
     ['build-live-1', '住む'], ['build-wear-1', 'かぶる'], ['build-wear-2', '着る'],
     ['build-play-1', '遊ぶ'], ['build-play-1-ongoing', '遊んでいる'],
     ['build-ask-1', 'たずねる'], ['build-make-3', 'させる'],
-    ['tense-rope-ongoing', '跳んでいる'], ['tense-rope-experience', '跳んだ'],
+    ['tense-rope-ongoing', '跳んでいる'], ['tense-rope-experience', '跳ぶ'],
   ]) assert.equal(get(id).slots.predicate.ja, label, id);
 });
 
@@ -229,7 +247,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
           : ['support', 'be', '否定'].includes(role) ? polaritySupports
           : role === '助動詞＋否定' ? [...Object.values(data.level2Choices['助動詞']), ...Object.values(data.level2Choices['助動詞＋否定'])]
           : Object.values(data.level2Choices[role]);
-        const allowed = role === 'S' ? basicSubjects : roleChoices;
+        const allowed = role === 'S' ? [...basicSubjects, ...nounSubjects] : roleChoices;
         assert.ok(options.every(text => text === answer[target] || allowed.includes(text)), q.id);
       } else if (q.question && index === 0) {
         const questionWords = {
@@ -244,17 +262,16 @@ test('advanced picture choices and cards use Japanese with an English counterpar
         const [role] = q.blocks[index];
         if (role === 'support' || role === '疑問の支え' || role === 'be') {
           const hasModal = q.blocks.some(([partRole]) => partRole === '助動詞' || partRole === '助動詞＋否定');
-          const expected = answer[target] === 'もっている' ? ['もっている']
-            : (answer[target] === 'する' || answer[target] === 'した')
-              ? (q.level === 1 ? ['する'] : ['する', 'した'])
-              : (q.level === 1 || hasModal ? ['である'] : ['である', 'であった']);
+          const expected = q.level === 1 ? ['する', 'である'] : hasModal ? ['である']
+            : q.question?.token === 'whether' || answer[target] === 'もっている'
+              ? ['する', 'した', 'である', 'であった', 'もっている'] : ['する', 'した', 'である', 'であった'];
           assert.deepEqual(options, expected, q.id);
         } else {
           const predicate = ['述語', '述語の残り'].includes(role);
           const sameRole = data.examples.filter(item => item.practiceFormat === 'ordered' || (predicate && item.practiceFormat === 'modifiers')).flatMap(item =>
             item.blocks.filter(([category]) => category === role).map(([, , text]) => text));
           const expected = new Set([...sameRole, ...Object.values(data.level2Choices[role] ?? {})]);
-          if (role === 'S') basicSubjects.forEach(text => expected.add(text));
+          if (role === 'S') [...basicSubjects, ...nounSubjects].forEach(text => expected.add(text));
           assert.ok(options.every(text => expected.has(text)), q.id);
         }
       }
@@ -271,7 +288,7 @@ test('advanced picture choices and cards use Japanese with an English counterpar
   }
 });
 
-test('regular predicate menus keep progressive, simple, and experience forms separate', () => {
+test('only progressive actions show an inflected predicate in the practice menu', () => {
   const predicateOptions = id => {
     const q = get(id);
     const target = q.practiceFormat === 'slots' ? 'predicate' : String(q.blocks.findIndex(([role]) => role === '述語'));
@@ -283,7 +300,7 @@ test('regular predicate menus keep progressive, simple, and experience forms sep
   for (const id of ['level3-37', 'level2-might-ing-wash-1-ongoing']) {
     assert.ok(predicateOptions(id).every(text => /[てで]いる$/u.test(text)), id);
   }
-  assert.ok(predicateOptions('level3-q-have-tense-bicycle-experience').every(text => /[ただ]$/u.test(text)));
+  assert.ok(predicateOptions('level3-q-have-tense-bicycle-experience').every(text => !/[ただ]$/u.test(text)));
   assert.ok(predicateOptions('level3-q-do-need-3').includes('要る'));
   assert.equal(get('level3-who-do-need-3').ja, '水が要るのはだれですか。');
 });
@@ -300,12 +317,10 @@ test('each predicate choice in a block exercise follows the English construction
     assert.equal(options.length, 4, q.id);
     assert.ok(options.includes(correct), q.id);
     const supports = q.blocks.filter(([r]) => app.isSupportRole(r)).map(([, en]) => en.toLowerCase());
-    const perfect = supports.some(en => /^(?:have|has)(?: not)?$/.test(en));
     const be = supports.some(en => /^(?:am|is|are|was|were|be)(?: not)?$/.test(en));
     for (const label of options) {
       assert.doesNotMatch(label, /(?:です|ます|でした|ました|ません|途中|ことがある|[。．.])$|^(?:する|している)$/u, q.id);
-      if (perfect) assert.match(label, /[ただ]$/u, q.id);
-      else if (be && /^\w+ing\b/i.test(english)) assert.match(label, /[てで]いる$/u, q.id);
+      if (be && /^\w+ing\b/i.test(english)) assert.match(label, /[てで]いる$/u, q.id);
       else if (be || role === '述語の残り') assert.doesNotMatch(label, /[てで]いる$/u, q.id);
       else {
         assert.doesNotMatch(label, /[てで]いる$/u, q.id);
@@ -359,30 +374,35 @@ test('level four picture choices keep likes distinct from wanting something', ()
   }
 });
 
-test('support choices narrow by predicate rail and display visual symbols across all levels', () => {
+test('support choices offer both symbols independently of the predicate', () => {
+  const present = [['する', 'である'], ['（→）する', '（＝）である']];
+  const basic = [['する', 'した', 'である', 'であった'], ['（→）する', '（→）した', '（＝）である', '（＝）であった']];
+  const times = [[...basic[0], 'もっている'], [...basic[1], '（〜）もっている']];
+  const polarity = [[...times[0], '〜しない', '〜しなかった', '〜ではない', '〜ではなかった', 'もっていない'],
+    [...times[1], '（→）〜しない', '（→）〜しなかった', '（＝）〜ではない', '（＝）〜ではなかった', '（〜）もっていない']];
   const cases = [
-    ['intro-swim-i', 'support', ['する'], ['（→）する']],
-    ['intro-like-i', 'support', ['する'], ['（→）する']],
-    ['intro-student', 'support', ['である'], ['（＝）である']],
-    ['intro-here', 'support', ['である'], ['（＝）である']],
-    ['level3-18', '1', ['である'], ['（＝）である']],
-    ['level3-79', '1', ['である', 'であった'], ['（＝）である', '（＝）であった']],
-    ['build-go-1', 'support', ['する', 'した'], ['（→）する', '（→）した']],
-    ['build-be-noun-1-past', 'support', ['である', 'であった'], ['（＝）である', '（＝）であった']],
-    ['build-eat-1-ongoing', 'support', ['である', 'であった'], ['（＝）である', '（＝）であった']],
-    ['tense-bicycle-experience', 'support', ['もっている'], ['（〜）もっている']],
-    ['level2-not-stand-3', '1', ['する', 'した', '〜しない', '〜しなかった'], ['（→）する', '（→）した', '（→）〜しない', '（→）〜しなかった']],
-    ['level2-be-not-be-noun-2-past', '1', ['である', 'であった', '〜ではない', '〜ではなかった'], ['（＝）である', '（＝）であった', '（＝）〜ではない', '（＝）〜ではなかった']],
-    ['level2-have-not-tense-bicycle-experience', '1', ['もっている', 'もっていない'], ['（〜）もっている', '（〜）もっていない']],
-    ['level2-be-often-be-adjective-1', '1', ['である', 'であった', '〜ではない', '〜ではなかった'], ['（＝）である', '（＝）であった', '（＝）〜ではない', '（＝）〜ではなかった']],
+    ['intro-swim-i', 'support', ...present],
+    ['intro-like-i', 'support', ...present],
+    ['intro-student', 'support', ...present],
+    ['intro-here', 'support', ...present],
+    ['level3-18', '1', ...present],
+    ['level3-79', '1', ...basic],
+    ['build-go-1', 'support', ...times],
+    ['build-be-noun-1-past', 'support', ...times],
+    ['build-eat-1-ongoing', 'support', ...basic],
+    ['tense-bicycle-experience', 'support', ...times],
+    ['level2-not-stand-3', '1', ...polarity],
+    ['level2-be-not-be-noun-2-past', '1', ...polarity],
+    ['level2-have-not-tense-bicycle-experience', '1', ...polarity],
+    ['level2-be-often-be-adjective-1', '1', ...polarity],
     ['level2-10', '1',
       ['〜できる（可能だと言える）', '〜できない（可能だとは言えない）', '〜するかもしれない（言い切れないが、ありえる）', '〜しないかもしれない（言い切れないが、ありえる）'],
       ['〜できる（可能だと言える）', '〜できない（可能だとは言えない）', '〜するかもしれない（言い切れないが、ありえる）', '〜しないかもしれない（言い切れないが、ありえる）']],
     ['level2-14', '2', ['である'], ['（＝）である']],
-    ['level3-01', '1', ['する', 'した'], ['（→）する', '（→）した']],
-    ['level3-03', '1', ['である', 'であった'], ['（＝）である', '（＝）であった']],
+    ['level3-01', '1', ...times],
+    ['level3-03', '1', ...times],
     ['level3-two-whether-can-be-adjective-3', '3', ['である'], ['（＝）である']],
-    ['level3-q-have-tense-bicycle-experience', '1', ['もっている'], ['（〜）もっている']],
+    ['level3-q-have-tense-bicycle-experience', '1', ...times],
   ];
   for (const [id, target, expectedValues, expectedLabels] of cases) {
     const q = get(id);
@@ -394,4 +414,19 @@ test('support choices narrow by predicate rail and display visual symbols across
   assert.equal(app.supportLabel('頻度', 'いつも'), 'いつも');
   assert.equal(app.supportLabel('support', 'する'), '（→）する');
   assert.equal(app.supportLabel('be', 'である'), '（＝）である');
+});
+
+test('predicate symbols follow the underlying expression and never change the answer', () => {
+  for (const [id, marker] of [
+    ['intro-like-i', '→'], ['level3-18', '＝'], ['build-go-1-experience', '→'],
+    ['build-be-noun-1-experience', '＝'], ['build-eat-1-ongoing', '＝'],
+    ['level2-not-stand-3', '→'], ['level2-06', '＝'], ['level3-03', '＝'],
+  ]) {
+    const q = get(id);
+    const target = app.targetsFor(q).find(id => ['predicate', '述語', '述語の残り', 'いるもの'].includes(app.targetRole(q, id)));
+    for (const value of app.choicesFor(data, q, target)) {
+      assert.equal(app.choiceLabel(q, target, value, true), '（' + marker + '）' + value, id);
+      if (q.level > 1) assert.equal(app.choiceLabel(q, target, value, false), value, id);
+    }
+  }
 });

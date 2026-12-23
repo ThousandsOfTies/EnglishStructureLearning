@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>この・それ・あれ｜ボールの位置を見比べる</title>
+<style>
+  :root { color: #392d23; background: #fffdf8; font-family: "Yu Gothic UI", "Hiragino Sans", sans-serif; }
+  body { margin: 0 auto; max-width: 1800px; padding: clamp(16px, 3vw, 56px); }
+  header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin: 0 0 24px; }
+  h1 { font-size: clamp(1.3rem, 2.5vw, 2rem); margin: 0; }
+  label { cursor: pointer; display: flex; align-items: center; gap: 6px; }
+  input { width: 1.2rem; height: 1.2rem; accent-color: #a34528; }
+  main { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(14px, 2vw, 32px); }
+  figure { margin: 0; }
+  a, img { display: block; }
+  img { width: 100%; height: auto; }
+  figcaption { margin: 12px 0 0; line-height: 1.65; }
+  strong { display: block; font-size: 1.2rem; color: #983b25; }
+  body:has(input:not(:checked)) figcaption { display: none; }
+  @media (max-width: 850px) { main { grid-template-columns: 1fr; gap: 32px; } }
+  @media print { label { display: none; } figure { break-inside: avoid; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>ボールはだれの近くにある？</h1>
+  <label><input type="checkbox" checked>説明を表示</label>
+</header>
+<main>
+  <figure>
+    <a href="kono-ball-v2.png"><img src="kono-ball-v2.png" alt="星の髪留めの女の子がすぐそばの300円の赤いボールを指さす。"></a>
+    <figcaption><strong>このボール</strong>話している女の子の指が届くところにあります。</figcaption>
+  </figure>
+  <figure>
+    <a href="sore-ball-v2.png"><img src="sore-ball-v2.png" alt="女の子と男の子の間に赤いボールがあり、男の子のすぐそばにある。"></a>
+    <figcaption><strong>それ</strong>二人の間で、聞いている男の子のすぐそばにあります。</figcaption>
+  </figure>
+  <figure>
+    <a href="are-ball-v2.png"><img src="are-ball-v2.png" alt="左に並ぶ二人が、右の遠くにある赤いボールを見ている。女の子がボールを指さす。"></a>
+    <figcaption><strong>あれ</strong>女の子からも男の子からも離れたところにあります。</figcaption>
+  </figure>
+</main>
+</body>
+</html>

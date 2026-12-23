@@ -1,5 +1,19 @@
 'use strict';
 
+// Shared by the guide and result only. Keep cues out of grading and speech.
+function silentHint(q, parts, role, text) {
+  if (role === 'question-marker' && text === 'かどうか') return 'whether';
+  if (role !== 'support' || q.question || !['する', 'した'].includes(text)) return '';
+  const subject = parts.find(part => part.role === 'S')?.en;
+  return text === 'した' ? 'did' : /^(he|she|it)$/i.test(subject) ? 'does'
+    : /^(I|you|we|they)$/i.test(subject) ? 'do' : '';
+}
+
+function renderSilentHint(q, parts, role, text) {
+  const hint = silentHint(q, parts, role, text);
+  return hint ? `<span class="support-hint" aria-hidden="true" title="文のしくみを示す目印です。声には出しません。">（${hint}）</span>` : '';
+}
+
 function createPartLayout(Construction, examplesById) {
   const labels = { S: '主語', support: '助述部', predicate: '述語', P1: '対象１', P2: '対象２', place: '場所', time: '時',
     'question-marker': '疑問主部１', 疑問主部２: '疑問主部２', there: '主部（仮）' };

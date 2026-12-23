@@ -36,6 +36,21 @@ OBJECTS = [('ball', 'ボール'), ('book', '本'), ('cup', 'カップ'), ('umbre
            ('watch', '腕時計'), ('shoe', 'くつ'), ('ruler', '定規'), ('scarf', 'マフラー')]
 COLORS = [('red', '赤'), ('blue', '青'), ('yellow', '黄色'), ('green', '緑')]
 PLACES = [('on the chair', 'いすの上に'), ('on the desk', '机の上に'), ('under the desk', '机の下に')]
+FAR_OWNERS = {'cup', 'umbrella', 'cap', 'toy car', 'shoe'}
+FAR_PRICES = {'book', 'bag', 'cap'}
+PRICE_SUBJECTS = {
+    word: {'near': ('This ' + word, 'この' + noun), 'far': ('That ' + word, 'あの' + noun)}
+    for word, noun in OBJECTS[:6]
+}
+
+
+def shared_object_pair(base, asked, *, existing=False):
+    """In these pictures, both children know which object 'the' refers to."""
+    for q in (base, asked):
+        q['scene'].update(speaker='星の髪飾りの女の子', listener='青い服の男の子')
+    if not existing:
+        yield base
+    yield asked
 
 
 def object_questions(by_id):
@@ -46,12 +61,13 @@ def object_questions(by_id):
         tile = 2 * i + i % 2
         if i == 0:
             base = by_id['intro-ball-chair']
+            base['scene']['art'] = ['location', tile, 0]
         else:
             pos = PLACES[i % 3]
             base = statement('location-' + key, theme, f'{noun}は{pos[1]}あります。', subject, pos,
                              ['location', tile, i % 3], be='is')
-            yield base
-        yield be_question('where-' + key, base, 'where', f'{noun}はどこにありますか。', ['where', tile])
+        where = be_question('where-' + key, base, 'where', f'{noun}はどこにありますか。', ['where', tile])
+        yield from shared_object_pair(base, where, existing=i == 0)
         if i < 2:
             pointer = ('This', 'これ') if i == 0 else ('That', 'あれ')
             base = statement('name-' + key, theme, f'{pointer[1]}は{noun}です。', pointer, ('a ' + word, noun),
@@ -62,36 +78,37 @@ def object_questions(by_id):
             color, color_label = COLORS[(0 if i < 6 else 2) + i % 2]
             base = statement('color-' + key, theme, f'{noun}は{color_label}です。', subject,
                              (color, color_label), ['color', tile], be='is')
-            yield base
-            yield be_question('color-' + key, base, 'what', f'{noun}は何色ですか。', ['color?', tile], ('color', '色'))
+            asked = be_question('color-' + key, base, 'what', f'{noun}は何色ですか。', ['color?', tile], ('color', '色'))
+            yield from shared_object_pair(base, asked)
         if i < 10:
+            pointer = ('That', 'あれ') if word in FAR_OWNERS else ('This', 'これ')
             if word == 'bag':
                 base = by_id['intro-your-bag']
             else:
-                base = statement('owner-' + key, theme, f'これはあなたの{noun}です。', ('This', 'これ'),
+                base = statement('owner-' + key, theme, f'{pointer[1]}はあなたの{noun}です。', pointer,
                                  ('your ' + word, 'あなたの' + noun), ['owner', tile], be='is')
                 yield base
-            owner = be_question('owner-' + key, base, 'whose', f'これはだれの{noun}ですか。',
+            owner = be_question('owner-' + key, base, 'whose', f'{pointer[1]}はだれの{noun}ですか。',
                                 ['owner?', tile], (word, noun))
             owner['theme'] = theme
             yield owner
-        if i < 6:
+        if word in PRICE_SUBJECTS:
             price, amount = [('three hundred', 300), ('five hundred', 500), ('two hundred', 200),
                              ('eight hundred', 800), ('two thousand', 2000), ('six hundred', 600)][i]
-            spec = ('This ' + word, 'この' + noun)
-            base = statement('price-' + key, theme, f'この{noun}は{amount}円です。', spec,
+            spec = PRICE_SUBJECTS[word]['far' if word in FAR_PRICES else 'near']
+            base = statement('price-' + key, theme, f'{spec[1]}は{amount}円です。', spec,
                              (price + ' yen', f'{amount}円'), ['price', tile, amount], be='is')
             yield base
-            yield be_question('price-' + key, base, 'how', f'この{noun}はいくらですか。',
+            yield be_question('price-' + key, base, 'how', f'{spec[1]}はいくらですか。',
                               ['price?', tile], ('much', 'いくら'))
         if i >= 6:
             length, cm = [('fifteen', 15), ('ten', 10), ('twenty', 20), ('eighteen', 18),
                           ('thirty', 30), ('ninety', 90)][i-6]
             base = statement('length-' + key, theme, f'{noun}の長さは{cm}センチです。', subject,
                              (length + ' centimeters long', f'長さ{cm}センチ'), ['length', tile, cm], be='is')
-            yield base
-            yield be_question('length-' + key, base, 'how', f'{noun}の長さはどれくらいですか。',
-                              ['length?', tile], ('long', '長い'))
+            asked = be_question('length-' + key, base, 'how', f'{noun}の長さはどれくらいですか。',
+                                ['length?', tile], ('long', '長い'))
+            yield from shared_object_pair(base, asked)
 
 
 EVENTS = [
@@ -102,6 +119,13 @@ EVENTS = [
     ('The soccer game', 'サッカーの試合', 'October second', '10月2日', 'The soccer game', 'サッカーの試合', 'three', 3),
     ('The festival', 'お祭り', 'August eighth', '8月8日', 'The festival', 'お祭り', 'six', 6),
 ]
+# The date question supplies the scene for both questions and both statements.
+EVENT_OVERVIEWS = {
+    'ask-date-2': 'event-school-trip',
+    'ask-date-3': 'event-concert',
+    'ask-date-4': 'event-soccer',
+    'ask-date-5': 'event-festival',
+}
 LANDMARKS = [
     ('school', '学校', 'one kilometer', 1), ('park', '公園', 'two kilometers', 2),
     ('library', '図書館', 'three kilometers', 3), ('station', '駅', 'four kilometers', 4),
@@ -112,13 +136,16 @@ LANDMARKS = [
 def events_and_distances():
     for i, (s, ja, day, date, name, event, time, hour) in enumerate(EVENTS):
         key = 'date-' + str(i)
+        # All four cards share the same event. The calendar shows the date or time.
+        event_image = 'ask-' + key
+        if event_image in EVENT_OVERVIEWS:
+            picture = ['single', EVENT_OVERVIEWS[event_image]]
+        else:
+            picture = ['single', 'birthday-portrait'] if i == 0 else ['event', i+10]
         base = statement(key, 'theme-read', f'{ja}は{date}です。', (s, ja), ('on ' + day, date),
-                         ['date', i+10, date], be='is')
+                         ['date', event_image, date], be='is')
         yield base
-        date_question = be_question(key, base, 'when', f'{ja}はいつですか。', ['event', i+10])
-        yield date_question
-        # The unmarked event scene is shared. The calendar carries the time cue.
-        event_image = date_question['id']
+        yield be_question(key, base, 'when', f'{ja}はいつですか。', picture)
         key = 'clock-' + str(i)
         base = statement(key, 'theme-read', f'{event}は{hour}時です。', (name, event), ('at ' + time, f'{hour}時'),
                          ['clock', event_image, hour], be='is')
